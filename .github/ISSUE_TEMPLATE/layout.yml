@@ -1,0 +1,30 @@
+name: Share a controller layout
+description: Share a game-controller layout for an Archimedes game (controls only).
+title: "Layout: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Controls only.** Share which pad buttons press which Archimedes keys for one game: nothing else.
+        Don't add personal details, locations, computer details or anything that isn't about the game's controls;
+        submissions with anything extra are rejected automatically.
+
+        Shared layouts are provided as is, without warranty. People who use them do so at their own risk.
+  - type: textarea
+    id: layout
+    attributes:
+      label: Layout
+      description: "The layout from Archimedes' Box (Controls > Share this layout), or written by hand: see FORMAT.md."
+      render: json
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you share
+      options:
+        - label: This contains only the game's name and its controller layout, and no personal or other information.
+          required: true
+        - label: I give this layout to the public domain (CC0), and I understand others use it at their own risk.
+          required: true

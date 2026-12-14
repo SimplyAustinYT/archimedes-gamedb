@@ -1,0 +1,40 @@
+# When a maintainer adds the "approved" label to a layout submission, this
+# opens a pull request that adds it to the database. Nothing reaches players
+# until that pull request is merged and a signed release is published.
+name: Approve submission
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  approve:
+    if: github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'submission')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the layout
+        id: add
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s' "$BODY" > /tmp/body.md
+          id=$(python3 tools/submission.py /tmp/body.md ${{ github.event.issue.number }})
+          python3 tools/build.py --check
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="submission-${{ github.event.issue.number }}"
+          git config user.name "archimedes-gamedb bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add games
+          git commit -m "Layout for ${{ steps.add.outputs.id }} (submission #${{ github.event.issue.number }})"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Layout for ${{ steps.add.outputs.id }} (#${{ github.event.issue.number }})" \
+            --body "Adds the community layout from #${{ github.event.issue.number }}. Closes #${{ github.event.issue.number }}."

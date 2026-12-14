@@ -1,0 +1,92 @@
+"""Shared rules for game entries and shared layouts (see FORMAT.md)."""
+import re
+
+PAD_BUTTONS = {"a", "b", "x", "y", "start", "leftstick", "rightstick",
+               "leftshoulder", "rightshoulder", "dpup", "dpdown", "dpleft", "dpright",
+               "lefttrigger", "righttrigger"}
+RESERVED = {"back", "guide"}  # kept by emulators for menus, keyboard and quit
+PAD_SETTINGS = {"mode", "mouse_stick", "mouse_speed"}
+MODES = {"keys", "rtfm", "serial_port", "a3010", "gamespad"}
+STICKS = {"left", "right", "none"}
+KEYS = set("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") | {
+    "'", "/", ";", ",", ".", "-", "=", "[", "]", "\\", "`", "#",
+    "Space", "Return", "Escape", "Tab", "Backspace", "Delete", "Insert", "Home", "Copy",
+    "PageUp", "PageDown", "Up", "Down", "Left", "Right", "Shift", "Ctrl", "Alt",
+    "Right Shift", "Right Ctrl", "Right Alt", "CapsLock", "Break", "Print"} | {"F%d" % n for n in range(1, 13)}
+ACTIONS = {"Mouse Select", "Mouse Menu", "Mouse Adjust", "Joy Up", "Joy Down", "Joy Left", "Joy Right"} | \
+          {"Joy Fire %d" % n for n in range(1, 9)}
+STATUS = {"tested", "from-manual", "from-reference", "unverified"}
+ID_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
+TITLE_RE = re.compile(r"[A-Za-z0-9 '!&:.,()+-]{1,80}")
+
+
+def pad_problems(pad):
+    p = []
+    if not isinstance(pad, dict):
+        return ["pad must be an object"]
+    for k, v in pad.items():
+        if k == "mode":
+            if v not in MODES:
+                p.append("pad mode must be one of " + ", ".join(sorted(MODES)))
+        elif k == "mouse_stick":
+            if v not in STICKS:
+                p.append("mouse_stick must be left, right or none")
+        elif k == "mouse_speed":
+            if not isinstance(v, int) or not 1 <= v <= 10:
+                p.append("mouse_speed must be a whole number from 1 to 10")
+        elif k in RESERVED:
+            p.append("pad button '%s' is reserved" % k)
+        elif k not in PAD_BUTTONS:
+            p.append("unknown pad button '%s'" % k)
+        elif not isinstance(v, str) or (v not in KEYS and v not in ACTIONS and v != "none"):
+            p.append("unknown key or action %r for %s" % (v, k))
+    return p
+
+
+def entry_problems(entry, filename=None):
+    p = []
+    required = {"id", "title", "input", "controls", "pad", "match", "sources", "status"}
+    missing = required - entry.keys()
+    if missing:
+        p.append("missing " + ", ".join(sorted(missing)))
+    gid = entry.get("id", "")
+    if not isinstance(gid, str) or not ID_RE.fullmatch(gid):
+        p.append("id must be lower-case words joined by hyphens")
+    if filename is not None and filename != "%s.json" % gid:
+        p.append("file name must be <id>.json")
+    if entry.get("status") not in STATUS:
+        p.append("status must be one of " + ", ".join(sorted(STATUS)))
+    p += pad_problems(entry.get("pad", {}))
+    for d in entry.get("match", {}).get("dumps", []):
+        if "sha1" in d and not re.fullmatch(r"[0-9a-f]{40}", d["sha1"]):
+            p.append("sha1 must be 40 lower-case hex digits")
+        if "crc32" in d and not re.fullmatch(r"[0-9a-f]{8}", d["crc32"]):
+            p.append("crc32 must be 8 lower-case hex digits")
+    if not entry.get("sources"):
+        p.append("at least one source is needed")
+    return p
+
+
+# A shared layout carries nothing but the game's name and the controls.
+SHARED_KEYS = {"format", "version", "title", "game_id", "pad"}
+
+
+def shared_layout_problems(layout):
+    p = []
+    if not isinstance(layout, dict):
+        return ["a shared layout must be a JSON object"]
+    extra = set(layout) - SHARED_KEYS
+    if extra:
+        p.append("only the game and its controls may be shared; remove: " + ", ".join(sorted(extra)))
+    if layout.get("format") != "archimedes-layout" or layout.get("version") != 1:
+        p.append('format must be "archimedes-layout", version 1')
+    title = layout.get("title")
+    if not isinstance(title, str) or not TITLE_RE.fullmatch(title):
+        p.append("title must be 1-80 letters, digits, spaces or simple punctuation")
+    gid = layout.get("game_id")
+    if gid is not None and (not isinstance(gid, str) or not ID_RE.fullmatch(gid) or len(gid) > 64):
+        p.append("game_id must be a database id")
+    p += pad_problems(layout.get("pad"))
+    if isinstance(layout.get("pad"), dict) and not (set(layout["pad"]) & PAD_BUTTONS):
+        p.append("the layout has no buttons")
+    return p

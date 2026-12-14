@@ -1,0 +1,38 @@
+# Checks a new layout submission and says whether it's valid, so reviewers
+# know what they're looking at. It never changes the database.
+name: Check submission
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    if: contains(github.event.issue.labels.*.name, 'submission')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the layout
+        id: check
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s' "$BODY" > /tmp/body.md
+          if python3 tools/submission.py /tmp/body.md ${{ github.event.issue.number }} > /tmp/result.txt 2>&1; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+          git checkout -- games
+      - name: Comment
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OK: ${{ steps.check.outputs.ok }}
+        run: |
+          if [ "$OK" = "true" ]; then
+            msg="Automatic check: this layout is valid. A maintainer will review it; adding the **approved** label opens a pull request with it."
+          else
+            msg="Automatic check: this layout can't be used yet: $(tail -n 1 /tmp/result.txt)"
+          fi
+          gh issue comment ${{ github.event.issue.number }} --repo "$GITHUB_REPOSITORY" --body "$msg"

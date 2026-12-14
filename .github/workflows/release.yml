@@ -1,0 +1,35 @@
+# Builds, signs and publishes the database when reviewed changes reach main.
+# Players' programs only accept a file signed with the project's key.
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: ["games/**", "tools/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: python3 tools/build.py --release ${{ github.run_number }}
+      - name: Sign
+        env:
+          GAMEDB_SIGNING_KEY: ${{ secrets.GAMEDB_SIGNING_KEY }}
+        run: |
+          pip install --quiet pynacl
+          python3 tools/sign.py
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "db-${{ github.run_number }}" \
+            dist/archimedes-games.json dist/archimedes-games.json.sig \
+            --title "Database release ${{ github.run_number }}" \
+            --notes "Signed database release. Controls settings only, provided as is; use at your own risk." \
+            --latest

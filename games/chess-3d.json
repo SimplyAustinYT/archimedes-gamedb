@@ -1,0 +1,49 @@
+{
+  "id": "chess-3d",
+  "title": "Chess 3D",
+  "aliases": [
+    "Chess3D"
+  ],
+  "publisher": "Micropower",
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Start the game",
+      "mouse": "Select on the knight icon on the icon bar"
+    },
+    {
+      "action": "Move pieces and use menus",
+      "mouse": "Select / Menu"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "a": "Mouse Select",
+    "righttrigger": "Mouse Select",
+    "x": "Mouse Menu",
+    "rightshoulder": "Mouse Menu",
+    "lefttrigger": "Mouse Adjust"
+  },
+  "boot": {
+    "run": "!Chess3D"
+  },
+  "match": {
+    "disc_apps": [
+      "!Chess3D"
+    ],
+    "dumps": []
+  },
+  "notes": "A desktop program: it starts as a knight icon on the icon bar (bottom right); click it to play.",
+  "sources": [
+    {
+      "what": "Tested in Archimedes' Box",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}
