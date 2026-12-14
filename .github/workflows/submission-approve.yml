@@ -1,13 +1,13 @@
 # When a maintainer adds the "approved" label to a layout submission, this
-# opens a pull request that adds it to the database. Nothing reaches players
-# until that pull request is merged and a signed release is published.
+# puts the layout on its own branch and comments a link to open the pull
+# request. Nothing reaches players until a maintainer opens and merges that
+# pull request and a signed release is published.
 name: Approve submission
 on:
   issues:
     types: [labeled]
 permissions:
   contents: write
-  pull-requests: write
   issues: write
 jobs:
   approve:
@@ -24,7 +24,7 @@ jobs:
           id=$(python3 tools/submission.py /tmp/body.md ${{ github.event.issue.number }})
           python3 tools/build.py --check
           echo "id=$id" >> "$GITHUB_OUTPUT"
-      - name: Open a pull request
+      - name: Push a branch and link it
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -34,7 +34,7 @@ jobs:
           git checkout -b "$branch"
           git add games
           git commit -m "Layout for ${{ steps.add.outputs.id }} (submission #${{ github.event.issue.number }})"
-          git push origin "$branch"
-          gh pr create --base main --head "$branch" \
-            --title "Layout for ${{ steps.add.outputs.id }} (#${{ github.event.issue.number }})" \
-            --body "Adds the community layout from #${{ github.event.issue.number }}. Closes #${{ github.event.issue.number }}."
+          git push --force origin "$branch"
+          link="https://github.com/$GITHUB_REPOSITORY/compare/main...$branch?expand=1"
+          gh issue comment ${{ github.event.issue.number }} --repo "$GITHUB_REPOSITORY" \
+            --body "Approved: the layout is ready on branch \`$branch\`. [Open the pull request]($link) and merge it to publish it in the next signed release."

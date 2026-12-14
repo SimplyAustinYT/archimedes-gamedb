@@ -17,7 +17,8 @@ Before a pull request: `python3 tools/build.py --check`.
 
 1. A submission arrives as an issue labelled **submission**; the bot comments
    whether it's valid.
-2. If it looks sensible, add the **approved** label: a pull request is opened
-   with the layout. Close the issue (or label it **rejected**) if not.
-3. Merge the pull request when its check passes. The release workflow then
+2. If it looks sensible, add the **approved** label: the bot puts the layout
+   on its own branch and comments a link. Close the issue (or label it
+   **rejected**) if not.
+3. Open the pull request from that link and merge it when its check passes. The release workflow then
    publishes a new signed database, and players get it automatically.
