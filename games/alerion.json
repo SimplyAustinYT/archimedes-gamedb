@@ -1,0 +1,74 @@
+{
+  "id": "alerion",
+  "title": "Alerion",
+  "year": 1994,
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire / select",
+      "key": "Return"
+    },
+    {
+      "action": "Space",
+      "key": "Space"
+    },
+    {
+      "action": "Alt",
+      "key": "Alt"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "b": "Alt",
+    "x": "Space",
+    "y": "Alt",
+    "start": "Return",
+    "rightstick": "Mouse Menu",
+    "leftshoulder": "Z",
+    "rightshoulder": "X",
+    "lefttrigger": "Mouse Adjust",
+    "righttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [
+      "!Alerion"
+    ],
+    "dumps": [
+      {
+        "name": "Alerion (1994)(Archimedes World).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "65e7bac5",
+        "sha1": "3303889188d1920fc3c2ee29395015143c26a490",
+        "source": "The Archimedes Archive"
+      }
+    ]
+  },
+  "notes": "The d-pad moves (Z, X, ' and /). A or Start is Return, X is Space, B or Y is Alt. LB and RB also go left and right. The right stick moves the mouse, RT and LT are the left and right mouse buttons, R3 is the middle button.",
+  "sources": [
+    {
+      "what": "Player's own tested layout",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}
