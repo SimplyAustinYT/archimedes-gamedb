@@ -1,0 +1,58 @@
+{
+  "id": "creepie-crawlie",
+  "title": "Creepie Crawlie",
+  "publisher": "Mark Johnson",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "P / O"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S / Q"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Space",
+    "start": "Space",
+    "x": "P",
+    "y": "O",
+    "rightshoulder": "S"
+  },
+  "fast_load": "startup",
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The d-pad or left stick moves. A or Start starts the game (Space). X pauses and Y unpauses. RB turns the sound back on (S); sound off (Q) is left off the pad. Fast loading is on for start-up only.",
+  "sources": [
+    {
+      "what": "The game's own keys screen (player screenshot)",
+      "url": ""
+    }
+  ],
+  "status": "from-manual"
+}
