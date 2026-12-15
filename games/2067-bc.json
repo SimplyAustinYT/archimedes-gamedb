@@ -1,0 +1,86 @@
+{
+  "id": "2067-bc",
+  "title": "2067 BC",
+  "aliases": [
+    "2067BC"
+  ],
+  "year": 1992,
+  "publisher": "Oregan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Return",
+      "key": "Return"
+    },
+    {
+      "action": "Space",
+      "key": "Space"
+    },
+    {
+      "action": "Ctrl",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Shift",
+      "key": "Shift"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Mouse buttons",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "b": "Space",
+    "x": "Ctrl",
+    "y": "Shift",
+    "start": "P",
+    "leftshoulder": "Z",
+    "rightshoulder": "X",
+    "rightstick": "Mouse Menu",
+    "lefttrigger": "Mouse Adjust",
+    "righttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The player's own layout: the d-pad or left stick moves (Z, X, ' and /), A is Return, B Space, X Ctrl, Y Shift, Start P. The right stick moves the mouse, RT and LT are its left and right buttons, clicking the right stick is the middle button.",
+  "sources": [
+    {
+      "what": "Player's layout, made in Archimedes' Box",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}
