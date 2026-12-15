@@ -1,0 +1,68 @@
+{
+  "id": "big-bang",
+  "title": "Big Bang",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Jump (up in the bonus stage)",
+      "key": "'"
+    },
+    {
+      "action": "Down in the bonus stage",
+      "key": "/"
+    },
+    {
+      "action": "Throw a teddy; continue",
+      "key": "Return"
+    },
+    {
+      "action": "Pause and unpause",
+      "key": "P"
+    },
+    {
+      "action": "Mini mode on/off",
+      "key": "M"
+    },
+    {
+      "action": "Exit the game",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "'",
+    "b": "Return",
+    "righttrigger": "Return",
+    "start": "P",
+    "y": "M"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The d-pad or left stick moves left and right; up or A jumps (up in the bonus stage), down goes down in the bonus stage. B or RT throws a teddy and continues past screens, Start pauses, Y switches mini mode. Escape (exit) is left off the pad.",
+  "sources": [
+    {
+      "what": "The game's own key control screen",
+      "url": ""
+    }
+  ],
+  "status": "from-manual"
+}
