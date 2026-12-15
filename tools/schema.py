@@ -20,6 +20,8 @@ ACTIONS = {"Mouse Select", "Mouse Menu", "Mouse Adjust", "Mouse Select+Adjust", 
           {"Joy Fire %d" % n for n in range(1, 9)}
 STATUS = {"tested", "from-manual", "from-reference", "unverified"}
 FAST_LOAD = {"always", "startup", "off"}
+CARDS = {"pccard", "aka10", "morley_uap", "aka12", "aka16", "midimax", "lark", "ultimatecdrom",
+         "aka31", "oak_scsi", "aeh50", "aeh54", "aka05", "designit_e200"}
 MACHINES = {"a3000", "a3010", "a5000", "a5000-8mb", "a3000-ro2", "a310-arthur"}
 ID_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 TITLE_RE = re.compile(r"[A-Za-z0-9 '!&:.,()+-]{1,80}")
@@ -68,6 +70,8 @@ def entry_problems(entry, filename=None):
         p.append("machine must be one of " + ", ".join(sorted(MACHINES)))
     if entry.get("pad", {}).get("mode") == "a3010" and entry.get("machine", "a3010") != "a3010":
         p.append("the a3010 joystick mode only works on the a3010 machine")
+    if "card" in entry and entry["card"] not in CARDS:
+        p.append("card must be one of " + ", ".join(sorted(CARDS)))
     if "rma_kb" in entry and (not isinstance(entry["rma_kb"], int) or not 1 <= entry["rma_kb"] <= 4096):
         p.append("rma_kb must be a whole number of KB from 1 to 4096")
     if "fast_load" in entry and entry["fast_load"] not in FAST_LOAD:

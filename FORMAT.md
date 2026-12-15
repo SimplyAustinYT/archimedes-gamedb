@@ -112,6 +112,12 @@ only what differs: `"pad": { "template": "point-and-click", "b": "Space" }`.
 left/right buttons, Y both) and `mouse-steering` (E-Type, Zarch: the left
 stick is the mouse and springs back). The built database has full pads.
 
+**Expansion card:** `"card": "pccard"` fits one of Arculator's expansion
+cards (podules) when the game starts: `pccard` (Aleph One PC card), `aka10`
+(Acorn I/O podule), `morley_uap`, `aka12`, `aka16`, `midimax`, `lark`,
+`ultimatecdrom`, `aka31`, `oak_scsi`, `aeh50`, `aeh54`, `aka05`,
+`designit_e200`. Almost every game needs none. Players can change it.
+
 **Module area:** `"rma_kb": 256` reserves that much module area (RMA)
 before the game starts. Games that run outside the desktop own all free
 memory, so the module area can't grow afterwards; if a game stops with
