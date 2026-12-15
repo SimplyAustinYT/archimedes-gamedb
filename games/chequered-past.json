@@ -1,0 +1,26 @@
+{
+  "id": "chequered-past",
+  "title": "Chequered Past",
+  "publisher": "Bitshifters and Torment",
+  "year": 2023,
+  "input": {
+    "keyboard": false,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "machine": "a5000",
+  "pad": {},
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A demoscene music demo (June 2023): it plays by itself with no controls. Needs the A5000.",
+  "sources": [
+    {
+      "what": "Player report: a music demo with no controls that needs an A5000",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}

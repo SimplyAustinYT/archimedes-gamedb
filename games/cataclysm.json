@@ -1,0 +1,79 @@
+{
+  "id": "cataclysm",
+  "title": "Cataclysm",
+  "year": 1991,
+  "publisher": "The Fourth Dimension",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Return",
+      "key": "Return"
+    },
+    {
+      "action": "Space",
+      "key": "Space"
+    },
+    {
+      "action": "Ctrl",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Shift",
+      "key": "Shift"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "b": "Space",
+    "x": "Ctrl",
+    "y": "Shift",
+    "start": "Return",
+    "leftshoulder": "Z",
+    "rightshoulder": "X",
+    "rightstick": "Mouse Menu",
+    "lefttrigger": "Mouse Adjust",
+    "righttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The player's own layout. The menus need the mouse: the right stick moves the pointer, RT and LT are the left and right buttons, clicking the right stick is the middle button. In play the d-pad or left stick is ', /, Z and X, A and Start are Return, B Space, X Ctrl, Y Shift.",
+  "sources": [
+    {
+      "what": "Player's layout, made in Archimedes' Box: needs the right stick and the mouse triggers for the menus",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}
