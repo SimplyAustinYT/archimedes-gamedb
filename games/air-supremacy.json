@@ -34,7 +34,8 @@
     "b": "Mouse Adjust",
     "rightshoulder": "Mouse Adjust",
     "lefttrigger": "Mouse Menu",
-    "x": "Mouse Menu"
+    "x": "Mouse Menu",
+    "mouse_speed": 10
   },
   "match": {
     "disc_apps": [],
@@ -45,7 +46,12 @@
     {
       "what": "LaunchBox Games Database: mouse controls (left button forward, right button shoot, middle reverse/stop, mouse turns and climbs)",
       "url": "https://gamesdb.launchbox-app.com/games/details/41408-air-supremacy"
+    },
+    {
+      "what": "Player report: A3010, mouse speed 10",
+      "url": ""
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "machine": "a3010"
 }
