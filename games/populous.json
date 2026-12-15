@@ -1,0 +1,41 @@
+{
+  "id": "populous",
+  "title": "Populous",
+  "aliases": [],
+  "year": 1989,
+  "publisher": "Krisalis Software",
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Raise land, pick icons, move around the map",
+      "mouse": "Select"
+    },
+    {
+      "action": "Lower land",
+      "mouse": "Adjust"
+    }
+  ],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the mouse: the left stick moves the pointer, A raises land and clicks icons, B lowers land. Click the map or the arrows on the control panel to move around the world.",
+  "sources": [
+    {
+      "what": "Acorn Computing review of the Archimedes version: move by clicking the map or the control panel arrows",
+      "url": "https://everygamegoing.com/larticle/Populous-000/34492"
+    },
+    {
+      "what": "START magazine: Populous is played entirely with the mouse",
+      "url": "https://www.atarimagazines.com/startv4n6/forthefunofit.php"
+    }
+  ],
+  "status": "from-reference"
+}

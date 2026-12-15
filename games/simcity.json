@@ -1,0 +1,40 @@
+{
+  "id": "simcity",
+  "title": "SimCity",
+  "aliases": [
+    "Sim City",
+    "Sim City - The City Simulator"
+  ],
+  "year": 1993,
+  "publisher": "Krisalis Software",
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Build, pick tools and menus",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A mouse game: the left stick moves the pointer, A clicks, B is the right button.",
+  "sources": [
+    {
+      "what": "Centre for Computing History: Archimedes version by Krisalis",
+      "url": "https://www.computinghistory.org.uk/det/21494/Sim%20City%20-%20The%20City%20Simulator"
+    },
+    {
+      "what": "Pixelated Arcade: the Amiga and ST versions it was converted from use the mouse",
+      "url": "https://pixelatedarcade.com/games/simcity/techspecs"
+    }
+  ],
+  "status": "from-reference"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "oh-no-more-lemmings",
+  "title": "Oh No! More Lemmings",
+  "aliases": [
+    "Oh No More Lemmings"
+  ],
+  "year": 1992,
+  "publisher": "Psygnosis",
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Choose a skill or a lemming, and the icons (pause, nuke)",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Plays exactly like Lemmings: the left stick moves the pointer, A clicks. Pause and nuke are the icons at the bottom of the screen.",
+  "sources": [
+    {
+      "what": "Acorn Computing review of the Archimedes version",
+      "url": "https://everygamegoing.com/larticle/Oh-No-More-Lemmings-000/34491"
+    },
+    {
+      "what": "Pixelated Arcade: gameplay identical to the original game",
+      "url": "https://www.pixelatedarcade.com/games/oh-no-more-lemmings"
+    }
+  ],
+  "status": "from-reference"
+}

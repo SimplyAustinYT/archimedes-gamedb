@@ -18,6 +18,7 @@ ACTIONS = {"Mouse Select", "Mouse Menu", "Mouse Adjust", "Mouse Select+Adjust", 
           {"Joy Fire %d" % n for n in range(1, 9)}
 STATUS = {"tested", "from-manual", "from-reference", "unverified"}
 FAST_LOAD = {"always", "startup", "off"}
+MACHINES = {"a3000", "a3010", "a5000", "a3000-ro2", "a310-arthur"}
 ID_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 TITLE_RE = re.compile(r"[A-Za-z0-9 '!&:.,()+-]{1,80}")
 
@@ -61,6 +62,10 @@ def entry_problems(entry, filename=None):
         p.append("file name must be <id>.json")
     if "install" in entry and not isinstance(entry["install"], bool):
         p.append("install must be true or false")
+    if "machine" in entry and entry["machine"] not in MACHINES:
+        p.append("machine must be one of " + ", ".join(sorted(MACHINES)))
+    if entry.get("pad", {}).get("mode") == "a3010" and entry.get("machine", "a3010") != "a3010":
+        p.append("the a3010 joystick mode only works on the a3010 machine")
     if "fast_load" in entry and entry["fast_load"] not in FAST_LOAD:
         p.append("fast_load must be always, startup or off")
     if entry.get("status") not in STATUS:

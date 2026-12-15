@@ -1,0 +1,58 @@
+{
+  "id": "pac-mania",
+  "title": "Pac-Mania",
+  "aliases": [
+    "Pacmania"
+  ],
+  "year": 1991,
+  "publisher": "Grandslam / Domark",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "O"
+    },
+    {
+      "action": "Down",
+      "key": "K"
+    },
+    {
+      "action": "Jump",
+      "key": "Space"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "O",
+    "dpdown": "K",
+    "a": "Space",
+    "b": "Space"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The d-pad or left stick moves Pac-Man, A or B jumps. These are the keys Grandslam's manual gives for all versions; the Archimedes conversion came later, so they haven't been checked on it yet.",
+  "sources": [
+    {
+      "what": "Grandslam Pac-Mania instruction booklet, 'Game controls (all versions)'",
+      "url": "https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0003583/Pac-Mania(MULTI-LANG).pdf"
+    }
+  ],
+  "status": "from-reference"
+}

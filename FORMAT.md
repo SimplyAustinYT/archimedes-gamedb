@@ -107,6 +107,13 @@ only what differs: `"pad": { "template": "point-and-click", "b": "Space" }`.
 left/right buttons, Y both) and `mouse-steering` (E-Type, Zarch: the left
 stick is the mouse and springs back). The built database has full pads.
 
+**Machine:** `"machine"` picks the computer the game runs on: `a3000`
+(the standard), `a3010` (has joystick ports), `a5000` (faster, 4MB, for
+games that need more memory), `a3000-ro2` (RISC OS 2) or `a310-arthur`.
+Leave it out for the standard. A layout with `"mode": "a3010"` needs the
+A3010, and Archimedes' Box picks it automatically. Players can still choose
+another machine for a game in the library.
+
 **Hard disc installs:** `"install": true` for games that install themselves
 to a hard disc (Wolfenstein 3D). The first time, Archimedes' Box opens the
 game's own hard disc folder next to the installer, so installing is one

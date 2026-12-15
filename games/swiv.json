@@ -1,0 +1,67 @@
+{
+  "id": "swiv",
+  "title": "SWIV",
+  "aliases": [
+    "Silkworm IV"
+  ],
+  "year": 1991,
+  "publisher": "Krisalis Software",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": [
+      "a3010",
+      "rtfm"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "joystick": "Stick"
+    },
+    {
+      "action": "Fire (hold for rapid fire; the jeep's gun turns while you tap it)",
+      "joystick": "Fire"
+    },
+    {
+      "action": "Start: fire on the title screen (picks the helicopter or the jeep)",
+      "joystick": "Fire"
+    },
+    {
+      "action": "The game's own controls menu",
+      "key": "F1"
+    }
+  ],
+  "machine": "a3010",
+  "pad": {
+    "mode": "a3010",
+    "mouse_stick": "none",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "start": "F1"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the A3010's joystick port, so it runs on the A3010 machine. The d-pad or left stick moves, A or RT fires (hold for rapid fire), Start opens the game's controls menu (F1). Fire on the title screen starts the game. The disc also has an RTFM joystick option.",
+  "sources": [
+    {
+      "what": "FRGCB: the Archimedes version is a straight port; its controls menu is on F1",
+      "url": "http://frgcb.blogspot.com/2016/05/swiv-storm-1991.html"
+    },
+    {
+      "what": "Raspberry Pi forums: the Archimedes disc includes an RTFM Joystick option",
+      "url": "https://forums.raspberrypi.com/viewtopic.php?t=71473&start=25"
+    },
+    {
+      "what": "Player report: the game wants the A3010 joystick port",
+      "url": ""
+    }
+  ],
+  "status": "from-reference"
+}
