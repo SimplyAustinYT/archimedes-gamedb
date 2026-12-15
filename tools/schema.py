@@ -68,6 +68,8 @@ def entry_problems(entry, filename=None):
         p.append("machine must be one of " + ", ".join(sorted(MACHINES)))
     if entry.get("pad", {}).get("mode") == "a3010" and entry.get("machine", "a3010") != "a3010":
         p.append("the a3010 joystick mode only works on the a3010 machine")
+    if "rma_kb" in entry and (not isinstance(entry["rma_kb"], int) or not 1 <= entry["rma_kb"] <= 4096):
+        p.append("rma_kb must be a whole number of KB from 1 to 4096")
     if "fast_load" in entry and entry["fast_load"] not in FAST_LOAD:
         p.append("fast_load must be always, startup or off")
     if entry.get("status") not in STATUS:

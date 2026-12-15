@@ -112,6 +112,11 @@ only what differs: `"pad": { "template": "point-and-click", "b": "Space" }`.
 left/right buttons, Y both) and `mouse-steering` (E-Type, Zarch: the left
 stick is the mouse and springs back). The built database has full pads.
 
+**Module area:** `"rma_kb": 256` reserves that much module area (RMA)
+before the game starts. Games that run outside the desktop own all free
+memory, so the module area can't grow afterwards; if a game stops with
+"Not enough memory in module area", this is the fix.
+
 **Machine:** `"machine"` picks the computer the game runs on: `a3000`
 (the standard), `a3010` (has joystick ports), `a5000` (faster, 4MB, for
 games that need more memory), `a5000-8mb` (an A5000 with 8MB, for the biggest games), `a3000-ro2` (RISC OS 2) or `a310-arthur`.

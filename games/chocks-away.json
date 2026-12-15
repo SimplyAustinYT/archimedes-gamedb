@@ -86,7 +86,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Flown like a joystick: d-pad or left stick up dives and down climbs, left and right roll. A or RT fires. RB opens the throttle (start the engine before take-off), LB closes it. X shows the gun sight, Y the map, Start pauses. The game also has mouse control, which its hints say responds quicker.",
+  "notes": "Flown like a joystick: d-pad or left stick up dives and down climbs, left and right roll. A or RT fires. RB opens the throttle (start the engine before take-off), LB closes it. X shows the gun sight, Y the map, Start pauses. The game also has mouse control, which its hints say responds quicker. Reserves 256K of module area at start, which fixes 'Not enough memory in module area'.",
   "sources": [
     {
       "what": "Christopher Bazley's annotated Chocks Away source: single-player default key table",
@@ -95,7 +95,12 @@
     {
       "what": "!A3000KEYS and !Hint on disc 1 (The Archimedes Archive)",
       "url": "https://arcarc.nl/archive/Games/C/Chocks%20Away/"
+    },
+    {
+      "what": "Player report: 'Not enough memory in module area' on the A3000, A3010 and A5000",
+      "url": ""
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "rma_kb": 256
 }

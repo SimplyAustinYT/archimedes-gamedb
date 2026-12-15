@@ -105,12 +105,17 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Flies like a plane: the left stick (or d-pad) rolls left and right, push forward to dive and pull back to climb. RT fires. RB is more power and LB less power. The right stick looks forward, back, left and right; click it (R3) to switch between the cockpit and the outside view, and L3 zooms the outside view. Y cycles the tracking camera, X the plane views, B resets the view to your plane. A skips ahead between action, LT shows the map, Start pauses. Use the on-screen keyboard (Back) for F4 (lock camera on a plane) and 1-5 (graphics detail).",
+  "notes": "Flies like a plane: the left stick (or d-pad) rolls left and right, push forward to dive and pull back to climb. RT fires. RB is more power and LB less power. The right stick looks forward, back, left and right; click it (R3) to switch between the cockpit and the outside view, and L3 zooms the outside view. Y cycles the tracking camera, X the plane views, B resets the view to your plane. A skips ahead between action, LT shows the map, Start pauses. Use the on-screen keyboard (Back) for F4 (lock camera on a plane) and 1-5 (graphics detail). Reserves 256K of module area at start, which fixes 'Not enough memory in module area'.",
   "sources": [
     {
       "what": "The game's own Control Keys screen (player screenshot)",
       "url": ""
+    },
+    {
+      "what": "Player report: 'Not enough memory in module area' on the A3000, A3010 and A5000",
+      "url": ""
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "rma_kb": 256
 }
