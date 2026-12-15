@@ -48,7 +48,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the A3010's joystick port, so it runs on the A3010 machine. The d-pad or left stick moves, A or RT fires (hold for rapid fire), Start opens the game's controls menu (F1). Fire on the title screen starts the game. The disc also has an RTFM joystick option.",
+  "notes": "Played with the A3010's joystick port, so it runs on the A3010 machine. The d-pad or left stick moves, A or RT fires (hold for rapid fire), Start opens the game's controls menu (F1). Fire on the title screen starts the game. The disc also has an RTFM joystick option. Fast loading is used only while the game starts up.",
   "sources": [
     {
       "what": "FRGCB: the Archimedes version is a straight port; its controls menu is on F1",
@@ -61,7 +61,12 @@
     {
       "what": "Player report: the game wants the A3010 joystick port",
       "url": ""
+    },
+    {
+      "what": "Player report: needs fast load at start-up only",
+      "url": ""
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "fast_load": "startup"
 }
