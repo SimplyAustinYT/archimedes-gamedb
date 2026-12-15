@@ -1,0 +1,45 @@
+{
+  "id": "lemmings-2-the-tribes",
+  "title": "Lemmings 2: The Tribes",
+  "aliases": [
+    "Lemmings 2"
+  ],
+  "year": 1993,
+  "publisher": "Psygnosis",
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Choose skills and lemmings, the fan and the other icons",
+      "mouse": "Select"
+    },
+    {
+      "action": "Restart the level",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "template": "point-and-click",
+    "start": "none",
+    "leftshoulder": "none"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it).",
+  "sources": [
+    {
+      "what": "Amiga review (the version the Archimedes one was converted from): mouse controls, Escape restarts the level",
+      "url": "https://www.math.uh.edu/~barrett/data/all/Lemmings2TheTribes"
+    },
+    {
+      "what": "Pixelated Arcade: Archimedes version listed; computer versions use the mouse",
+      "url": "https://pixelatedarcade.com/games/lemmings-2-the-tribes/techspecs"
+    }
+  ],
+  "status": "from-reference"
+}

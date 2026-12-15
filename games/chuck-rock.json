@@ -1,0 +1,66 @@
+{
+  "id": "chuck-rock",
+  "title": "Chuck Rock",
+  "aliases": [],
+  "year": 1991,
+  "publisher": "Krisalis Software",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up (jump)",
+      "key": "P"
+    },
+    {
+      "action": "Down",
+      "key": "L"
+    },
+    {
+      "action": "Fire: belly-butt, kick, throw or pick up a rock",
+      "key": "Space"
+    },
+    {
+      "action": "Pause on/off",
+      "key": "F1"
+    },
+    {
+      "action": "Quit to the title screen",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "P",
+    "dpdown": "L",
+    "a": "Space",
+    "righttrigger": "Space",
+    "b": "P",
+    "start": "F1"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The d-pad or left stick moves (Z, X, P, L), A or RT is fire (Space), B jumps (up, P), Start pauses (F1). Escape quits to the title screen, so it's left off the controller. The game is on two discs: swap from the in-game menu when it asks.",
+  "sources": [
+    {
+      "what": "Chuck Rock Archimedes instructions (Krisalis): keyboard controls",
+      "url": "https://www.everygamegoing.com/pdf/info/archimedes/en/krisalis/Chuck-Rock-1.pdf"
+    }
+  ],
+  "status": "from-manual"
+}

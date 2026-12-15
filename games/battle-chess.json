@@ -1,0 +1,43 @@
+{
+  "id": "battle-chess",
+  "title": "Battle Chess",
+  "aliases": [],
+  "year": 1993,
+  "publisher": "Krisalis Software",
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Pick up a piece and put it down",
+      "mouse": "Select"
+    },
+    {
+      "action": "Menu",
+      "mouse": "Menu"
+    }
+  ],
+  "pad": {
+    "template": "point-and-click",
+    "start": "none",
+    "leftshoulder": "none"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the mouse: the left stick moves the pointer, A picks a piece up and puts it down, X is the menu button.",
+  "sources": [
+    {
+      "what": "Centre for Computing History: Archimedes version by Krisalis (1993)",
+      "url": "https://www.computinghistory.org.uk/det/21493/Battle%20Chess/"
+    },
+    {
+      "what": "Retro Games: computer version controls are mouse Select and Menu",
+      "url": "https://retrogames.biz/games/amiga/battle-chess/"
+    }
+  ],
+  "status": "from-reference"
+}
