@@ -13,7 +13,8 @@ KEYS = set("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") | {
     "'", "/", ";", ",", ".", "-", "=", "[", "]", "\\", "`", "#",
     "Space", "Return", "Escape", "Tab", "Backspace", "Delete", "Insert", "Home", "Copy",
     "PageUp", "PageDown", "Up", "Down", "Left", "Right", "Shift", "Ctrl", "Alt",
-    "Right Shift", "Right Ctrl", "Right Alt", "CapsLock", "Break", "Print"} | {"F%d" % n for n in range(1, 13)}
+    "Right Shift", "Right Ctrl", "Right Alt", "CapsLock", "Break", "Print"} | {"F%d" % n for n in range(1, 13)} | \
+    {"Keypad %d" % n for n in range(10)} | {"Keypad +", "Keypad -", "Keypad *", "Keypad /", "Keypad .", "Keypad Enter"}
 ACTIONS = {"Mouse Select", "Mouse Menu", "Mouse Adjust", "Mouse Select+Adjust", "Joy Up", "Joy Down", "Joy Left", "Joy Right"} | \
           {"Joy Fire %d" % n for n in range(1, 9)}
 STATUS = {"tested", "from-manual", "from-reference", "unverified"}
@@ -71,6 +72,15 @@ def entry_problems(entry, filename=None):
     if entry.get("status") not in STATUS:
         p.append("status must be one of " + ", ".join(sorted(STATUS)))
     p += pad_problems(entry.get("pad", {}))
+    if "pad2" in entry:
+        pad2 = entry["pad2"]
+        if not isinstance(pad2, dict) or not pad2:
+            p.append("pad2 must be an object of buttons")
+        else:
+            p += ["pad2: " + q for q in pad_problems(pad2)]
+            for k, v in pad2.items():
+                if k in ("mode", "mouse_stick", "mouse_style", "mouse_speed", "template") or not isinstance(v, str) or v not in KEYS:
+                    p.append("pad2 only gives keyboard keys for buttons ('%s')" % k)
     boot = entry.get("boot", {})
     if not isinstance(boot, dict) or set(boot) - {"run", "commands"}:
         p.append("boot may only have run and commands")

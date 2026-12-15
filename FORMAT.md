@@ -78,6 +78,7 @@ is the main naming scheme for them, but entries don't depend on any one.
 | `controls` | The game's own controls, for people: `action`, and `key` and/or `mouse` (and `joystick`). |
 | `pad` | The suggested controller layout (below). |
 | `boot.run` | What auto-start runs from the floppy's root directory (optional; otherwise the disc's `!Boot` or first application is used). |
+| `pad2` | Second player's buttons for a keyboard game (optional): button name to key, keys only. The second controller then plays player 2 and the others player 1. |
 | `boot.commands` | Start-up lines run from the desktop instead (optional), for games that wait for a click on their icon bar icon: what the icon would do. Only `Set`/`SetEval` of the game's own variables (a `$Path` must point into the floppy, `adfs::0.$.`), and `Run`, `Filer_Run` or `Filer_Boot` of something on the floppy. The emulator checks every line and ignores the list if one isn't allowed. |
 | `match.disc_apps` | Names that must be in the disc's root directory. |
 | `match.dumps` | Known disc images. Hashes are of the image itself, lower-case hex. |

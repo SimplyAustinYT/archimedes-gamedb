@@ -85,12 +85,20 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Player 1 on the controller: the d-pad or left stick moves, A or RT fires, B jumps, Start pauses. Escape (quit) is left off the pad. Player 2 uses the keyboard for now: Return fires, 1 and 2 move left and right, - and + (the = key) up and down.",
+  "notes": "Player 1 on the first controller: the d-pad or left stick moves, A or RT fires, B jumps, Start pauses. Player 2 on the second controller: d-pad moves (1, 2, - and =), A or RT fires (Return). Escape (quit) is left off the pad.",
   "sources": [
     {
       "what": "The game's own title screen (Clay Mill Productions / Arxe Systems, 1991)",
       "url": ""
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "pad2": {
+    "dpleft": "1",
+    "dpright": "2",
+    "dpup": "-",
+    "dpdown": "=",
+    "a": "Return",
+    "righttrigger": "Return"
+  }
 }
