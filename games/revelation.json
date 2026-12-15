@@ -8,51 +8,55 @@
     "mouse": false,
     "joystick": [
       "a3010",
-      "rtfm",
-      "serial_port"
+      "serial_port",
+      "rtfm"
     ]
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Move and fire",
+      "joystick": "Stick / Fire"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Choose control method",
+      "key": "F1"
+    },
+    {
+      "action": "Redefine keys",
+      "key": "F2"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "F3 / F4"
+    },
+    {
+      "action": "Quit game",
+      "key": "Escape"
     }
   ],
   "pad": {
-    "mode": "rtfm",
-    "mouse_stick": "right",
+    "mode": "a3010",
+    "mouse_stick": "none",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "x": "F1",
+    "y": "F2",
     "dpup": "Joy Up",
     "dpdown": "Joy Down",
     "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "dpright": "Joy Right"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: F1 on title screen to choose control method, F1 again for Joystick. This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
+  "notes": "Runs on the A3010 with its joystick port (the game loads Krisalis's A3010 joystick driver itself). Press X (F1) on the title screen to choose the joystick if it isn't already, then the d-pad moves and A fires. Y redefines keys.",
   "sources": [
     {
-      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
-      "url": "https://arcarc.nl/games.html"
-    },
-    {
-      "what": "JASPP game pages (memory, processor and RISC OS needed)",
-      "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
-    },
-    {
-      "what": "JASPP: Joystick Support (the interfaces each game reads)",
-      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+      "what": "The game's !Read_Me and !Run on the disc (The Archimedes Archive): F1-F4, Esc; A3010, Serial and RTFM joysticks",
+      "url": "https://arcarc.nl/archive/Games/R/Revelation/"
     }
   ],
-  "status": "unverified"
+  "status": "from-manual",
+  "machine": "a3010"
 }

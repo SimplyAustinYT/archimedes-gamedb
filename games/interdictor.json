@@ -8,7 +8,20 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Fly",
+      "mouse": "Move"
+    },
+    {
+      "action": "Joystick control (Voltmace Delta-Cat)",
+      "key": "Ctrl+J"
+    },
+    {
+      "action": "Show the score (on a runway)",
+      "key": "Tab"
+    }
+  ],
   "machine": "a5000",
   "pad": {
     "template": "mouse-steering"
@@ -17,12 +30,12 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Flown with the mouse: the left stick steers and springs back to the middle. Tab shows the score while on a runway. The game's analogue Voltmace joystick isn't emulated, so stay with the mouse.",
   "sources": [
     {
-      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
-      "url": "https://arcarc.nl/games.html"
+      "what": "The game's ReadMe on the disc (The Archimedes Archive): mouse or Voltmace Delta-Cat, Tab for the score",
+      "url": "https://arcarc.nl/archive/Games/I/Interdictor/"
     }
   ],
-  "status": "unverified"
+  "status": "from-reference"
 }

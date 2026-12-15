@@ -5,52 +5,73 @@
   "publisher": "The Fourth Dimension",
   "input": {
     "keyboard": true,
-    "mouse": false,
-    "joystick": [
-      "rtfm"
-    ]
+    "mouse": true,
+    "joystick": []
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Left / right",
+      "key": "Z / X"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire (primary)",
+      "key": "Return"
+    },
+    {
+      "action": "Fire / recall shields",
+      "key": "Left Shift"
+    },
+    {
+      "action": "Fire secondary weapon",
+      "key": "Left Alt"
+    },
+    {
+      "action": "Select secondary weapon",
+      "key": "Left Ctrl"
+    },
+    {
+      "action": "Recall gun droids",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Title options (start, redefine keys)",
+      "mouse": "Select"
     }
   ],
   "pad": {
-    "mode": "rtfm",
+    "mode": "keys",
     "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Alt",
+    "x": "Ctrl",
+    "y": "Shift",
+    "rightshoulder": "Space",
+    "start": "P",
+    "lefttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: joystick centred while loading, press Fire to start. Not checked yet.",
+  "notes": "Move with the d-pad or left stick (Z, X, ' and /). A or RT fires, B fires the secondary weapon and X picks which one, Y fires or recalls the shields, RB recalls the gun droids, Start pauses. The title options use the mouse: right stick and LT. When it asks whether to redefine the keys, answer No.",
   "sources": [
     {
-      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
-      "url": "https://arcarc.nl/games.html"
-    },
-    {
-      "what": "JASPP game pages (memory, processor and RISC OS needed)",
-      "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
-    },
-    {
-      "what": "JASPP: Joystick Support (the interfaces each game reads)",
-      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+      "what": "The game's default key file (!Nevryon.PermKey) and key program (NevKey) on disc 1 (The Archimedes Archive)",
+      "url": "https://arcarc.nl/archive/Games/N/Nevryon/"
     }
   ],
-  "status": "unverified"
+  "status": "from-reference"
 }
