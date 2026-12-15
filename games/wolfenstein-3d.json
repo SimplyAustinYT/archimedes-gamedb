@@ -56,12 +56,17 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Fire with RT (or B), open doors with A, hold LT or LB to strafe, hold RB to run. These are the original game's keys; the Archimedes conversion is believed to keep them but this hasn't been checked on an Archimedes yet.",
+  "notes": "Wolfenstein 3D runs from a hard disc. The first time, Archimedes' Box opens the installer and the game's own hard disc folder side by side: drag the game's icon into that folder (swap discs from the menu if it asks). From then on it starts straight from the hard disc. Fire with RT (or B), open doors with A, hold LT or LB to strafe, hold RB to run. These are the original game's keys; the Archimedes conversion is believed to keep them but this hasn't been checked on an Archimedes yet.",
   "sources": [
     {
       "what": "Original (PC) controls: arrows move, Ctrl fires, Space opens, Alt strafes, Shift runs",
       "url": "https://www.dosdays.co.uk/topics/Games/game_wolf3d.php"
+    },
+    {
+      "what": "Player report: the Archimedes version installs itself to a hard disc by dragging its icon",
+      "url": ""
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "install": true
 }

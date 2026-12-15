@@ -1,0 +1,107 @@
+{
+  "id": "terramex",
+  "title": "Terramex",
+  "aliases": [
+    "Terramex: The Cartoon Animation Game"
+  ],
+  "year": 1988,
+  "publisher": "Krisalis Software (Grandslam)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "P"
+    },
+    {
+      "action": "Down",
+      "key": "L"
+    },
+    {
+      "action": "Jump",
+      "key": "Space",
+      "mouse": "Select"
+    },
+    {
+      "action": "Swap item with the nearest bearer",
+      "key": "S",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Think",
+      "key": "T"
+    },
+    {
+      "action": "Move bearers and objects right",
+      "key": "1"
+    },
+    {
+      "action": "Move bearers and objects left",
+      "key": "2"
+    },
+    {
+      "action": "Hold current position (mouse control)",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Mouse control (the game's default)",
+      "key": "F1"
+    },
+    {
+      "action": "Keyboard control",
+      "key": "F2"
+    },
+    {
+      "action": "Fast play speed",
+      "key": "F3"
+    },
+    {
+      "action": "Slow play speed",
+      "key": "F4"
+    },
+    {
+      "action": "Music on/off",
+      "key": "F5"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "P",
+    "dpdown": "L",
+    "a": "Space",
+    "x": "S",
+    "y": "T",
+    "rightshoulder": "1",
+    "leftshoulder": "2",
+    "start": "F2",
+    "b": "F5",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The game starts in mouse control: press Start once (F2) to switch to keyboard control, then use the d-pad. A jumps, X swaps an item with the nearest bearer, Y thinks, RB/LB move bearers and objects right/left, B turns the music on or off. Ctrl+Escape quits to the selection screen (use the on-screen keyboard). Leave the disc in the drive.",
+  "sources": [
+    {
+      "what": "The game's own instructions screen (Archimedes version: Acorn ARM program by Shaun Hollingworth)",
+      "url": ""
+    }
+  ],
+  "status": "from-manual"
+}

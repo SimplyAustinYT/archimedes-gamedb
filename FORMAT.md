@@ -107,6 +107,11 @@ only what differs: `"pad": { "template": "point-and-click", "b": "Space" }`.
 left/right buttons, Y both) and `mouse-steering` (E-Type, Zarch: the left
 stick is the mouse and springs back). The built database has full pads.
 
+**Hard disc installs:** `"install": true` for games that install themselves
+to a hard disc (Wolfenstein 3D). The first time, Archimedes' Box opens the
+game's own hard disc folder next to the installer, so installing is one
+drag; after that the installed copy runs.
+
 **Fast loading:** an entry can suggest `"fast_load": "always"`, `"startup"`
 (only past RISC OS starting: for games with loading music or animations)
 or `"off"`. Players can change it in the in-game menu.

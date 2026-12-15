@@ -1,0 +1,67 @@
+{
+  "id": "the-last-ninja",
+  "title": "The Last Ninja",
+  "aliases": [
+    "Last Ninja"
+  ],
+  "year": 1992,
+  "publisher": "Superior Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move (first direction)",
+      "key": "A"
+    },
+    {
+      "action": "Move (second direction)",
+      "key": "Z"
+    },
+    {
+      "action": "Move (third direction)",
+      "key": "'"
+    },
+    {
+      "action": "Move (fourth direction)",
+      "key": "/"
+    },
+    {
+      "action": "Fire / fight",
+      "key": "Return"
+    },
+    {
+      "action": "Pick up",
+      "key": "P"
+    },
+    {
+      "action": "Jump",
+      "key": "Right Alt"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "A",
+    "dpright": "Z",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "Right Alt",
+    "x": "P"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A fights, B jumps, X picks up. The Archimedes version moves with A, Z, ' and / (the \" and ? keys); which key is which direction hasn't been checked yet: if a direction feels wrong, swap it under Buttons: see and change.",
+  "sources": [
+    {
+      "what": "FRGCB comparison: on Archimedes the directional keys are A, Z, \" and ?, Return fires, P picks up, Right Alt jumps",
+      "url": "http://frgcb.blogspot.com/2016/04/the-last-ninja-system-3-1987.html"
+    }
+  ],
+  "status": "unverified"
+}

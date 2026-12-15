@@ -1,0 +1,57 @@
+{
+  "id": "spheres-of-chaos",
+  "title": "Spheres of Chaos",
+  "aliases": [],
+  "year": 1993,
+  "publisher": "Iain McLeod",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Turn the ship",
+      "mouse": "Move left / right"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Select"
+    },
+    {
+      "action": "Engine",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Brake (more friction)",
+      "mouse": "Menu",
+      "key": "Alt"
+    },
+    {
+      "action": "Hyperspace",
+      "mouse": "Push quickly upwards"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "a": "Mouse Select",
+    "rightshoulder": "Mouse Select",
+    "righttrigger": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu",
+    "b": "Alt"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Turn with the left stick, A (or RB) fires, RT fires the engine (hold longer to go faster), LT or B brakes. For hyperspace, flick the left stick up.",
+  "sources": [
+    {
+      "what": "Spheres of Chaos website: Tips (mouse turns, one button fires, one fires the engine, middle button or left Alt brakes, a quick push up is hyperspace)",
+      "url": "https://spheresofchaos.com/p/tips.php"
+    }
+  ],
+  "status": "from-reference"
+}

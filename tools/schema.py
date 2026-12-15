@@ -59,6 +59,8 @@ def entry_problems(entry, filename=None):
         p.append("id must be lower-case words joined by hyphens")
     if filename is not None and filename != "%s.json" % gid:
         p.append("file name must be <id>.json")
+    if "install" in entry and not isinstance(entry["install"], bool):
+        p.append("install must be true or false")
     if "fast_load" in entry and entry["fast_load"] not in FAST_LOAD:
         p.append("fast_load must be always, startup or off")
     if entry.get("status") not in STATUS:

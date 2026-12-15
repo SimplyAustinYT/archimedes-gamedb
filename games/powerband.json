@@ -1,0 +1,60 @@
+{
+  "id": "powerband",
+  "title": "Powerband",
+  "aliases": [],
+  "year": 1990,
+  "publisher": "The Fourth Dimension",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Steer",
+      "mouse": "Move left / right"
+    },
+    {
+      "action": "Clutch",
+      "mouse": "Select"
+    },
+    {
+      "action": "Brake",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Accelerator",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Gear up (manual or electronic gearbox)",
+      "key": "Up"
+    },
+    {
+      "action": "Gear down",
+      "key": "Down"
+    }
+  ],
+  "pad": {
+    "template": "mouse-steering",
+    "righttrigger": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu",
+    "a": "Mouse Select",
+    "rightshoulder": "Mouse Select",
+    "b": "Mouse Adjust",
+    "dpleft": "none",
+    "dpright": "none"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Steer with the left stick (it springs back like a wheel), accelerate with RT, brake with LT, clutch with A or RB. Gears are on keyboard keys: Up/Down on the d-pad are a guess based on E-Type (same author); if they don't change gear, set the game's gear keys under Buttons: see and change.",
+  "sources": [
+    {
+      "what": "Wikipedia: steered with the mouse, the three buttons are clutch, brake and accelerator from left to right; keyboard keys change gear",
+      "url": "https://en.wikipedia.org/wiki/Powerband_(video_game)"
+    }
+  ],
+  "status": "from-reference"
+}

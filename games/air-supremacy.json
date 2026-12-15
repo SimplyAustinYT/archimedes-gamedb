@@ -1,0 +1,51 @@
+{
+  "id": "air-supremacy",
+  "title": "Air Supremacy",
+  "aliases": [],
+  "year": 1991,
+  "publisher": "Superior Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Turn left/right, go up/down",
+      "mouse": "Move"
+    },
+    {
+      "action": "Forward",
+      "mouse": "Select"
+    },
+    {
+      "action": "Shoot",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Reverse / stop (tank)",
+      "mouse": "Menu"
+    }
+  ],
+  "pad": {
+    "template": "mouse-steering",
+    "righttrigger": "Mouse Select",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "rightshoulder": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu",
+    "x": "Mouse Menu"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Choose mouse control in the game's first menu. The left stick steers (springs back), RT goes forward, A also goes forward, B or RB shoots, LT reverses or stops the tank.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: mouse controls (left button forward, right button shoot, middle reverse/stop, mouse turns and climbs)",
+      "url": "https://gamesdb.launchbox-app.com/games/details/41408-air-supremacy"
+    }
+  ],
+  "status": "from-reference"
+}
