@@ -100,6 +100,18 @@ for the emulator: on-screen keyboard, menu and quit.
 | `mouse_speed` | 1-10 |
 | a button | a key name, a mouse button, a joystick action, or `none` |
 
+**A layout is complete:** buttons it doesn't list do nothing. This keeps a
+game from ever receiving keys it wasn't designed for (a stray Ctrl or Shift
+can do surprising things). Back/Select and Guide are kept by the emulator
+(on-screen keyboard, menu, quit) and can't be used.
+
+**Start** should be whatever begins play from the title screen (often
+`Escape`, `Space` or `Return`): it's the first button most people press.
+
+Name each key's job in `controls` (matching `key`, or `mouse`: `Select`,
+`Menu`, `Adjust`): the in-game button guide shows those names next to each
+button.
+
 **Key names** are as printed on the Archimedes keyboard: `A`-`Z`, `0`-`9`,
 `'` `/` `;` `,` `.` `-` `=` `[` `]` `\` `` ` `` `#`, `Space`, `Return`,
 `Escape`, `Tab`, `Backspace`, `Delete`, `Insert`, `Home`, `Copy`, `PageUp`,
