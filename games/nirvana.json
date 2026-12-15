@@ -1,0 +1,26 @@
+{
+  "id": "nirvana",
+  "title": "Nirvana",
+  "year": 1992,
+  "publisher": "Bytepool Produxions",
+  "input": {
+    "keyboard": false,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {},
+  "fast_load": "off",
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A music demo: nothing to control. Fast loading is off so the music and effects play at the right speed.",
+  "sources": [
+    {
+      "what": "Player report: a music demo, needs no fast loading",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}
