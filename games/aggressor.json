@@ -1,0 +1,82 @@
+{
+  "id": "aggressor",
+  "title": "Aggressor",
+  "year": 1992,
+  "publisher": "Atomic Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Turn",
+      "key": "T"
+    },
+    {
+      "action": "Up",
+      "key": "H"
+    },
+    {
+      "action": "Down",
+      "key": "B"
+    },
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Fire",
+      "key": "J"
+    },
+    {
+      "action": "Load",
+      "key": "A"
+    },
+    {
+      "action": "Nuke",
+      "key": "Q"
+    },
+    {
+      "action": "Pause (fire restarts)",
+      "key": "P"
+    },
+    {
+      "action": "Choose icons on the panel",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "H",
+    "dpdown": "B",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "J",
+    "righttrigger": "J",
+    "b": "T",
+    "x": "A",
+    "y": "Q",
+    "start": "P",
+    "lefttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [
+      "!Aggressor"
+    ],
+    "dumps": []
+  },
+  "notes": "Player 1 (Kosh): the d-pad or left stick moves, A or RT fires, B turns, X loads, Y fires a nuke, Start pauses. The game's panel of icons is used with the mouse: the right stick moves the pointer and LT clicks. Player 2 (Heckler) uses the keyboard: cursor keys, Page Down, keypad 6, 3, + and 0. The keys can be changed on the option screen. The first time, the disc needs preparing with its own !Copy program.",
+  "sources": [
+    {
+      "what": "Aggressor instructions (Atomic Software, 1992): Controls, Preparing the Game Disk",
+      "url": "https://arcarc.nl/archive/Games/A/Aggressor/Aggressor%20-%20Instructions%20(1992)(Atomic%20Software).pdf"
+    }
+  ],
+  "status": "from-manual"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "blitz",
+  "title": "Blitz!",
+  "aliases": [
+    "Blitz"
+  ],
+  "year": 1991,
+  "publisher": "Arxe Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "G"
+    },
+    {
+      "action": "Down",
+      "key": "V"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Jump",
+      "key": "J"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Sound on/off",
+      "key": "S"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    },
+    {
+      "action": "Player 2: fire",
+      "key": "Return"
+    },
+    {
+      "action": "Player 2: left",
+      "key": "1"
+    },
+    {
+      "action": "Player 2: right",
+      "key": "2"
+    },
+    {
+      "action": "Player 2: up",
+      "key": "-"
+    },
+    {
+      "action": "Player 2: down",
+      "key": "="
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "G",
+    "dpdown": "V",
+    "a": "Space",
+    "righttrigger": "Space",
+    "b": "J",
+    "start": "P"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Player 1 on the controller: the d-pad or left stick moves, A or RT fires, B jumps, Start pauses. Escape (quit) is left off the pad. Player 2 uses the keyboard for now: Return fires, 1 and 2 move left and right, - and + (the = key) up and down.",
+  "sources": [
+    {
+      "what": "The game's own title screen (Clay Mill Productions / Arxe Systems, 1991)",
+      "url": ""
+    }
+  ],
+  "status": "from-manual"
+}

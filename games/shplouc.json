@@ -1,0 +1,42 @@
+{
+  "id": "shplouc",
+  "title": "ShPlouc",
+  "publisher": "Florent de Dinechin",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move the bat",
+      "mouse": "Move"
+    },
+    {
+      "action": "Mouse button",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "mouse_speed": 7,
+    "a": "Mouse Select",
+    "righttrigger": "Mouse Select",
+    "b": "Mouse Adjust",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Shufflepuck played with the mouse: the left stick moves the bat, A or RT clicks.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's description: mouse-controlled shufflepuck",
+      "url": "https://arcarc.nl/archive/Games/S/ShPlouc%20(FR)/desc.txt"
+    }
+  ],
+  "status": "from-reference"
+}

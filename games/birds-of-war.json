@@ -1,0 +1,137 @@
+{
+  "id": "birds-of-war",
+  "title": "Birds of War",
+  "year": 1993,
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Fly (roll, climb, dive)",
+      "mouse": "Move"
+    },
+    {
+      "action": "Roll left",
+      "key": "Z"
+    },
+    {
+      "action": "Roll right",
+      "key": "X"
+    },
+    {
+      "action": "Climb",
+      "key": "'"
+    },
+    {
+      "action": "Dive",
+      "key": "/"
+    },
+    {
+      "action": "Increase throttle",
+      "mouse": "Select"
+    },
+    {
+      "action": "Decrease throttle",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Fire selected weapon",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Undercarriage",
+      "key": "L"
+    },
+    {
+      "action": "Airbrake",
+      "key": "D"
+    },
+    {
+      "action": "Flaps",
+      "key": "F"
+    },
+    {
+      "action": "Restart engine",
+      "key": "E"
+    },
+    {
+      "action": "Wheelbrakes",
+      "key": "B"
+    },
+    {
+      "action": "Map",
+      "key": "M"
+    },
+    {
+      "action": "Next waypoint",
+      "key": "W"
+    },
+    {
+      "action": "HUD on/off",
+      "key": "H"
+    },
+    {
+      "action": "ILS",
+      "key": "I"
+    },
+    {
+      "action": "Weapon station",
+      "key": "Space"
+    },
+    {
+      "action": "Select target",
+      "key": "Return"
+    },
+    {
+      "action": "Decoy",
+      "key": "Tab"
+    },
+    {
+      "action": "Chaff",
+      "key": "Shift"
+    },
+    {
+      "action": "Flare",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Ejector seat",
+      "key": "Print"
+    }
+  ],
+  "machine": "a5000",
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "steer",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "righttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Select",
+    "leftshoulder": "Mouse Menu",
+    "a": "Space",
+    "b": "Return",
+    "x": "L",
+    "y": "D",
+    "lefttrigger": "Ctrl",
+    "leftstick": "Tab",
+    "rightstick": "Shift",
+    "start": "M"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Flown with the mouse: the left stick steers and springs back to the middle (the d-pad does the same with the keys). RT fires, RB opens the throttle, LB closes it. A changes weapon station, B selects a target, X raises and lowers the undercarriage, Y the airbrake, Start shows the map. LT drops a flare, clicking the left stick launches a decoy and the right stick drops chaff. The ejector seat (Print) is left off the pad. A 3D flight game, so it runs on the faster A5000.",
+  "sources": [
+    {
+      "what": "Birds of War flight training manual (replacement by Stephen Scorr): Chapter 4, Control Summary",
+      "url": "https://arcarc.nl/archive/Games/B/Birds%20of%20War/Birds%20of%20War%20-%20Replacement%20Manual%20(Stephen%20Scorr).pdf"
+    }
+  ],
+  "status": "from-manual"
+}

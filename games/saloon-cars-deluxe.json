@@ -1,0 +1,119 @@
+{
+  "id": "saloon-cars-deluxe",
+  "title": "Saloon Cars Deluxe",
+  "aliases": [
+    "Saloon Car Deluxe"
+  ],
+  "year": 1992,
+  "publisher": "The Fourth Dimension",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": [
+      "rtfm",
+      "serial_port"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Steer left",
+      "key": "Z",
+      "mouse": "Move"
+    },
+    {
+      "action": "Steer right",
+      "key": "X"
+    },
+    {
+      "action": "Accelerate",
+      "key": "PageDown",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Brake",
+      "key": "Copy",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Kickdown (automatic)",
+      "key": "Delete",
+      "mouse": "Select"
+    },
+    {
+      "action": "Gear up (manual)",
+      "key": "Up"
+    },
+    {
+      "action": "Gear down (manual)",
+      "key": "Down"
+    },
+    {
+      "action": "Drive (automatic)",
+      "key": "D"
+    },
+    {
+      "action": "Starter",
+      "key": "S"
+    },
+    {
+      "action": "Handbrake",
+      "key": "H"
+    },
+    {
+      "action": "Help: back to the centre of the road (hold, Solo or Practice)",
+      "key": "Q"
+    },
+    {
+      "action": "Reset the mirror after a crash",
+      "key": "M"
+    },
+    {
+      "action": "Improved mirror",
+      "key": "F7"
+    },
+    {
+      "action": "Even better mirror",
+      "key": "F8"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
+  "machine": "a5000",
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "PageDown",
+    "righttrigger": "PageDown",
+    "b": "Copy",
+    "lefttrigger": "Copy",
+    "x": "H",
+    "y": "S",
+    "leftshoulder": "D",
+    "rightshoulder": "Delete",
+    "leftstick": "Q",
+    "rightstick": "M",
+    "start": "P"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "As Saloon Cars: set the game's control mode to Keyboard. The d-pad steers and changes gear, A or RT accelerates, B or LT brakes, Y is the starter, X the handbrake, LB Drive, RB kickdown, Start pauses. Deluxe adds: click the left stick to hold the car back on the road after a crash (Q), click the right stick to reset the mirror (M). It has features for ARM3 machines and 2MB, so it runs on the A5000.",
+  "sources": [
+    {
+      "what": "Saloon Cars Deluxe driver's manual supplement (The Fourth Dimension): Controls, Loading",
+      "url": "https://arcarc.nl/archive/Games/S/Saloon%20Cars/Saloon%20Car%20Deluxe%20-%20Driver's%20Manual%20Supplement%20()(Fourth%20Dimension).pdf"
+    },
+    {
+      "what": "Saloon Cars driver's manual (The Fourth Dimension): Controls table",
+      "url": "https://arcarc.nl/archive/Games/S/Saloon%20Cars/Saloon%20Cars%20-%20Manual%20()(Fourth%20Dimension).pdf"
+    }
+  ],
+  "status": "from-manual"
+}

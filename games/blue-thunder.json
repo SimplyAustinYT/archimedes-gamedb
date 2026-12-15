@@ -1,0 +1,59 @@
+{
+  "id": "blue-thunder",
+  "title": "Blue Thunder",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Up",
+      "key": "Q"
+    },
+    {
+      "action": "Down",
+      "key": "A"
+    },
+    {
+      "action": "Left",
+      "key": "O"
+    },
+    {
+      "action": "Right",
+      "key": "P"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Return",
+      "key": "Return"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "Q",
+    "dpdown": "A",
+    "dpleft": "O",
+    "dpright": "P",
+    "a": "Space",
+    "righttrigger": "Space",
+    "b": "Return",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The d-pad or left stick moves, A or RT fires, B and Start are Return.",
+  "sources": [
+    {
+      "what": "Player report: Q up, A down, O left, P right, Space fire, Return on B",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}

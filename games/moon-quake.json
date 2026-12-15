@@ -1,0 +1,86 @@
+{
+  "id": "moon-quake",
+  "title": "Moon Quake",
+  "aliases": [
+    "Moonquake"
+  ],
+  "year": 1992,
+  "publisher": "Paul Taylor (Archimedes World)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Up",
+      "key": "F"
+    },
+    {
+      "action": "Down",
+      "key": "C"
+    },
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "G",
+      "key": "G"
+    },
+    {
+      "action": "Return",
+      "key": "Return"
+    },
+    {
+      "action": "Space",
+      "key": "Space"
+    },
+    {
+      "action": "H",
+      "key": "H"
+    },
+    {
+      "action": "1",
+      "key": "1"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "F",
+    "dpdown": "C",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "G",
+    "b": "Return",
+    "x": "Space",
+    "y": "H",
+    "start": "1",
+    "leftshoulder": "Z",
+    "rightshoulder": "X",
+    "rightstick": "Mouse Menu",
+    "lefttrigger": "Mouse Adjust",
+    "righttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A Bomberman-style game from the December 1992 Archimedes World cover disc: clear the moonbase's rubble with bombs. The player's own layout: the d-pad or left stick moves (F, C, Z, X), A is G, B Return, X Space, Y H, Start 1. The right stick moves the mouse, RT and LT are its buttons.",
+  "sources": [
+    {
+      "what": "Player's layout, made in Archimedes' Box",
+      "url": ""
+    },
+    {
+      "what": "Acorn Gaming: a Bomberman clone by Paul Taylor, Archimedes World cover disc, December 1992",
+      "url": "https://discmaster.textfiles.com/file/20944/AUCD4.iso/web/agamingweb/free/moonq.htm"
+    }
+  ],
+  "status": "tested"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "aliped",
+  "title": "Aliped",
+  "year": 1990,
+  "publisher": "Felix Andrew (Alien Images)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Play: point and click",
+      "mouse": "Select"
+    },
+    {
+      "action": "Right button",
+      "mouse": "Adjust"
+    }
+  ],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. A side-view puzzle game by Felix Andrew, published by Alien Images.",
+  "sources": [
+    {
+      "what": "Player report: point and click",
+      "url": ""
+    },
+    {
+      "what": "Centre for Computing History: Aliped, Alien Images, Felix Andrew",
+      "url": "https://www.computinghistory.org.uk/det/41804/Aliped/"
+    },
+    {
+      "what": "MyAbandonware: puzzle game, side view",
+      "url": "https://www.myabandonware.com/game/aliped-pzi"
+    }
+  ],
+  "status": "from-reference"
+}
