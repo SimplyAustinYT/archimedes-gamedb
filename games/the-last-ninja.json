@@ -13,55 +13,52 @@
   },
   "controls": [
     {
-      "action": "Move (first direction)",
-      "key": "A"
+      "action": "Walk diagonally: up-left / down-right",
+      "key": "A / Z"
     },
     {
-      "action": "Move (second direction)",
-      "key": "Z"
+      "action": "Walk diagonally: up-right / down-left",
+      "key": "' / /"
     },
     {
-      "action": "Move (third direction)",
-      "key": "'"
-    },
-    {
-      "action": "Move (fourth direction)",
-      "key": "/"
-    },
-    {
-      "action": "Fire / fight",
+      "action": "Fight",
       "key": "Return"
-    },
-    {
-      "action": "Pick up",
-      "key": "P"
     },
     {
       "action": "Jump",
       "key": "Right Alt"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Mouse control can be chosen on the title screen",
+      "mouse": "Move"
     }
   ],
   "pad": {
     "mode": "keys",
     "mouse_stick": "none",
-    "dpleft": "A",
-    "dpright": "Z",
-    "dpup": "'",
-    "dpdown": "/",
+    "dpup": "A",
+    "dpdown": "Z",
+    "dpright": "'",
+    "dpleft": "/",
     "a": "Return",
+    "righttrigger": "Return",
     "b": "Right Alt",
-    "x": "P"
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "A fights, B jumps, X picks up. The Archimedes version moves with A, Z, ' and / (the \" and ? keys); which key is which direction hasn't been checked yet: if a direction feels wrong, swap it under Buttons: see and change.",
+  "notes": "The ninja walks on the diagonals, as the screen is drawn at an angle: d-pad up and down are the up-left/down-right keys (A and Z), right and left the up-right/down-left keys (' and /). A or RT fights, B jumps (Right Alt), Start pauses. The keys can be redefined on the title screen, which also offers mouse control.",
   "sources": [
     {
-      "what": "FRGCB comparison: on Archimedes the directional keys are A, Z, \" and ?, Return fires, P picks up, Right Alt jumps",
-      "url": "http://frgcb.blogspot.com/2016/04/the-last-ninja-system-3-1987.html"
+      "what": "The game's BASIC on the disc (The Archimedes Archive): default keys and its key-definition screen",
+      "url": "https://arcarc.nl/archive/Games/L/Last%20Ninja%2C%20The/"
     }
   ],
-  "status": "unverified"
+  "status": "from-reference"
 }

@@ -5,54 +5,67 @@
   "publisher": "Krisalis",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": [
-      "a3010",
-      "rtfm",
-      "serial_port"
+      "a3010"
     ]
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Move left / right",
+      "key": "Z / X"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Move up / down",
+      "key": "P / L"
+    },
+    {
+      "action": "Fire (attribute section only)",
+      "key": "Space"
+    },
+    {
+      "action": "Map, inventory and combat screens",
+      "mouse": "Select / Adjust"
+    },
+    {
+      "action": "Pause",
+      "key": "F10"
+    },
+    {
+      "action": "Sound volume down / up",
+      "key": "F11 / F12"
+    },
+    {
+      "action": "Quit (title or map screen only)",
+      "key": "Q"
+    },
+    {
+      "action": "Quit to desktop",
+      "key": "Title menu option 4"
     }
   ],
   "pad": {
-    "mode": "rtfm",
+    "mode": "keys",
     "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "P",
+    "dpdown": "L",
+    "a": "Space",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "start": "F10"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
+  "notes": "Move with the d-pad or left stick (Z, X, P and L); A is Space (fire, in the attribute section). The map, inventory and combat screens use the mouse: the right stick moves the pointer, RT and LT are the buttons. Start pauses (F10). An A3010 joystick also works.",
   "sources": [
     {
-      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
-      "url": "https://arcarc.nl/games.html"
-    },
-    {
-      "what": "JASPP game pages (memory, processor and RISC OS needed)",
-      "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
-    },
-    {
-      "what": "JASPP: Joystick Support (the interfaces each game reads)",
-      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+      "what": "Archimedes instructions card text on disc 0 (The Archimedes Archive)",
+      "url": "https://arcarc.nl/archive/Games/H/Heimdall/"
     }
   ],
-  "status": "unverified"
+  "status": "from-manual"
 }

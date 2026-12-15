@@ -5,19 +5,23 @@
   "publisher": "Digital Psychosis",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": [
       "a3010"
     ]
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Move and fire",
+      "joystick": "Stick / Fire"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Jump (choose a mouse button for it in Define Controls - Keyboard)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Options and the icon bar",
+      "mouse": "Pointer"
     }
   ],
   "machine": "a3010",
@@ -29,25 +33,20 @@
     "dpleft": "Joy Left",
     "dpright": "Joy Right",
     "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "b": "Mouse Select",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Uses the Acorn joystick, so it runs on the A3010. The d-pad moves and A fires. To jump with the controller, pick a mouse button as the jump key in Define Controls - Keyboard (B is the left mouse button). The right stick moves the pointer for the options and the icon bar; RT clicks.",
   "sources": [
     {
-      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
-      "url": "https://arcarc.nl/games.html"
-    },
-    {
-      "what": "JASPP: Joystick Support (the interfaces each game reads)",
-      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+      "what": "The game's instructions on disc 1 (The Archimedes Archive): Acorn standard joysticks, mouse button as jump",
+      "url": "https://arcarc.nl/archive/Games/A/Asylum/"
     }
   ],
-  "status": "unverified"
+  "status": "from-manual"
 }

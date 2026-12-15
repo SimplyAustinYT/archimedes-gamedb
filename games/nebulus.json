@@ -7,15 +7,13 @@
     "keyboard": true,
     "mouse": false,
     "joystick": [
-      "a3010",
-      "rtfm",
-      "serial_port"
+      "rtfm"
     ]
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Walk left / right, up enters doors and lifts",
+      "joystick": "Left / Right / Up"
     },
     {
       "action": "Fire",
@@ -24,35 +22,28 @@
   ],
   "pad": {
     "mode": "rtfm",
-    "mouse_stick": "right",
+    "mouse_stick": "none",
     "dpup": "Joy Up",
     "dpdown": "Joy Down",
     "dpleft": "Joy Left",
     "dpright": "Joy Right",
     "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "righttrigger": "Joy Fire 1"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
+  "notes": "Played with the RTFM joystick: Nebulus loads its own RTFM joystick driver when it starts. The d-pad or left stick moves Pogo, A or RT fires.",
   "sources": [
     {
-      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
-      "url": "https://arcarc.nl/games.html"
+      "what": "The game's !Run on the disc loads the RTFM joystick module (The Archimedes Archive)",
+      "url": "https://arcarc.nl/archive/Games/N/Nebulus/"
     },
     {
-      "what": "JASPP game pages (memory, processor and RISC OS needed)",
+      "what": "JASPP: Nebulus listed as joystick compatible",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
-    },
-    {
-      "what": "JASPP: Joystick Support (the interfaces each game reads)",
-      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified"
+  "status": "from-reference"
 }
