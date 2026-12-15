@@ -22,11 +22,11 @@
     },
     {
       "action": "Up",
-      "key": "O"
+      "key": "P"
     },
     {
       "action": "Down",
-      "key": "K"
+      "key": "L"
     },
     {
       "action": "Jump",
@@ -38,8 +38,8 @@
     "mouse_stick": "none",
     "dpleft": "Z",
     "dpright": "X",
-    "dpup": "O",
-    "dpdown": "K",
+    "dpup": "P",
+    "dpdown": "L",
     "a": "Space",
     "b": "Space"
   },
@@ -47,12 +47,16 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "The d-pad or left stick moves Pac-Man, A or B jumps. These are the keys Grandslam's manual gives for all versions; the Archimedes conversion came later, so they haven't been checked on it yet.",
+  "notes": "The d-pad or left stick moves Pac-Man (Z, X, P, L), A or B jumps (Space). Tested on the Archimedes version: up and down are P and L, not the O and K some guides list. Pause, sound and the other extras are Shift plus a key (use the on-screen keyboard), so they can't be pressed by accident.",
   "sources": [
     {
-      "what": "Grandslam Pac-Mania instruction booklet, 'Game controls (all versions)'",
-      "url": "https://spectrumcomputing.co.uk/zxdb/sinclair/entries/0003583/Pac-Mania(MULTI-LANG).pdf"
+      "what": "Player testing on the Archimedes version: Z/X left/right, P/L up/down, Space jump",
+      "url": ""
+    },
+    {
+      "what": "The Micro User review (Archimedes): keys can be redefined; pause, sound etc. are Shifted keys",
+      "url": "https://everygamegoing.com/larticle/Pac-Mania-000/18797/"
     }
   ],
-  "status": "from-reference"
+  "status": "tested"
 }
