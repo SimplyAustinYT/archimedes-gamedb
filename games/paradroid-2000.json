@@ -1,0 +1,76 @@
+{
+  "id": "paradroid-2000",
+  "title": "Paradroid 2000",
+  "aliases": [
+    "Paradroid 90"
+  ],
+  "year": 1993,
+  "publisher": "Graftgold",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Fire: hold it and push a direction to shoot; hold it still and touch a droid, lift or console to transfer/use it; tap it in the transfer game",
+      "key": "Return"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "mouse_style": "pointer",
+    "a": "Return",
+    "b": "Space",
+    "x": "Ctrl",
+    "y": "Shift",
+    "start": "Return",
+    "leftstick": "none",
+    "rightstick": "Mouse Menu",
+    "leftshoulder": "Z",
+    "rightshoulder": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "lefttrigger": "Mouse Adjust",
+    "righttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The d-pad or left stick moves (' / Z X), A fires (Return). Hold A and push a direction to shoot that way. Hold A, then touch a droid to start the transfer game (tap A there to fire a pulse along a wire), or touch a lift or console to use it. Start is also Return. The other buttons are the player's own extras.",
+  "sources": [
+    {
+      "what": "Player testing on the Archimedes version: directions ' / Z X, fire Return",
+      "url": ""
+    },
+    {
+      "what": "Paradroid 90 guide (the game Paradroid 2000 remakes): firing, transfer mode and the transfer game",
+      "url": "https://discmaster.textfiles.com/file/2007/AACD%2025.iso/AACD/Information/WebSites/AmigaRediscovery/paradroid90.html?html=true"
+    },
+    {
+      "what": "Retro Games: hold fire to transfer; lifts and consoles are used through transfer mode",
+      "url": "https://retrogames.biz/games/amiga/paradroid-90"
+    }
+  ],
+  "status": "tested"
+}
