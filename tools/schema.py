@@ -19,7 +19,7 @@ ACTIONS = {"Mouse Select", "Mouse Menu", "Mouse Adjust", "Mouse Select+Adjust", 
           {"Joy Fire %d" % n for n in range(1, 9)}
 STATUS = {"tested", "from-manual", "from-reference", "unverified"}
 FAST_LOAD = {"always", "startup", "off"}
-MACHINES = {"a3000", "a3010", "a5000", "a3000-ro2", "a310-arthur"}
+MACHINES = {"a3000", "a3010", "a5000", "a5000-8mb", "a3000-ro2", "a310-arthur"}
 ID_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 TITLE_RE = re.compile(r"[A-Za-z0-9 '!&:.,()+-]{1,80}")
 

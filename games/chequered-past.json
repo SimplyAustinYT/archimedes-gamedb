@@ -9,16 +9,20 @@
     "joystick": []
   },
   "controls": [],
-  "machine": "a5000",
+  "machine": "a5000-8mb",
   "pad": {},
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "A demoscene music demo (June 2023): it plays by itself with no controls. Needs the A5000.",
+  "notes": "A demoscene music demo (June 2023): it plays by itself with no controls. Needs the A5000. Needs 3400K free, more than a 4MB machine leaves, so it runs on the 8MB A5000.",
   "sources": [
     {
       "what": "Player report: a music demo with no controls that needs an A5000",
+      "url": ""
+    },
+    {
+      "what": "Player report: 'Application needs at least 3400K to start up' on the 4MB A5000",
       "url": ""
     }
   ],

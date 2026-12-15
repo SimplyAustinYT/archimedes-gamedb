@@ -111,7 +111,7 @@ stick is the mouse and springs back). The built database has full pads.
 
 **Machine:** `"machine"` picks the computer the game runs on: `a3000`
 (the standard), `a3010` (has joystick ports), `a5000` (faster, 4MB, for
-games that need more memory), `a3000-ro2` (RISC OS 2) or `a310-arthur`.
+games that need more memory), `a5000-8mb` (an A5000 with 8MB, for the biggest games), `a3000-ro2` (RISC OS 2) or `a310-arthur`.
 Leave it out for the standard. A layout with `"mode": "a3010"` needs the
 A3010, and Archimedes' Box picks it automatically. Players can still choose
 another machine for a game in the library.
