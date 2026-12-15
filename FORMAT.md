@@ -119,6 +119,11 @@ to a hard disc (Wolfenstein 3D). The first time, Archimedes' Box opens the
 game's own hard disc folder next to the installer, so installing is one
 drag; after that the installed copy runs.
 
+`"install": "discs"` is for games split over several discs whose halves
+join up on the hard disc (the Alone in the Dark demo): the first time,
+Archimedes' Box copies every disc of the set into the game's hard disc
+folder itself, then runs the joined-up application from there.
+
 **Fast loading:** an entry can suggest `"fast_load": "always"`, `"startup"`
 (only past RISC OS starting: for games with loading music or animations)
 or `"off"`. Players can change it in the in-game menu.

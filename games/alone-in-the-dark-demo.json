@@ -1,0 +1,36 @@
+{
+  "id": "alone-in-the-dark-demo",
+  "title": "Alone in the Dark Demo",
+  "aliases": [
+    "Alone in the Dark (Demo)"
+  ],
+  "year": 1995,
+  "publisher": "Krisalis",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "machine": "a5000",
+  "install": "discs",
+  "pad": {},
+  "match": {
+    "disc_apps": [
+      "!AloneDemo"
+    ],
+    "dumps": []
+  },
+  "notes": "The demo is split over two discs that only work joined up on a hard disc. The first time, Archimedes' Box copies both discs into the game's hard disc folder, where the two halves of !AloneDemo join, and runs it from there. Keep both disc files in the same folder, named Disk 1 and Disk 2.",
+  "sources": [
+    {
+      "what": "The demo disc's own instructions (!*): create a directory on the hard disc and drag !AloneDemo from each disc into it",
+      "url": ""
+    },
+    {
+      "what": "Player report: runs on the A5000",
+      "url": ""
+    }
+  ],
+  "status": "from-manual"
+}

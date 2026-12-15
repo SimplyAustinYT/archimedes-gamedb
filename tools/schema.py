@@ -60,8 +60,8 @@ def entry_problems(entry, filename=None):
         p.append("id must be lower-case words joined by hyphens")
     if filename is not None and filename != "%s.json" % gid:
         p.append("file name must be <id>.json")
-    if "install" in entry and not isinstance(entry["install"], bool):
-        p.append("install must be true or false")
+    if "install" in entry and not isinstance(entry["install"], bool) and entry["install"] != "discs":
+        p.append('install must be true, false or "discs"')
     if "machine" in entry and entry["machine"] not in MACHINES:
         p.append("machine must be one of " + ", ".join(sorted(MACHINES)))
     if entry.get("pad", {}).get("mode") == "a3010" and entry.get("machine", "a3010") != "a3010":
