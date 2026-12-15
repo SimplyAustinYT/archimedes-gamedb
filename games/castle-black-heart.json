@@ -1,0 +1,67 @@
+{
+  "id": "castle-black-heart",
+  "title": "Castle Black Heart",
+  "year": 1991,
+  "publisher": "James Watson",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "sources": [
+    {
+      "what": "Player's own tested layout",
+      "url": ""
+    }
+  ],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Return",
+      "key": "Return"
+    },
+    {
+      "action": "Ctrl",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Shift",
+      "key": "Shift"
+    },
+    {
+      "action": "Space",
+      "key": "Space"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "b": "Return",
+    "x": "Ctrl",
+    "y": "Shift",
+    "start": "Space",
+    "rightstick": "Mouse Menu",
+    "leftshoulder": "Z",
+    "rightshoulder": "X",
+    "lefttrigger": "Mouse Adjust",
+    "righttrigger": "Mouse Select"
+  },
+  "notes": "The d-pad moves (Z, X, ' and /). A or B is Return, X is Ctrl, Y is Shift, Start is Space. LB and RB also go left and right. The right stick moves the mouse, RT and LT are the left and right mouse buttons, R3 is the middle button.",
+  "status": "tested"
+}
