@@ -1,0 +1,79 @@
+{
+  "id": "mr-doo",
+  "title": "Mr Doo",
+  "year": 1994,
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Fire / start",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Carry on after pause",
+      "key": "R"
+    },
+    {
+      "action": "Title menu",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "start": "P",
+    "b": "R",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust"
+  },
+  "match": {
+    "disc_apps": [
+      "!MrDoo"
+    ],
+    "dumps": [
+      "Mr Doo (1994)(Archimedes World).adf",
+      "Mr Doo (1994)(Archimedes World)[a].adf"
+    ]
+  },
+  "notes": "Move with the d-pad or left stick (Z, X, ' and /), A fires and starts the game. Start pauses (P) and B carries on (R). The title menu needs the mouse: the right stick moves the pointer and RT clicks.",
+  "sources": [
+    {
+      "what": "Player report: Z/X left and right, ' up, / down, Space fire, mouse for the menu",
+      "url": ""
+    },
+    {
+      "what": "The game's BASIC on the disc (The Archimedes Archive): P shows PAUSED, R resumes; PRESS SPACE TO PLAY",
+      "url": "https://arcarc.nl/archive/Games/M/Mr%20Doo/"
+    }
+  ],
+  "status": "tested"
+}
