@@ -1,0 +1,66 @@
+{
+  "id": "colour-umoria",
+  "title": "Colour Umoria",
+  "publisher": "",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "key": "Keypad 1-9"
+    },
+    {
+      "action": "Shop: purchase / sell / browse",
+      "key": "P / S / B"
+    },
+    {
+      "action": "Inventory / equipment lists",
+      "key": "I / E / T / W / X"
+    },
+    {
+      "action": "Leave a building, back out",
+      "key": "Escape"
+    },
+    {
+      "action": "Redraw the screen",
+      "key": "Ctrl+R"
+    },
+    {
+      "action": "Confirm",
+      "key": "Return"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "Keypad 8",
+    "dpdown": "Keypad 2",
+    "dpleft": "Keypad 4",
+    "dpright": "Keypad 6",
+    "a": "Return",
+    "b": "Escape",
+    "x": "I",
+    "y": "E",
+    "leftshoulder": "P",
+    "rightshoulder": "S",
+    "start": "Space",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightstick": "Mouse Menu"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The dungeon game Umoria in colour, running in a desktop window. The d-pad walks (keypad 8, 2, 4 and 6). A is Return, B is Escape (leave a building, back out). X is the inventory (I) and Y the equipment list (E). In shops LB purchases (P) and RB sells (S). The right stick moves the mouse with RT and LT as its buttons. Most commands are letters: press Back for the on-screen keyboard.",
+  "sources": [
+    {
+      "what": "The game's own shop menu (player screenshot)",
+      "url": ""
+    }
+  ],
+  "status": "from-reference"
+}

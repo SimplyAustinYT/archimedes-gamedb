@@ -1,0 +1,26 @@
+{
+  "id": "chipo-django-1",
+  "title": "Chipo Django 1",
+  "year": 2022,
+  "publisher": "Raubenage & Bitshifters Collective",
+  "machine": "a5000",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {},
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A demoscene music disk. It needs the A5000 to run; the standard controls are fine.",
+  "sources": [
+    {
+      "what": "Player report: needs the A5000, controls fine",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}

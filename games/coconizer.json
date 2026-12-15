@@ -1,0 +1,55 @@
+{
+  "id": "coconizer",
+  "title": "Coconizer",
+  "year": 1990,
+  "publisher": "Playfield",
+  "machine": "a5000",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Click the buttons on screen (Load Song, Play Song, Edit Patt. and so on)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Play notes like a piano: the bottom two rows (Z to /, with S D G H J L ;) and the top two (Q to P, with 2 3 5 6 7 9 0)",
+      "key": "Keyboard"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "y": "Mouse Select+Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu",
+    "leftshoulder": "Return",
+    "start": "Space",
+    "rightstick": "Escape"
+  },
+  "match": {
+    "disc_apps": [
+      "!Coconizer"
+    ],
+    "dumps": []
+  },
+  "notes": "A music tracker (sound-sample songs, 4 or 8 voices) that fills the whole screen. The left stick moves the pointer, A or RT clicks, B or LT is the right button, X or RB the middle one. The computer keyboard plays notes like a piano, so press Back for the on-screen keyboard to play or type. It runs on the A5000 for the extra memory songs and samples need. Coconizer has no MIDI support: it plays samples through the Archimedes' own sound.",
+  "sources": [
+    {
+      "what": "The program's own screen (player screenshot); Coconizer ReadMe (sample soundtracker, editor and player)",
+      "url": "https://discmaster.textfiles.com/view/1392/PD%20Collection%20CD%201.iso/sound/coco/!Coconizer/ReadMe"
+    }
+  ],
+  "status": "from-reference"
+}
