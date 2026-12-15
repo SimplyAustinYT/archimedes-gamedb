@@ -1,0 +1,68 @@
+{
+  "id": "repton-3",
+  "title": "Repton 3",
+  "year": 1989,
+  "publisher": "Superior Software",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Map",
+      "key": "M"
+    },
+    {
+      "action": "Password",
+      "key": "P"
+    },
+    {
+      "action": "Load screens",
+      "key": "L"
+    },
+    {
+      "action": "Select (menus)",
+      "key": "Return"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "b": "M",
+    "y": "P",
+    "x": "L"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The BBC/Electron Repton 3 uses Z, X, * and ? to move, with M for the map, P for a password and L to load screens. On the Archimedes keyboard those two right-hand keys sit where ' and / are, so this layout uses Z, X, ' and /. Not checked on the Archimedes version: tell us if the keys differ. Escape (kill yourself) is left off the buttons.",
+  "sources": [
+    {
+      "what": "Repton 3 instructions (Electron/BBC)",
+      "url": "https://8bs.com/elecgame/repton_3.htm"
+    }
+  ],
+  "status": "unverified"
+}

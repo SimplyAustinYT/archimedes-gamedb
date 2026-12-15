@@ -1,0 +1,80 @@
+{
+  "id": "pipe-mania",
+  "title": "Pipe Mania",
+  "aliases": [
+    "PipeMania"
+  ],
+  "year": 1990,
+  "publisher": "Empire",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Place pipe",
+      "key": "Return"
+    },
+    {
+      "action": "Fast flooz",
+      "key": "Tab"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Sound on/off",
+      "key": "Copy"
+    },
+    {
+      "action": "Start (title screen)",
+      "key": "Space"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "b": "Return",
+    "x": "Tab",
+    "y": "Copy",
+    "start": "P",
+    "back": "Space",
+    "rightshoulder": "Tab"
+  },
+  "match": {
+    "disc_apps": [
+      "!PipeMania"
+    ],
+    "dumps": []
+  },
+  "notes": "Player 1's default keys from the game's own instructions: Z, X, ' and / move the cursor and Return places a pipe. Here the d-pad moves, A or B places, X (or RB) is Fast flooz (Tab), Y toggles sound (Copy), Start pauses (P). Space starts from the title screen. Escape quits, so it isn't on a button.",
+  "sources": [
+    {
+      "what": "Archimedes PipeMania instructions (!Help)",
+      "url": "https://discmaster.textfiles.com/view/6360/DATAFILE_PDCD2.iso/demos/_pipedemo/!PipeDemo/!Help"
+    }
+  ],
+  "status": "from-manual"
+}
