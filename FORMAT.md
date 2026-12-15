@@ -98,6 +98,14 @@ its own keys with `rightstickup` `rightstickdown` `rightstickleft`
 Older copies of Archimedes' Box ignore those four. `back` (Select) and `guide` are left
 for the emulator: on-screen keyboard, menu and quit.
 
+**The standard layout.** A `keys` pad only needs the buttons the game uses.
+Archimedes' Box fills any button a pad leaves out from its standard layout,
+built from the keys Archimedes games use most often (counted across this
+database): d-pad and left stick `'` up, `/` down, `Z` left, `X` right;
+A `Space`, B `Return`, X `Ctrl`, Y `Shift`; LB `P` (pause in most games),
+RB `M`; Start `Return`; RT, LT and R3 the mouse's Select, Adjust and Menu
+buttons. A player's own saved layout always comes first.
+
 | Setting | Values |
 |---|---|
 | `mode` | `keys` (the pad presses keys), or an emulated joystick interface: `rtfm`, `serial_port`, `a3010` (A3010 machine), `gamespad` |
