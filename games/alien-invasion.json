@@ -1,0 +1,82 @@
+{
+  "id": "alien-invasion",
+  "title": "Alien Invasion",
+  "year": 1994,
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Shield; starts the game",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Restart the game",
+      "key": "O"
+    },
+    {
+      "action": "Sound on",
+      "key": "S"
+    },
+    {
+      "action": "Sound off",
+      "key": "Q"
+    },
+    {
+      "action": "Exit the game",
+      "key": "Escape"
+    },
+    {
+      "action": "Start from the menu",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Space",
+    "start": "Space",
+    "y": "P",
+    "rightshoulder": "Mouse Select",
+    "lefttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The d-pad or left stick moves left and right, A or RT fires, B is the shield, Start (Space) starts the game, Y pauses. The game first needs a mouse click: move the pointer with the right stick and click with RB or LT. Restart (O) and Exit (Escape) are left off the pad.",
+  "sources": [
+    {
+      "what": "The game's own instructions screen",
+      "url": ""
+    },
+    {
+      "what": "Player report: Space starts, left, right and fire are all it needs, the mouse starts the game",
+      "url": ""
+    }
+  ],
+  "status": "from-reference"
+}

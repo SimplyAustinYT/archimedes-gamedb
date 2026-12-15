@@ -1,6 +1,9 @@
 {
   "id": "simon-the-sorcerer",
-  "title": "Simon The Sorcerer",
+  "title": "Simon the Sorcerer",
+  "aliases": [
+    "Simon the Sorceror"
+  ],
   "year": 1994,
   "publisher": "Gamesware",
   "input": {
@@ -8,21 +11,51 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Walk to / use the verb on what's under the pointer",
+      "mouse": "Select"
+    },
+    {
+      "action": "Skip a scene or a line of speech",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Music on/off",
+      "key": "M"
+    },
+    {
+      "action": "Sound effects on/off",
+      "key": "S"
+    },
+    {
+      "action": "Faster text",
+      "key": "F1"
+    },
+    {
+      "action": "Normal text speed",
+      "key": "F2"
+    },
+    {
+      "action": "Slower text",
+      "key": "F3"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
-    "start": "Return"
+    "start": "Mouse Adjust",
+    "leftshoulder": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A clicks (pick a verb such as Walk to or Look at, then click on the scene), B or Start skips a scene. The keys for music, sound and text speed are listed but left off the pad. The manual in the archive is the PC one, so the keys may differ slightly on the Archimedes.",
   "sources": [
     {
-      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
-      "url": "https://arcarc.nl/games.html"
+      "what": "Simon the Sorcerer manual (Adventure Soft/Gamesware, 1994): Using the mouse and keyboard, Starting to play",
+      "url": "https://arcarc.nl/archive/Games/S/Simon%20The%20Sorcerer/Simon%20the%20Sorceror%20-%20Manual%20(1994)(Gamesware).pdf"
     }
   ],
-  "status": "unverified"
+  "status": "from-reference"
 }

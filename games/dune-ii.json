@@ -1,6 +1,10 @@
 {
   "id": "dune-ii",
   "title": "Dune II",
+  "aliases": [
+    "Dune II The Battle for Arrakis",
+    "Dune 2"
+  ],
   "year": 1995,
   "publisher": "Eclipse / Virgin",
   "input": {
@@ -8,8 +12,18 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose units, buildings and orders",
+      "mouse": "Select"
+    },
+    {
+      "action": "Choose the monitor type (icon bar menu)",
+      "mouse": "Menu"
+    }
+  ],
   "machine": "a5000",
+  "install": true,
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -18,16 +32,16 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Needs more memory than the A3000 has, so it runs on the A5000 (4MB). Not checked yet.",
+  "notes": "Comes on 8 discs, and installing to the hard disc is highly recommended: run !INSTALL, drag the DUNE II icon into the hard disc folder and click INSTALL. Before playing, click X (the middle button, Menu) on the Dune II icon on the icon bar and choose the monitor type, then A (Select) on the icon to start. Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. Needs 4MB, so it runs on the A5000.",
   "sources": [
     {
-      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
-      "url": "https://arcarc.nl/games.html"
+      "what": "Dune II installation guide (Eclipse, 1995)",
+      "url": "https://arcarc.nl/archive/Games/D/Dune%20II/Dune%20II%20-%20Installation%20Guide%20(1995)(7AS%20Eclipse%20Virgin).pdf"
     },
     {
-      "what": "JASPP game pages (memory, processor and RISC OS needed)",
+      "what": "JASPP game pages: needs 4MB",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified"
+  "status": "from-manual"
 }
