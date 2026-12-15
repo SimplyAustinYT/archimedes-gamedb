@@ -60,8 +60,22 @@
       "!MrDoo"
     ],
     "dumps": [
-      "Mr Doo (1994)(Archimedes World).adf",
-      "Mr Doo (1994)(Archimedes World)[a].adf"
+      {
+        "name": "Mr. Doo (1994)(Archimedes World).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "27090aa4",
+        "sha1": "1ecad58219bdf04185ba70a3daf52a1a18b66e70",
+        "source": "TOSEC"
+      },
+      {
+        "name": "Mr. Doo (1994)(Archimedes World)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6d1e75ba",
+        "sha1": "e853255fd56420c7092311d300872aee288acb7d",
+        "source": "TOSEC"
+      }
     ]
   },
   "notes": "Move with the d-pad or left stick (Z, X, ' and /), A fires and starts the game. Start pauses (P) and B carries on (R). The title menu needs the mouse: the right stick moves the pointer and RT clicks.",

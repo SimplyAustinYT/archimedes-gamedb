@@ -71,6 +71,19 @@ def entry_problems(entry, filename=None):
     if entry.get("status") not in STATUS:
         p.append("status must be one of " + ", ".join(sorted(STATUS)))
     p += pad_problems(entry.get("pad", {}))
+    boot = entry.get("boot", {})
+    if not isinstance(boot, dict) or set(boot) - {"run", "commands"}:
+        p.append("boot may only have run and commands")
+    elif "commands" in boot:
+        cmds = boot["commands"]
+        if not isinstance(cmds, list) or not cmds or not all(isinstance(c, str) for c in cmds):
+            p.append("boot.commands must be a list of lines")
+        else:
+            for c in cmds:
+                if not re.fullmatch(r"(Set|SetEval|Run|Filer_Run|Filer_Boot) [A-Za-z0-9 $:._!<>/-]+", c):
+                    p.append("boot.commands line not allowed: %r (Set, SetEval, Run, Filer_Run or Filer_Boot of the floppy only)" % c)
+            if len("\n".join(cmds)) > 1000:
+                p.append("boot.commands too long")
     for d in entry.get("match", {}).get("dumps", []):
         if "sha1" in d and not re.fullmatch(r"[0-9a-f]{40}", d["sha1"]):
             p.append("sha1 must be 40 lower-case hex digits")

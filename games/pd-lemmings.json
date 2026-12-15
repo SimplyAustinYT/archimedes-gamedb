@@ -1,0 +1,30 @@
+{
+  "id": "pd-lemmings",
+  "title": "PD Lemmings",
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Pick a skill, then click a lemming",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the mouse: the left stick moves the pointer, A clicks.",
+  "sources": [
+    {
+      "what": "Player report: point and click",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}

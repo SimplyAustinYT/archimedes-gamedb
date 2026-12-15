@@ -1,0 +1,92 @@
+{
+  "id": "oddball",
+  "title": "Oddball",
+  "year": 1995,
+  "publisher": "Amnesia",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move the bat",
+      "mouse": "Move"
+    },
+    {
+      "action": "Use the highlighted goody",
+      "mouse": "Select"
+    },
+    {
+      "action": "Choose a goody",
+      "mouse": "Menu (middle button)"
+    },
+    {
+      "action": "Game menu",
+      "key": "Right"
+    },
+    {
+      "action": "Menus: move, choose",
+      "key": "Up/Down, Right; or a number key"
+    },
+    {
+      "action": "Save: confirm / cancel",
+      "key": "Return / Escape or Left"
+    },
+    {
+      "action": "Menu shortcuts in play (2 then Return quick-saves, 4 options)",
+      "key": "1-9"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "righttrigger": "Mouse Select",
+    "a": "Mouse Select",
+    "lefttrigger": "Mouse Menu",
+    "x": "Mouse Menu",
+    "start": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "b": "Return"
+  },
+  "boot": {
+    "commands": [
+      "Set OddBall$Path adfs::0.$.!OddBall.",
+      "Run OddBall:Code.NoError Run OddBall:Code.Patch1",
+      "SetEval OddBallSound 1",
+      "SetEval OddBallMusic 1",
+      "SetEval OddBallReset 0",
+      "Run OddBall:Code.Start"
+    ]
+  },
+  "match": {
+    "disc_apps": [
+      "!OddBall"
+    ],
+    "dumps": [
+      {
+        "name": "Oddball (1995)(Amnesia).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "80a8cd98",
+        "sha1": "961063d2a9206edd2142cb62ff664e322c24f3c7",
+        "source": "TOSEC"
+      }
+    ]
+  },
+  "notes": "Starts straight into the game (no icon bar click). The left stick moves the bat. Goodies: LT or X steps through them (the middle mouse button), RT or A uses the highlighted one (the left button). Start opens the game menu (right arrow); the d-pad moves through menus, right chooses, B is Return.",
+  "sources": [
+    {
+      "what": "The game's !Help and start-up files on the disc (The Archimedes Archive)",
+      "url": "https://arcarc.nl/archive/Games/O/Oddball/"
+    },
+    {
+      "what": "Player report: mouse controls work, fire and menu were swapped",
+      "url": ""
+    }
+  ],
+  "status": "from-manual"
+}

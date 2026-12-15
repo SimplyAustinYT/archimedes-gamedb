@@ -75,7 +75,14 @@
   "match": {
     "disc_apps": [],
     "dumps": [
-      "MadDash 2 (2001)(Hampton, Ian).adf"
+      {
+        "name": "MadDash 2 (2001)(Hampton, Ian).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "82bb1c28",
+        "sha1": "30d431892102a4e5915b095301c2dcd47f7daec2",
+        "source": "TOSEC"
+      }
     ]
   },
   "notes": "Up and Down are the cursor keys, Left is B and Right is M. A is Space, B and Start are Return, X is Left Ctrl, Y is Left Shift, LB is Z and RB is X. The right stick moves the mouse, with RT Select, LT Adjust and R3 Menu.",

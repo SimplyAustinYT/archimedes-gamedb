@@ -152,7 +152,14 @@
       "!MiG29"
     ],
     "dumps": [
-      "Mig 29 Fulcrum (1991)(Domark-Krisalis).adf"
+      {
+        "name": "Mig 29 Fulcrum (1991)(Domark - Krisalis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "951a1eb9",
+        "sha1": "edc7727d5e1828b2877d9191fddabf54696da035",
+        "source": "TOSEC"
+      }
     ]
   },
   "notes": "Fly with the left stick (it acts as the mouse and springs back to the middle). RT fires the cannon, LT the rocket. To take off: D-pad up starts the engine, RB opens the throttle (keep pressing for afterburner, LB closes it), Y releases the wheel brakes, then pull back. D-pad down is the landing gear, left and right drop chaff and flares. A fires the selected weapon, X picks the next one, B selects a target. L3 is the air brakes, R3 the outside view, Start pauses. If the plane doesn't answer the stick, it's in keyboard control: press Back for the on-screen keyboard and press Ctrl+L to switch to mouse. The Archimedes version also has the advanced flight model (Ctrl+A); the simple one is the default. The keys come from the Amiga manual of the same Simis game and haven't been checked on the Archimedes yet.",
