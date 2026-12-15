@@ -9,44 +9,47 @@
   "publisher": "Krisalis Software",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
   "controls": [
     {
-      "action": "Move",
-      "key": "W A X D"
+      "action": "Up",
+      "key": "W"
     },
     {
-      "action": "Q / E / Z / C / X keys as set by the player",
+      "action": "Down",
+      "key": "X"
+    },
+    {
+      "action": "Left",
+      "key": "A"
+    },
+    {
+      "action": "Right",
+      "key": "D"
+    },
+    {
+      "action": "Fire: shoot, pass, tackle, and select on the menus",
       "key": "Q"
     }
   ],
   "pad": {
     "mode": "keys",
-    "mouse_stick": "right",
-    "mouse_style": "pointer",
-    "a": "Q",
-    "b": "E",
-    "x": "Z",
-    "y": "C",
-    "start": "Q",
-    "leftstick": "none",
-    "rightstick": "Mouse Menu",
-    "leftshoulder": "Z",
-    "rightshoulder": "X",
+    "mouse_stick": "none",
     "dpup": "W",
     "dpdown": "X",
     "dpleft": "A",
     "dpright": "D",
-    "lefttrigger": "Mouse Adjust",
-    "righttrigger": "Mouse Select"
+    "a": "Q",
+    "righttrigger": "Q",
+    "start": "Q"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "The d-pad or left stick moves (W, A, X, D), A is Q, B is E, X and LB are Z, Y is C, RB is X, Start is Q. The right stick moves the mouse pointer for the menus: RT clicks, LT is the right button, R3 is the middle (menu) button.",
+  "notes": "Only directions and fire: the d-pad or left stick moves (W, A, X, D), A fires, shoots and selects on the menus (Q); RT and Start do the same. Escape is deliberately not on any button: it drops straight back to the main menu, even mid-match.",
   "sources": [
     {
       "what": "Player testing: layout set up and confirmed in Archimedes' Box on the Krisalis 1992 release",
