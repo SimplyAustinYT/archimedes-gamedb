@@ -1,0 +1,24 @@
+{
+  "id": "hamsters",
+  "title": "Hamsters",
+  "machine": "a3010",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {},
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Needs the A3010 or better. It waits on the icon bar; Archimedes' Box clicks its icon to start it.",
+  "sources": [
+    {
+      "what": "Player report: needs the A3010, starts from its icon-bar icon",
+      "url": ""
+    }
+  ],
+  "status": "from-reference"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "gags",
+  "title": "Gags",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {},
+  "boot": {
+    "run": "Gags"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The disc holds a single program called Gags with no application around it; Archimedes' Box runs it directly.",
+  "sources": [
+    {
+      "what": "Player report: the disc opens as a folder holding Gags",
+      "url": ""
+    }
+  ],
+  "status": "unverified"
+}

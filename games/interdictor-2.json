@@ -17,11 +17,15 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet. The original disc is copy-protected: a plain .adf copy stops at the title screen. Use a .jfd or .apd copy, which keeps the protection, or a copy with the protection removed.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Player report: stops at the title (copy protection)",
+      "url": ""
     }
   ],
   "status": "unverified"
