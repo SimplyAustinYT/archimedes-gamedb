@@ -1,0 +1,174 @@
+{
+  "id": "mig-29-fulcrum",
+  "title": "MiG-29 Fulcrum",
+  "year": 1991,
+  "publisher": "Domark",
+  "machine": "a5000",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Fly (mouse mode): push forward to dive, pull back to climb, left/right to roll",
+      "mouse": "Move"
+    },
+    {
+      "action": "Cannon",
+      "mouse": "Select"
+    },
+    {
+      "action": "Rocket / secondary weapon",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Engine on/off",
+      "key": "E"
+    },
+    {
+      "action": "Throttle up (past full turns on afterburner)",
+      "key": "="
+    },
+    {
+      "action": "Throttle down",
+      "key": "-"
+    },
+    {
+      "action": "Wheel brakes (release to take off)",
+      "key": "W"
+    },
+    {
+      "action": "Air brakes",
+      "key": "B"
+    },
+    {
+      "action": "Landing gear",
+      "key": "L"
+    },
+    {
+      "action": "Fire secondary weapon",
+      "key": "Space"
+    },
+    {
+      "action": "Cycle secondary weapon",
+      "key": "Backspace"
+    },
+    {
+      "action": "Select / clear target",
+      "key": "Return"
+    },
+    {
+      "action": "Flares",
+      "key": "F"
+    },
+    {
+      "action": "Chaff",
+      "key": "C"
+    },
+    {
+      "action": "Outside view",
+      "key": "V"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Autostabiliser on/off",
+      "key": "A"
+    },
+    {
+      "action": "Roll / pitch (keyboard mode)",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Rudder",
+      "key": "< and >"
+    },
+    {
+      "action": "HUD on/off",
+      "key": "H"
+    },
+    {
+      "action": "Radar range",
+      "key": "/"
+    },
+    {
+      "action": "Next waypoint",
+      "key": ";"
+    },
+    {
+      "action": "Fast time",
+      "key": "X"
+    },
+    {
+      "action": "Views: forward, sides, rear",
+      "key": "F1-F9"
+    },
+    {
+      "action": "Mouse / keyboard / joystick control",
+      "key": "Ctrl+L / Ctrl+K / Ctrl+J"
+    },
+    {
+      "action": "Simple / advanced flight model",
+      "key": "Ctrl+S / Ctrl+A"
+    },
+    {
+      "action": "Eject",
+      "key": "Ctrl+E"
+    },
+    {
+      "action": "End game",
+      "key": "Escape"
+    },
+    {
+      "action": "Briefing: pick mission",
+      "key": "1-7, cursor keys, Return"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "steer",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "=",
+    "leftshoulder": "-",
+    "a": "Space",
+    "b": "Return",
+    "x": "Backspace",
+    "y": "W",
+    "start": "P",
+    "leftstick": "B",
+    "rightstick": "V",
+    "dpup": "E",
+    "dpdown": "L",
+    "dpleft": "C",
+    "dpright": "F"
+  },
+  "match": {
+    "disc_apps": [
+      "!MiG29"
+    ],
+    "dumps": [
+      "Mig 29 Fulcrum (1991)(Domark-Krisalis).adf"
+    ]
+  },
+  "notes": "Fly with the left stick (it acts as the mouse and springs back to the middle). RT fires the cannon, LT the rocket. To take off: D-pad up starts the engine, RB opens the throttle (keep pressing for afterburner, LB closes it), Y releases the wheel brakes, then pull back. D-pad down is the landing gear, left and right drop chaff and flares. A fires the selected weapon, X picks the next one, B selects a target. L3 is the air brakes, R3 the outside view, Start pauses. If the plane doesn't answer the stick, it's in keyboard control: press Back for the on-screen keyboard and press Ctrl+L to switch to mouse. The Archimedes version also has the advanced flight model (Ctrl+A); the simple one is the default. The keys come from the Amiga manual of the same Simis game and haven't been checked on the Archimedes yet.",
+  "sources": [
+    {
+      "what": "MiG-29 Fulcrum manual (Amiga version, same Simis game): full key list, mouse mode buttons",
+      "url": "https://otakon273.duckdns.org/Consoles/ROM-ISO/Commodore/Amiga/GameBase%20Amiga%201.6/Extras/Instructions/M/MiG-29%20Fulcrum.txt"
+    },
+    {
+      "what": "Wikipedia: Simis/Domark, 1990; Amiga and ST lack the complex mode",
+      "url": "https://www.wikipedia.org/wiki/MiG-29_Fulcrum_(1990_video_game)"
+    },
+    {
+      "what": "The Archimedes disc (The Archimedes Archive): !MiG29 with joystick calibration files",
+      "url": "https://arcarc.nl/archive/Games/M/Mig%2029%20Fulcrum/"
+    }
+  ],
+  "status": "from-manual"
+}
