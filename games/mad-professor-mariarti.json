@@ -13,11 +13,16 @@
   "controls": [
     {
       "action": "Move",
+      "key": "Cursor keys",
       "joystick": "Stick"
     },
     {
       "action": "Fire",
       "joystick": "Fire"
+    },
+    {
+      "action": "Switch the joystick on (in a level)",
+      "key": "Ctrl+D, then M"
     }
   ],
   "pad": {
@@ -37,7 +42,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: in a level press CTRL-D, then M. This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
+  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: in a level press CTRL-D, then M. This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Without the joystick switched on, the game uses the cursor keys. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -50,7 +55,11 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME Archimedes software list usage note: uses cursor keys as input",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified"
+  "status": "from-reference"
 }

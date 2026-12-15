@@ -1,0 +1,67 @@
+{
+  "id": "conqueror",
+  "title": "Conqueror",
+  "year": 1988,
+  "publisher": "Superior Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Aim the gun (gunner)",
+      "mouse": "Move"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Select"
+    },
+    {
+      "action": "Choose who drives and who aims, or the computer as gunner or driver (main menu)",
+      "key": "F9"
+    },
+    {
+      "action": "Keyboard only (main menu)",
+      "key": "F10"
+    },
+    {
+      "action": "Tank descriptions",
+      "key": "F1"
+    },
+    {
+      "action": "Buy and sell; send a tank on the map",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightstick": "Mouse Menu",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "start": "F9"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A tank game where each track is driven separately. The right stick aims the gun like the mouse and RT fires; the mouse also buys and sells tanks and sends them across the map. On the main menu, Start (F9) chooses the control set-up, including the computer as driver or gunner (the easiest way to play with one controller). The driving keys aren't known yet: the game shows them, and they can't be changed. Reviews call the keys awkward.",
+  "sources": [
+    {
+      "what": "Atari ST instructions (same game, ported from the Archimedes): F9 chooses the controls and an automatic gunner or driver, F10 keyboard only, the mouse aims the gun, left button buys and sells",
+      "url": "https://www.atarimania.com/game-atari-st-conqueror_31131.html"
+    },
+    {
+      "what": "Wikipedia: one player can let the computer drive or aim; the map is used to move tanks",
+      "url": "https://en.wikipedia.org/wiki/Conqueror_(video_game)"
+    },
+    {
+      "what": "Acorn User review: the keys are awkward and can't be changed",
+      "url": "https://www.everygamegoing.com/larticle/conqueror-000/52213"
+    }
+  ],
+  "status": "from-reference"
+}
