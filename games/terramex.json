@@ -77,29 +77,35 @@
   ],
   "pad": {
     "mode": "keys",
-    "mouse_stick": "right",
+    "mouse_stick": "left",
+    "mouse_style": "steer",
+    "mouse_speed": 10,
+    "a": "Mouse Adjust",
+    "lefttrigger": "1",
+    "leftshoulder": "2",
+    "rightshoulder": "1",
+    "righttrigger": "Mouse Select",
+    "b": "Space",
+    "x": "Mouse Menu",
+    "y": "T",
     "dpleft": "Z",
     "dpright": "X",
     "dpup": "P",
     "dpdown": "L",
-    "a": "Space",
-    "x": "S",
-    "y": "T",
-    "rightshoulder": "1",
-    "leftshoulder": "2",
-    "start": "F2",
-    "b": "F5",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust"
+    "start": "F1"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "The game starts in mouse control: press Start once (F2) to switch to keyboard control, then use the d-pad. A jumps, X swaps an item with the nearest bearer, Y thinks, RB/LB move bearers and objects right/left, B turns the music on or off. Ctrl+Escape quits to the selection screen (use the on-screen keyboard). Leave the disc in the drive.",
+  "notes": "Played in the game's own mouse control (its default). The left stick steers, like E-Type, at full sensitivity. A holds the current position (right mouse button), RT or B jumps, X swaps an item with the nearest bearer, Y thinks, LT or RB moves bearers and objects right, LB moves them left. Start re-selects mouse control (F1). The d-pad gives keyboard movement (Z/X/P/L) after F2 is pressed on the on-screen keyboard. Ctrl+Escape quits to the selection screen.",
   "sources": [
     {
       "what": "The game's own instructions screen (Archimedes version: Acorn ARM program by Shaun Hollingworth)",
+      "url": ""
+    },
+    {
+      "what": "Player testing: left stick steering at sensitivity 10 suits the game's mouse control",
       "url": ""
     }
   ],
