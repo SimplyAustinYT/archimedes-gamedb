@@ -1,0 +1,56 @@
+{
+  "id": "ixion",
+  "title": "Ixion",
+  "year": 1992,
+  "publisher": "Software 42",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Start the game: click its icon on the icon bar",
+      "mouse": "Select"
+    },
+    {
+      "action": "Use the in-game computer terminals: type commands (HELP lists them)",
+      "key": "Return"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightstick": "Mouse Menu",
+    "a": "Return",
+    "b": "Space",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right"
+  },
+  "match": {
+    "disc_apps": [
+      "!Ixion"
+    ],
+    "dumps": []
+  },
+  "notes": "A first-person 3D game from 1992: you are a prisoner in a sector turned into a prison camp, trying to reach the Carmilla star port. It's a desktop program: once it has loaded it puts an icon on the icon bar (bottom right, next to the Acorn), and clicking it starts the game. Move the pointer there with the right stick and press RT. When it asks for disc 2, change discs from the Guide menu. The in-game computers take typed commands (HELP, LOG-ON, REACTOR OFF, DATA); press Back for the on-screen keyboard. The game's movement keys aren't known yet.",
+  "sources": [
+    {
+      "what": "The game's discs (The Archimedes Archive): !Run starts a desktop program; the terminals' HELP text and the request to run from disc 1",
+      "url": "https://arcarc.nl/archive/Games/I/Ixion/"
+    },
+    {
+      "what": "JASPP game page: 1st person shooter, 3D; 1MB; ARM2, ARM250, ARM3; RISC OS 3.11",
+      "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Player report: click the logo on the right of the icon bar to start",
+      "url": ""
+    }
+  ],
+  "status": "from-reference"
+}
