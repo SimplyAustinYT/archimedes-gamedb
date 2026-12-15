@@ -14,6 +14,26 @@ GAMES = os.path.join(ROOT, "games")
 OUT = os.path.join(ROOT, "dist", "archimedes-games.json")
 
 
+TEMPLATES = os.path.join(ROOT, "templates")
+
+
+def expand_template(entry):
+    """A pad can start from a template ("template": "point-and-click") and
+    change only what differs; the built database has the full pad."""
+    pad = entry.get("pad")
+    if not isinstance(pad, dict) or "template" not in pad:
+        return None
+    name = pad.pop("template")
+    path = os.path.join(TEMPLATES, "%s.json" % name)
+    if not isinstance(name, str) or not os.path.isfile(path):
+        return "unknown template %r" % name
+    with open(path, encoding="utf-8") as f:
+        merged = dict(json.load(f)["pad"])
+    merged.update(pad)
+    entry["pad"] = merged
+    return None
+
+
 def load_games():
     games, bad = [], False
     for name in sorted(os.listdir(GAMES)):
@@ -24,6 +44,11 @@ def load_games():
                 entry = json.load(f)
         except (OSError, json.JSONDecodeError) as e:
             print("%s: %s" % (name, e))
+            bad = True
+            continue
+        problem = expand_template(entry)
+        if problem:
+            print("%s: %s" % (name, problem))
             bad = True
             continue
         for msg in entry_problems(entry, name):

@@ -1,0 +1,21 @@
+{
+  "description": "Games played by pointing and clicking (Cannon Fodder, Lemmings): the left stick moves the pointer, A and B are the left and right buttons (Select and Adjust), Y presses both. The same layout as \"Point and click\" in Archimedes' Box's menu.",
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "y": "Mouse Select+Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Select+Adjust",
+    "leftshoulder": "Space",
+    "start": "Escape"
+  }
+}

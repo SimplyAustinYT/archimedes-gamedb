@@ -47,7 +47,10 @@
     "rightshoulder": "Mouse Select",
     "mouse_style": "steer",
     "dpup": "Up",
-    "dpdown": "Down"
+    "dpdown": "Down",
+    "template": "mouse-steering",
+    "dpleft": "none",
+    "dpright": "none"
   },
   "match": {
     "disc_apps": [],

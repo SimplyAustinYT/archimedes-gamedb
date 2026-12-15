@@ -101,6 +101,19 @@ for the emulator: on-screen keyboard, menu and quit.
 | `mouse_speed` | 1-10 (for `steer`, how far the stick reaches) |
 | a button | a key name, a mouse button, a joystick action, or `none` |
 
+**Templates:** a pad can start from a template in `templates/` and list
+only what differs: `"pad": { "template": "point-and-click", "b": "Space" }`.
+`point-and-click` (Cannon Fodder, Lemmings: left stick points, A/B are the
+left/right buttons, Y both) and `mouse-steering` (E-Type, Zarch: the left
+stick is the mouse and springs back). The built database has full pads.
+
+**Fast loading:** an entry can suggest `"fast_load": "always"`, `"startup"`
+(only past RISC OS starting: for games with loading music or animations)
+or `"off"`. Players can change it in the in-game menu.
+
+`Mouse Select+Adjust` presses both buttons at once (Cannon Fodder's
+grenades).
+
 **A layout is complete:** buttons it doesn't list do nothing. This keeps a
 game from ever receiving keys it wasn't designed for (a stray Ctrl or Shift
 can do surprising things). Back/Select and Guide are kept by the emulator

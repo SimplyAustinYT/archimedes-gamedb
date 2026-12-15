@@ -25,7 +25,7 @@ const KEYS = new Set([..."ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789", "'", "/", ";", 
   "\\", "`", "#", "Space", "Return", "Escape", "Tab", "Backspace", "Delete", "Insert", "Home", "Copy", "PageUp",
   "PageDown", "Up", "Down", "Left", "Right", "Shift", "Ctrl", "Alt", "Right Shift", "Right Ctrl", "Right Alt",
   "CapsLock", "Break", "Print", ...Array.from({ length: 12 }, (_, i) => `F${i + 1}`)]);
-const ACTIONS = new Set(["Mouse Select", "Mouse Menu", "Mouse Adjust", "Joy Up", "Joy Down", "Joy Left", "Joy Right",
+const ACTIONS = new Set(["Mouse Select", "Mouse Menu", "Mouse Adjust", "Mouse Select+Adjust", "Joy Up", "Joy Down", "Joy Left", "Joy Right",
   ...Array.from({ length: 8 }, (_, i) => `Joy Fire ${i + 1}`), "none"]);
 const TITLE_RE = /^[A-Za-z0-9 '!&:.,()+-]{1,80}$/;
 const ID_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;

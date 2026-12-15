@@ -14,9 +14,10 @@ KEYS = set("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") | {
     "Space", "Return", "Escape", "Tab", "Backspace", "Delete", "Insert", "Home", "Copy",
     "PageUp", "PageDown", "Up", "Down", "Left", "Right", "Shift", "Ctrl", "Alt",
     "Right Shift", "Right Ctrl", "Right Alt", "CapsLock", "Break", "Print"} | {"F%d" % n for n in range(1, 13)}
-ACTIONS = {"Mouse Select", "Mouse Menu", "Mouse Adjust", "Joy Up", "Joy Down", "Joy Left", "Joy Right"} | \
+ACTIONS = {"Mouse Select", "Mouse Menu", "Mouse Adjust", "Mouse Select+Adjust", "Joy Up", "Joy Down", "Joy Left", "Joy Right"} | \
           {"Joy Fire %d" % n for n in range(1, 9)}
 STATUS = {"tested", "from-manual", "from-reference", "unverified"}
+FAST_LOAD = {"always", "startup", "off"}
 ID_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 TITLE_RE = re.compile(r"[A-Za-z0-9 '!&:.,()+-]{1,80}")
 
@@ -58,6 +59,8 @@ def entry_problems(entry, filename=None):
         p.append("id must be lower-case words joined by hyphens")
     if filename is not None and filename != "%s.json" % gid:
         p.append("file name must be <id>.json")
+    if "fast_load" in entry and entry["fast_load"] not in FAST_LOAD:
+        p.append("fast_load must be always, startup or off")
     if entry.get("status") not in STATUS:
         p.append("status must be one of " + ", ".join(sorted(STATUS)))
     p += pad_problems(entry.get("pad", {}))

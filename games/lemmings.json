@@ -16,11 +16,7 @@
     }
   ],
   "pad": {
-    "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "a": "Mouse Select",
-    "righttrigger": "Mouse Select"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],

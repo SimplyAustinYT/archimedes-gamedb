@@ -1,0 +1,42 @@
+{
+  "id": "cannon-fodder",
+  "title": "Cannon Fodder",
+  "aliases": [],
+  "year": 1994,
+  "publisher": "Krisalis Software (Sensible Software)",
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move the squad to the pointer",
+      "mouse": "Select"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Adjust"
+    }
+  ],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "fast_load": "startup",
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Point and click: the left stick moves the pointer, A moves your squad, B fires, Y (or RB) throws a grenade or fires a rocket (both buttons). Saving: when the game asks for the save game disk, press Guide, choose Disc in drive, and pick the Save disc (blank); let the game format it if it offers. Fast loading is set to start-up only so the music and animations between missions play normally.",
+  "sources": [
+    {
+      "what": "MobyGames: left click moves, right shoots, both buttons for grenades and rockets",
+      "url": "https://www.mobygames.com/game/210?s=platform"
+    },
+    {
+      "what": "Retro forums: Cannon Fodder formats its own save disks",
+      "url": "https://misterfpga.org/viewtopic.php?p=7720"
+    }
+  ],
+  "status": "from-reference"
+}

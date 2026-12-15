@@ -1,0 +1,19 @@
+{
+  "description": "Games driven or flown with the mouse (E-Type, Zarch, Lander): the left stick is the mouse and springs back to the middle like a steering wheel or flight stick; the triggers and A/B are the mouse buttons. The same layout as \"Mouse steering\" in Archimedes' Box's menu.",
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "steer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "rightshoulder": "Mouse Menu",
+    "start": "Return"
+  }
+}
