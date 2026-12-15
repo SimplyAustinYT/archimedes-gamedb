@@ -1,0 +1,89 @@
+{
+  "id": "maddash-2",
+  "title": "MadDash 2",
+  "year": 2001,
+  "publisher": "Ian Hampton",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Up",
+      "key": "Up"
+    },
+    {
+      "action": "Down",
+      "key": "Down"
+    },
+    {
+      "action": "Left",
+      "key": "B"
+    },
+    {
+      "action": "Right",
+      "key": "M"
+    },
+    {
+      "action": "Space",
+      "key": "Space"
+    },
+    {
+      "action": "Return",
+      "key": "Return"
+    },
+    {
+      "action": "Ctrl",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Shift",
+      "key": "Shift"
+    },
+    {
+      "action": "Z",
+      "key": "Z"
+    },
+    {
+      "action": "X",
+      "key": "X"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Select / Adjust / Menu"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "a": "Space",
+    "b": "Return",
+    "x": "Ctrl",
+    "y": "Shift",
+    "start": "Return",
+    "rightstick": "Mouse Menu",
+    "leftshoulder": "Z",
+    "rightshoulder": "X",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "B",
+    "dpright": "M",
+    "lefttrigger": "Mouse Adjust",
+    "righttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      "MadDash 2 (2001)(Hampton, Ian).adf"
+    ]
+  },
+  "notes": "Up and Down are the cursor keys, Left is B and Right is M. A is Space, B and Start are Return, X is Left Ctrl, Y is Left Shift, LB is Z and RB is X. The right stick moves the mouse, with RT Select, LT Adjust and R3 Menu.",
+  "sources": [
+    {
+      "what": "Player report: button layout used in Archimedes' Box",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}
