@@ -11,22 +11,31 @@
   },
   "controls": [
     {
-      "action": "Raise land, pick icons, move around the map",
+      "action": "Raise land / click icons, the map and the scroll arrows",
       "mouse": "Select"
     },
     {
-      "action": "Lower land",
+      "action": "Lower land; on the zoom icons, the second choice (Papal Magnet, settlements); on Game Balance, the opponent's options",
       "mouse": "Adjust"
+    },
+    {
+      "action": "Confirm a message or the world name",
+      "key": "Return"
     }
   ],
   "pad": {
-    "template": "point-and-click"
+    "template": "point-and-click",
+    "x": "Return",
+    "y": "none",
+    "rightshoulder": "none",
+    "leftshoulder": "none",
+    "start": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A raises land and clicks icons, B lowers land. Click the map or the arrows on the control panel to move around the world.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A raises land and clicks icons, B lowers land (and gives the second choice on the zoom and Game Balance icons). X is Return, to confirm messages and type the world name. Pause and the divine powers are icons on the panel. There's no Escape button on purpose.",
   "sources": [
     {
       "what": "Acorn Computing review of the Archimedes version: move by clicking the map or the control panel arrows",
@@ -35,6 +44,10 @@
     {
       "what": "START magazine: Populous is played entirely with the mouse",
       "url": "https://www.atarimagazines.com/startv4n6/forthefunofit.php"
+    },
+    {
+      "what": "Populous manual (Amiga, which the Archimedes version was converted from): mouse buttons and keys",
+      "url": "https://discmaster.textfiles.com/file/12460/67.img/POPDOX.ZIP/POPULOUS.WP/POPULOUS.pdf"
     }
   ],
   "status": "from-reference"
