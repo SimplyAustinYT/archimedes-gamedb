@@ -1,0 +1,24 @@
+{
+  "id": "horizon",
+  "title": "Horizon",
+  "input": {
+    "keyboard": false,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "machine": "a5000",
+  "pad": {},
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A music demo: it plays by itself with no controls. Runs on the A5000.",
+  "sources": [
+    {
+      "what": "Player report: a music demo with no controls, runs on the A5000",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}
