@@ -1,0 +1,64 @@
+{
+  "id": "3d-tanks",
+  "title": "3D Tanks",
+  "aliases": [
+    "3-D Tanks"
+  ],
+  "year": 1989,
+  "publisher": "Stuart Cupit and Simon Cruse",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Forward",
+      "key": "'"
+    },
+    {
+      "action": "Backward",
+      "key": "/"
+    },
+    {
+      "action": "Turn left",
+      "key": "Z"
+    },
+    {
+      "action": "Turn right",
+      "key": "X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    }
+  ],
+  "machine": "a310-arthur",
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The d-pad or left stick drives (up forward, down backward, left and right turn), A, RT or Start fires. Runs best on the Archimedes 310 with Arthur: it was slow on the other machines.",
+  "sources": [
+    {
+      "what": "Player report: the controls, and the A310 runs it best",
+      "url": ""
+    },
+    {
+      "what": "The Archimedes Archive (title, year, authors)",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "tested"
+}
