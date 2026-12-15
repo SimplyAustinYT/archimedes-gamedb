@@ -1,0 +1,48 @@
+{
+  "id": "aleph-one-pc-software",
+  "title": "Aleph One PC Software",
+  "publisher": "Aleph One",
+  "machine": "a5000",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Point and click on the desktop",
+      "mouse": "Move"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "y": "Mouse Select+Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu",
+    "leftshoulder": "Return",
+    "start": "Space",
+    "rightstick": "Escape"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Desktop software for Aleph One's 386/486 PC card, a hardware expansion card for the Archimedes. The emulator doesn't emulate that card, so the PC side is unlikely to start; it's set to the A5000 to give it the best chance. The left stick moves the pointer. A is Select, B is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return, Start is Space and R3 is Escape. Press Back for the on-screen keyboard.",
+  "sources": [
+    {
+      "what": "Player report: Aleph One PC Software v1.00, a desktop program",
+      "url": ""
+    }
+  ],
+  "status": "from-reference"
+}
