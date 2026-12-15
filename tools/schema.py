@@ -72,6 +72,8 @@ def entry_problems(entry, filename=None):
         p.append("the a3010 joystick mode only works on the a3010 machine")
     if "card" in entry and entry["card"] not in CARDS:
         p.append("card must be one of " + ", ".join(sorted(CARDS)))
+    if "sprite_kb" in entry and (not isinstance(entry["sprite_kb"], int) or not 1 <= entry["sprite_kb"] <= 4096):
+        p.append("sprite_kb must be a whole number of KB from 1 to 4096")
     if "rma_kb" in entry and (not isinstance(entry["rma_kb"], int) or not 1 <= entry["rma_kb"] <= 4096):
         p.append("rma_kb must be a whole number of KB from 1 to 4096")
     if "fast_load" in entry and entry["fast_load"] not in FAST_LOAD:

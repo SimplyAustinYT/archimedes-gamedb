@@ -1,0 +1,55 @@
+{
+  "id": "cycloids",
+  "title": "Cycloids",
+  "year": 1993,
+  "publisher": "Software 42 (Tom Cooper)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Jump",
+      "key": "'"
+    },
+    {
+      "action": "Choose music or sound effects while it loads",
+      "key": "(shown on screen)"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "a": "'",
+    "b": "Return",
+    "start": "Space",
+    "x": "Y",
+    "y": "N"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cycloids"
+    ],
+    "dumps": []
+  },
+  "notes": "A unicycling clown platform game. The d-pad moves, A or d-pad up jumps. While loading it asks whether you want music or sound effects: if the screen stays black, press Back for the on-screen keyboard and answer it. The keys can be changed with !CycKeys on the disc. The 1993 original is copy-protected; the freeware re-release (2004) works on every RISC OS version.",
+  "sources": [
+    {
+      "what": "RISCWorld: Cycloids freeware re-release, default keys Z, X and ' (jump)",
+      "url": "https://discmaster.textfiles.com/file/16380/RISCWORLD_VOL5.iso/HTML/ISSUE1/GAMES/INDEX.HTM?html=true"
+    },
+    {
+      "what": "Player report: black screen on the A3010 and A5000",
+      "url": ""
+    }
+  ],
+  "status": "from-reference"
+}

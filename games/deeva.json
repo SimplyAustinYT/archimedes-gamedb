@@ -1,0 +1,24 @@
+{
+  "id": "deeva",
+  "title": "Deeva",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {},
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "sources": [
+    {
+      "what": "Player report: 'No memory in system sprite area' on the A3000 and A5000",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "sprite_kb": 256,
+  "notes": "Reserves 256K of system sprite area at start, which fixes 'No memory in system sprite area'."
+}

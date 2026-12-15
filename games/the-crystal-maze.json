@@ -12,33 +12,34 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
-    },
-    {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Point and click",
+      "mouse": "Move"
     }
   ],
-  "machine": "a3010",
   "pad": {
-    "mode": "a3010",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "y": "Mouse Select+Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu",
+    "leftshoulder": "Return",
+    "start": "Space",
+    "rightstick": "Escape"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Sherston's desktop game of the TV show, played with the mouse. The left stick moves the pointer, A or RT clicks, B or LT is the right button, X or RB the middle one. The d-pad is the cursor keys, LB is Return, Start is Space and R3 is Escape. It stopped with 'System resources not found' before Archimedes' Box provided a stand-in !System folder.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -47,7 +48,11 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "Player report: 'System resources not found'; LaunchBox/MobyGames: Sherston desktop software (1993)",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80443-the-crystal-maze"
     }
   ],
-  "status": "unverified"
+  "status": "from-reference"
 }
