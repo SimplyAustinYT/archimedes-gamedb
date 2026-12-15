@@ -1,0 +1,50 @@
+{
+  "id": "tower-of-babel",
+  "title": "Tower of Babel",
+  "year": 1991,
+  "publisher": "Cygnus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Point and click (program and steer the spiders)",
+      "mouse": "Move"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu",
+    "leftshoulder": "Return",
+    "start": "Space"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A puzzle game played with the mouse: you program three robot spiders or steer them directly. The left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu. The d-pad is the cursor keys, LB is Return and Start is Space.",
+  "sources": [
+    {
+      "what": "Centre for Computing History: Tower of Babel (Archimedes)",
+      "url": "https://www.computinghistory.org.uk/det/21470/Tower-of-Babel/"
+    },
+    {
+      "what": "Atarimania: Tower of Babel (mouse controlled)",
+      "url": "https://www.atarimania.com/game-atari-st-tower-of-babel_24746.html"
+    }
+  ],
+  "status": "from-reference"
+}

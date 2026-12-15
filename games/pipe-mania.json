@@ -60,8 +60,8 @@
     "x": "Tab",
     "y": "Copy",
     "start": "P",
-    "back": "Space",
-    "rightshoulder": "Tab"
+    "rightshoulder": "Tab",
+    "leftshoulder": "Space"
   },
   "match": {
     "disc_apps": [
@@ -69,7 +69,7 @@
     ],
     "dumps": []
   },
-  "notes": "Player 1's default keys from the game's own instructions: Z, X, ' and / move the cursor and Return places a pipe. Here the d-pad moves, A or B places, X (or RB) is Fast flooz (Tab), Y toggles sound (Copy), Start pauses (P). Space starts from the title screen. Escape quits, so it isn't on a button.",
+  "notes": "Player 1's default keys from the game's own instructions: Z, X, ' and / move the cursor and Return places a pipe. Here the d-pad moves, A or B places, X (or RB) is Fast flooz (Tab), Y toggles sound (Copy), Start pauses (P). LB is Space, which starts from the title screen. Escape quits, so it isn't on a button.",
   "sources": [
     {
       "what": "Archimedes PipeMania instructions (!Help)",

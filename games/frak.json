@@ -1,0 +1,79 @@
+{
+  "id": "frak",
+  "title": "Frak!",
+  "aliases": [
+    "Frak"
+  ],
+  "publisher": "R-Comp",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up / jump",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Yo-yo (hold for further)",
+      "key": "Return"
+    },
+    {
+      "action": "Sound on",
+      "key": "S"
+    },
+    {
+      "action": "Sound off",
+      "key": "Q"
+    },
+    {
+      "action": "Pause",
+      "key": "Copy"
+    },
+    {
+      "action": "Resume",
+      "key": "Delete"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "'",
+    "b": "Return",
+    "x": "Return",
+    "start": "Copy",
+    "y": "Delete"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Trogg the caveman. The BBC original uses Z, X, * (up/jump) and ? (down), Return for the yo-yo (hold it to throw further), Copy to pause and Delete to resume. The Archimedes keyboard has ' and / where * and ? were, so this layout uses them: d-pad moves, A jumps, B or X throws the yo-yo, Start pauses and Y resumes. Return starts the game. Not checked on the Archimedes version: tell us if the keys differ. Escape quits, so it isn't on a button.",
+  "sources": [
+    {
+      "what": "Frak! instructions (BBC/Electron)",
+      "url": "https://8bs.com/elecgame/frak.htm"
+    },
+    {
+      "what": "Centre for Computing History: Frak! (Archimedes, R-Comp)",
+      "url": "https://www.computinghistory.org.uk/det/21533/Frak!/"
+    }
+  ],
+  "status": "unverified"
+}
