@@ -62,15 +62,21 @@
     "leftshoulder": "S"
   },
   "match": {
-    "disc_apps": [],
+    "disc_apps": [
+      "!TwinWorld",
+      "!TwinInfo"
+    ],
     "dumps": []
   },
-  "notes": "Move with the d-pad or left stick (Z, X, ' and /); A jumps, B or RT fires, X chooses the bubble type, Y calls the merchant (once you have the flute), LB saves, Start pauses.",
+  "notes": "Move with the d-pad or left stick (Z, X, ' and /); A jumps, B or RT fires, X chooses the bubble type, Y calls the merchant (once you have the flute), LB saves, Start pauses. Starts !TwinWorld through its !Run file, which sets the TwinWorld$Dir path the game needs (without it the game stops with 'Bad filename .ScreenPanel').",
   "sources": [
     {
       "what": "The game's key file (!TwinWorld.Keys) and Twin World Extras program on the disc (The Archimedes Archive)",
       "url": "https://arcarc.nl/archive/Games/T/Twinworld/"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "boot": {
+    "run": "!TwinWorld"
+  }
 }
