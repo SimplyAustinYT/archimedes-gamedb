@@ -20,6 +20,7 @@ const PAD_BUTTONS = new Set(["a", "b", "x", "y", "start", "leftstick", "rightsti
   "leftshoulder", "rightshoulder", "dpup", "dpdown", "dpleft", "dpright", "lefttrigger", "righttrigger"]);
 const MODES = new Set(["keys", "rtfm", "serial_port", "a3010", "gamespad"]);
 const STICKS = new Set(["left", "right", "none"]);
+const STYLES = new Set(["pointer", "steer"]);
 const KEYS = new Set([..."ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789", "'", "/", ";", ",", ".", "-", "=", "[", "]",
   "\\", "`", "#", "Space", "Return", "Escape", "Tab", "Backspace", "Delete", "Insert", "Home", "Copy", "PageUp",
   "PageDown", "Up", "Down", "Left", "Right", "Shift", "Ctrl", "Alt", "Right Shift", "Right Ctrl", "Right Alt",
@@ -45,6 +46,7 @@ export function cleanLayout(input) {
   for (const [k, v] of Object.entries(pad)) {
     if (k === "mode") { if (!MODES.has(v)) return { error: "bad mode" }; }
     else if (k === "mouse_stick") { if (!STICKS.has(v)) return { error: "bad mouse_stick" }; }
+    else if (k === "mouse_style") { if (!STYLES.has(v)) return { error: "bad mouse_style" }; }
     else if (k === "mouse_speed") { if (!Number.isInteger(v) || v < 1 || v > 10) return { error: "bad mouse_speed" }; }
     else if (PAD_BUTTONS.has(k)) { if (typeof v !== "string" || !(KEYS.has(v) || ACTIONS.has(v))) return { error: `bad value for ${k}` }; buttons++; }
     else return { error: `unknown button ${k}` };

@@ -5,7 +5,8 @@ PAD_BUTTONS = {"a", "b", "x", "y", "start", "leftstick", "rightstick",
                "leftshoulder", "rightshoulder", "dpup", "dpdown", "dpleft", "dpright",
                "lefttrigger", "righttrigger"}
 RESERVED = {"back", "guide"}  # kept by emulators for menus, keyboard and quit
-PAD_SETTINGS = {"mode", "mouse_stick", "mouse_speed"}
+PAD_SETTINGS = {"mode", "mouse_stick", "mouse_speed", "mouse_style"}
+STYLES = {"pointer", "steer"}
 MODES = {"keys", "rtfm", "serial_port", "a3010", "gamespad"}
 STICKS = {"left", "right", "none"}
 KEYS = set("ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") | {
@@ -31,6 +32,9 @@ def pad_problems(pad):
         elif k == "mouse_stick":
             if v not in STICKS:
                 p.append("mouse_stick must be left, right or none")
+        elif k == "mouse_style":
+            if v not in STYLES:
+                p.append("mouse_style must be pointer or steer")
         elif k == "mouse_speed":
             if not isinstance(v, int) or not 1 <= v <= 10:
                 p.append("mouse_speed must be a whole number from 1 to 10")

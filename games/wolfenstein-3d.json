@@ -1,0 +1,67 @@
+{
+  "id": "wolfenstein-3d",
+  "title": "Wolfenstein 3D",
+  "aliases": [
+    "Wolfenstein"
+  ],
+  "year": 1994,
+  "publisher": "Powerslave",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move and turn",
+      "key": "Up"
+    },
+    {
+      "action": "Fire",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Open doors, use switches",
+      "key": "Space"
+    },
+    {
+      "action": "Strafe (hold, with left/right)",
+      "key": "Alt"
+    },
+    {
+      "action": "Run (hold)",
+      "key": "Shift"
+    },
+    {
+      "action": "Menu",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "righttrigger": "Ctrl",
+    "b": "Ctrl",
+    "a": "Space",
+    "lefttrigger": "Alt",
+    "leftshoulder": "Alt",
+    "rightshoulder": "Shift",
+    "start": "Escape"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Fire with RT (or B), open doors with A, hold LT or LB to strafe, hold RB to run. These are the original game's keys; the Archimedes conversion is believed to keep them but this hasn't been checked on an Archimedes yet.",
+  "sources": [
+    {
+      "what": "Original (PC) controls: arrows move, Ctrl fires, Space opens, Alt strafes, Shift runs",
+      "url": "https://www.dosdays.co.uk/topics/Games/game_wolf3d.php"
+    }
+  ],
+  "status": "unverified"
+}

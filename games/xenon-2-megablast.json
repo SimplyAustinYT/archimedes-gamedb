@@ -1,0 +1,70 @@
+{
+  "id": "xenon-2-megablast",
+  "title": "Xenon 2: Megablast",
+  "aliases": [
+    "Xenon 2",
+    "Xenon II",
+    "Xenon II Mega Blast",
+    "Xenon 2 Mega Blast",
+    "Xenon 2 Megablast"
+  ],
+  "year": 1993,
+  "publisher": "Games Ware (conversion by Eclipse)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": [
+      "serial_port"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Fire (and buy in the shop)",
+      "key": "Return"
+    },
+    {
+      "action": "Pause on/off",
+      "key": "P"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "Return",
+    "righttrigger": "Return",
+    "start": "P"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Hold A (or RT) to fire. In the shop, move with the d-pad and press A to choose; press A twice to buy. The game also supports the Vertical Twist (Serial Port) joystick interface: switch under Controller settings if you prefer.",
+  "sources": [
+    {
+      "what": "Xenon 2 demo disc (Games Ware 1993), Xenon2.!!ReadMe!!: Controls section",
+      "url": ""
+    }
+  ],
+  "status": "from-manual"
+}

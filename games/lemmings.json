@@ -1,0 +1,41 @@
+{
+  "id": "lemmings",
+  "title": "Lemmings",
+  "aliases": [],
+  "year": 1991,
+  "publisher": "Krisalis Software",
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Choose a skill or a lemming, and the icons (pause, nuke)",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "a": "Mouse Select",
+    "righttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played entirely with the mouse: the left stick moves the pointer, A clicks. The Archimedes version has no keyboard shortcuts, so pause and nuke are the icons at the bottom of the screen.",
+  "sources": [
+    {
+      "what": "The Cutting Room Floor: the Archimedes version is a mostly faithful conversion of the Amiga game",
+      "url": "https://tcrf.net/Lemmings_(Acorn_Archimedes)"
+    },
+    {
+      "what": "Lemmings Forums: players note the Archimedes version has no keyboard pause key",
+      "url": "https://www.lemmingsforums.net/index.php?msg=77099"
+    }
+  ],
+  "status": "from-reference"
+}

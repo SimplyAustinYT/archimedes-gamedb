@@ -97,7 +97,8 @@ for the emulator: on-screen keyboard, menu and quit.
 |---|---|
 | `mode` | `keys` (the pad presses keys), or an emulated joystick interface: `rtfm`, `serial_port`, `a3010` (A3010 machine), `gamespad` |
 | `mouse_stick` | `right` (default), `left` or `none`: the stick that moves the mouse |
-| `mouse_speed` | 1-10 |
+| `mouse_style` | `pointer` (default: the stick moves the pointer) or `steer` (the stick's position is the mouse's position and springs back to the middle: for games flown or driven with the mouse, like Zarch and E-Type) |
+| `mouse_speed` | 1-10 (for `steer`, how far the stick reaches) |
 | a button | a key name, a mouse button, a joystick action, or `none` |
 
 **A layout is complete:** buttons it doesn't list do nothing. This keeps a

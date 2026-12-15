@@ -1,25 +1,68 @@
 {
   "id": "e-type",
   "title": "E-Type",
-  "aliases": ["E Type", "EType"],
+  "aliases": [
+    "E Type",
+    "EType"
+  ],
   "year": 1989,
   "publisher": "The Fourth Dimension",
-  "input": { "keyboard": false, "mouse": true, "joystick": [] },
+  "input": {
+    "keyboard": false,
+    "mouse": true,
+    "joystick": []
+  },
   "controls": [
-    { "action": "Steer", "mouse": "Move left / right" },
-    { "action": "Clutch", "mouse": "Select" },
-    { "action": "Brake", "mouse": "Menu" },
-    { "action": "Accelerator", "mouse": "Adjust" }
+    {
+      "action": "Steer",
+      "mouse": "Move left / right"
+    },
+    {
+      "action": "Clutch",
+      "mouse": "Select"
+    },
+    {
+      "action": "Brake",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Accelerator",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Gear up (manual gearbox)",
+      "key": "Up"
+    },
+    {
+      "action": "Gear down (manual gearbox)",
+      "key": "Down"
+    }
   ],
   "pad": {
     "mode": "keys",
     "mouse_stick": "left",
-    "righttrigger": "Mouse Adjust", "lefttrigger": "Mouse Menu", "a": "Mouse Select", "rightshoulder": "Mouse Select"
+    "righttrigger": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu",
+    "a": "Mouse Select",
+    "rightshoulder": "Mouse Select",
+    "mouse_style": "steer",
+    "dpup": "Up",
+    "dpdown": "Down"
   },
-  "match": { "disc_apps": [], "dumps": [] },
-  "notes": "Archimedes version only: the BBC Micro and Electron versions use keys instead. Steer with the left stick (it moves the mouse), accelerate with RT, brake with LT, clutch with A or RB.",
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Archimedes version only: the BBC Micro and Electron versions use keys instead. Steer with the left stick, which works like a steering wheel (it springs back to the middle); accelerate with RT, brake with LT, clutch with A or RB. Up/Down on the d-pad change gear in manual mode. Two discs: when the game asks for the tracks disc, put disc 2 in the drive from the menu (Guide button).",
   "sources": [
-    { "what": "Wikipedia: E-Type (video game)", "url": "https://en.wikipedia.org/wiki/E-Type_(video_game)" }
+    {
+      "what": "Wikipedia: E-Type (video game)",
+      "url": "https://en.wikipedia.org/wiki/E-Type_(video_game)"
+    },
+    {
+      "what": "E-Type disc 1, !README: gear change keys default to the up and down cursor keys",
+      "url": ""
+    }
   ],
   "status": "from-reference"
 }
