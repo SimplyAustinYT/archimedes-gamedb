@@ -1,0 +1,50 @@
+{
+  "id": "all-in-boxing",
+  "title": "All In Boxing",
+  "year": 1989,
+  "publisher": "Alien Images (Mark Dixon)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Fight keys found in the game's code (exact moves not yet known)",
+      "key": "Z, X, . (full stop), /, Right Shift"
+    },
+    {
+      "action": "Other keys the game checks (menus, start, pause)",
+      "key": "Space, P, O, Q, 1, Left Shift, Ctrl"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": ".",
+    "b": "/",
+    "x": "Right Shift",
+    "y": "Shift",
+    "start": "Space",
+    "leftshoulder": "1",
+    "rightshoulder": "Ctrl",
+    "lefttrigger": "O",
+    "righttrigger": "P"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boxing"
+    ],
+    "dumps": []
+  },
+  "notes": "No manual or key list could be found, so these keys were read from the game's own code: it checks Z, X, full stop, slash and Right Shift together (the fighting keys), and Space, P, O, Q, 1, Left Shift and Ctrl elsewhere. D-pad left and right are Z and X, A is full stop, B is slash, X is Right Shift, Y is Left Shift, Start is Space, LB is 1, RB is Ctrl, LT is O and RT is P. Q is left off the pad in case it quits. Which key does which move hasn't been checked yet.",
+  "sources": [
+    {
+      "what": "Keyboard checks decoded from the game's code (!Boxing.!BOXING, The Archimedes Archive copy)",
+      "url": "https://arcarc.nl/archive/Games/A/All%20In%20Boxing/"
+    }
+  ],
+  "status": "unverified"
+}
