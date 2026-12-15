@@ -1,0 +1,54 @@
+{
+  "id": "archimedes-moria",
+  "title": "Moria",
+  "publisher": "",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move (original Moria keys: numbers 1-9 as on the keypad)",
+      "key": "Keypad 1-9"
+    },
+    {
+      "action": "Commands are single letters; ? lists them",
+      "key": "?"
+    },
+    {
+      "action": "Confirm",
+      "key": "Return"
+    },
+    {
+      "action": "Back out",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "Keypad 8",
+    "dpdown": "Keypad 2",
+    "dpleft": "Keypad 4",
+    "dpright": "Keypad 6",
+    "a": "Return",
+    "b": "Escape",
+    "y": "Space",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AMoriaCFS"
+    ],
+    "dumps": []
+  },
+  "notes": "The dungeon game Moria, packed with CFS. The d-pad walks (keypad 8, 2, 4 and 6), A is Return, B is Escape, Y is Space. Most commands are letters: press Back for the on-screen keyboard and type ? for the list.",
+  "sources": [
+    {
+      "what": "Player report: AMoria (CFS-packed) on the archive",
+      "url": ""
+    }
+  ],
+  "status": "unverified"
+}
