@@ -22,12 +22,22 @@
   ],
   "pad": {
     "mode": "keys",
-    "mouse_stick": "right",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
     "a": "Mouse Select",
-    "righttrigger": "Mouse Select",
+    "b": "Mouse Adjust",
     "x": "Mouse Menu",
+    "y": "Mouse Select+Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
     "rightshoulder": "Mouse Menu",
-    "lefttrigger": "Mouse Adjust"
+    "leftshoulder": "Return",
+    "start": "Space",
+    "rightstick": "Escape"
   },
   "boot": {
     "run": "!Chess3D"
@@ -38,10 +48,14 @@
     ],
     "dumps": []
   },
-  "notes": "A desktop program: it starts as a knight icon on the icon bar (bottom right); click it to play.",
+  "notes": "A desktop game played with the mouse. The left stick moves the pointer. A or RT is Select (pick up and put down pieces), B or LT is Adjust, X or RB is Menu for the game's menus, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return, Start is Space and R3 is Escape. Press Back for the on-screen keyboard.",
   "sources": [
     {
       "what": "Tested in Archimedes' Box",
+      "url": ""
+    },
+    {
+      "what": "Player report: a desktop game, needs point and click",
       "url": ""
     }
   ],
