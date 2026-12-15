@@ -3,7 +3,8 @@ import re
 
 PAD_BUTTONS = {"a", "b", "x", "y", "start", "leftstick", "rightstick",
                "leftshoulder", "rightshoulder", "dpup", "dpdown", "dpleft", "dpright",
-               "lefttrigger", "righttrigger"}
+               "lefttrigger", "righttrigger",
+               "rightstickup", "rightstickdown", "rightstickleft", "rightstickright"}
 RESERVED = {"back", "guide"}  # kept by emulators for menus, keyboard and quit
 PAD_SETTINGS = {"mode", "mouse_stick", "mouse_speed", "mouse_style"}
 STYLES = {"pointer", "steer"}

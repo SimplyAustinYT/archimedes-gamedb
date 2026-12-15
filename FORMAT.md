@@ -92,7 +92,10 @@ Buttons use the names from SDL_GameControllerDB, which most emulators
 understand: `a` `b` `x` `y` (the bottom, right, left and top face buttons),
 `start`, `leftshoulder`, `rightshoulder`, `lefttrigger`, `righttrigger`,
 `leftstick`, `rightstick` (stick clicks), `dpup` `dpdown` `dpleft` `dpright`.
-The other stick works like the d-pad. `back` (Select) and `guide` are left
+The other stick works like the d-pad, unless the layout gives the right stick
+its own keys with `rightstickup` `rightstickdown` `rightstickleft`
+`rightstickright` (for a camera, say; not when the right stick moves the mouse).
+Older copies of Archimedes' Box ignore those four. `back` (Select) and `guide` are left
 for the emulator: on-screen keyboard, menu and quit.
 
 | Setting | Values |
