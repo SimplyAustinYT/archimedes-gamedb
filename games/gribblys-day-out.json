@@ -1,0 +1,53 @@
+{
+  "id": "gribblys-day-out",
+  "title": "Gribblys Day Out",
+  "year": 1992,
+  "publisher": "Coin-Age",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": [
+      "a3010"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "joystick": "Stick"
+    },
+    {
+      "action": "Fire",
+      "joystick": "Fire"
+    }
+  ],
+  "machine": "a3010",
+  "pad": {
+    "mode": "a3010",
+    "mouse_stick": "right",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "b": "Joy Fire 2",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "JASPP: Joystick Support (the interfaces each game reads)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    }
+  ],
+  "status": "unverified"
+}

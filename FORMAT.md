@@ -126,6 +126,10 @@ or `"off"`. Players can change it in the in-game menu.
 `Mouse Select+Adjust` presses both buttons at once (Cannon Fodder's
 grenades).
 
+**Settings only:** an entry can carry just a machine or a joystick
+interface, with no buttons in its pad (`"pad": {}` or `"pad": { "mode": "rtfm" }`).
+The emulator then keeps its standard layout for that mode.
+
 **A layout is complete:** buttons it doesn't list do nothing. This keeps a
 game from ever receiving keys it wasn't designed for (a stray Ctrl or Shift
 can do surprising things). Back/Select and Guide are kept by the emulator

@@ -1,0 +1,28 @@
+{
+  "id": "3d-construction-kit",
+  "title": "3D Construction Kit",
+  "year": 1991,
+  "publisher": "Domark",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified"
+}

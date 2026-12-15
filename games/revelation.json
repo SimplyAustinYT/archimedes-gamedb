@@ -1,0 +1,58 @@
+{
+  "id": "revelation",
+  "title": "Revelation",
+  "year": 1992,
+  "publisher": "Krisalis",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": [
+      "a3010",
+      "rtfm",
+      "serial_port"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "joystick": "Stick"
+    },
+    {
+      "action": "Fire",
+      "joystick": "Fire"
+    }
+  ],
+  "pad": {
+    "mode": "rtfm",
+    "mouse_stick": "right",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "b": "Joy Fire 2",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: F1 on title screen to choose control method, F1 again for Joystick. This game reads the Krisalis JoyMod/RTFM module, which should work with the RTFM interface: not tested yet. Not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "JASPP game pages (memory, processor and RISC OS needed)",
+      "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "JASPP: Joystick Support (the interfaces each game reads)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    }
+  ],
+  "status": "unverified"
+}

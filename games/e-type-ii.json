@@ -1,0 +1,28 @@
+{
+  "id": "e-type-ii",
+  "title": "E-Type II",
+  "year": 1994,
+  "publisher": "The Fourth Dimension",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "machine": "a5000",
+  "pad": {
+    "template": "mouse-steering"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet.",
+  "sources": [
+    {
+      "what": "JASPP game pages (memory, processor and RISC OS needed)",
+      "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    }
+  ],
+  "status": "unverified"
+}

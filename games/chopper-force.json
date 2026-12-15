@@ -1,0 +1,124 @@
+{
+  "id": "chopper-force",
+  "title": "Chopper Force",
+  "year": 1992,
+  "publisher": "The Fourth Dimension",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Steer",
+      "mouse": "Move"
+    },
+    {
+      "action": "Thrust down",
+      "mouse": "Select"
+    },
+    {
+      "action": "Thrust up (jet engine)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Fire cannon",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Ignition on/off",
+      "key": "I"
+    },
+    {
+      "action": "Fire rockets",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Climb (hover mode)",
+      "key": "Up"
+    },
+    {
+      "action": "Fall (hover mode)",
+      "key": "Down"
+    },
+    {
+      "action": "Turn left (hover mode)",
+      "key": "Left"
+    },
+    {
+      "action": "Turn right (hover mode)",
+      "key": "Right"
+    },
+    {
+      "action": "Lower rope",
+      "key": "L"
+    },
+    {
+      "action": "Rewind rope",
+      "key": "O"
+    },
+    {
+      "action": "Autostabilise",
+      "key": "Space"
+    },
+    {
+      "action": "Status",
+      "key": "S"
+    },
+    {
+      "action": "Mission instructions",
+      "key": "M"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Inside/outside view",
+      "key": "Return"
+    },
+    {
+      "action": "New target-finder destination",
+      "key": "D"
+    },
+    {
+      "action": "Suicide",
+      "key": "Escape"
+    }
+  ],
+  "machine": "a5000",
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "steer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "righttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu",
+    "leftshoulder": "Mouse Select",
+    "a": "Ctrl",
+    "b": "Space",
+    "x": "L",
+    "y": "O",
+    "lefttrigger": "Return",
+    "start": "I",
+    "rightstick": "P",
+    "leftstick": "M"
+  },
+  "match": {
+    "disc_apps": [
+      "!Chopper"
+    ],
+    "dumps": []
+  },
+  "notes": "Start switches the ignition on: wait about 10 seconds, then press Up on the d-pad to take off. The left stick steers like the mouse; the d-pad climbs, falls and turns in hover mode. RT fires the cannon, A fires rockets, RB is thrust up (the jet engine), LB thrust down, B autostabilises, X and Y lower and rewind the rope, LT changes the view, clicking the right stick pauses and the left stick shows the mission. Escape (suicide) is left off the pad. Disc 2 saves pilots and scores, so use a copy. Runs on the faster A5000 for a smoother picture.",
+  "sources": [
+    {
+      "what": "Chopper Force manual (The Fourth Dimension, 1992): Basic controls",
+      "url": "https://arcarc.nl/archive/Games/C/Chopper%20Force/Chopper%20Force%20-%20Manual%20(1992)(Fourth%20Dimension).pdf"
+    }
+  ],
+  "status": "from-manual"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "dune-ii",
+  "title": "Dune II",
+  "year": 1995,
+  "publisher": "Eclipse / Virgin",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "machine": "a5000",
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Needs more memory than the A3000 has, so it runs on the A5000 (4MB). Not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "JASPP game pages (memory, processor and RISC OS needed)",
+      "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    }
+  ],
+  "status": "unverified"
+}

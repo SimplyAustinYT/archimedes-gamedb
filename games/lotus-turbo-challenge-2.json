@@ -1,0 +1,93 @@
+{
+  "id": "lotus-turbo-challenge-2",
+  "title": "Lotus Turbo Challenge 2",
+  "aliases": [
+    "Lotus Turbo Challenge II"
+  ],
+  "year": 1992,
+  "publisher": "Krisalis",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": [
+      "a3010",
+      "rtfm",
+      "serial_port"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Steer",
+      "joystick": "Left / Right"
+    },
+    {
+      "action": "Accelerate (fire-button setting)",
+      "joystick": "Fire"
+    },
+    {
+      "action": "Brake",
+      "joystick": "Back"
+    },
+    {
+      "action": "Change up / down a gear (fire-button setting)",
+      "joystick": "Forward / Backward"
+    },
+    {
+      "action": "Skip the introduction; toggle options on the menu",
+      "joystick": "Fire"
+    },
+    {
+      "action": "Stop the demonstration",
+      "key": "Alt"
+    },
+    {
+      "action": "Confirm a name or password",
+      "key": "Return"
+    },
+    {
+      "action": "Pause",
+      "key": "F1"
+    },
+    {
+      "action": "Quit the race",
+      "key": "Escape"
+    }
+  ],
+  "machine": "a3010",
+  "pad": {
+    "mode": "a3010",
+    "mouse_stick": "right",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "b": "Return",
+    "x": "Alt",
+    "start": "F1",
+    "lefttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [
+      "!Lotus"
+    ],
+    "dumps": []
+  },
+  "notes": "Played with the A3010's joystick port (the start-up sheet plugs the joystick in next to the mouse), so it runs on the A3010 machine. On the main menu, move the red box to the player controls icon and press fire to switch to joystick, and set Acceleration to 'Fire Button': then A or RT accelerates, down brakes, and up and down change gear. X (Alt) stops the demonstration, B is Return for names and passwords, Start pauses (F1). Escape quits the race, so it is left off the pad. JASPP also lists the Krisalis JoyMod (RTFM) and Serial Port interfaces.",
+  "sources": [
+    {
+      "what": "Lotus Turbo Challenge 2 start-up instructions (Krisalis)",
+      "url": "https://arcarc.nl/archive/Games/L/Lotus%20Turbo%20Challenge%202/Lotus%20Turbo%20Challenge%202%20-%20Start-Up%20Instructions%20(19xx)(Krisalis).pdf"
+    },
+    {
+      "what": "Lotus Turbo Challenge 2 manual (Krisalis, 1992): Playing, Acceleration and Other Keys",
+      "url": "https://arcarc.nl/archive/Games/L/Lotus%20Turbo%20Challenge%202/Lotus%20Turbo%20Challenge%202%20-%20Manual%20(19xx)(Krisalis).pdf"
+    },
+    {
+      "what": "JASPP: Joystick Support",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    }
+  ],
+  "status": "from-manual"
+}

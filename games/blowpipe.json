@@ -1,0 +1,52 @@
+{
+  "id": "blowpipe",
+  "title": "Blowpipe",
+  "year": 1990,
+  "publisher": "Eclipse",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": [
+      "serial_port"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "joystick": "Stick"
+    },
+    {
+      "action": "Fire",
+      "joystick": "Fire"
+    }
+  ],
+  "pad": {
+    "mode": "serial_port",
+    "mouse_stick": "right",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "b": "Joy Fire 2",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the Serial Port joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "JASPP: Joystick Support (the interfaces each game reads)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "exodus",
+  "title": "Exodus",
+  "year": 1997,
+  "publisher": "Artex Software",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "machine": "a5000",
+  "pad": {},
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Needs more memory than the A3000 has, so it runs on the A5000 (4MB). Not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "JASPP game pages (memory, processor and RISC OS needed)",
+      "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    }
+  ],
+  "status": "unverified"
+}

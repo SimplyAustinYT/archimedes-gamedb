@@ -1,0 +1,68 @@
+{
+  "id": "gods",
+  "title": "Gods",
+  "year": 1992,
+  "publisher": "Krisalis",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": [
+      "a3010"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Walk left / right",
+      "joystick": "Left / Right"
+    },
+    {
+      "action": "Face the wall (and climb on ladders)",
+      "joystick": "Up"
+    },
+    {
+      "action": "Crouch (and pick up: crouch by an object)",
+      "joystick": "Down"
+    },
+    {
+      "action": "Jump left / right",
+      "joystick": "Up-left / Up-right"
+    },
+    {
+      "action": "Fire (and open the inventory while crouching)",
+      "joystick": "Fire"
+    },
+    {
+      "action": "Pause",
+      "key": "Space"
+    }
+  ],
+  "machine": "a3010",
+  "pad": {
+    "mode": "a3010",
+    "mouse_stick": "right",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "start": "Space",
+    "lefttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Played with the A3010's joystick port, so it runs on the A3010 machine. The left stick or d-pad moves: diagonally up-left or up-right jumps. A or RT fires, Start pauses (Space). On the selection screen, the stick highlights and fire selects. The game's README on the disc also lists keyboard keys.",
+  "sources": [
+    {
+      "what": "Gods manual (Krisalis, Archimedes version): Controls and Archimedes loading instructions",
+      "url": "https://arcarc.nl/archive/Games/G/Gods/Gods%20-%20Manual%20(19xx)(Krisalis).pdf"
+    },
+    {
+      "what": "JASPP: Joystick Support (reads the Acorn/A3010 joystick)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    }
+  ],
+  "status": "from-manual"
+}

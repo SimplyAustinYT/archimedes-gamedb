@@ -1,0 +1,92 @@
+{
+  "id": "flashback",
+  "title": "Flashback",
+  "year": 1994,
+  "publisher": "US Gold",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": [
+      "acorn"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Left",
+      "key": "A"
+    },
+    {
+      "action": "Right",
+      "key": "S"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Action: run, jump, pick up",
+      "key": "Shift"
+    },
+    {
+      "action": "Use: activate objects",
+      "key": "Return"
+    },
+    {
+      "action": "Draw and holster the gun",
+      "key": "Space"
+    },
+    {
+      "action": "Inventory",
+      "key": "Tab"
+    },
+    {
+      "action": "Options screen",
+      "key": "Escape"
+    },
+    {
+      "action": "Cut-scene settings",
+      "key": "F1"
+    },
+    {
+      "action": "Sound effects volume",
+      "key": "F5"
+    },
+    {
+      "action": "Music volume",
+      "key": "F7"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "A",
+    "dpright": "S",
+    "a": "Shift",
+    "b": "Return",
+    "x": "Space",
+    "y": "Tab",
+    "righttrigger": "Shift",
+    "rightshoulder": "Space",
+    "start": "Escape"
+  },
+  "match": {
+    "disc_apps": [
+      "!Flashback"
+    ],
+    "dumps": []
+  },
+  "notes": "Keyboard controls from the data card, so it works on any machine. The d-pad or left stick moves Conrad and the cursor in menus. A (or RT) is Action: run, jump and pick up, held with a direction. B is Use, X (or RB) draws and holsters the gun, Y opens the inventory. Start opens the game's options screen (Escape here only opens options). On low-density discs the game comes on 5 discs. It needs about 720K of free memory.",
+  "sources": [
+    {
+      "what": "Flashback Acorn Archimedes and RISC PC data card (US Gold, 1994): Controls",
+      "url": "https://arcarc.nl/archive/Games/F/Flashback/Flashback%20-%20Data%20Card%20(1994)(US%20Gold).pdf"
+    }
+  ],
+  "status": "from-manual"
+}

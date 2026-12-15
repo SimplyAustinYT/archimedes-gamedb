@@ -1,0 +1,113 @@
+{
+  "id": "saloon-cars",
+  "title": "Saloon Cars",
+  "year": 1991,
+  "publisher": "The Fourth Dimension",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": [
+      "rtfm",
+      "serial_port"
+    ]
+  },
+  "controls": [
+    {
+      "action": "Steer left",
+      "key": "Z",
+      "mouse": "Move"
+    },
+    {
+      "action": "Steer right",
+      "key": "X"
+    },
+    {
+      "action": "Accelerate",
+      "key": "PageDown",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Brake",
+      "key": "Copy",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Kickdown (automatic)",
+      "key": "Delete",
+      "mouse": "Select"
+    },
+    {
+      "action": "Gear up (manual)",
+      "key": "Up"
+    },
+    {
+      "action": "Gear down (manual)",
+      "key": "Down"
+    },
+    {
+      "action": "Drive (automatic)",
+      "key": "D"
+    },
+    {
+      "action": "Neutral",
+      "key": "N"
+    },
+    {
+      "action": "Reverse",
+      "key": "R"
+    },
+    {
+      "action": "Starter",
+      "key": "S"
+    },
+    {
+      "action": "Stop engine",
+      "key": "A"
+    },
+    {
+      "action": "Handbrake on/off",
+      "key": "H"
+    },
+    {
+      "action": "Mend car (in the pits)",
+      "key": "M"
+    },
+    {
+      "action": "Refuel (in the pits)",
+      "key": "F"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "PageDown",
+    "righttrigger": "PageDown",
+    "b": "Copy",
+    "lefttrigger": "Copy",
+    "x": "H",
+    "y": "S",
+    "leftshoulder": "D",
+    "rightshoulder": "Delete",
+    "start": "P"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Set the game's control mode to Keyboard in its Controls menu. Then the d-pad steers (left and right) and changes gear (up and down), A or RT accelerates, B or LT brakes. Y is the starter, X the handbrake, LB puts an automatic in Drive, RB is kickdown, Start pauses. To set off: Y (hold briefly) to start the engine, LB for Drive, X to let the handbrake off, then accelerate. The manual says an RTFM joystick also works with Keyboard chosen.",
+  "sources": [
+    {
+      "what": "Saloon Cars driver's manual (The Fourth Dimension): Controls table and section 6",
+      "url": "https://arcarc.nl/archive/Games/S/Saloon%20Cars/Saloon%20Cars%20-%20Manual%20()(Fourth%20Dimension).pdf"
+    }
+  ],
+  "status": "from-manual"
+}
