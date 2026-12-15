@@ -2,29 +2,57 @@
   "id": "magnetoids",
   "title": "Magnetoids",
   "year": 1994,
-  "publisher": "Oregan Software Developments",
+  "publisher": "Oregan Developments",
   "input": {
     "keyboard": true,
-    "mouse": true,
-    "joystick": []
-  },
-  "controls": [],
-  "pad": {},
-  "boot": {
-    "commands": [
-      "Filer_OpenDir adfs::0.$"
+    "mouse": false,
+    "joystick": [
+      "a3010",
+      "rtfm"
     ]
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "joystick": "Stick"
+    },
+    {
+      "action": "Fire",
+      "joystick": "Fire"
+    }
+  ],
+  "pad": {
+    "mode": "rtfm",
+    "mouse_stick": "right",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "b": "Joy Fire 2",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Opens the disc's folder so you can start the game yourself: on its own the launcher picked the instructions document. Double-click the game in the folder (left stick and A in point-and-click, or the mouse).",
+  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Opens the disc's folder so you can start the game yourself: on its own the launcher picked the instructions document.",
   "sources": [
+    {
+      "what": "JASPP: Joystick Support (the interfaces each game reads)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
     {
       "what": "Player report: opens the document instead of the game; start it from the disc folder",
       "url": ""
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "boot": {
+    "commands": [
+      "Filer_OpenDir adfs::0.$"
+    ]
+  }
 }
