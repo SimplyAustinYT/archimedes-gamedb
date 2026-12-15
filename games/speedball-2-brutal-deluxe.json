@@ -1,0 +1,57 @@
+{
+  "id": "speedball-2-brutal-deluxe",
+  "title": "Speedball 2: Brutal Deluxe",
+  "aliases": [
+    "Speedball 2",
+    "Speedball II"
+  ],
+  "year": 1992,
+  "publisher": "Krisalis Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "key": "W A X D"
+    },
+    {
+      "action": "Q / E / Z / C / X keys as set by the player",
+      "key": "Q"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "right",
+    "mouse_style": "pointer",
+    "a": "Q",
+    "b": "E",
+    "x": "Z",
+    "y": "C",
+    "start": "Q",
+    "leftstick": "none",
+    "rightstick": "Mouse Menu",
+    "leftshoulder": "Z",
+    "rightshoulder": "X",
+    "dpup": "W",
+    "dpdown": "X",
+    "dpleft": "A",
+    "dpright": "D",
+    "lefttrigger": "Mouse Adjust",
+    "righttrigger": "Mouse Select"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "The d-pad or left stick moves (W, A, X, D), A is Q, B is E, X and LB are Z, Y is C, RB is X, Start is Q. The right stick moves the mouse pointer for the menus: RT clicks, LT is the right button, R3 is the middle (menu) button.",
+  "sources": [
+    {
+      "what": "Player testing: layout set up and confirmed in Archimedes' Box on the Krisalis 1992 release",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}
