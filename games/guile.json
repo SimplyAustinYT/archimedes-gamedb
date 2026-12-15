@@ -1,0 +1,49 @@
+{
+  "id": "guile",
+  "title": "Guile",
+  "publisher": "Dream Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "y": "Mouse Select+Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu",
+    "leftshoulder": "Return",
+    "start": "Space"
+  },
+  "match": {
+    "disc_apps": [
+      "!Guile"
+    ],
+    "dumps": []
+  },
+  "sources": [
+    {
+      "what": "The disc's !Run files (The Archimedes Archive)",
+      "url": "https://arcarc.nl/archive/Games/G/Guile/"
+    }
+  ],
+  "boot": {
+    "commands": [
+      "Filer_Run adfs::0.$.!Cfs",
+      "Filer_Run adfs::0.$.!Guile"
+    ]
+  },
+  "notes": "Guile is packed with Computer Concepts' compressed filing system: !Cfs is started first, then !Guile, which opens the game's folder.",
+  "status": "unverified"
+}

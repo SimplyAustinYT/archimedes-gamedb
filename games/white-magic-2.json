@@ -1,0 +1,81 @@
+{
+  "id": "white-magic-2",
+  "title": "White Magic 2",
+  "year": 1989,
+  "publisher": "Fourth Dimension",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Left (west)",
+      "key": "Z"
+    },
+    {
+      "action": "Right (east)",
+      "key": "X"
+    },
+    {
+      "action": "Up (north)",
+      "key": "'"
+    },
+    {
+      "action": "Down (south)",
+      "key": "/"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Use a potion",
+      "key": "P"
+    },
+    {
+      "action": "Become the Leprechaun / Enchanter / Titan / Warrior",
+      "key": "1 / 2 / 3 / 4"
+    },
+    {
+      "action": "Pause on/off",
+      "key": "Copy"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S / Q"
+    },
+    {
+      "action": "Quit the game",
+      "key": "E and Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "P",
+    "x": "1",
+    "y": "2",
+    "leftshoulder": "3",
+    "rightshoulder": "4",
+    "start": "Copy"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Move with the d-pad, A or RT fires, B uses a potion. X, Y, LB and RB change to the Leprechaun, Enchanter, Titan and Warrior. Start pauses. The keys come from the BBC/Electron version of the game; the Archimedes keys haven't been checked yet.",
+  "sources": [
+    {
+      "what": "The 4th Dimension archive: White Magic 2 instructions (BBC/Electron)",
+      "url": "https://acornelectron.co.uk/info/electron/4thdimension/White-Magic-2.html"
+    }
+  ],
+  "status": "from-reference"
+}

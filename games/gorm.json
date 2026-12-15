@@ -1,0 +1,61 @@
+{
+  "id": "gorm",
+  "title": "Gorm",
+  "year": 1994,
+  "publisher": "Archimedes World (Chris Allen)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Open the adventure window (icon bar icon)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Open the map and picture",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Program menu",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Type instructions, then press Return",
+      "key": "Return"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "y": "Mouse Select+Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu",
+    "leftshoulder": "Return",
+    "start": "Space"
+  },
+  "match": {
+    "disc_apps": [
+      "!Gorm"
+    ],
+    "dumps": []
+  },
+  "notes": "A text adventure that runs on the desktop: you type instructions such as 'go north' or 'ask the vicar about the church'. The panel's buttons go north, east, south, west, up and down, look, inventory and exits. The left stick moves the pointer. A is Select (left button), B is Adjust (right button), X or RB is Menu (middle button) for the program's menus, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Press Back for the on-screen keyboard to type.",
+  "sources": [
+    {
+      "what": "The !Help file on the disc",
+      "url": "https://arcarc.nl/archive/Games/G/Gorm/"
+    }
+  ],
+  "status": "from-manual"
+}

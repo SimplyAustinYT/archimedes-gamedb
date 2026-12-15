@@ -35,10 +35,12 @@
     "rightshoulder": "Mouse Adjust"
   },
   "match": {
-    "disc_apps": [],
+    "disc_apps": [
+      "!Sr2000"
+    ],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Starts !Sr2000 from the disc (the disc also holds Drivers and Recorder folders).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -53,5 +55,8 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "boot": {
+    "run": "!Sr2000"
+  }
 }

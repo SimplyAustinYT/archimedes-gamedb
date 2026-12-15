@@ -12,38 +12,51 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Rotate anticlockwise",
+      "key": "Z"
+    },
+    {
+      "action": "Rotate clockwise",
+      "key": "X"
+    },
+    {
+      "action": "Thrust",
+      "key": "Shift"
     },
     {
       "action": "Fire",
-      "joystick": "Fire"
+      "key": "Return"
+    },
+    {
+      "action": "Smart bomb",
+      "key": "Space"
     }
   ],
-  "machine": "a3010",
   "pad": {
-    "mode": "a3010",
+    "mode": "keys",
     "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Shift",
+    "a": "Shift",
+    "b": "Return",
+    "righttrigger": "Return",
+    "x": "Space",
+    "leftshoulder": "Space"
   },
   "match": {
-    "disc_apps": [],
+    "disc_apps": [
+      "!WaveLgth1",
+      "!WaveLength"
+    ],
     "dumps": []
   },
-  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "D-pad left and right rotate, A (or d-pad up) thrusts, B or RT fires, X or LB drops a smart bomb. The game waits on the icon bar; Archimedes' Box clicks it to start.",
   "sources": [
     {
-      "what": "JASPP: Joystick Support (the interfaces each game reads)",
-      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+      "what": "The game's README in the demo archive (The Archimedes Archive)",
+      "url": "https://arcarc.nl/archive/Games/W/Wavelength%20Demo%20(FR)/"
     }
   ],
-  "status": "unverified"
+  "status": "from-manual"
 }

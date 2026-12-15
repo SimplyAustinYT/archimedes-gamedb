@@ -1,0 +1,45 @@
+{
+  "id": "the-hacker",
+  "title": "The Hacker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "sources": [
+    {
+      "what": "Player report: a desktop program",
+      "url": ""
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "y": "Mouse Select+Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu",
+    "leftshoulder": "Return",
+    "start": "Space"
+  },
+  "controls": [
+    {
+      "action": "Point and click on the desktop",
+      "mouse": "Move"
+    }
+  ],
+  "notes": "A desktop program used with the mouse and menus. The left stick moves the pointer. A is Select (left button), B is Adjust (right button), X or RB is Menu (middle button) for the program's menus, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Press Back for the on-screen keyboard to type.",
+  "status": "from-reference"
+}

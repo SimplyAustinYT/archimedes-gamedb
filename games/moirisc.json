@@ -1,0 +1,24 @@
+{
+  "id": "moirisc",
+  "title": "Moirisc",
+  "input": {
+    "keyboard": false,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {},
+  "fast_load": "off",
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A music demo: nothing to control. It takes a long time to start, so give it a while.",
+  "sources": [
+    {
+      "what": "Player report: a music demo that's slow to start",
+      "url": ""
+    }
+  ],
+  "status": "tested"
+}
