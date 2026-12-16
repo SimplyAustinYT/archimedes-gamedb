@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Kquiz"
+    ],
+    "dumps": [
+      {
+        "name": "Kquiz (FR) 1.02 (2019)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 250531,
+        "crc32": "ee1c91a7",
+        "sha1": "e831f74fa158a18c492f67d2e3453fb44935dcfa",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Kquiz (FR) 1.02 (2019)(Kevin Wells).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

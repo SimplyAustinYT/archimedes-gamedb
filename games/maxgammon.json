@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!MaxGammon"
+    ],
+    "dumps": [
+      {
+        "name": "MaxGammon (FR) 2.0 (1989)(Ray Loades-Bannon).zip",
+        "format": "zip",
+        "size": 32065,
+        "crc32": "ac239308",
+        "sha1": "444d84e8a5b01e9738ed9cea437c0f34b6f0f607",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: MaxGammon (FR) 2.0 (1989)(Ray Loades-Bannon).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

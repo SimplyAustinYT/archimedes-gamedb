@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!FruitMach"
+    ],
+    "dumps": [
+      {
+        "name": "Fruit Machine (FR) 1.00 (1989)(Alex Hopkins).zip",
+        "format": "spark",
+        "size": 13805,
+        "crc32": "f42be323",
+        "sha1": "ea1188b88139cb363de8d1fb7a96f602a445565a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Fruit Machine (FR) 1.00 (1989)(Alex Hopkins).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

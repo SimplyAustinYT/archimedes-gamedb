@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Yahtzee!"
+    ],
+    "dumps": [
+      {
+        "name": "Yahtzee (FR) 1.01a (1993)(Angelos tou Thanatou).zip",
+        "format": "zip",
+        "size": 23026,
+        "crc32": "c2ab7f6c",
+        "sha1": "91ff9fd0077721a0473bac5ed4480bf34728eadf",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Yahtzee (FR) 1.01a (1993)(Angelos tou Thanatou).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

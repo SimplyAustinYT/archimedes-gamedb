@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Solitare"
+    ],
+    "dumps": [
+      {
+        "name": "Solitaire (FR) 1.02 (1990)(Sandie the Walrus).zip",
+        "format": "zip",
+        "size": 8104,
+        "crc32": "8815bc3a",
+        "sha1": "97b8e9a6ddb58efa2bac0c234b0ad445c123d16f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Solitaire (FR) 1.02 (1990)(Sandie the Walrus).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

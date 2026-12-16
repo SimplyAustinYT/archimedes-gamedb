@@ -99,14 +99,29 @@
     "start": "P"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Saloon"
+    ],
+    "dumps": [
+      {
+        "name": "Saloon Cars ()(Fourth Dimension).zip",
+        "format": "zip",
+        "size": 564938,
+        "crc32": "3857744d",
+        "sha1": "9ccf11c2e4f58d2df02c8ef0575837000762b82f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Set the game's control mode to Keyboard in its Controls menu. Then the d-pad steers (left and right) and changes gear (up and down), A or RT accelerates, B or LT brakes. Y is the starter, X the handbrake, LB puts an automatic in Drive, RB is kickdown, Start pauses. To set off: Y (hold briefly) to start the engine, LB for Drive, X to let the handbrake off, then accelerate. The manual says an RTFM joystick also works with Keyboard chosen.",
   "sources": [
     {
       "what": "Saloon Cars driver's manual (The Fourth Dimension): Controls table and section 6",
       "url": "https://arcarc.nl/archive/Games/S/Saloon%20Cars/Saloon%20Cars%20-%20Manual%20()(Fourth%20Dimension).pdf"
+    },
+    {
+      "what": "Archimedes Archive game list: Saloon Cars ()(Fourth Dimension).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

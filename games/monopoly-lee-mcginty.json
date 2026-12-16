@@ -32,7 +32,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Monopoly (FR) 2.5 ()(Lee McGinty).zip",
+        "format": "arcfs",
+        "size": 490932,
+        "crc32": "c7be3d4e",
+        "sha1": "e43e59c8b4d906ddaf4af00502d1974ca3ae55eb",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +52,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Monopoly (FR) 2.5 ()(Lee McGinty).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

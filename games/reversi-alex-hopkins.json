@@ -15,12 +15,37 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Reversi (FR) 1.00 (1989)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 10795,
+        "crc32": "82430d06",
+        "sha1": "5dbe0703637fbe28285de472b7b9404a5b41d4db",
+        "source": "Archimedes Archive"
+      },
+      {
+        "name": "Reversi (FR) 1.20 (1989)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 9576,
+        "crc32": "078b1113",
+        "sha1": "9460994ff57ba6d04b728c31afc0621fe76a9de5",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Reversi (FR) 1.00 (1989)(Alex Hopkins).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Reversi (FR) 1.20 (1989)(Alex Hopkins).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

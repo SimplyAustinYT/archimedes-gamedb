@@ -15,12 +15,25 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Mines (FR) 2.00 (1995)(Michael Dreyer).zip",
+        "format": "zip",
+        "size": 50836,
+        "crc32": "72699000",
+        "sha1": "df69a82c9ba4ac4bf76393c2cdd2f23794077681",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Mines (FR) 2.00 (1995)(Michael Dreyer).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

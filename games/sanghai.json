@@ -31,8 +31,19 @@
     "start": "Space"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Sanghai"
+    ],
+    "dumps": [
+      {
+        "name": "Sanghai (FR) 0.1 ()(Joeri).zip",
+        "format": "zip",
+        "size": 32728,
+        "crc32": "bbd8ac38",
+        "sha1": "954adfa671a6cd273b63a020e0e621ba0f25915c",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Sanghai (FR) 0.1 ()(Joeri).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

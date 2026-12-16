@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Scrabble"
+    ],
+    "dumps": [
+      {
+        "name": "Scrabble (FR) 0.50 (1991)(Phil Love).zip",
+        "format": "spark",
+        "size": 12010,
+        "crc32": "ef1002cd",
+        "sha1": "a17c88ffeb432e8f2cda06e85e74e52fc5540ed9",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Scrabble (FR) 0.50 (1991)(Phil Love).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

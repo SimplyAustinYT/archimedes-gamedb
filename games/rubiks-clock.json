@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!RubikCloc"
+    ],
+    "dumps": [
+      {
+        "name": "Rubik's Clock (FR) (1989)(Geoff Gibson).zip",
+        "format": "zip",
+        "size": 5238,
+        "crc32": "910e4096",
+        "sha1": "a644ce2e8b92f72b3cc301e4b778eea0e5f38a89",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Rubik's Clock (FR) (1989)(Geoff Gibson).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

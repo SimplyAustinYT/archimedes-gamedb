@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Draughts"
+    ],
+    "dumps": [
+      {
+        "name": "Draughts (FR) 2.00 (1992)(Mark Mhieu).zip",
+        "format": "zip",
+        "size": 43014,
+        "crc32": "4828a218",
+        "sha1": "a85d0f178d63d56e627ba42cde68ebf1dfdbb025",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Draughts (FR) 2.00 (1992)(Mark Mhieu).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

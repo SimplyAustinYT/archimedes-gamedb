@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!oxo"
+    ],
+    "dumps": [
+      {
+        "name": "oxo (FR) (1990)(Type Mismatch).zip",
+        "format": "zip",
+        "size": 4330,
+        "crc32": "71393017",
+        "sha1": "8bba4fc771cca928c3016e7a1af54315fcee4154",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: oxo (FR) (1990)(Type Mismatch).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

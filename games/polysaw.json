@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!PolySaw"
+    ],
+    "dumps": [
+      {
+        "name": "PolySaw (FR) 1.10 (1992)(Graham Jones).zip",
+        "format": "zip",
+        "size": 55030,
+        "crc32": "e606061e",
+        "sha1": "e964c225101185e78e42420126ed39c8e01a3d48",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: PolySaw (FR) 1.10 (1992)(Graham Jones).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Sudoku2"
+    ],
+    "dumps": [
+      {
+        "name": "Sudoku2 (FR) 1.00 (2005)(D N Barron).zip",
+        "format": "zip",
+        "size": 23466,
+        "crc32": "58cdbe37",
+        "sha1": "812232b7a888d421e59844a232852ec8321a56ab",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Sudoku2 (FR) 1.00 (2005)(D N Barron).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -13,13 +13,40 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!RailPro"
+    ],
+    "dumps": [
+      {
+        "name": "RailPro (FR) 1.2 ()().zip",
+        "format": "zip",
+        "size": 22682,
+        "crc32": "3c470a47",
+        "sha1": "3f243328272b0e5efec5f75736b39784f53c1d10",
+        "source": "Archimedes Archive"
+      },
+      {
+        "name": "RailPro (FR) 1.4 ()().zip",
+        "format": "zip",
+        "size": 160513,
+        "crc32": "1b07ae36",
+        "sha1": "55072b33ee74e7f707fadd9019d0832a89dd4a0b",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: RailPro (FR) 1.2 ()().zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: RailPro (FR) 1.4 ()().zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

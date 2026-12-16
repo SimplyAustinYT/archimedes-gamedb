@@ -31,8 +31,19 @@
     "start": "Space"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Bridget"
+    ],
+    "dumps": [
+      {
+        "name": "Bridget (FR) ()().zip",
+        "format": "zip",
+        "size": 8283,
+        "crc32": "130c4afb",
+        "sha1": "9f29fa216924f9e72c9e7117bc48ecfabc00851e",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Bridget (FR) ()().zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

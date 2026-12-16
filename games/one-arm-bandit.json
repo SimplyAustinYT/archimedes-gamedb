@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Bandit"
+    ],
+    "dumps": [
+      {
+        "name": "One Arm Bandit (FR) 1.00 (1993)(Andrew Ayre).zip",
+        "format": "zip",
+        "size": 96002,
+        "crc32": "a63ad0ab",
+        "sha1": "2fad9d6be797978ac5d022923235dc3f5de87206",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: One Arm Bandit (FR) 1.00 (1993)(Andrew Ayre).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

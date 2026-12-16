@@ -15,12 +15,25 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Mine Sweeper (FR) 1.00 (1994)(Peter J Burwood).zip",
+        "format": "zip",
+        "size": 31598,
+        "crc32": "6ccf5485",
+        "sha1": "0b52e6b058baefe559af83d7649f56343b49e4bc",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Mine Sweeper (FR) 1.00 (1994)(Peter J Burwood).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

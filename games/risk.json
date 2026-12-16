@@ -15,12 +15,25 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Risk (FR) 3.09 (1992)(Steve Bosman & Robert Turner).zip",
+        "format": "zip",
+        "size": 103589,
+        "crc32": "3ae77722",
+        "sha1": "7e2ec5d8155a482bf1b3636fb4a7bc31f8f92ff5",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Risk (FR) 3.09 (1992)(Steve Bosman & Robert Turner).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

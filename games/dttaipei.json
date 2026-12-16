@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!dtTaipei"
+    ],
+    "dumps": [
+      {
+        "name": "dtTaiPei (FR) 1.00 (1989)(Graham Jones).zip",
+        "format": "zip",
+        "size": 36580,
+        "crc32": "c064d36c",
+        "sha1": "75b46239f95fdeb516fbbda1e1835dc6958fe5c3",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: dtTaiPei (FR) 1.00 (1989)(Graham Jones).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

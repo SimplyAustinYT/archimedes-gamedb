@@ -13,13 +13,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!MineField"
+    ],
+    "dumps": [
+      {
+        "name": "MineField (FR) (1993)().zip",
+        "format": "spark",
+        "size": 91808,
+        "crc32": "3566ae64",
+        "sha1": "4c8c9220e1bdaf93248b2cd76776c1763c325253",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: MineField (FR) (1993)().zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

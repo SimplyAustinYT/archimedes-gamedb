@@ -32,7 +32,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Hangman (FR) 1.12 ()(Steve Fryatt)(Requires Impression Spell module).zip",
+        "format": "zip",
+        "size": 27225,
+        "crc32": "3f6c23c6",
+        "sha1": "e21636913b6b92b095c73bc0dc6493d6ce24b4bc",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +52,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Hangman (FR) 1.12 ()(Steve Fryatt)(Requires Impression Spell module).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

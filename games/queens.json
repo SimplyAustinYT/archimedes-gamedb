@@ -32,7 +32,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Queens (FR) ()(E T Emms).zip",
+        "format": "zip",
+        "size": 5705,
+        "crc32": "21fe78cd",
+        "sha1": "d6a93efe05ba588992fdbd5ce333d1efa77e682c",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +52,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Queens (FR) ()(E T Emms).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

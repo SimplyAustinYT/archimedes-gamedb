@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Oneknight"
+    ],
+    "dumps": [
+      {
+        "name": "OneKnight (1990)(D A Pedder).zip",
+        "format": "zip",
+        "size": 3672,
+        "crc32": "afbe0d33",
+        "sha1": "b3288032c1fc7ca142e5ce1edfbdd6eacf2a5357",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: OneKnight (1990)(D A Pedder).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

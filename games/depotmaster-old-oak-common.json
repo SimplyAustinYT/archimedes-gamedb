@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!oldoak"
+    ],
+    "dumps": [
+      {
+        "name": "DepotMaster Old Oak Common (FR) (2005)(Ashley Greenup & EP)(Requires WindOpen)(Requires GraphTask).zip",
+        "format": "zip",
+        "size": 41501,
+        "crc32": "4a7e974f",
+        "sha1": "767f7297a2374e3fb8151dba659d669332d1a039",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: DepotMaster Old Oak Common (FR) (2005)(Ashley Greenup & EP)(Requires WindOpen)(Requires GraphTask).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -15,12 +15,25 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Baka Chal (FR) 1.02 (2004)(Xavier Educational & Little Yellow Moon).zip",
+        "format": "zip",
+        "size": 139140,
+        "crc32": "3dfb4589",
+        "sha1": "f8cfbb6d11a7a89a6c6609db9e0f2ebe54fe104b",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Baka Chal (FR) 1.02 (2004)(Xavier Educational & Little Yellow Moon).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -31,8 +31,19 @@
     "start": "Space"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!MAHJONG"
+    ],
+    "dumps": [
+      {
+        "name": "Mahjong (FR) 0.09 ()(David A Chapman).zip",
+        "format": "zip",
+        "size": 192805,
+        "crc32": "5afa61d1",
+        "sha1": "9db7847f4aee972b7ce5ea84164a84857a611d3c",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Mahjong (FR) 0.09 ()(David A Chapman).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

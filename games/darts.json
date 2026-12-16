@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Darts"
+    ],
+    "dumps": [
+      {
+        "name": "Darts (FR) 0.05 (1990)(Nagpal Hoysal).zip",
+        "format": "spark",
+        "size": 17913,
+        "crc32": "9f756056",
+        "sha1": "d34b841572a03bc7684eef8dddea0cdf250f8791",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Darts (FR) 0.05 (1990)(Nagpal Hoysal).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

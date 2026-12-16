@@ -15,12 +15,37 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Shanghai (FR) 2.00 (1991)(Wynand Thomas)(Wimp Sprite Variant).zip",
+        "format": "zip",
+        "size": 34698,
+        "crc32": "0c64e2fc",
+        "sha1": "cb4c33a5293a122b7d5e13c5c66d47454f7af344",
+        "source": "Archimedes Archive"
+      },
+      {
+        "name": "Shanghai (FR) 2.00 (1991)(Wynand Thomas).zip",
+        "format": "zip",
+        "size": 23091,
+        "crc32": "4d77d928",
+        "sha1": "4df4f6fae6d53ca73be0d4790438839e5dec517a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Shanghai (FR) 2.00 (1991)(Wynand Thomas)(Wimp Sprite Variant).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Shanghai (FR) 2.00 (1991)(Wynand Thomas).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

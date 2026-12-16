@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!SuDoku"
+    ],
+    "dumps": [
+      {
+        "name": "SuDoku (FR) 1.2 (2005)(Mark Hutchinson).zip",
+        "format": "zip",
+        "size": 63966,
+        "crc32": "bdacd7fa",
+        "sha1": "9b00ef028d219be33841a444e5eda93e26f53ac5",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: SuDoku (FR) 1.2 (2005)(Mark Hutchinson).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

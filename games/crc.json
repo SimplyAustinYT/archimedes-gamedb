@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!CRC"
+    ],
+    "dumps": [
+      {
+        "name": "CRC (FR) 1.03 (2007)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 17206,
+        "crc32": "97d77a5f",
+        "sha1": "71df570ee3c151d9c6778dba8f46783361ea3685",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: CRC (FR) 1.03 (2007)(Paul Vigay).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

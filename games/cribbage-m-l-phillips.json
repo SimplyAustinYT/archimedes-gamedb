@@ -15,12 +15,25 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Cribbage (FR) 3.0 (1991)(M L Phillips).zip",
+        "format": "zip",
+        "size": 27888,
+        "crc32": "885006ee",
+        "sha1": "3ff24ff38b2187077c63f3f5e6dd3b3e6e66601a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Cribbage (FR) 3.0 (1991)(M L Phillips).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Wari"
+    ],
+    "dumps": [
+      {
+        "name": "Wari (FR) 3.02 (2005)(Ian Macfarlane).zip",
+        "format": "zip",
+        "size": 175362,
+        "crc32": "d98368b9",
+        "sha1": "5f79a0b04d26fb030d0e5a943f09f9f4ab308727",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Wari (FR) 3.02 (2005)(Ian Macfarlane).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

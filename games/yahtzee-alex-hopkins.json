@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Yahtzee"
+    ],
+    "dumps": [
+      {
+        "name": "Yahtzee (FR) 1.30 (1989)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 9007,
+        "crc32": "d2fc75ed",
+        "sha1": "669b7f9a05b7671e400acc57483f338f8d4a8009",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Yahtzee (FR) 1.30 (1989)(Alex Hopkins).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

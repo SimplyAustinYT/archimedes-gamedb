@@ -31,8 +31,19 @@
     "start": "Space"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Bowls"
+    ],
+    "dumps": [
+      {
+        "name": "Bowls (FR) ()(Julian Havercroft).zip",
+        "format": "zip",
+        "size": 2727,
+        "crc32": "a4abb34e",
+        "sha1": "6e12d43d92352b92ba7691a8ea3c1a9d1565c1a6",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Bowls (FR) ()(Julian Havercroft).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

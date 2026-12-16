@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Decrypt"
+    ],
+    "dumps": [
+      {
+        "name": "Decrypt (FR) 1.02 (2021)(T Swanborough).zip",
+        "format": "zip",
+        "size": 3083971,
+        "crc32": "d1112f85",
+        "sha1": "97151d4d8ff218ba3038e6c1e42eaa67b1f90058",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Decrypt (FR) 1.02 (2021)(T Swanborough).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

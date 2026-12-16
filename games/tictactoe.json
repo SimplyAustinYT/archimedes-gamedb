@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!TicTacToe"
+    ],
+    "dumps": [
+      {
+        "name": "TicTacToe (FR) 2 (1988)(P A Prewett).zip",
+        "format": "zip",
+        "size": 4122,
+        "crc32": "3510a1ed",
+        "sha1": "48c7849d775aa04d10a4f9565e0023b7bc31b04a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: TicTacToe (FR) 2 (1988)(P A Prewett).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

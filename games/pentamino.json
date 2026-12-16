@@ -32,7 +32,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Pentamino (FR) ()(E T Emms).zip",
+        "format": "zip",
+        "size": 10339,
+        "crc32": "0b23d940",
+        "sha1": "6a1c6b1285c25d7d433e2182aa0e748e5148ef5e",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +52,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Pentamino (FR) ()(E T Emms).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

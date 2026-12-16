@@ -36,7 +36,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Burn Out (Oregan)(199x).zip",
+        "format": "zip",
+        "size": 2240257,
+        "crc32": "ca574213",
+        "sha1": "c9ddf62772bd1d7e6dbda096eefd2833a1ef1d24",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
   "sources": [
@@ -47,6 +56,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "Archimedes Archive game list: Burn Out (Oregan)(199x).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

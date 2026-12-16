@@ -15,12 +15,49 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Spatience (FR) 0.96 (1992)(J Horsnell).zip",
+        "format": "zip",
+        "size": 65244,
+        "crc32": "edfbff88",
+        "sha1": "8aab2d727b9244d4570abe951434290253f49439",
+        "source": "Archimedes Archive"
+      },
+      {
+        "name": "Spatience (FR) 0.97 (1992)(J Horsnell).zip",
+        "format": "spark",
+        "size": 81552,
+        "crc32": "c019d420",
+        "sha1": "de52df20bf555ded892479141f9d27932108d4cb",
+        "source": "Archimedes Archive"
+      },
+      {
+        "name": "Spatience (FR) 1.24 (2003)(J Horsnell & P Donsback).zip",
+        "format": "zip",
+        "size": 594929,
+        "crc32": "1e050ca0",
+        "sha1": "89613672483f20878131694f6ef85e43f3353649",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Spatience (FR) 0.96 (1992)(J Horsnell).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Spatience (FR) 0.97 (1992)(J Horsnell).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Spatience (FR) 1.24 (2003)(J Horsnell & P Donsback).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

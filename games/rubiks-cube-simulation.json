@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!RubikCube"
+    ],
+    "dumps": [
+      {
+        "name": "Rubik's Cube Simulation (FR) (1989)(Geoff Gibson).zip",
+        "format": "zip",
+        "size": 5573,
+        "crc32": "2db93bc5",
+        "sha1": "64819623ea35fb9384595c41bf183f05aa4e3738",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Rubik's Cube Simulation (FR) (1989)(Geoff Gibson).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

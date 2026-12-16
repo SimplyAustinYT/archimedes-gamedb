@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Game36"
+    ],
+    "dumps": [
+      {
+        "name": "Game 36 (FR) 1.1 (1991)(Andrea Gallo).zip",
+        "format": "spark",
+        "size": 6309,
+        "crc32": "ffeab8ba",
+        "sha1": "5a93627b4079a26bcc58927e40401865c0edb8e5",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Game 36 (FR) 1.1 (1991)(Andrea Gallo).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

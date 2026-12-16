@@ -32,7 +32,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Reversi (FR) ()(Frank Hertel).zip",
+        "format": "zip",
+        "size": 13398,
+        "crc32": "7be094c1",
+        "sha1": "e599f85fc3edf8d428384723329091fe8740127f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +52,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Reversi (FR) ()(Frank Hertel).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

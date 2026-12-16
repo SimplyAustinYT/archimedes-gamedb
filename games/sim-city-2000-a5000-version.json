@@ -15,12 +15,25 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Sim City 2000 (1993) (Krisalis) (A5000 Version).zip",
+        "format": "zip",
+        "size": 1917830,
+        "crc32": "13cbac1a",
+        "sha1": "1674d59f25efc126cbd3db039321e9585a2501ed",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Sim City 2000 (1993) (Krisalis) (A5000 Version).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

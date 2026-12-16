@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Desdemona"
+    ],
+    "dumps": [
+      {
+        "name": "Desdemona (FR) 2.07 (2006)(Little Yellow Moon)(Requires PlayIt).zip",
+        "format": "zip",
+        "size": 56287,
+        "crc32": "824f5747",
+        "sha1": "2de4cde4e17aa2dce7793225ede497b48b717e37",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Desdemona (FR) 2.07 (2006)(Little Yellow Moon)(Requires PlayIt).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

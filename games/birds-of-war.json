@@ -124,13 +124,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Birds of War ()().zip",
+        "format": "spark",
+        "size": 3648569,
+        "crc32": "d40cd097",
+        "sha1": "376dac5f7652f796f29a8ca474884f9f89c49dd0",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Flown with the mouse: the left stick steers and springs back to the middle (the d-pad does the same with the keys). RT fires, RB opens the throttle, LB closes it. A changes weapon station, B selects a target, X raises and lowers the undercarriage, Y the airbrake, Start shows the map. LT drops a flare, clicking the left stick launches a decoy and the right stick drops chaff. The ejector seat (Print) is left off the pad. A 3D flight game, so it runs on the faster A5000.",
   "sources": [
     {
       "what": "Birds of War flight training manual (replacement by Stephen Scorr): Chapter 4, Control Summary",
       "url": "https://arcarc.nl/archive/Games/B/Birds%20of%20War/Birds%20of%20War%20-%20Replacement%20Manual%20(Stephen%20Scorr).pdf"
+    },
+    {
+      "what": "Archimedes Archive game list: Birds of War ()().zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

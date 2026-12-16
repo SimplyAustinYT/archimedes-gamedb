@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Hanoi"
+    ],
+    "dumps": [
+      {
+        "name": "Hanoi (FR) 1.03 (1993)(D Salt).zip",
+        "format": "zip",
+        "size": 8063,
+        "crc32": "947da06f",
+        "sha1": "d44e5bbaab048788f790644c4d02afc54c32ec93",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Hanoi (FR) 1.03 (1993)(D Salt).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -28,14 +28,29 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!ShPlouc"
+    ],
+    "dumps": [
+      {
+        "name": "ShPlouc (FR) 2.0 ()(Flourent de Dinechin).zip",
+        "format": "zip",
+        "size": 13981,
+        "crc32": "d16a3bf8",
+        "sha1": "1113b51836d9bf5a23a24ea5289de428089779cc",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Shufflepuck played with the mouse: the left stick moves the bat, A or RT clicks.",
   "sources": [
     {
       "what": "The Archimedes Archive's description: mouse-controlled shufflepuck",
       "url": "https://arcarc.nl/archive/Games/S/ShPlouc%20(FR)/desc.txt"
+    },
+    {
+      "what": "Archimedes Archive game list: ShPlouc (FR) 2.0 ()(Flourent de Dinechin).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference"

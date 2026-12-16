@@ -31,8 +31,19 @@
     "start": "Space"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!GnuChess"
+    ],
+    "dumps": [
+      {
+        "name": "GNU Chess (FR) 1.0 ()(Per Øyvind Hvidsten et al).zip",
+        "format": "zip",
+        "size": 65744,
+        "crc32": "e6a1ea1e",
+        "sha1": "89375433559f1a5f6e62b1731b045efa878d37f3",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: GNU Chess (FR) 1.0 ()(Per Øyvind Hvidsten et al).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

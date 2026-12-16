@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!FiveDice"
+    ],
+    "dumps": [
+      {
+        "name": "Five Dice (FR) 0.90 (1990)(Michael Ellis).zip",
+        "format": "zip",
+        "size": 17842,
+        "crc32": "12f74540",
+        "sha1": "e92bc398908f6418715ed898ffb5c33880b6c456",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Five Dice (FR) 0.90 (1990)(Michael Ellis).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

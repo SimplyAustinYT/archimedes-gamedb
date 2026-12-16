@@ -32,7 +32,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Pelmanism ()(xxxx).zip",
+        "format": "zip",
+        "size": 6041,
+        "crc32": "212a9ce7",
+        "sha1": "1c0a730b8dd0365778966e0ae766dc8e122932d1",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "The archive lists this card-matching game without an author; it's a different program from Mike Gilbert's Pelmanism. Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +52,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Pelmanism ()(xxxx).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

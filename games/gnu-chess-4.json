@@ -31,8 +31,19 @@
     "start": "Space"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Gnuchess4"
+    ],
+    "dumps": [
+      {
+        "name": "GNU Chess 4 ()().zip",
+        "format": "spark",
+        "size": 295813,
+        "crc32": "77833a7b",
+        "sha1": "08d20d051467a32a7b464efedc8fd6a8eeeadef8",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: GNU Chess 4 ()().zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

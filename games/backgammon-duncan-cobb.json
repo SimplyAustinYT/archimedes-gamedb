@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!BackGammn"
+    ],
+    "dumps": [
+      {
+        "name": "BackGammon (FR) 1.27 (1993)(Duncan Cobb).zip",
+        "format": "zip",
+        "size": 16178,
+        "crc32": "5283b150",
+        "sha1": "6e651c474bc5c562db048b586d49552c0d9672be",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: BackGammon (FR) 1.27 (1993)(Duncan Cobb).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

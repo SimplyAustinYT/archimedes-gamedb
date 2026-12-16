@@ -31,8 +31,19 @@
     "start": "Space"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Pat"
+    ],
+    "dumps": [
+      {
+        "name": "Patience (FR) ()(Wally Varley).zip",
+        "format": "zip",
+        "size": 14191,
+        "crc32": "1791090c",
+        "sha1": "eb28c3e3f6735e15cbe7f60a0aeaadefe1439a3c",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Patience (FR) ()(Wally Varley).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

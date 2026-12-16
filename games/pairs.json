@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Pairs"
+    ],
+    "dumps": [
+      {
+        "name": "Pairs (FR) 0.37 (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 55359,
+        "crc32": "a780e08b",
+        "sha1": "fa7371ca640372c1e8192625886169b7f4f8e470",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Pairs (FR) 0.37 (2020)(Steve Fryatt).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

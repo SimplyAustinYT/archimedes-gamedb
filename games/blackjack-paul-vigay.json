@@ -15,12 +15,37 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "BlackJack (FR) 1.00 (1991)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 28779,
+        "crc32": "3575db8d",
+        "sha1": "19cbf6fa6be27f69351fc5dc0a7820c48bb7e57c",
+        "source": "Archimedes Archive"
+      },
+      {
+        "name": "BlackJack (FR) 1.02 (2006)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 18402,
+        "crc32": "bc30b47c",
+        "sha1": "d0f9d46dd0b14dd559c1217530d5228e965ec56a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: BlackJack (FR) 1.00 (1991)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: BlackJack (FR) 1.02 (2006)(Paul Vigay).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

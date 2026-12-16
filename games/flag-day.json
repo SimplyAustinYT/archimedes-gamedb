@@ -15,12 +15,25 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Flag Day (FR) 4.02 (2001)(Richard Hallas).zip",
+        "format": "zip",
+        "size": 86537,
+        "crc32": "3bc3648a",
+        "sha1": "b5cb589984b76c18089aec309d9ed01a447b0adb",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Flag Day (FR) 4.02 (2001)(Richard Hallas).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

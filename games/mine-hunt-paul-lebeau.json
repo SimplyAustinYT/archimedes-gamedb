@@ -15,12 +15,37 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Mine Hunt (FR) 1.04 (1992)(Paul LeBeau).zip",
+        "format": "zip",
+        "size": 133865,
+        "crc32": "64a7297c",
+        "sha1": "79fa76231a71dbc4e770abc09c9e94b23c15b3ac",
+        "source": "Archimedes Archive"
+      },
+      {
+        "name": "Mine Hunt (FR) 1.10 (1994)(Paul LeBeau).zip",
+        "format": "zip",
+        "size": 191327,
+        "crc32": "2fad2eac",
+        "sha1": "73bbd9828d92dfd2d53365af0d88661ab004a14b",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Mine Hunt (FR) 1.04 (1992)(Paul LeBeau).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Mine Hunt (FR) 1.10 (1994)(Paul LeBeau).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

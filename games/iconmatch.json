@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!IconMatch"
+    ],
+    "dumps": [
+      {
+        "name": "IconMatch (FR) 1.00 (1990)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 12265,
+        "crc32": "d402ba52",
+        "sha1": "6189da2b42611ca1d9ab52bdffd4485d8d2546b1",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: IconMatch (FR) 1.00 (1990)(Alex Hopkins).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

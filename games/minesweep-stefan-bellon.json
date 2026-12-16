@@ -15,12 +15,25 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "MineSweep (FR) 1.20 (1997)(Stefan Bellon).zip",
+        "format": "spark",
+        "size": 57730,
+        "crc32": "fba7f243",
+        "sha1": "bff32b7790ebd73c77dd38a8b8b5ab8ec5ae4fec",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: MineSweep (FR) 1.20 (1997)(Stefan Bellon).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

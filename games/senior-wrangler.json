@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Sen_Wrang"
+    ],
+    "dumps": [
+      {
+        "name": "Senior Wrangler (FR) 2.00 (1990)(Tim Havenhand).zip",
+        "format": "zip",
+        "size": 10282,
+        "crc32": "35cb0247",
+        "sha1": "f495fc456374d725924efb1cca273326f4d516a9",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Senior Wrangler (FR) 2.00 (1990)(Tim Havenhand).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

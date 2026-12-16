@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!MahJongg"
+    ],
+    "dumps": [
+      {
+        "name": "MahJong (FR) (1998)(Evan R Lewis).zip",
+        "format": "zip",
+        "size": 110399,
+        "crc32": "bfa56370",
+        "sha1": "cd8818833b29c8bff6ac4fa5611a4805f77bd4c2",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: MahJong (FR) (1998)(Evan R Lewis).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

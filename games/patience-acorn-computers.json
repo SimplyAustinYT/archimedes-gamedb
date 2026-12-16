@@ -15,12 +15,49 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Patience (FR) 0.50 (1991)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 14138,
+        "crc32": "4298ce45",
+        "sha1": "86529ea53f565e1f5ba99065060a32afe4e575e4",
+        "source": "Archimedes Archive"
+      },
+      {
+        "name": "Patience (FR) 0.62 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 15617,
+        "crc32": "38924a4f",
+        "sha1": "2524cb8f5a3682256318a4be1879ba778447b3ae",
+        "source": "Archimedes Archive"
+      },
+      {
+        "name": "Patience (FR) 0.67 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 14089,
+        "crc32": "43cc35d5",
+        "sha1": "5cbb433162df39c8e7bfd08dd3ce522a12684b48",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Patience (FR) 0.50 (1991)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Patience (FR) 0.62 (1992)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Patience (FR) 0.67 (1995)(Acorn Computers).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

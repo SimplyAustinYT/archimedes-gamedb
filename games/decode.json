@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Decode"
+    ],
+    "dumps": [
+      {
+        "name": "Decode (FR) 1.02 (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 35535,
+        "crc32": "7a9312dc",
+        "sha1": "938ea81a1280473afafcdd2d9c19d53ad0e1390c",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Decode (FR) 1.02 (2020)(Steve Fryatt).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

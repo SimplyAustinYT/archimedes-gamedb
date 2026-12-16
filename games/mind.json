@@ -31,8 +31,19 @@
     "start": "Space"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Mind"
+    ],
+    "dumps": [
+      {
+        "name": "Mind (FR) ()(Colin McLeod).zip",
+        "format": "zip",
+        "size": 4681,
+        "crc32": "d43fb1e1",
+        "sha1": "cf348c4ffd54be6c71ee65e9a1c63437ce7ded39",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Mind (FR) ()(Colin McLeod).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

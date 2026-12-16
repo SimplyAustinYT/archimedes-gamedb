@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Sudoku12"
+    ],
+    "dumps": [
+      {
+        "name": "Sudoku12 (FR) 1.06 (2015)(Jan de Boer).zip",
+        "format": "zip",
+        "size": 191719,
+        "crc32": "c967f642",
+        "sha1": "85b5ed33f6e3bf85b15684c2976472b6ff51f960",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Sudoku12 (FR) 1.06 (2015)(Jan de Boer).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

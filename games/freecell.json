@@ -31,8 +31,19 @@
     "start": "Space"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Freecell"
+    ],
+    "dumps": [
+      {
+        "name": "Freecell (FR) 1.00 (1996)(Paul Irwin)(RPC only).zip",
+        "format": "zip",
+        "size": 71141,
+        "crc32": "3933a0df",
+        "sha1": "fb8c9777f54c8587380ad4f87b847bbaa6db5d1d",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "Archimedes Archive game list: Freecell (FR) 1.00 (1996)(Paul Irwin)(RPC only).zip",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

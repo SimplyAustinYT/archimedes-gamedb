@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Kabale"
+    ],
+    "dumps": [
+      {
+        "name": "Kabale (FR) 0.63 (1990)(ORbit).zip",
+        "format": "zip",
+        "size": 15786,
+        "crc32": "49877f38",
+        "sha1": "2f4944039e214c23f8ac73528a558c69f2c9b684",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Kabale (FR) 0.63 (1990)(ORbit).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

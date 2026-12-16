@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Billion"
+    ],
+    "dumps": [
+      {
+        "name": "Billion (FR) 1.01 (1990)(Willian Tunstall-Pedoe).zip",
+        "format": "zip",
+        "size": 27339,
+        "crc32": "1958475f",
+        "sha1": "e590e574bbd98e931e8b3a6bd5795245e4d361c8",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Billion (FR) 1.01 (1990)(Willian Tunstall-Pedoe).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],

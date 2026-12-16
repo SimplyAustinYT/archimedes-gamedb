@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Clocks"
+    ],
+    "dumps": [
+      {
+        "name": "Clocks (FR) (1089)(J M Faber)(Dutch language).zip",
+        "format": "zip",
+        "size": 4744,
+        "crc32": "3e2012ff",
+        "sha1": "255d1591faf2edecf742696592b27c42267a83ac",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive game list: Clocks (FR) (1089)(J M Faber)(Dutch language).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
