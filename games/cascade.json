@@ -52,7 +52,9 @@
     "start": "1"
   },
   "match": {
-    "disc_apps": [],
+    "disc_apps": [
+      "!Cascade"
+    ],
     "dumps": [
       {
         "name": "Cascade (United Kingdom).jfd",
