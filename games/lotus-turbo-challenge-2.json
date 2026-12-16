@@ -17,27 +17,15 @@
   },
   "controls": [
     {
-      "action": "Steer",
-      "joystick": "Left / Right"
+      "action": "Steer left / right",
+      "key": "Z / X"
     },
     {
-      "action": "Accelerate (fire-button setting)",
-      "joystick": "Fire"
+      "action": "Up / down (gears with fire-button acceleration; moves the menu box)",
+      "key": "R / D"
     },
     {
-      "action": "Brake",
-      "joystick": "Back"
-    },
-    {
-      "action": "Change up / down a gear (fire-button setting)",
-      "joystick": "Forward / Backward"
-    },
-    {
-      "action": "Skip the introduction; toggle options on the menu",
-      "joystick": "Fire"
-    },
-    {
-      "action": "Stop the demonstration",
+      "action": "Fire: accelerate, stop the demonstration, pick a menu box",
       "key": "Alt"
     },
     {
@@ -45,28 +33,26 @@
       "key": "Return"
     },
     {
-      "action": "Pause",
-      "key": "F1"
+      "action": "Volume down / up",
+      "key": "F1 / F2"
     },
     {
       "action": "Quit the race",
       "key": "Escape"
     }
   ],
-  "machine": "a3010",
   "pad": {
-    "mode": "a3010",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Return",
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "R",
+    "dpdown": "D",
+    "a": "Alt",
+    "righttrigger": "Alt",
+    "start": "Alt",
     "x": "Alt",
-    "start": "F1",
-    "lefttrigger": "Mouse Select"
+    "b": "Return"
   },
   "match": {
     "disc_apps": [
@@ -153,8 +139,11 @@
       }
     ]
   },
-  "notes": "Played with the A3010's joystick port (the start-up sheet plugs the joystick in next to the mouse), so it runs on the A3010 machine. On the main menu, move the red box to the player controls icon and press fire to switch to joystick, and set Acceleration to 'Fire Button': then A or RT accelerates, down brakes, and up and down change gear. X (Alt) stops the demonstration, B is Return for names and passwords, Start pauses (F1). Escape quits the race, so it is left off the pad. JASPP also lists the Krisalis JoyMod (RTFM) and Serial Port interfaces.",
+  "notes": "Played with the keyboard, which the game reads until you pick a joystick on its menu. The d-pad or left stick is Z and X (steer) and R and D (up and down), and A, RT or Start is Alt, the fire button: it stops the demonstration, picks the box under the red frame on the menu (move it to the traffic lights to start) and accelerates, as acceleration starts on 'Fire Button'; up and down then change gear. B is Return for names and passwords. Escape quits the race, so it is left off the pad. The disc's README gives the keys as D up and R down; on the menu R moves up and D down.",
   "sources": [
+    {
+      "what": "Played in Archimedes' Box with a controller: stopping the demonstration, the menu, starting a race and accelerating; the disc's README (keyboard controls)"
+    },
     {
       "what": "Lotus Turbo Challenge 2 start-up instructions (Krisalis)",
       "url": "https://arcarc.nl/archive/Games/L/Lotus%20Turbo%20Challenge%202/Lotus%20Turbo%20Challenge%202%20-%20Start-Up%20Instructions%20(19xx)(Krisalis).pdf"
@@ -162,10 +151,6 @@
     {
       "what": "Lotus Turbo Challenge 2 manual (Krisalis, 1992): Playing, Acceleration and Other Keys",
       "url": "https://arcarc.nl/archive/Games/L/Lotus%20Turbo%20Challenge%202/Lotus%20Turbo%20Challenge%202%20-%20Manual%20(19xx)(Krisalis).pdf"
-    },
-    {
-      "what": "JASPP: Joystick Support",
-      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     },
     {
       "what": "MAME's Archimedes software list: disc image checksums",
@@ -176,7 +161,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "lotustc2"
