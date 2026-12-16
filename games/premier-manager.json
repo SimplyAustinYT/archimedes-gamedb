@@ -90,7 +90,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Needs RISC OS 3.1 and screen mode 13, and asks for a code from the code wheel in the box.",
+  "notes": "Football management from Gremlin, played by pointing and clicking through menus and tables. On the pad the left stick moves the pointer, A is Select, B is Adjust, X is Menu.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -111,9 +111,17 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Sega-16 review of the Mega Drive port: the original is entirely mouse-driven, pointing and clicking menus and tables",
+      "url": "https://www.sega-16.com/?p=30672"
+    },
+    {
+      "what": "Wikipedia: Premier Manager, Acorn Archimedes release 1994",
+      "url": "https://en.wikipedia.org/wiki/Premier_Manager_(video_game)"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "requires": {
     "riscos": "3.1+",
     "protection": "code-wheel",

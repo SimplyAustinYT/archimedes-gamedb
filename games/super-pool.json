@@ -89,7 +89,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Pool from The Fourth Dimension, sold with Break 147 and played the same way: every choice is made with the mouse pointer in option boxes that light up when the pointer is over them. On the pad the left stick moves the pointer, A is Select, B is Adjust, X is Menu.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -98,9 +98,13 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Break 147 & Superpool instructions (APDL Sporting Games Collection): every choice is an option box that lights up when the pointer enters it",
+      "url": "https://discmaster.textfiles.com/view/30824/APDL%20Sporting%20Games%20Collection.iso/!Install/DATA/066"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "suprpool",
