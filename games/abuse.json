@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Abuse"
+    ],
+    "dumps": [
+      {
+        "name": "Abuse (1998) (RCI).zip",
+        "format": "zip",
+        "size": 2524301,
+        "crc32": "307a464a",
+        "sha1": "e5b03d7793d8a747b12b42f579e4c87b50bf9182",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
   "sources": [
@@ -23,6 +34,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscPC & StrongARM",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

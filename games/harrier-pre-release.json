@@ -30,7 +30,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Harrier (pre release).zip",
+        "format": "spark",
+        "size": 314541,
+        "crc32": "2234087a",
+        "sha1": "489b4984186977a6ac9e155cb5ae68324ce24f69",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Baseline layout from the kind of game (mouse-flown or mouse-driven): the left stick steers through the mouse, RT and LT are the mouse buttons, X is Menu. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
   "sources": [
@@ -41,6 +50,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

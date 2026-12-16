@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Dice"
+    ],
+    "dumps": [
+      {
+        "name": "Dice 1.00 (1989)(Minerva Software).zip",
+        "format": "zip",
+        "size": 6942,
+        "crc32": "7055e0f3",
+        "sha1": "ccf0cb0b1a444c32110a735b6ee3bfa0b9969bd1",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

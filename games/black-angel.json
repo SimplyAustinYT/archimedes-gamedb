@@ -122,7 +122,34 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Black Angel (1992)(4th Dimension).hfe",
+        "format": "hfe",
+        "size": 2109440,
+        "crc32": "b3dd6a15",
+        "sha1": "4223baa05a1e4887b955955326f8177026cbae3c",
+        "source": "The Archimedes Archive"
+      },
+      {
+        "name": "Black Angel (1992)(The Fourth Dimension)(Disk 1 of 2).hfe",
+        "format": "hfe",
+        "size": 2108416,
+        "crc32": "45586cb6",
+        "sha1": "c3b5fd6e119a14ee0cff373c9ec3ee178b24114a",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Black Angel (1992)(The Fourth Dimension)(Disk 2 of 2).hfe",
+        "format": "hfe",
+        "size": 2108416,
+        "crc32": "815c4dd0",
+        "sha1": "66a82651f86d9cf0aa5b54c55bcaa8fefd3901da",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Flown with the mouse: the left stick steers (pitch and yaw) and springs back to the middle. RT fires, A thrusts forwards, LT thrusts backwards, B brakes while held, LB/RB roll. X is the String Tie anti drive, Y the thrust lock. D-pad up is the main view, down the star map, left/right turn 90 degrees, clicking the right stick turns round. Weapon banks 1-6, the drives F1-F3 and the other keys are on the on-screen keyboard. Escape (back to the desktop, where you save) is on no button. Runs on the A5000: with 2MB or more the game uses its enhanced mode. Disc 1 is the key disc.",
   "sources": [
@@ -137,6 +164,10 @@
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

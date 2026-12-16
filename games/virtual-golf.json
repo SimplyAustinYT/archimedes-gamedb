@@ -32,8 +32,19 @@
     "leftshoulder": "none"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!V_Golf"
+    ],
+    "dumps": [
+      {
+        "name": "Virtual Golf.zip",
+        "format": "spark",
+        "size": 1739067,
+        "crc32": "653cd806",
+        "sha1": "463f3f341add40d3945625906c11d28feca59418",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse in four steps: aim (X on the map sets the direction), club (move up/down), practice swings (hold X and move left/right to fine-aim) and the stroke. A goes to the next step, B goes back. For the stroke, move the left stick smoothly from right to left like a club head, without moving it up or down.",
   "sources": [
@@ -48,6 +59,10 @@
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

@@ -12,13 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Mig 29M Super Fulcrum.zip",
+        "format": "spark",
+        "size": 857051,
+        "crc32": "220bae16",
+        "sha1": "16baf55cb6b51dcdb65955a63b8c238cb1db591a",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: MiG 29M Super Fulcrum",
       "url": "https://gamesdb.launchbox-app.com/games/details/81608-mig-29m-super-fulcrum"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

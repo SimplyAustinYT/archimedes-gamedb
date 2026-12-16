@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Soccer"
+    ],
+    "dumps": [
+      {
+        "name": "Arcade Soccer(Fourth Dimension)(1989).zip",
+        "format": "spark",
+        "size": 375945,
+        "crc32": "15b537c6",
+        "sha1": "bec869ad12e260fb470c1a46aef85d1a97696a02",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
@@ -23,6 +34,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

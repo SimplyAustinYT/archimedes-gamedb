@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!ThamesLocl"
+    ],
+    "dumps": [
+      {
+        "name": "Thames Local, The (FR) (2005)(Dee-Kay Systems & EP)(Requires WindOpen)(Requires GraphTask).zip",
+        "format": "zip",
+        "size": 68330,
+        "crc32": "8f3141c3",
+        "sha1": "84f268ad0704a53ef7454c38e58821f4f1e57713",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!BloodSprt"
+    ],
+    "dumps": [
+      {
+        "name": "Blood Sport (1994)(Matt Black Sofrware).zip",
+        "format": "spark",
+        "size": 555371,
+        "crc32": "a24c9256",
+        "sha1": "55189cfa8a0621fd599822019182023872dba78b",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
@@ -23,6 +34,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): ??",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

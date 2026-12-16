@@ -12,13 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Colony Rescue (1992)(Alien Images).hfe",
+        "format": "hfe",
+        "size": 2076672,
+        "crc32": "796300c2",
+        "sha1": "9143cdaccb1251b39fa978a2c7147ffd4f2fef0f",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Colony Rescue",
       "url": "https://gamesdb.launchbox-app.com/games/details/80400-colony-rescue"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

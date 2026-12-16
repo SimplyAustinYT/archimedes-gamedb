@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!BlackJack"
+    ],
+    "dumps": [
+      {
+        "name": "BlackJack 1.00 (1989)(Minerva Software).zip",
+        "format": "zip",
+        "size": 11807,
+        "crc32": "ede4c961",
+        "sha1": "98c496bd2d4293fd902d0e2ed4fdcf17f27aba7c",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

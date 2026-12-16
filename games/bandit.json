@@ -14,13 +14,28 @@
     "start": "Return"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Bandit"
+    ],
+    "dumps": [
+      {
+        "name": "Bandit 1.00 (1989)(Minerva Software).zip",
+        "format": "zip",
+        "size": 11397,
+        "crc32": "3647b44d",
+        "sha1": "75f234eb0712241e067e00d429bb1a45b5cc0052",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

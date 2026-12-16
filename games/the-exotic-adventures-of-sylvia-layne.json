@@ -64,8 +64,19 @@
     "start": "Delete"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Sylvia"
+    ],
+    "dumps": [
+      {
+        "name": "Exotic Adventures of Sylvia Layne, The.zip",
+        "format": "spark",
+        "size": 1094599,
+        "crc32": "ff0daeb5",
+        "sha1": "0b5f444be10c59b359987193349b30ca7ad8e84f",
+        "source": "The Archimedes Archive"
+      }
+    ]
   },
   "notes": "The d-pad or left stick runs, jumps and climbs (up), crouches and climbs down (down); the same key does different things depending on what Sylvia is doing. A kicks, B punches. X picks an object up, Y drops the selected one, LB/RB change the selected object. Start pauses. The view scroll keys (: and .) are on the on-screen keyboard.",
   "sources": [
@@ -76,6 +87,10 @@
     {
       "what": "LaunchBox Games Database: The Exotic Adventures of Sylvia Layne",
       "url": "https://gamesdb.launchbox-app.com/games/details/75041-the-exotic-adventures-of-sylvia-layne"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",
