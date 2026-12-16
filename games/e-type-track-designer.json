@@ -12,13 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "E-Type - Track Designer (1989)(Fourth Dimension).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "33c32147",
+        "sha1": "3a670ea136f354913325fe364d05f907dd558d5b",
+        "source": "Maintainer's checked copy"
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: E-Type Track Designer",
       "url": "https://gamesdb.launchbox-app.com/games/details/79813-e-type-track-designer"
+    },
+    {
+      "what": "Maintainer's checked copy: disc image checksum taken from the maintainer's own copy, because no published list has this release yet",
+      "url": ""
     }
   ],
   "status": "unverified",

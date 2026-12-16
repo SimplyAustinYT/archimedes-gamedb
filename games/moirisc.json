@@ -11,12 +11,25 @@
   "fast_load": "off",
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Moirisc (2023-06)(The Orz).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cccc93ac",
+        "sha1": "526310a48a835aa7dd04b21d1ffbb6314ca23a0c",
+        "source": "Maintainer's checked copy"
+      }
+    ]
   },
   "notes": "A music demo: nothing to control. It takes a long time to start, so give it a while.",
   "sources": [
     {
       "what": "Player report: a music demo that's slow to start",
+      "url": ""
+    },
+    {
+      "what": "Maintainer's checked copy: disc image checksum taken from the maintainer's own copy, because no published list has this release yet",
       "url": ""
     }
   ],

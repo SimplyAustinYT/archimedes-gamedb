@@ -13,7 +13,16 @@
   "pad": {},
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chequered Past (2023-06)(Bitshifters - Torment).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "50027bdf",
+        "sha1": "9443fd4b72b5e413d00df2457a16473fb0cd7ee8",
+        "source": "Maintainer's checked copy"
+      }
+    ]
   },
   "notes": "A demoscene music demo (June 2023): it plays by itself with no controls. Needs the A5000. Needs 3400K free, more than a 4MB machine leaves, so it runs on the 8MB A5000.",
   "sources": [
@@ -23,6 +32,10 @@
     },
     {
       "what": "Player report: 'Application needs at least 3400K to start up' on the 4MB A5000",
+      "url": ""
+    },
+    {
+      "what": "Maintainer's checked copy: disc image checksum taken from the maintainer's own copy, because no published list has this release yet",
       "url": ""
     }
   ],

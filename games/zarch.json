@@ -60,6 +60,14 @@
         "source": "MAME",
         "mame": "zarchc",
         "disc": 1
+      },
+      {
+        "name": "Zarch (desktop version): Zarch (1989)(Superior Software)(Better desktop integration).zip",
+        "format": "zip",
+        "size": 71135,
+        "crc32": "e2d6d55e",
+        "sha1": "febe5a3a182bccaf8891b8659c961c19e8a878f1",
+        "source": "Maintainer's checked copy"
       }
     ]
   },
@@ -80,6 +88,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Maintainer's checked copy: disc image checksum taken from the maintainer's own copy, because no published list has this release yet",
+      "url": ""
     }
   ],
   "status": "from-reference",

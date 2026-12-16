@@ -26,8 +26,13 @@ are often renamed or zipped, so a game is recognised in this order:
    compression don't matter. A game shared as an application archive
    (Spark, ArcFS or a RISC OS zip holding `!Game` rather than a disc image)
    is identified by the archive file itself; its `format` is `spark`,
-   `arcfs` or `zip`. Only published reference checksums
-   are listed (such as TOSEC's); never ones taken from players' copies.
+   `arcfs` or `zip`. Checksums come from published reference
+   lists (TOSEC, No-Intro, MAME, the Archimedes Archive) wherever one
+   exists. A game no list covers yet may carry one taken from the
+   maintainer's own copy, with `source` "Maintainer's checked copy", so every
+   game has a starting point. Checksums sent in by anyone else are only
+   added once they match a published list, so a mistaken or deliberately
+   wrong file can't be marked as the real game.
 3. **The programs on the disc:** the names in the floppy's root directory,
    such as `!Chess3D`. This recognises renamed files, other dumps of the same
    release and other packagings of the same disc. All names listed in `disc_apps` must be

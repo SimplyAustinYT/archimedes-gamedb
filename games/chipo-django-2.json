@@ -13,12 +13,25 @@
   "pad": {},
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chipo Django 2 (2023-04)(Bitshifters - Rabenauge).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "69f85b84",
+        "sha1": "2e4cd138aa0be0cd0730cee2d0383bc0246592fe",
+        "source": "Maintainer's checked copy"
+      }
+    ]
   },
   "notes": "A demoscene music disk. It needs the A5000 to run; the standard controls are fine.",
   "sources": [
     {
       "what": "Player report: needs the A5000, controls fine",
+      "url": ""
+    },
+    {
+      "what": "Maintainer's checked copy: disc image checksum taken from the maintainer's own copy, because no published list has this release yet",
       "url": ""
     }
   ],
