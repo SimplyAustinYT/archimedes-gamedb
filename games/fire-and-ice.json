@@ -13,26 +13,46 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Walk left",
+      "key": "Z"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Walk right",
+      "key": "X"
+    },
+    {
+      "action": "Jump",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Throw ice",
+      "key": "Return"
+    },
+    {
+      "action": "Start a game (title screen)",
+      "key": "Space"
+    },
+    {
+      "action": "Options",
+      "key": "F1"
     }
   ],
   "pad": {
-    "mode": "rtfm",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "'",
+    "b": "Return",
+    "x": "Return",
+    "righttrigger": "Return",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -145,8 +165,11 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: press F1 before starting a game. This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
+  "notes": "Played with the keyboard, which is what the game reads unless you switch a joystick on with F1: the d-pad or left stick is Z, X, ' and / (left, right, jump, down), A jumps, B, X or RT throws ice, and Start (Space) begins a game from the title screen. It asks for the data disc as it loads: open the menu, choose Disc, then Disc 2, and it carries on.",
   "sources": [
+    {
+      "what": "Played in Archimedes' Box: title screen, the first level, walking, jumping and throwing ice with the keys"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -172,7 +195,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "fireice"
