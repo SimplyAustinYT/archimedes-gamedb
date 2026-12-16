@@ -1,0 +1,81 @@
+{
+  "id": "x-files",
+  "title": "X-Files",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!X-files"
+    ],
+    "dumps": [
+      {
+        "name": "X-Files (FR) 0.56 (1996)(Andy Armstrong).zip",
+        "format": "zip",
+        "size": 79509,
+        "crc32": "61a87fdd",
+        "sha1": "9d958701f84b37985d08dd93d0b7a1bfd2aa3b36",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "X-Files (FR) 0.57 (1997)(Andy Armstrong).zip",
+        "format": "zip",
+        "size": 53527,
+        "crc32": "20e61771",
+        "sha1": "710247915eb786a4378c067d140f7ab3a7d9bc0f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "X-Files (FR) 0.58 (1997)(Andy Armstrong).zip",
+        "format": "zip",
+        "size": 125744,
+        "crc32": "33cc0ac6",
+        "sha1": "6da33948c03a693d983f14c583cd70a1d74ed260",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: X-Files (FR) 0.56 (1996)(Andy Armstrong).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Andy Armstrong",
+  "tags": [
+    "freeware"
+  ]
+}

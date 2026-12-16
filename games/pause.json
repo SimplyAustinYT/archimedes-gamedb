@@ -1,0 +1,53 @@
+{
+  "id": "pause",
+  "title": "Pause",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Pause"
+    ],
+    "dumps": [
+      {
+        "name": "Pause (FR) 0.01 (1996)(A R Miskin).zip",
+        "format": "zip",
+        "size": 3450,
+        "crc32": "b56d8e96",
+        "sha1": "b0077dce612ac5549b832ded2776c00d64f33673",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Pause (FR) 0.01 (1996)(A R Miskin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "A R Miskin",
+  "tags": [
+    "freeware"
+  ]
+}

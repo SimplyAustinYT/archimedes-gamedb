@@ -1,0 +1,67 @@
+{
+  "id": "dfsreader-e-spier",
+  "title": "DFSreader (E Spier)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DFSreader"
+    ],
+    "dumps": [
+      {
+        "name": "DFSreader (FR) 0.01 Beta (1990)(E Spier).zip",
+        "format": "zip",
+        "size": 17264,
+        "crc32": "b6c86b02",
+        "sha1": "4941e896005ee2b815fb69bb84a2a3720d87ee8c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DFSreader (FR) 0.02c Beta (1992)(E Spier).zip",
+        "format": "zip",
+        "size": 19688,
+        "crc32": "e14dba94",
+        "sha1": "fae6eb58231bdfb5524b496b1ff562af3af69026",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DFSreader (FR) 0.01 Beta (1990)(E Spier).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "E Spier",
+  "tags": [
+    "freeware"
+  ]
+}

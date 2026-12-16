@@ -1,0 +1,51 @@
+{
+  "id": "riscafe",
+  "title": "RISCafe",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISCafe 0.72 (1998)(Acorn Computers).iso.zip: RISCafe 0.72 (1998)(Acorn Computers).iso",
+        "format": "iso",
+        "size": 59850752,
+        "crc32": "71b088ff",
+        "sha1": "bea23a324707b2263ca90196009ce8f107ac2d24",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RISCafe 0.72 (1998)(Acorn Computers).iso.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "cd-rom"
+  ]
+}

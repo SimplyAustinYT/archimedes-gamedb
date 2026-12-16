@@ -1,0 +1,49 @@
+{
+  "id": "mignight-tracer",
+  "title": "Mignight Tracer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tracer"
+    ],
+    "dumps": [
+      {
+        "name": "Midnight Tracer 1.01 (1991)(Midnight Graphics).zip",
+        "format": "zip",
+        "size": 18907,
+        "crc32": "79122781",
+        "sha1": "7196d38e5a6d9f49be77c5eeaee9cf575a63f107",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Midnight Tracer 1.01 (1991)(Midnight Graphics).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Midnight Graphics"
+}

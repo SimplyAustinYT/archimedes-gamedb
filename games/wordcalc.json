@@ -1,0 +1,53 @@
+{
+  "id": "wordcalc",
+  "title": "WordCalc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WordCalc"
+    ],
+    "dumps": [
+      {
+        "name": "WordCalc (FR) 1.09 (2006)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 19912,
+        "crc32": "c1e329c1",
+        "sha1": "be86b809923c17256e2613e889f046b40d164288",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WordCalc (FR) 1.09 (2006)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

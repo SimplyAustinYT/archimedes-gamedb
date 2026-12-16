@@ -1,0 +1,54 @@
+{
+  "id": "chef",
+  "title": "Chef",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Chef"
+    ],
+    "dumps": [
+      {
+        "name": "Chef (FR) 1.bork! (1996)(John Hagerman & Tony Howat).zip",
+        "format": "zip",
+        "size": 18107,
+        "crc32": "dc6cc404",
+        "sha1": "a75828a2dae0c30547e45724025258d68109876c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Chef (FR) 1.bork! (1996)(John Hagerman & Tony Howat).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "John Hagerman & Tony Howat",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "squirrel",
+  "title": "Squirrel",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Squirrel"
+    ],
+    "dumps": [
+      {
+        "name": "Squirrel 1.07 (1991)(Digital Services).zip",
+        "format": "zip",
+        "size": 193987,
+        "crc32": "47937278",
+        "sha1": "9ef5273e1a7396a5846132acc35efa2212a13de6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Squirrel 2.03 (1993)(Digital Services).zip",
+        "format": "zip",
+        "size": 674835,
+        "crc32": "8d3e51b4",
+        "sha1": "02f9e5e584a0cfa84ca44101813f8c6bee2948ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Squirrel 2.07 (1994)(Digital Services).zip",
+        "format": "zip",
+        "size": 464303,
+        "crc32": "d6f6d6c2",
+        "sha1": "21497343d7411eb34da03441d6cdf5ea6094a442",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Squirrel 1.07 (1991)(Digital Services).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Digital Services"
+}

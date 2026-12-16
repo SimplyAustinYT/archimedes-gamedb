@@ -1,0 +1,53 @@
+{
+  "id": "genbackdrop",
+  "title": "GenBackDrop",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GenBackDr"
+    ],
+    "dumps": [
+      {
+        "name": "GenBackDrop (FR) 1.12 (2000)(Tom Tanner).zip",
+        "format": "zip",
+        "size": 16089,
+        "crc32": "33fd06cd",
+        "sha1": "5a736d1d9fdbcfcac364e70dc3e02f7b01a54b37",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GenBackDrop (FR) 1.12 (2000)(Tom Tanner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Tom Tanner",
+  "tags": [
+    "freeware"
+  ]
+}

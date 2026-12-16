@@ -1,0 +1,53 @@
+{
+  "id": "minus-4-commodore-plus-4-emulator",
+  "title": "Minus 4 (Commodore Plus 4 emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Minus4"
+    ],
+    "dumps": [
+      {
+        "name": "Minus 4 (FR) 0.2 (2000)(Mike Dailly & David McEwen).zip",
+        "format": "zip",
+        "size": 109942,
+        "crc32": "3b559dbd",
+        "sha1": "6871f968f13cfd6a1eac61baf718a1cf9d742c24",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Minus 4 (FR) 0.2 (2000)(Mike Dailly & David McEwen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Mike Dailly & David McEwen",
+  "tags": [
+    "freeware"
+  ]
+}

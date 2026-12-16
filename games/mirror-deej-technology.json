@@ -1,0 +1,53 @@
+{
+  "id": "mirror-deej-technology",
+  "title": "Mirror (DEEJ Technology)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Mirror"
+    ],
+    "dumps": [
+      {
+        "name": "Mirror (FR) 2.01 (2000)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 33748,
+        "crc32": "2226eced",
+        "sha1": "43ec95ea6d15e02aff2773a7da590cdd8c999271",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mirror (FR) 2.01 (2000)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

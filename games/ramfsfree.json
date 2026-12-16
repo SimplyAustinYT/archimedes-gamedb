@@ -1,0 +1,49 @@
+{
+  "id": "ramfsfree",
+  "title": "RamFSFree",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RamFSFree"
+    ],
+    "dumps": [
+      {
+        "name": "RamFSFree (1990)(John Smith).zip",
+        "format": "zip",
+        "size": 4002,
+        "crc32": "d6dc184a",
+        "sha1": "2268a4633b4868240e47eb68bbfa4b9c5e9c908a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RamFSFree (1990)(John Smith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "John Smith"
+}

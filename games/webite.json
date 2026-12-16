@@ -1,0 +1,95 @@
+{
+  "id": "webite",
+  "title": "Webite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Webite"
+    ],
+    "dumps": [
+      {
+        "name": "Webite (FR) 1.49 (1999)(Webite Developers).zip",
+        "format": "zip",
+        "size": 443783,
+        "crc32": "911a4c45",
+        "sha1": "1af8c09a7d252c3494bdaf112dc62aa230133fb1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Webite (FR) 1.49 - Source Code (1999)(Webite Developers).zip",
+        "format": "zip",
+        "size": 418223,
+        "crc32": "54180cca",
+        "sha1": "53e93b4e2f1a1fdbdfed3363b16a4bdbced678ff",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Webite (FR) 1.50 (2000)(Webite Developers).zip",
+        "format": "zip",
+        "size": 387545,
+        "crc32": "324b5fab",
+        "sha1": "656cdb038c851d45328617266468d31fa611c24f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Webite (FR) 1.50 - Source Code (2000)(Webite Developers).zip",
+        "format": "zip",
+        "size": 343588,
+        "crc32": "bde33434",
+        "sha1": "3d6b5a05493d4c429e6416cd6081171a1c58fa37",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Webite (FR) 1.49 (1999)(Webite Developers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Webite Developers",
+  "tags": [
+    "freeware"
+  ]
+}

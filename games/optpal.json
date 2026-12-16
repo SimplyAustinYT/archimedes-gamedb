@@ -1,0 +1,51 @@
+{
+  "id": "optpal",
+  "title": "OptPal",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "OptPal (FR) (1997)(Andreas Dehmal).zip",
+        "format": "zip",
+        "size": 13822,
+        "crc32": "07ee92d3",
+        "sha1": "cd2106670ba08f58b55609ed9c83a260446cc46e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: OptPal (FR) (1997)(Andreas Dehmal).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Andreas Dehmal",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "dissquare",
+  "title": "DisSquare",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DisSquare"
+    ],
+    "dumps": [
+      {
+        "name": "DisSquare (FR) 0.03 (1999)(Victor Markwart).zip",
+        "format": "zip",
+        "size": 55058,
+        "crc32": "4a75c5c9",
+        "sha1": "f2a1f3aa6a8b6d45717888b52e64fe9c110b2051",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DisSquare (FR) 0.03 (1999)(Victor Markwart).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Victor Markwart",
+  "tags": [
+    "freeware"
+  ]
+}

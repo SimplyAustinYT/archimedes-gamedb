@@ -1,0 +1,100 @@
+{
+  "id": "audioworks",
+  "title": "AudioWorks",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AudioWorks (1993) (Computer Concepts) (Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d1f86db5",
+        "sha1": "f206d3105edd140c189a13e3796ec95e25ae390b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "AudioWorks (1993) (Computer Concepts) (Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "51eef1fb",
+        "sha1": "c411c35aff5affb325f1a9d5802e88b609202983",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "AudioWorks 1.30 (1993)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 949594,
+        "crc32": "e601c980",
+        "sha1": "5d539721a4b80c806fb3bb3d89e7623f9549c527",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AudioWorks 1.47 (1994)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 130216,
+        "crc32": "f6ddf9cf",
+        "sha1": "e02e35257d27afcaa0dd0c572d24838737c01cbe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AudioWorks 1.53 (1995)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 138358,
+        "crc32": "deb145f9",
+        "sha1": "964e49eaa417f9a3884f7f5afb6aabefd6b56797",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AudioWorks (1993) (Computer Concepts) (Disk 1 of 2).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993
+}

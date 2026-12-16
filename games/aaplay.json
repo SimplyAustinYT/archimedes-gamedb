@@ -1,0 +1,67 @@
+{
+  "id": "aaplay",
+  "title": "AAPlay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AAPlay"
+    ],
+    "dumps": [
+      {
+        "name": "AAPlay (FR) 1.17 (1995)(Michael Foot).zip",
+        "format": "zip",
+        "size": 22848,
+        "crc32": "0cd29f6c",
+        "sha1": "1f8f95a04b2cf13ec48297ff89ccc55b0033af5e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AAPlay (FR) 1.18 (2015)(Michael Foot).zip",
+        "format": "zip",
+        "size": 13726,
+        "crc32": "2f5adfaa",
+        "sha1": "38c806455bfb2e5d6f8efc1b0f34990dc44b6f1c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AAPlay (FR) 1.17 (1995)(Michael Foot).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Michael Foot",
+  "tags": [
+    "freeware"
+  ]
+}

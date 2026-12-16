@@ -1,0 +1,51 @@
+{
+  "id": "jojo",
+  "title": "Jojo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!jojo_exe"
+    ],
+    "dumps": [
+      {
+        "name": "Jojo (FR) ()(ARCHiLOGiCS).zip",
+        "format": "zip",
+        "size": 351959,
+        "crc32": "9a7d9469",
+        "sha1": "94a4326582c9090ad5af4a4a9541e4af40ce8235",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Jojo (FR) ()(ARCHiLOGiCS).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "tags": [
+    "freeware"
+  ]
+}

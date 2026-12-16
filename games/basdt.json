@@ -1,0 +1,53 @@
+{
+  "id": "basdt",
+  "title": "BasDT",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BasDT"
+    ],
+    "dumps": [
+      {
+        "name": "BasDT (FR) 1.00 (1997)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 91309,
+        "crc32": "63f12507",
+        "sha1": "c8a818d8820312960fc016f0b5d5bf0825d7c438",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BasDT (FR) 1.00 (1997)(Dick Alstein).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Dick Alstein",
+  "tags": [
+    "freeware"
+  ]
+}

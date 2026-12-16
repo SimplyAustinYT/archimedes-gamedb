@@ -1,0 +1,53 @@
+{
+  "id": "firepipe",
+  "title": "Firepipe",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Firepipe"
+    ],
+    "dumps": [
+      {
+        "name": "Firepipe (FR) 2.01 (2003)(Harriet Bazley).zip",
+        "format": "zip",
+        "size": 62099,
+        "crc32": "df0ec9ad",
+        "sha1": "50ad0d490b12f0c29dbd470d78a3b44422331b6c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Firepipe (FR) 2.01 (2003)(Harriet Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Harriet Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

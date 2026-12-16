@@ -1,0 +1,67 @@
+{
+  "id": "iodbc",
+  "title": "iODBC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "iODBC (FR) 3.52.01b (2006)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 217564,
+        "crc32": "c203943c",
+        "sha1": "b7b101d54af9f096a36e689c7148f7b77411d019",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "iODBC (FR) 3.52.01b - Source Code (2006)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 1170633,
+        "crc32": "f89526af",
+        "sha1": "bd37bb176db5760df76f5938e3ddbe11d36469d6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: iODBC (FR) 3.52.01b (2006)(The Really Small Software Company et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "The Really Small Software Company et al",
+  "tags": [
+    "freeware"
+  ]
+}

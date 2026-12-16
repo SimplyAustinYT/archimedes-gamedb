@@ -1,0 +1,53 @@
+{
+  "id": "imager",
+  "title": "Imager",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Imager"
+    ],
+    "dumps": [
+      {
+        "name": "Imager (FR) 1.00 (2000)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 170792,
+        "crc32": "995728eb",
+        "sha1": "4285c4ba0f1a680ed0787be018cffd7c122f64cf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Imager (FR) 1.00 (2000)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

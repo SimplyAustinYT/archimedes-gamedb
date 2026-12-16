@@ -1,0 +1,51 @@
+{
+  "id": "sexyraw",
+  "title": "SexyRAW",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SexyRAW (FR) (1993)(Truman Brown).zip",
+        "format": "zip",
+        "size": 67127,
+        "crc32": "34da4416",
+        "sha1": "09ec355daee1af5ca86fe724b11006be7993c9be",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SexyRAW (FR) (1993)(Truman Brown).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Truman Brown",
+  "tags": [
+    "freeware"
+  ]
+}

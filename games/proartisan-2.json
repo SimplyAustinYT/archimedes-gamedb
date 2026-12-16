@@ -1,0 +1,63 @@
+{
+  "id": "proartisan-2",
+  "title": "ProArtisan 2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ProArt2"
+    ],
+    "dumps": [
+      {
+        "name": "ProArtisan 2 1.00 (1993)(Clares).zip",
+        "format": "zip",
+        "size": 250897,
+        "crc32": "ee67ddb1",
+        "sha1": "5106ecd21ef5223c102585497c8d716737da88fa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ProArtisan 2 1.10CD (1994)(Clares).iso.zip: ProArtisan 2 1.10CD (1994)(Clares).iso",
+        "format": "iso",
+        "size": 204103680,
+        "crc32": "ceb2414d",
+        "sha1": "896cdec5ca6f345fcfa80c4949c84ceef3391bfe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ProArtisan 2 1.00 (1993)(Clares).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Clares"
+}

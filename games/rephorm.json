@@ -1,0 +1,60 @@
+{
+  "id": "rephorm",
+  "title": "Rephorm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Rephorm 1.00 - Editor Disc (1993)(Oak Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "df7b734e",
+        "sha1": "a5f2dc96d708f69a8f859aca0e8893cb0191547b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Rephorm 1.04 (1993)(Oak Solutions).zip",
+        "format": "zip",
+        "size": 3953563,
+        "crc32": "bf3c8589",
+        "sha1": "3e0a37c9647024bc9b464130967b19aee912215b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Rephorm 1.00 - Editor Disc (1993)(Oak Solutions).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Oak Solutions"
+}

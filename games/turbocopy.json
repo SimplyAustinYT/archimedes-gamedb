@@ -1,0 +1,53 @@
+{
+  "id": "turbocopy",
+  "title": "TurboCopy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TurboCopy"
+    ],
+    "dumps": [
+      {
+        "name": "TurboCopy (FR) 0.926 (1993)(John Reed).zip",
+        "format": "zip",
+        "size": 27392,
+        "crc32": "09e1cbf1",
+        "sha1": "ff067983d3833470722306ccc82354276e23c7eb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TurboCopy (FR) 0.926 (1993)(John Reed).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "John Reed",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "eff-2",
+  "title": "EFF 2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "EFF 2 2.5 (1999)(Electronic Font Foundary).iso.zip: EFF 2 2.5 (1999)(Electronic Font Foundary).iso",
+        "format": "iso",
+        "size": 158132224,
+        "crc32": "ad68a469",
+        "sha1": "f52c1b98b4f732ec9299c6e61cfe86305888d508",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EFF 2 2.5 (1999)(Electronic Font Foundary).iso.zip",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1999,
+  "publisher": "Electronic Font Foundary",
+  "tags": [
+    "fonts",
+    "cd-rom"
+  ]
+}

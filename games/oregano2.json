@@ -1,0 +1,101 @@
+{
+  "id": "oregano2",
+  "title": "Oregano2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Oregano2"
+    ],
+    "dumps": [
+      {
+        "name": "Oregano2 2.0.3 beta1 (2001)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 1413915,
+        "crc32": "15d4b56f",
+        "sha1": "8e415cd2f60b146afe1a598d34598c81ea40c223",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano2 2.2.11 (2003)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 1720437,
+        "crc32": "bc2f9b9b",
+        "sha1": "862facbef46cdc2ea73f6c3ec4a4aa6fd00a04c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano2 2.2.18r3 (2003)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 3994346,
+        "crc32": "90215bc2",
+        "sha1": "0d5e3426467e16966bd5fdc6556691adfd732b48",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano2 2.2.5 (2002)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 1591368,
+        "crc32": "dd67c996",
+        "sha1": "ffe4867d49cc9f454a122f24680e40004d71a428",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano2 2.2.8 (2002)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 3853113,
+        "crc32": "0f6e1ce7",
+        "sha1": "b743bf73f5841d48f324bdaeef97039138e42911",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Oregano2 2.0.3 beta1 (2001)(Oregan Networks).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Oregan Networks"
+}

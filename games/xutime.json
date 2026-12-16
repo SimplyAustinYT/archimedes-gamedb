@@ -1,0 +1,53 @@
+{
+  "id": "xutime",
+  "title": "XUTime",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!XUTime"
+    ],
+    "dumps": [
+      {
+        "name": "XUTime (FR) 3 (2008)(Martin Bazley & Christopher Bazley).zip",
+        "format": "zip",
+        "size": 19458,
+        "crc32": "59618d5b",
+        "sha1": "2952924ed1a25bc34873f1bb604fe5ec69acaf9f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: XUTime (FR) 3 (2008)(Martin Bazley & Christopher Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Martin Bazley & Christopher Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

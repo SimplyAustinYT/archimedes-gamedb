@@ -1,0 +1,67 @@
+{
+  "id": "pscp",
+  "title": "pscp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!pscp"
+    ],
+    "dumps": [
+      {
+        "name": "pscp (FR) 0.49b.07 (2002)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 233246,
+        "crc32": "19971e3d",
+        "sha1": "db04deefde28f0e050315bc7e49263e61f1e4f59",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "pscp (FR) 0.49b.07 - Source Code (2002)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 377394,
+        "crc32": "aad836c4",
+        "sha1": "3ce77214969489c69d82117f64ad537112c3edc1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: pscp (FR) 0.49b.07 (2002)(Theo Markettos et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Theo Markettos et al",
+  "tags": [
+    "freeware"
+  ]
+}

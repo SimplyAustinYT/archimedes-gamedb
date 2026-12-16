@@ -1,0 +1,86 @@
+{
+  "id": "rhapsody-3",
+  "title": "Rhapsody 3",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Rhapsody 3 3.04 - Program Disc (1993)(Clares Micro Supplies).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1e5967a8",
+        "sha1": "a0c5ee3cd72c81824709d3c9fd8333fb1595976a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Rhapsody 3 3.04 - Resource Disc 1 (1993)(Clares Micro Supplies).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b5b84214",
+        "sha1": "8fea9036a73c522089a5dec2c26e749867e8b71a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Rhapsody 3 3.04 - Resource Disc 2 (1993)(Clares Micro Supplies).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "96032b59",
+        "sha1": "cac67c001170c5fa2b384019fb1d220c34aab660",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Rhapsody 3 3.04 - Resource Disc 3 (1993)(Clares Micro Supplies).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "57856e67",
+        "sha1": "1c347869b0e514550f5b082ab092bc4b35ff4b5f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Rhapsody 3 3.04 - Program Disc (1993)(Clares Micro Supplies).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Clares Micro Supplies"
+}

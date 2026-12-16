@@ -1,0 +1,67 @@
+{
+  "id": "text-draw",
+  "title": "Text-Draw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Text>Draw"
+    ],
+    "dumps": [
+      {
+        "name": "Text-Draw (FR) 0.21.01 (1993)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 51056,
+        "crc32": "afd85fe5",
+        "sha1": "610b2470a4c3d36c96e540b430a89834c3f24f04",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Text-Draw (FR) 1.33 (2019)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 239425,
+        "crc32": "98990c56",
+        "sha1": "c816b68d028842f8174865f4b36e669cdf718139",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Text-Draw (FR) 0.21.01 (1993)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

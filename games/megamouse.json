@@ -1,0 +1,49 @@
+{
+  "id": "megamouse",
+  "title": "MegaMouse",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MegaMouse"
+    ],
+    "dumps": [
+      {
+        "name": "MegaMouse 1.00 (1990)(Nick Smith).zip",
+        "format": "zip",
+        "size": 1836,
+        "crc32": "4edd405e",
+        "sha1": "63448f9be45a2c251ada7bc7f8826381beaabfcf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MegaMouse 1.00 (1990)(Nick Smith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Nick Smith"
+}

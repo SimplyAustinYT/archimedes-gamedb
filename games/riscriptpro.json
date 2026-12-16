@@ -1,0 +1,46 @@
+{
+  "id": "riscriptpro",
+  "title": "RiScriptPro",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RiScriptPro (1997) (Uniqueway).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "47a21c6b",
+        "sha1": "641ac19bb4a25c193009eb1c8027bc57151c38b6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiScriptPro (1997) (Uniqueway).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997
+}

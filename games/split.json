@@ -1,0 +1,109 @@
+{
+  "id": "split",
+  "title": "Split",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Split"
+    ],
+    "dumps": [
+      {
+        "name": "Split (FR) 2.01 (1994)(Adam Hamilton).zip",
+        "format": "zip",
+        "size": 161470,
+        "crc32": "558421cc",
+        "sha1": "f071646790c67909c61a16f045d8ea9d627bcc2f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Split (FR) 2.11c (1994)(Adam Hamilton).zip",
+        "format": "zip",
+        "size": 386396,
+        "crc32": "2da7fdde",
+        "sha1": "9d440621599b56d5cdd16ef8b497ac0419b2b7eb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Split (FR) 2.12 (1995)(Adam Hamilton).zip",
+        "format": "zip",
+        "size": 310217,
+        "crc32": "8724c23f",
+        "sha1": "4d85576b568b3c6fc589bc99ccc253d8adbdfd19",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Split (FR) 2.12d (1995)(Adam Hamilton).zip",
+        "format": "zip",
+        "size": 60668,
+        "crc32": "e5cae171",
+        "sha1": "39747ad6432cabaf2437dee40492c91156956b2c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Split (FR) 2.12e (1995)(Adam Hamilton).zip",
+        "format": "zip",
+        "size": 27714,
+        "crc32": "6a68fdf2",
+        "sha1": "d7c2f3b8e17c3e6237c2af6bb3ec3a57e4e9c738",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Split (FR) 2.01 (1994)(Adam Hamilton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Adam Hamilton",
+  "tags": [
+    "freeware"
+  ]
+}

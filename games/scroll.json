@@ -1,0 +1,67 @@
+{
+  "id": "scroll",
+  "title": "Scroll",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Scroll"
+    ],
+    "dumps": [
+      {
+        "name": "Scroll (FR) 1.00 (1999)(Peter Price).zip",
+        "format": "zip",
+        "size": 11324,
+        "crc32": "ff697273",
+        "sha1": "74060a2acb693ed3445e610e893f67a1b067d948",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Scroll+ (FR) 1.00 (1999)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 15064,
+        "crc32": "07301135",
+        "sha1": "a8e7535335dd823989e6935c33e91ad90dd83c26",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Scroll (FR) 1.00 (1999)(Peter Price).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Peter Price",
+  "tags": [
+    "freeware"
+  ]
+}

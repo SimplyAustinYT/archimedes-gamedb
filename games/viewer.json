@@ -1,0 +1,49 @@
+{
+  "id": "viewer",
+  "title": "Viewer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Viewer"
+    ],
+    "dumps": [
+      {
+        "name": "Viewer 1.02 (1990)(Midnight Graphics).zip",
+        "format": "zip",
+        "size": 11477,
+        "crc32": "2cad7308",
+        "sha1": "bae026cf6bd99a4d03aa98acde373936559de475",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Viewer 1.02 (1990)(Midnight Graphics).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Midnight Graphics"
+}

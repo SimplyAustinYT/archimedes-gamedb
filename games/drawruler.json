@@ -1,0 +1,53 @@
+{
+  "id": "drawruler",
+  "title": "DrawRuler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawRuler"
+    ],
+    "dumps": [
+      {
+        "name": "DrawRuler (FR) 0..04 (2003)(Howard Dawson).zip",
+        "format": "zip",
+        "size": 25618,
+        "crc32": "037d109f",
+        "sha1": "41b12775c960b8a0e33cef42469639014666a5f9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawRuler (FR) 0..04 (2003)(Howard Dawson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Howard Dawson",
+  "tags": [
+    "freeware"
+  ]
+}

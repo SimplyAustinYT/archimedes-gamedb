@@ -1,0 +1,47 @@
+{
+  "id": "deskpatch",
+  "title": "DeskPatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "DeskPatch 2.00 ()(Ting Kuei).zip",
+        "format": "zip",
+        "size": 131551,
+        "crc32": "add7a946",
+        "sha1": "5e53087bf4ffa9a965fdd64405cce8822684efdb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DeskPatch 2.00 ()(Ting Kuei).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

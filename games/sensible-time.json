@@ -1,0 +1,65 @@
+{
+  "id": "sensible-time",
+  "title": "Sensible Time",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Sensible Time (FR) 1.02 (1998)(A Thoukydides).zip",
+        "format": "zip",
+        "size": 7911,
+        "crc32": "ecdc2a2a",
+        "sha1": "9849a8a36685097820e564afc46baa5695c1c9d4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Sensible Time (FR) 1.03 (1998)(A Thoukydides).zip",
+        "format": "zip",
+        "size": 6821,
+        "crc32": "9b7f432f",
+        "sha1": "b51067fd1d7747be50e52226ef67a73c74d5bb55",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sensible Time (FR) 1.02 (1998)(A Thoukydides).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "A Thoukydides",
+  "tags": [
+    "freeware"
+  ]
+}

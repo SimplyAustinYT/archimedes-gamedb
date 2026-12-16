@@ -1,0 +1,53 @@
+{
+  "id": "quantize",
+  "title": "Quantize",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Quantize"
+    ],
+    "dumps": [
+      {
+        "name": "Quantize (FR) 0.03 alpha (1997)(FishNet Software).zip",
+        "format": "zip",
+        "size": 22785,
+        "crc32": "5186ac6b",
+        "sha1": "6ea114278e55d536f44a8a431b7bcabbc048d1e2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Quantize (FR) 0.03 alpha (1997)(FishNet Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "FishNet Software",
+  "tags": [
+    "freeware"
+  ]
+}

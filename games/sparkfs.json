@@ -49,6 +49,123 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "SparkFS 1.21 (1993)(David Pilling).zip",
+        "format": "zip",
+        "size": 234219,
+        "crc32": "f3b484be",
+        "sha1": "d7db829412ef3689c0956fc839cf9f04af66bc90",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkFS 1.27 (1994)(David Pilling)(Not RPC).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "04d63528",
+        "sha1": "1eed940e30d764d4852ce047328f418e9f5aa98d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkFS 1.28 (1996)(David Pilling).zip",
+        "format": "zip",
+        "size": 200228,
+        "crc32": "b8e98e2b",
+        "sha1": "2616d2273e72e06b2b04449eb6ceeb2854257e7f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkFS 1.30 (1997)(David Pilling).zip",
+        "format": "zip",
+        "size": 229172,
+        "crc32": "357c0c4d",
+        "sha1": "5adf0c2b76f1fda9f847e74295cd1ffa3c8370aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkFS 1.32 (1997)(David Pilling).zip",
+        "format": "zip",
+        "size": 288126,
+        "crc32": "e101f1a0",
+        "sha1": "4bc94172b29a2a3bb5c5f9ddca99e4890f030df8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkFS 1.36 (1999)(David Pilling).zip",
+        "format": "zip",
+        "size": 312879,
+        "crc32": "26a99e04",
+        "sha1": "ca36db4da1a5e9ce681927b62b9cdf01ee947367",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkFS 1.41 (2004)(David Pilling).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "4d0cfda0",
+        "sha1": "16b540b7f3a91fe74eb4df48f89ecceedd84bd11",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkFS 1.41 (2004)(David Pilling).zip",
+        "format": "zip",
+        "size": 444245,
+        "crc32": "d77fa66c",
+        "sha1": "e6a5bed0d9a9d006f9a4a1e1929e4d68522c33f1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkFS 1.46 (2020)(David Pilling).zip",
+        "format": "zip",
+        "size": 783149,
+        "crc32": "532a7729",
+        "sha1": "77dcd99b94aedb8cc8b5dca8a77a2426139d46d2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -57,6 +174,10 @@
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
       "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

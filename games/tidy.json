@@ -1,0 +1,49 @@
+{
+  "id": "tidy",
+  "title": "tidy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "tidy (FR) 03012006 ()(Alex Macfarlane Smith et al).zip",
+        "format": "zip",
+        "size": 116721,
+        "crc32": "51d18f3e",
+        "sha1": "97cca0339fa84bdb5ccadf351dc2c4b19d526cf5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: tidy (FR) 03012006 ()(Alex Macfarlane Smith et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

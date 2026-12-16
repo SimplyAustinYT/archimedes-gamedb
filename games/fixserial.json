@@ -1,0 +1,51 @@
+{
+  "id": "fixserial",
+  "title": "FixSerial",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FixSerial"
+    ],
+    "dumps": [
+      {
+        "name": "FixSerial (FR) ()().zip",
+        "format": "zip",
+        "size": 1915,
+        "crc32": "e1b67970",
+        "sha1": "8b1a4618131864d6287a2d5d151d2871b42e949c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FixSerial (FR) ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

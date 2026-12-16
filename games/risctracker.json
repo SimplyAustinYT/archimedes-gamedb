@@ -1,0 +1,67 @@
+{
+  "id": "risctracker",
+  "title": "RiscTracker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RTracker"
+    ],
+    "dumps": [
+      {
+        "name": "RiscTracker (FR) 3.44 (1998)(Ian Clark).zip",
+        "format": "zip",
+        "size": 355992,
+        "crc32": "421edfe8",
+        "sha1": "c77aa78b7377945d41e94e7fc748c794e8bbd3a0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RiscTracker (FR) 3.47 (1999)(Ian Clark).zip",
+        "format": "zip",
+        "size": 366521,
+        "crc32": "930d4b79",
+        "sha1": "2a3ffcbca7c3e85ac6a4ad3023886e1cb13fd47b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiscTracker (FR) 3.44 (1998)(Ian Clark).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Ian Clark",
+  "tags": [
+    "freeware"
+  ]
+}

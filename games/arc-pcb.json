@@ -1,0 +1,49 @@
+{
+  "id": "arc-pcb",
+  "title": "ARC-PCB",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Arc-PCB"
+    ],
+    "dumps": [
+      {
+        "name": "ARC-PCB 1.5 (1988)(Silicon Vision).zip",
+        "format": "zip",
+        "size": 243373,
+        "crc32": "a1e02c0b",
+        "sha1": "2f2f74fa7118e807b75cb167be6475d3ec5477c3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ARC-PCB 1.5 (1988)(Silicon Vision).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Silicon Vision"
+}

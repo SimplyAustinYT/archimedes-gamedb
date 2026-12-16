@@ -1,0 +1,53 @@
+{
+  "id": "bst",
+  "title": "BST",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BST"
+    ],
+    "dumps": [
+      {
+        "name": "BST (FR) 0.02 (2000)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 5358,
+        "crc32": "5153fad3",
+        "sha1": "19971da4762d9ae010e4d7649cd05c502f630dae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BST (FR) 0.02 (2000)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

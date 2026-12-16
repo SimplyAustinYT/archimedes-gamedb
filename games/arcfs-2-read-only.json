@@ -1,0 +1,95 @@
+{
+  "id": "arcfs-2-read-only",
+  "title": "ArcFS 2 read-only",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArcFS"
+    ],
+    "dumps": [
+      {
+        "name": "ArcFS 2 read-only (FR) (1995)(VTI)(SA-Aware).zip",
+        "format": "zip",
+        "size": 23189,
+        "crc32": "d0f01c68",
+        "sha1": "615b5568f5d33d4804c483f90bd8222612d310e3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFS 2 read-only (FR) 0.62 (1993)(Mark Smith).zip",
+        "format": "zip",
+        "size": 33162,
+        "crc32": "c311ecca",
+        "sha1": "d29052b5487bb5c1df0929abca1e7f35bc69824c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFS 2 read-only (FR) 0.73a (1996)(Mark Smith)(SA Aware)(self extracting set filetype to basic).bas",
+        "format": "bas",
+        "size": 47943,
+        "crc32": "3a6f192a",
+        "sha1": "659f244a89a4e85f403bdd4b119df2a46179c9b2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFS 2 read-only (FR) 0.73a (1996)(Mark Smith)(SA Aware).zip",
+        "format": "zip",
+        "size": 26110,
+        "crc32": "fb1a0a1b",
+        "sha1": "36c9adfa14668189b08b8874bc77cb8c4b5c8c9e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArcFS 2 read-only (FR) (1995)(VTI)(SA-Aware).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "VTI",
+  "tags": [
+    "freeware"
+  ]
+}

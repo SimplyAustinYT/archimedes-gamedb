@@ -1,0 +1,67 @@
+{
+  "id": "today",
+  "title": "Today",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Today"
+    ],
+    "dumps": [
+      {
+        "name": "Today (FR) 3.10 (2006)(James Miskin & Steve Fryatt)(No pre-existing data).zip",
+        "format": "zip",
+        "size": 58426,
+        "crc32": "8df74399",
+        "sha1": "d42a671b456b988a459499d16941d1d3575846b2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Today (FR) 3.10 (2006)(James Miskin & Steve Fryatt).zip",
+        "format": "zip",
+        "size": 398851,
+        "crc32": "ab688ee9",
+        "sha1": "992da7226cb8e8c58a9a2a1b56c80b5a3934e44c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Today (FR) 3.10 (2006)(James Miskin & Steve Fryatt)(No pre-existing data).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "James Miskin & Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

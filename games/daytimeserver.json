@@ -1,0 +1,53 @@
+{
+  "id": "daytimeserver",
+  "title": "DaytimeServer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "DaytimeServer (FR) 0.03 (1999)(Leo White).zip",
+        "format": "zip",
+        "size": 2196,
+        "crc32": "79741d16",
+        "sha1": "7f5e6b02084b85fad68966bfcf9ad4fb57e2c867",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DaytimeServer (FR) 0.03 (1999)(Leo White).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Leo White",
+  "tags": [
+    "freeware"
+  ]
+}

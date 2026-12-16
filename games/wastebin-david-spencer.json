@@ -1,0 +1,51 @@
+{
+  "id": "wastebin-david-spencer",
+  "title": "Wastebin (David Spencer)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WasteBin"
+    ],
+    "dumps": [
+      {
+        "name": "Wastebin (FR) 2.01 ()(David Spencer).zip",
+        "format": "zip",
+        "size": 6551,
+        "crc32": "a1bdc149",
+        "sha1": "d27eac522410738f50bf4d2a333f66e899242603",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Wastebin (FR) 2.01 ()(David Spencer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "bbc-mos-1-20-and-65host",
+  "title": "BBC MOS 1.20 and 65Host",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "BBC MOS 1.20 and 65Host ()(Acorn Computers).zip",
+        "format": "zip",
+        "size": 825399,
+        "crc32": "acac309a",
+        "sha1": "f03f805fe50cb945f2d7c2836d0bafa7adca75a5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BBC MOS 1.20 and 65Host ()(Acorn Computers).zip",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "source-code"
+  ]
+}

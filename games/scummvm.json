@@ -1,0 +1,53 @@
+{
+  "id": "scummvm",
+  "title": "ScummVM",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ScummVM"
+    ],
+    "dumps": [
+      {
+        "name": "ScummVM (FR) 2.5.0 (2021)(Cameron Cawley et al)(RISC OS 5 only).zip",
+        "format": "zip",
+        "size": 74975390,
+        "crc32": "33b62f0c",
+        "sha1": "0fb55873454eb1d7307c4bac534c775bf8da329d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ScummVM (FR) 2.5.0 (2021)(Cameron Cawley et al)(RISC OS 5 only).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Cameron Cawley et al",
+  "tags": [
+    "freeware"
+  ]
+}

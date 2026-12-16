@@ -1,0 +1,53 @@
+{
+  "id": "the-illustrated-sherlock-holmes",
+  "title": "The Illustrated Sherlock Holmes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Sherlock"
+    ],
+    "dumps": [
+      {
+        "name": "Illustrated Sherlock Holmes, The (FR) 1.12 (2007)(Animated Pixels & Paul Vigay)(Repack with program and data togehter).zip",
+        "format": "zip",
+        "size": 5938759,
+        "crc32": "8812ac8c",
+        "sha1": "dcda2f436616efd2184f12edd4c7237da7a3e426",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Illustrated Sherlock Holmes, The (FR) 1.12 (2007)(Animated Pixels & Paul Vigay)(Repack with program and data togehter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Animated Pixels & Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

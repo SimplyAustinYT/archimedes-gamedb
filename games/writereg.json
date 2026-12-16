@@ -1,0 +1,51 @@
+{
+  "id": "writereg",
+  "title": "WriteReg",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "WriteReg (FR) 1.08 (2020)(nemo).zip",
+        "format": "zip",
+        "size": 2227,
+        "crc32": "52deb1f6",
+        "sha1": "258adb5a08efaeec86825f3f5a9326d84b29c00e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WriteReg (FR) 1.08 (2020)(nemo).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "nemo",
+  "tags": [
+    "freeware"
+  ]
+}

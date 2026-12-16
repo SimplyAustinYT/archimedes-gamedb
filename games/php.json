@@ -1,0 +1,79 @@
+{
+  "id": "php",
+  "title": "PHP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PHP"
+    ],
+    "dumps": [
+      {
+        "name": "PHP (FR) 1.03 3.0.15 ()().zip",
+        "format": "zip",
+        "size": 323886,
+        "crc32": "533fffcd",
+        "sha1": "f245b26c6fbf9b220d3fc574d3217f83c8fbc9b2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PHP (FR) 2.23 5.2.2 (2007)(Alex Waugh et al).zip",
+        "format": "zip",
+        "size": 3075096,
+        "crc32": "fdb345a9",
+        "sha1": "9116f8c7c36d2ca35a4031f9ad9bea32af73ff06",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PHP (FR) 2.23 5.2.2 - Source Code (2007)(Alex Waugh et al).zip",
+        "format": "zip",
+        "size": 1676,
+        "crc32": "9f5868f9",
+        "sha1": "92427d889cf9c7b57900794561c6062a174b1347",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PHP (FR) 1.03 3.0.15 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

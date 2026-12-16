@@ -1,0 +1,221 @@
+{
+  "id": "pdf",
+  "title": "PDF",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!pdf"
+    ],
+    "dumps": [
+      {
+        "name": "PDF (FR) 0.71b (1997)(Leo Smiers & Derek B Noonburg).zip",
+        "format": "zip",
+        "size": 131866,
+        "crc32": "34a10231",
+        "sha1": "c733f9efcd0eabe82fc5162cae78ab0442157195",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 0.71e (1997)(Leo Smiers & Derek B Noonburg).zip",
+        "format": "zip",
+        "size": 124194,
+        "crc32": "5775fdbb",
+        "sha1": "2e0b5cfb2a89ebb2da1feea6b95b099c4018d43a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 0.72c (1998)(Leo Smiers & Derek B Noonburg).zip",
+        "format": "zip",
+        "size": 224304,
+        "crc32": "7683a41e",
+        "sha1": "81b1d429d68cda88f29801267201bc3bbb49e617",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 0.73a (1999)(Leo Smiers & Derek B Noonburg).zip",
+        "format": "zip",
+        "size": 123352,
+        "crc32": "196c3b2a",
+        "sha1": "dbdae83401240c3424d0f034c494ff3021338ba8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 0.73b (1999)(Leo Smiers & Derek B Noonburg).zip",
+        "format": "zip",
+        "size": 149554,
+        "crc32": "db404d2a",
+        "sha1": "95bc2d4d39adfa03d4d0847a9f31f29fd3696dd2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 2.01.1.11 (2003)(Colin Granville & Leo Smiers & Derek B Noonburg).zip",
+        "format": "zip",
+        "size": 340681,
+        "crc32": "c6f1b74a",
+        "sha1": "d84f0c63757db2404918232b024d2660528514b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 2.03.1.12 (2003)(Colin Granville & Leo Smiers & Derek B Noonburg).zip",
+        "format": "zip",
+        "size": 2023201,
+        "crc32": "a510d095",
+        "sha1": "43ea23b75d496cf1771f2838c79e0bbb78fc6d4e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 3.00.1.14 (2004)(Colin Granville & Leo Smiers & Derek B Noonburg).zip",
+        "format": "zip",
+        "size": 2128972,
+        "crc32": "64698b04",
+        "sha1": "f3ed9229a118da1b49e0fb16b6a0edcf1caf1185",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 3.00.1.15 (2005)(Colin Granville & Leo Smiers & Derek B Noonburg).zip.zip",
+        "format": "zip",
+        "size": 2563603,
+        "crc32": "0a575e2b",
+        "sha1": "6dc8429b1c2988da6e408e64d70a742faeeb3b4a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 3.00.1.16 (2006)(Colin Granville & Leo Smiers & Derek B Noonburg).zip.zip",
+        "format": "zip",
+        "size": 2567445,
+        "crc32": "60342ef5",
+        "sha1": "a34583e150a91b071a6f2361a0a7583d60c47dd5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 3.00.1.17 (2006)(Colin Granville & Leo Smiers & Derek B Noonburg).zip.zip",
+        "format": "zip",
+        "size": 2575904,
+        "crc32": "c2df9b29",
+        "sha1": "ebc97b29b473eb5249f9495ee060b8a63ccd8a4a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 3.00.1.18 (2006)(Colin Granville & Leo Smiers & Derek B Noonburg).zip.zip",
+        "format": "zip",
+        "size": 2577400,
+        "crc32": "e583d33d",
+        "sha1": "6e4379dc7dda17ed5a9f968da7601e6616da0259",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDF (FR) 3.00.1.19 (2007)(Colin Granville & Leo Smiers & Derek B Noonburg).zip.zip",
+        "format": "zip",
+        "size": 2614558,
+        "crc32": "2ea294d0",
+        "sha1": "c5a7d62c48e41eebad2ca2b2ef12f1bf83e01a19",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PDF (FR) 0.71b (1997)(Leo Smiers & Derek B Noonburg).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Leo Smiers & Derek B Noonburg",
+  "tags": [
+    "freeware"
+  ]
+}

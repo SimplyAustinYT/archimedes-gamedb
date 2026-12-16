@@ -1,0 +1,49 @@
+{
+  "id": "shaded-box",
+  "title": "Shaded Box",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Shade"
+    ],
+    "dumps": [
+      {
+        "name": "Shaded Box 0.01 (1990)(Roger Spooner).zip",
+        "format": "zip",
+        "size": 7024,
+        "crc32": "a2253b65",
+        "sha1": "ca12920a28c5090a9c93c51bf96b5f2698d6db4a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Shaded Box 0.01 (1990)(Roger Spooner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Roger Spooner"
+}

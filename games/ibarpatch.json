@@ -1,0 +1,53 @@
+{
+  "id": "ibarpatch",
+  "title": "IBarPatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NewBar"
+    ],
+    "dumps": [
+      {
+        "name": "IBarPatch (FR) 1.10 (1998)(Mark Seaborn).zip",
+        "format": "zip",
+        "size": 141190,
+        "crc32": "f1855090",
+        "sha1": "446f22ab3673b000adaac2ef310f6504695a425b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IBarPatch (FR) 1.10 (1998)(Mark Seaborn).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Mark Seaborn",
+  "tags": [
+    "freeware"
+  ]
+}

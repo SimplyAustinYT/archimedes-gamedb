@@ -1,0 +1,49 @@
+{
+  "id": "charedit",
+  "title": "CharEdit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CharEdit"
+    ],
+    "dumps": [
+      {
+        "name": "CharEdit 1.50 (1991)(Mike Ironmonger).zip",
+        "format": "zip",
+        "size": 18694,
+        "crc32": "a99695c6",
+        "sha1": "dd16337ae9cecf319221e009034f8fac378bad3a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CharEdit 1.50 (1991)(Mike Ironmonger).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Mike Ironmonger"
+}

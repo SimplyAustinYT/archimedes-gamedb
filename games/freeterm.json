@@ -1,0 +1,137 @@
+{
+  "id": "freeterm",
+  "title": "FreeTerm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FreeTerm"
+    ],
+    "dumps": [
+      {
+        "name": "FreeTerm (FR) 1.20 (1996)(Tony Howat & Merlyn Hughes).zip",
+        "format": "zip",
+        "size": 189161,
+        "crc32": "9fef9fbc",
+        "sha1": "5868c528f5cbd5ce7f53da955c1e374ecdbb0265",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FreeTerm (FR) 1.32 (1997)(Tony Howat & Merlyn Hughes).zip",
+        "format": "zip",
+        "size": 211720,
+        "crc32": "096853a6",
+        "sha1": "5908e3401f96287213ef2fd9bcbe3c019df2f7c7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FreeTerm (FR) 1.34 (1997)(Tony Howat & Merlyn Hughes).zip",
+        "format": "zip",
+        "size": 208632,
+        "crc32": "39f8c8dd",
+        "sha1": "7743c09b8a15a890ef309db2b0326c50e36d4aa4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FreeTerm (FR) 1.36 (1998)(Tony Howat & Merlyn Hughes).zip",
+        "format": "zip",
+        "size": 251484,
+        "crc32": "0bc64bbf",
+        "sha1": "fd2f11e80e6b27b046d8b56880006d261794a1bf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FreeTerm (FR) 1.39 (1999)(Tony Howat & Merlyn Hughes).zip",
+        "format": "zip",
+        "size": 227147,
+        "crc32": "d7bc4c50",
+        "sha1": "805a6272c4aaaef248251f17da1416efcb650e14",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FreeTerm (FR) 1.41 (1999)(Tony Howat & Merlyn Hughes).zip",
+        "format": "zip",
+        "size": 225320,
+        "crc32": "2278f6ef",
+        "sha1": "cb62eec5c816e0b1f7167d9df581f524ccad836a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FreeTerm (FR) 1.42a (1999)(Tony Howat & Merlyn Hughes).zip",
+        "format": "zip",
+        "size": 233379,
+        "crc32": "6fd7f637",
+        "sha1": "d890b67cc2802105fbba247342d78fb3868520d7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FreeTerm (FR) 1.20 (1996)(Tony Howat & Merlyn Hughes).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Tony Howat & Merlyn Hughes",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "befunge",
+  "title": "Befunge",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Befunge"
+    ],
+    "dumps": [
+      {
+        "name": "Befunge (FR) 0.92 (2005)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 77592,
+        "crc32": "5b0e48d3",
+        "sha1": "4eb4a0256e3e2a5d862efc077c139021be2dbeed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Befunge (FR) 0.92 (2005)(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Jeffrey Lee",
+  "tags": [
+    "freeware"
+  ]
+}

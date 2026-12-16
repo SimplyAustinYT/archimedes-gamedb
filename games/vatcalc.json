@@ -1,0 +1,49 @@
+{
+  "id": "vatcalc",
+  "title": "VATCalc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VATCalc"
+    ],
+    "dumps": [
+      {
+        "name": "VATCalc 1.00 (1991)(Alexander Buckley).zip",
+        "format": "zip",
+        "size": 22993,
+        "crc32": "a3dd1731",
+        "sha1": "c90e3a427c76a474f1b197689c289b1469cc056c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VATCalc 1.00 (1991)(Alexander Buckley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Alexander Buckley"
+}

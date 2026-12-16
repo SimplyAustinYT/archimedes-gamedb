@@ -1,0 +1,49 @@
+{
+  "id": "worldtime-uli-reutter",
+  "title": "WorldTime (Uli Reutter)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WorldTime"
+    ],
+    "dumps": [
+      {
+        "name": "WorldTime (1990)(Uli Reutter).zip",
+        "format": "zip",
+        "size": 2434,
+        "crc32": "080759fc",
+        "sha1": "d7952ca8edbeda46681537f74461101556c3346e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WorldTime (1990)(Uli Reutter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Uli Reutter"
+}

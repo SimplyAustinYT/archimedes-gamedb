@@ -1,0 +1,53 @@
+{
+  "id": "italiciser",
+  "title": "Italiciser",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Italicer"
+    ],
+    "dumps": [
+      {
+        "name": "Italiciser (FR) 1.0 (1990)(A E Hersee).zip",
+        "format": "zip",
+        "size": 9962,
+        "crc32": "4aaf1d37",
+        "sha1": "21e057e4be5dbeae6122a7bc08b2d9890b951393",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Italiciser (FR) 1.0 (1990)(A E Hersee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "A E Hersee",
+  "tags": [
+    "freeware"
+  ]
+}

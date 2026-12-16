@@ -1,0 +1,149 @@
+{
+  "id": "packman",
+  "title": "PackMan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PackMan (FR) 0.9.0 (2016)(Alan Buckley).zip",
+        "format": "zip",
+        "size": 2016368,
+        "crc32": "df6e0987",
+        "sha1": "446af1114c7a62cdcc9b9bc43996b817253417ab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackMan (FR) 0.9.1 (2016)(Alan Buckley).zip",
+        "format": "zip",
+        "size": 2005608,
+        "crc32": "a3bdda18",
+        "sha1": "130e62619c189eb1d7950a34449a83fa170420bf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackMan (FR) 0.9.2 (2020)(Alan Buckley).zip",
+        "format": "zip",
+        "size": 2070751,
+        "crc32": "c5f588c6",
+        "sha1": "13c6783060c520c1d28914833cbbe22f7a663f29",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackMan (FR) 0.9.3 (2020)(Alan Buckley).zip",
+        "format": "zip",
+        "size": 2072768,
+        "crc32": "37853981",
+        "sha1": "91a25ab56b2f590c3952359e4027a7babe1310ef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackMan (FR) 0.9.4 (2020)(Alan Buckley).zip",
+        "format": "zip",
+        "size": 2072599,
+        "crc32": "f8eb2588",
+        "sha1": "e9cf1a085ff9cbdcd0aec2ef809f14d1dae25f76",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackMan (FR) 0.9.5 (2020)(Alan Buckley).zip",
+        "format": "zip",
+        "size": 2074239,
+        "crc32": "ee8873c6",
+        "sha1": "da2d1bd07739805098792e7277fc497d4de8d27f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackMan (FR) 0.9.6 (2021)(Alan Buckley).zip",
+        "format": "zip",
+        "size": 1155797,
+        "crc32": "07274812",
+        "sha1": "489c4d851bf18817be3b786d16793cd0d29f4581",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackMan (FR) 0.9.7 (2021)(Alan Buckley).zip",
+        "format": "zip",
+        "size": 2047284,
+        "crc32": "e75de4e7",
+        "sha1": "621d4fe719b350d6b4ff29828c12b21d69b27b78",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PackMan (FR) 0.9.0 (2016)(Alan Buckley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2016,
+  "publisher": "Alan Buckley",
+  "tags": [
+    "freeware"
+  ]
+}

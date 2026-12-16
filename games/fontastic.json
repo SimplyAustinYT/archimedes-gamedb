@@ -1,0 +1,53 @@
+{
+  "id": "fontastic",
+  "title": "Fontastic",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fontastic"
+    ],
+    "dumps": [
+      {
+        "name": "Fontastic (FR) 0.14 (2012)(The Really Small Software Company).zip",
+        "format": "zip",
+        "size": 71577,
+        "crc32": "fae77d51",
+        "sha1": "8480b1cbd5761b44f1d4f041234e892efa95a4f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fontastic (FR) 0.14 (2012)(The Really Small Software Company).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "The Really Small Software Company",
+  "tags": [
+    "freeware"
+  ]
+}

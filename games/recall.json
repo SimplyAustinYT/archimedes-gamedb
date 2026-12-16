@@ -1,0 +1,61 @@
+{
+  "id": "recall",
+  "title": "Recall",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Recall 1.12 (1993) (Sherston Software) (Disc 1 of 2).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "37b5c3e4",
+        "sha1": "0da2596ffd992c18aabbe4f28572906ca532dcf8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Recall 1.12 (1993) (Sherston Software) (Disc 2 of 2).hfe",
+        "format": "hfe",
+        "size": 2108416,
+        "crc32": "6de1784b",
+        "sha1": "f3d48c840da97a803358b05767d2241232b12a8f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Recall 1.12 (1993) (Sherston Software) (Disc 1 of 2).hfe",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993
+}

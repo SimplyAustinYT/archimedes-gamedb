@@ -52,6 +52,46 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Oregano (2000)(Oregan Networks & Castle Technology).iso.zip: Oregano (2000)(Oregan Networks & Castle Technology).iso",
+        "format": "iso",
+        "size": 27797504,
+        "crc32": "5c807c7d",
+        "sha1": "a3ed855b9a86b2ef88c0ec136c007e5203525659",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      },
+      {
+        "name": "Oregano 1.10 js (2000)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 26739106,
+        "crc32": "bf413235",
+        "sha1": "6e1c33132483e9c136ec47abada8799203205f79",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano 1.11 dbg js (2000)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 2871220,
+        "crc32": "39f85ae4",
+        "sha1": "161368683186ade68488f4aa95d30c5393f2efb4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -60,6 +100,10 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

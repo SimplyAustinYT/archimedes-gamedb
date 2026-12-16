@@ -1,0 +1,53 @@
+{
+  "id": "armsort",
+  "title": "ArmSort",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArmSort"
+    ],
+    "dumps": [
+      {
+        "name": "ArmSort (FR) 1.06 (2021)(Martin Avison).zip",
+        "format": "zip",
+        "size": 74952,
+        "crc32": "6b8a2a74",
+        "sha1": "4322cf9ec7da4ce30476bef0c35e6bdc3d66494d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArmSort (FR) 1.06 (2021)(Martin Avison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Martin Avison",
+  "tags": [
+    "freeware"
+  ]
+}

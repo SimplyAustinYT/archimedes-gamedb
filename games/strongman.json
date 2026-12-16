@@ -1,0 +1,53 @@
+{
+  "id": "strongman",
+  "title": "StrongMan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StrongMan"
+    ],
+    "dumps": [
+      {
+        "name": "StrongMan (FR) 1.0 (1995)(A R Miskin).zip",
+        "format": "zip",
+        "size": 16960,
+        "crc32": "cb8b2eff",
+        "sha1": "1ae1b9861370f362ca718de8c23e5fa032159819",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StrongMan (FR) 1.0 (1995)(A R Miskin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "A R Miskin",
+  "tags": [
+    "freeware"
+  ]
+}

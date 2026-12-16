@@ -1,0 +1,53 @@
+{
+  "id": "palette",
+  "title": "Palette",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Palette"
+    ],
+    "dumps": [
+      {
+        "name": "Palette (FR) 1.02 (1996)(Frank Hertel).zip",
+        "format": "zip",
+        "size": 20171,
+        "crc32": "78231797",
+        "sha1": "34163fa7b11e2c90775dcc71dabb78e836dfa107",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Palette (FR) 1.02 (1996)(Frank Hertel).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Frank Hertel",
+  "tags": [
+    "freeware"
+  ]
+}

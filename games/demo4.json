@@ -1,0 +1,51 @@
+{
+  "id": "demo4",
+  "title": "Demo4",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Demo4"
+    ],
+    "dumps": [
+      {
+        "name": "Demo4 (FR) ()().zip",
+        "format": "zip",
+        "size": 165486,
+        "crc32": "e76343a9",
+        "sha1": "ae0953265c4041456e91227cedea3f7aa517db89",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Demo4 (FR) ()().zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "tags": [
+    "freeware"
+  ]
+}

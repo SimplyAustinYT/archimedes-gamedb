@@ -1,0 +1,49 @@
+{
+  "id": "compare-paul-denize",
+  "title": "Compare (Paul Denize)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Compare"
+    ],
+    "dumps": [
+      {
+        "name": "Compare 1.21 (1991)(Paul Denize).zip",
+        "format": "zip",
+        "size": 5110,
+        "crc32": "a9f55e0e",
+        "sha1": "c2ddeda8b2cc844939d4901d9c93e207d8c9c3fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Compare 1.21 (1991)(Paul Denize).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Paul Denize"
+}

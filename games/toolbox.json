@@ -1,0 +1,109 @@
+{
+  "id": "toolbox",
+  "title": "Toolbox",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Scrap"
+    ],
+    "dumps": [
+      {
+        "name": "Toolbox (FR) 1.36 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 179343,
+        "crc32": "55c70e8b",
+        "sha1": "799e45ae9a494f7fe418c7e541812e2592a347c3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Toolbox (FR) 1.41 (1998)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 133989,
+        "crc32": "a7ba23d8",
+        "sha1": "f02e00e392cf4179a2b5399238843ae2e59e026e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Toolbox (FR) 1.43 (1998)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 250693,
+        "crc32": "b154217f",
+        "sha1": "ba62ca29b9e63335a89dbaec74895dc3c1b75e40",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Toolbox (FR) 1.44 (1998)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 318628,
+        "crc32": "355d7088",
+        "sha1": "69ca91e86e4d817cf7bd303a5444733692cb5e11",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Toolbox (FR) 1.62 (2000)(RISCOS Ltd).zip",
+        "format": "zip",
+        "size": 164512,
+        "crc32": "12dccf0b",
+        "sha1": "af56cec9edb2020763126c1c1e3ac7a891f7b261",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Toolbox (FR) 1.36 (1995)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

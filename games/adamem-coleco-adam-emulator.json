@@ -1,0 +1,67 @@
+{
+  "id": "adamem-coleco-adam-emulator",
+  "title": "AdamEm (Coleco ADAM emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AdamEm"
+    ],
+    "dumps": [
+      {
+        "name": "AdamEm (FR) 0.10 (1998)(David McEwen et al).zip",
+        "format": "zip",
+        "size": 174429,
+        "crc32": "7f389892",
+        "sha1": "0151e8e279775a6800fee07b46de567057b48977",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AdamEm (FR) 0.23 (1998)(David McEwen et al).zip",
+        "format": "zip",
+        "size": 147192,
+        "crc32": "88186ade",
+        "sha1": "57b6a9296f35c57e3598910159365c3730ed4050",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AdamEm (FR) 0.10 (1998)(David McEwen et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David McEwen et al",
+  "tags": [
+    "freeware"
+  ]
+}

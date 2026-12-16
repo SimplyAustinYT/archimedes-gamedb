@@ -1,0 +1,60 @@
+{
+  "id": "duplicate",
+  "title": "Duplicate",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Dupli_Lot"
+    ],
+    "dumps": [
+      {
+        "name": "Duplicate ()().zip",
+        "format": "zip",
+        "size": 1794,
+        "crc32": "79cc696d",
+        "sha1": "1783fb8bab6ed03e3ed2767b17d1c8f9c85f3209",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Duplicate 1.00 (1989)().zip",
+        "format": "zip",
+        "size": 1855,
+        "crc32": "c4f9087c",
+        "sha1": "678c6a4406298f0c4f8c46b1ebacf37590d519a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Duplicate ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

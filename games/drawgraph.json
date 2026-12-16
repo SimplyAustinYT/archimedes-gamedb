@@ -1,0 +1,48 @@
+{
+  "id": "drawgraph",
+  "title": "DrawGraph",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawGraph"
+    ],
+    "dumps": [
+      {
+        "name": "DrawGraph - Demo version ()(Paul F C Groot).zip",
+        "format": "zip",
+        "size": 65465,
+        "crc32": "1573aee0",
+        "sha1": "2dbf91d5ea2b1b6dadd5c75517dbebf4bd70f460",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawGraph - Demo version ()(Paul F C Groot).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

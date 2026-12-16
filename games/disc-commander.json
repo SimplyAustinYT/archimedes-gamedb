@@ -1,0 +1,123 @@
+{
+  "id": "disc-commander",
+  "title": "Disc Commander",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Commander"
+    ],
+    "dumps": [
+      {
+        "name": "Disc Commander (FR) (2001)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 84864,
+        "crc32": "b885dac3",
+        "sha1": "251f5cd790ec661f9deb5d34e25ecf6bee000e4d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Disc Commander (FR) - Plugin - Disk Backup ()(Paul Vigay).zip",
+        "format": "zip",
+        "size": 25664,
+        "crc32": "7bbaf312",
+        "sha1": "e5da1cb007d8df4301dc23716662af60f1750716",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Disc Commander (FR) - Plugin - Filter ()(Paul Vigay).zip",
+        "format": "zip",
+        "size": 13624,
+        "crc32": "5343cade",
+        "sha1": "e27b0729aa683e1e0fb86dd26a098f19f18a51b9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Disc Commander (FR) - Plugin - Set Filetypes ()(Paul Vigay).zip",
+        "format": "zip",
+        "size": 13233,
+        "crc32": "ef2ead1f",
+        "sha1": "18dd55cdcff46711d34293de156cac02774ffb7e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Disc Commander (FR) 1.33 (1998)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 140837,
+        "crc32": "38616dc7",
+        "sha1": "ca59ffb513418019c7dbce7b4c6ccf37467b8767",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Disc Commander (FR) 2.56 (2008)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 64248,
+        "crc32": "53f5613b",
+        "sha1": "e9f7e6051bb7e474c6a7d79c2d852303bc8cd205",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Disc Commander (FR) (2001)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

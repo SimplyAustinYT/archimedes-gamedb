@@ -1,0 +1,71 @@
+{
+  "id": "pc-sound-professional",
+  "title": "PC Sound Professional",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PC Sound Professional 0.94 ()(R-Comp Interactive).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5d113870",
+        "sha1": "8b7a8a9d6cd9d75c8972a552671ad65a5fefbc35",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC Sound Professional 1.01 (1997)(R-Comp Interactive).adf",
+        "format": "adf",
+        "size": 810496,
+        "crc32": "14681eb5",
+        "sha1": "e16e7c6dfdc4b2b6d62e33f05a4e185551ad0a72",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC Sound Professional 2.00 (1998)(R-Comp Interactive).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "8e83c4aa",
+        "sha1": "d09dc2bb7f1ee4de10e19c3efa9de3d2d3cdfea0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PC Sound Professional 0.94 ()(R-Comp Interactive).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

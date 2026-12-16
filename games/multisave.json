@@ -1,0 +1,53 @@
+{
+  "id": "multisave",
+  "title": "Multisave",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Multisave"
+    ],
+    "dumps": [
+      {
+        "name": "Multisave (FR) 1,00 (2021)(G C Wraith).zip",
+        "format": "zip",
+        "size": 92579,
+        "crc32": "05f7649d",
+        "sha1": "07cc20bc6bb65bea4e81b961d894de4ac06ffd55",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Multisave (FR) 1,00 (2021)(G C Wraith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "G C Wraith",
+  "tags": [
+    "freeware"
+  ]
+}

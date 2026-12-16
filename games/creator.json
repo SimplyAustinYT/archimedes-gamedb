@@ -1,0 +1,137 @@
+{
+  "id": "creator",
+  "title": "Creator",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Creator"
+    ],
+    "dumps": [
+      {
+        "name": "Creator (FR) 1.41 (1993)(John Kortink).zip",
+        "format": "zip",
+        "size": 100957,
+        "crc32": "993373c8",
+        "sha1": "f8ce2939bd62200db4d1b4e65011049b3c3d77c1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Creator (FR) 2.00 (1996)(Zeridajh).zip",
+        "format": "zip",
+        "size": 160619,
+        "crc32": "a08d6a0a",
+        "sha1": "807bdc52abb8cbf0244ee91f732b8a9e43359294",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Creator (FR) 2.01 (1996)(Zeridajh).zip",
+        "format": "zip",
+        "size": 161095,
+        "crc32": "c2e17d5e",
+        "sha1": "99a584d8f64b346ad4309966c8d01cff2939049d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Creator (FR) 3.21 (1997)(Zeridajh).zip",
+        "format": "zip",
+        "size": 414438,
+        "crc32": "cc79f5ee",
+        "sha1": "55727180c7e7c92f4e4e67ed2926c6458b91d25e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Creator (FR) 3.31 (1999)(Zeridajh).zip",
+        "format": "zip",
+        "size": 575734,
+        "crc32": "cde1b882",
+        "sha1": "71eae83fa103425c65163ffe4aa51071e4070bee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Creator (FR) 3.32 (1999)(Zeridajh).zip",
+        "format": "zip",
+        "size": 362412,
+        "crc32": "96b0e0f1",
+        "sha1": "53edaa4a11c88b1bb6785374d1c4b7e6192a9c48",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Creator (FR) 3.50 (2006)(Zeridajh).zip",
+        "format": "zip",
+        "size": 714870,
+        "crc32": "63025148",
+        "sha1": "a9bce9a32911be0d16d122430378b83fe13a5ff7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Creator (FR) 1.41 (1993)(John Kortink).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "John Kortink",
+  "tags": [
+    "freeware"
+  ]
+}

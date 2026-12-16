@@ -1,0 +1,53 @@
+{
+  "id": "weave",
+  "title": "Weave",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Weave"
+    ],
+    "dumps": [
+      {
+        "name": "Weave (FR) 3.01 (2017)(Gavin Wraith).zip",
+        "format": "zip",
+        "size": 105960,
+        "crc32": "3a36123f",
+        "sha1": "9c789103038c94ef6772f05bc7ba7036c0d22907",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Weave (FR) 3.01 (2017)(Gavin Wraith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2017,
+  "publisher": "Gavin Wraith",
+  "tags": [
+    "freeware"
+  ]
+}

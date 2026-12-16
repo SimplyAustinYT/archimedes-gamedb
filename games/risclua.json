@@ -1,0 +1,95 @@
+{
+  "id": "risclua",
+  "title": "RiscLua",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!rlua84"
+    ],
+    "dumps": [
+      {
+        "name": "RiscLua (FR) 5.4.3 84 - Soft Float Version (2020)(Gavin Wraith et al).zip",
+        "format": "zip",
+        "size": 535847,
+        "crc32": "c3481315",
+        "sha1": "cea2bb1bf13b303420fd98cddeb740542def7f7f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RiscLua (FR) 5.4.3 84 - Soft Float Version - Source Code (2020)(Gavin Wraith et al).zip",
+        "format": "zip",
+        "size": 302339,
+        "crc32": "d728ac5f",
+        "sha1": "a17f94517f4d0869ca794721e8e75f6d2500b2bc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RiscLua (FR) 5.4.4 - VFP Version ()(Gavin Wraith et al).zip",
+        "format": "zip",
+        "size": 413592,
+        "crc32": "de9c10d7",
+        "sha1": "5870e5fef80a64a6d321e25617785203bbb7bbc6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RiscLua (FR) 5.4.4 - VFP Version - Source Code ()(Gavin Wraith et al).zip",
+        "format": "zip",
+        "size": 273736,
+        "crc32": "379454af",
+        "sha1": "ed30bce2dc7ebf1b48e76533c78bc5e7806899cd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiscLua (FR) 5.4.3 84 - Soft Float Version (2020)(Gavin Wraith et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Gavin Wraith et al",
+  "tags": [
+    "freeware"
+  ]
+}

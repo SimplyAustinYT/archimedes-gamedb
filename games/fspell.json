@@ -1,0 +1,51 @@
+{
+  "id": "fspell",
+  "title": "FSpell",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "FSpell (FR) 2.10 (1997)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 15738,
+        "crc32": "fe73aaba",
+        "sha1": "ae267bcc2f61897b24464525f1eec2d14faa209b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FSpell (FR) 2.10 (1997)(Musus Umbra).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Musus Umbra",
+  "tags": [
+    "freeware"
+  ]
+}

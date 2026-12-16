@@ -1,0 +1,67 @@
+{
+  "id": "sampleed",
+  "title": "SampleEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "SampleEd (FR) - Driver Source 0.50 (2007)(The Really Small Software Compnay).zip",
+        "format": "zip",
+        "size": 19045,
+        "crc32": "46ad51b5",
+        "sha1": "3f5dab210e0699cbc2a55e9517e38329ad4a5462",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SampleEd (FR) 0.70 (2012)(The Really Small Software Compnay).zip",
+        "format": "zip",
+        "size": 1595004,
+        "crc32": "b458636e",
+        "sha1": "390342182d32a3c54fd0e0cf435c2f008e9ca83f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SampleEd (FR) - Driver Source 0.50 (2007)(The Really Small Software Compnay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "The Really Small Software Compnay",
+  "tags": [
+    "freeware"
+  ]
+}

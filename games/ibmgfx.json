@@ -1,0 +1,53 @@
+{
+  "id": "ibmgfx",
+  "title": "IBMgfx",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IBMgfx"
+    ],
+    "dumps": [
+      {
+        "name": "IBMgfx (FR) 1.01 (1998)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 5074,
+        "crc32": "5561d2cb",
+        "sha1": "d126ba10bc1f705891539acadec3c74f1c177fcd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IBMgfx (FR) 1.01 (1998)(Musus Umbra).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Musus Umbra",
+  "tags": [
+    "freeware"
+  ]
+}

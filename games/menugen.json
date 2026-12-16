@@ -1,0 +1,63 @@
+{
+  "id": "menugen",
+  "title": "MenuGen",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MenuGen (FR) - Source Code ()(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 39100,
+        "crc32": "32292607",
+        "sha1": "d09d8346c91f3f68dffc07c8b6fb76157ba70ae6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MenuGen (FR) r3519 (2016)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 20927,
+        "crc32": "e1fc86af",
+        "sha1": "277a64fdc4a107b8cae608c597f1347eb6f9eb18",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MenuGen (FR) - Source Code ()(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

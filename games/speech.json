@@ -35,6 +35,32 @@
           "bad"
         ],
         "status": "bad"
+      },
+      {
+        "name": "Speech! ()().zip",
+        "format": "zip",
+        "size": 152090,
+        "crc32": "dbff2db5",
+        "sha1": "46a87140cca7f1f4cff491d9363c94363b5e8288",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Speech! 1.3 (1991)(Superior Software).zip",
+        "format": "zip",
+        "size": 244752,
+        "crc32": "e8e3ae27",
+        "sha1": "135cae20508557a69d724f36921b089d9efc6da0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -47,6 +73,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

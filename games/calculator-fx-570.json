@@ -1,0 +1,53 @@
+{
+  "id": "calculator-fx-570",
+  "title": "Calculator FX 570",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Calc_570"
+    ],
+    "dumps": [
+      {
+        "name": "Calculator FX 570 (FR) 1.02 (1990)(Rupert Thompson).zip",
+        "format": "zip",
+        "size": 14270,
+        "crc32": "d0946555",
+        "sha1": "685fd0ba32075ba88492041bc382c630303bed21",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Calculator FX 570 (FR) 1.02 (1990)(Rupert Thompson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Rupert Thompson",
+  "tags": [
+    "freeware"
+  ]
+}

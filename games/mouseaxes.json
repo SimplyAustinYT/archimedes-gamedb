@@ -1,0 +1,47 @@
+{
+  "id": "mouseaxes",
+  "title": "MouseAxes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MouseAxes"
+    ],
+    "dumps": [
+      {
+        "name": "MouseAxes 0.16 ()(Christian Flöter & GUS)(RISC OS 4 Version).zip",
+        "format": "zip",
+        "size": 14293,
+        "crc32": "d0d4d073",
+        "sha1": "30c3181d53075e2a507e6654160fefed3d64e2a0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MouseAxes 0.16 ()(Christian Flöter & GUS)(RISC OS 4 Version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

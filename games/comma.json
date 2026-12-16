@@ -1,0 +1,53 @@
+{
+  "id": "comma",
+  "title": "Comma",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Comma"
+    ],
+    "dumps": [
+      {
+        "name": "Comma (FR) (2020)(G C Wraith)(Requires RiscLua).zip",
+        "format": "zip",
+        "size": 82600,
+        "crc32": "dca05d24",
+        "sha1": "5996c5ae55bedf1c233c22598356ff04f5573fa8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Comma (FR) (2020)(G C Wraith)(Requires RiscLua).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "G C Wraith",
+  "tags": [
+    "freeware"
+  ]
+}

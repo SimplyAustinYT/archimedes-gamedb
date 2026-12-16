@@ -1,0 +1,67 @@
+{
+  "id": "htmacrol",
+  "title": "HTMacroL",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!HTMacroL"
+    ],
+    "dumps": [
+      {
+        "name": "HTMacroL (FR) 1.02 (1996)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 10805,
+        "crc32": "5852f0f9",
+        "sha1": "e73bccd07e7a2444dc5bd58cc76f292704044a61",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HTMacroL (FR) 1.04 (1996)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 15204,
+        "crc32": "981f6a00",
+        "sha1": "cb4117c253774b43e15986f3a85cfc7a03ef7635",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HTMacroL (FR) 1.02 (1996)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

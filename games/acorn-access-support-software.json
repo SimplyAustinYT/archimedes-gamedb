@@ -1,0 +1,45 @@
+{
+  "id": "acorn-access-support-software",
+  "title": "Acorn Access+ Support Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Access+ Support Software ()(Acorn Computers).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "dbf6a4a4",
+        "sha1": "f392825427133c4de993706a2e443eba85e25b8f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Acorn Access+ Support Software ()(Acorn Computers).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

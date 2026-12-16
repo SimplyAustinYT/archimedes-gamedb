@@ -1,0 +1,51 @@
+{
+  "id": "dynakill",
+  "title": "DynaKill",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DynaKill"
+    ],
+    "dumps": [
+      {
+        "name": "DynaKill (FR) ()(R A Swetman).zip",
+        "format": "zip",
+        "size": 5532,
+        "crc32": "f2dc0c82",
+        "sha1": "bb5b6bbd1405dd27c31c30327a38b22be140b5bc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DynaKill (FR) ()(R A Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

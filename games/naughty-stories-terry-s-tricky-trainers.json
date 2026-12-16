@@ -1,0 +1,49 @@
+{
+  "id": "naughty-stories-terry-s-tricky-trainers",
+  "title": "Naughty Stories (Terry's Tricky Trainers)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fonts"
+    ],
+    "dumps": [
+      {
+        "name": "Naughty Stories - Terry's Tricky Trainers 1.00 (1993)(Sherston Software).zip",
+        "format": "zip",
+        "size": 597999,
+        "crc32": "2c8d8d20",
+        "sha1": "7f45ca4e7a724f79ecfcfdb1bd3df239a9e2e5eb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Naughty Stories - Terry's Tricky Trainers 1.00 (1993)(Sherston Software).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Sherston Software"
+}

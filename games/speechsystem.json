@@ -1,0 +1,49 @@
+{
+  "id": "speechsystem",
+  "title": "SpeechSystem",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PEP-Lib"
+    ],
+    "dumps": [
+      {
+        "name": "SpeechSystem 1.00 (1991)(PEP Associates).zip",
+        "format": "zip",
+        "size": 374266,
+        "crc32": "cf313171",
+        "sha1": "e2f0e2a1276e02eb01149d64b29de2b453f211bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SpeechSystem 1.00 (1991)(PEP Associates).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "PEP Associates"
+}

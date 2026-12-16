@@ -1,0 +1,95 @@
+{
+  "id": "meddle",
+  "title": "meDDLe",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!meDDLe"
+    ],
+    "dumps": [
+      {
+        "name": "meDDL (FR) 2.21 (2011)(Ray Farve).zip",
+        "format": "zip",
+        "size": 601495,
+        "crc32": "45ebe2b0",
+        "sha1": "ede9097725e08df190c0848bba050fb56462659a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "meDDL (FR) 2.21 - Manual Impression Format(2011)(Ray Farve).zip",
+        "format": "zip",
+        "size": 169121,
+        "crc32": "8257145e",
+        "sha1": "c747fd484ebe6cb557e299a31d640194c3e9a82c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "meDDL (FR) 2.21 - Manual Ovation Pro Format (2011)(Ray Farve).zip",
+        "format": "zip",
+        "size": 165308,
+        "crc32": "45212870",
+        "sha1": "03338207f6ed14cf4ff3d1050d418b4ed688ffba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "meDDL (FR) 2.21 - Source Code (2011)(Ray Farve).zip",
+        "format": "zip",
+        "size": 767611,
+        "crc32": "bc01274e",
+        "sha1": "97b95866fcf41625013445b6965ba7107cf2f5aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: meDDL (FR) 2.21 (2011)(Ray Farve).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2011,
+  "publisher": "Ray Farve",
+  "tags": [
+    "freeware"
+  ]
+}

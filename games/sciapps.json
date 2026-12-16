@@ -1,0 +1,51 @@
+{
+  "id": "sciapps",
+  "title": "SciApps",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "SciApps (FR) ()(Roderick Fergusson).zip",
+        "format": "zip",
+        "size": 124345,
+        "crc32": "4253b871",
+        "sha1": "a02145ad2b48cd594a434501eb6c4b4db4e1496e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SciApps (FR) ()(Roderick Fergusson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

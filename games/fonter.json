@@ -1,0 +1,49 @@
+{
+  "id": "fonter",
+  "title": "Fonter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fonter"
+    ],
+    "dumps": [
+      {
+        "name": "Fonter 1.00 (1990)(A-Magic).zip",
+        "format": "zip",
+        "size": 15812,
+        "crc32": "5c71802a",
+        "sha1": "7537a8d0a2564bc1770874aff2335364a65d8854",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fonter 1.00 (1990)(A-Magic).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "A-Magic"
+}

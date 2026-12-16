@@ -1,0 +1,53 @@
+{
+  "id": "runner",
+  "title": "Runner",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Runner"
+    ],
+    "dumps": [
+      {
+        "name": "Runner (FR) 1.0 (1991)(Steve Loft).zip",
+        "format": "zip",
+        "size": 18403,
+        "crc32": "2fcc8a28",
+        "sha1": "948e6b200b25a78fc97292373c670900bc9e4055",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Runner (FR) 1.0 (1991)(Steve Loft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Steve Loft",
+  "tags": [
+    "freeware"
+  ]
+}

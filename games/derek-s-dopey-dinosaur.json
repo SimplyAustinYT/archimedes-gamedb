@@ -1,0 +1,49 @@
+{
+  "id": "derek-s-dopey-dinosaur",
+  "title": "Derek's Dopey Dinosaur",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Derek"
+    ],
+    "dumps": [
+      {
+        "name": "Derek's Dopey Dinosaur 1.12  (1993)(Sherston Software).zip",
+        "format": "zip",
+        "size": 495331,
+        "crc32": "9762071a",
+        "sha1": "ec50c39493ddb62ee0c2446bf4cb2ac24e25cff1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Derek's Dopey Dinosaur 1.12  (1993)(Sherston Software).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Sherston Software"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "reddwarf",
+  "title": "RedDwarf",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Reddwarf"
+    ],
+    "dumps": [
+      {
+        "name": "RedDwarf (FR) (1992)(Linton Dawe).zip",
+        "format": "zip",
+        "size": 259077,
+        "crc32": "cffc0204",
+        "sha1": "f3b3a8da5eac5bd358b31ae5387490b6422bcd1f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RedDwarf (FR) (1992)(Linton Dawe).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Linton Dawe",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

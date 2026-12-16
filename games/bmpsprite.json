@@ -1,0 +1,53 @@
+{
+  "id": "bmpsprite",
+  "title": "BMPSprite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BMPSprite"
+    ],
+    "dumps": [
+      {
+        "name": "BMPSprite (FR) 1.03 (1995)(Darren Salt).zip",
+        "format": "zip",
+        "size": 13190,
+        "crc32": "066c5545",
+        "sha1": "c823e684ba836e19af75edaee13b14f2920ce1c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BMPSprite (FR) 1.03 (1995)(Darren Salt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Darren Salt",
+  "tags": [
+    "freeware"
+  ]
+}

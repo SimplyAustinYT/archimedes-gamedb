@@ -1,0 +1,88 @@
+{
+  "id": "imagefs",
+  "title": "ImageFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ImageFS"
+    ],
+    "dumps": [
+      {
+        "name": "ImageFS 1.26 (1994)(Alternative Publishing).zip",
+        "format": "zip",
+        "size": 44526,
+        "crc32": "ae390f67",
+        "sha1": "2169d2118aaa612aca2f6e036d51ed5b0c288451",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ImageFS 2.16a (1996)(Alternative Publishing).zip",
+        "format": "zip",
+        "size": 152969,
+        "crc32": "c60baa95",
+        "sha1": "251265257ab9683abda1bf1553dc89ac5a6c3325",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ImageFS 2.36 (1997)(Alternative Publishing).zip",
+        "format": "zip",
+        "size": 262255,
+        "crc32": "c768283f",
+        "sha1": "871c516181df11acfead607df41be462915bf380",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ImageFS 2.37 (1999)(Alternative Publishing).zip",
+        "format": "zip",
+        "size": 156187,
+        "crc32": "4d4a0038",
+        "sha1": "b2f22cd5d452c254dde248e4416ddef1b27c5e83",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ImageFS 1.26 (1994)(Alternative Publishing).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Alternative Publishing"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "crc32",
+  "title": "crc32",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "crc32 (FR) 1.00 (1999)(Richard Coleman).zip",
+        "format": "zip",
+        "size": 4323,
+        "crc32": "f5156d2d",
+        "sha1": "8136a563cb381f1647d2216388534a28365572bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: crc32 (FR) 1.00 (1999)(Richard Coleman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Richard Coleman",
+  "tags": [
+    "freeware"
+  ]
+}

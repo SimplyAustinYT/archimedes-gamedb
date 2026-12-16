@@ -1,0 +1,49 @@
+{
+  "id": "warfarin",
+  "title": "Warfarin",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Warfarin"
+    ],
+    "dumps": [
+      {
+        "name": "Warfarin 1.10 (1990)(Richard K Lloyd).zip",
+        "format": "zip",
+        "size": 9537,
+        "crc32": "0a86c0cf",
+        "sha1": "0e47c4d14a0a55515a18b120d09aea9e29d7a899",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Warfarin 1.10 (1990)(Richard K Lloyd).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Richard K Lloyd"
+}

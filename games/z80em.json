@@ -1,0 +1,62 @@
+{
+  "id": "z80em",
+  "title": "Z80em",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Z80Em"
+    ],
+    "dumps": [
+      {
+        "name": "Z80em 1.00 (1995)(Warm Silence Software).zip",
+        "format": "zip",
+        "size": 61956,
+        "crc32": "1526b418",
+        "sha1": "4a67007358b5cc68218a3cb3b8019b6f9e18621d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Z80em 2.10 (1996)(Warm Silence Software).zip",
+        "format": "zip",
+        "size": 232375,
+        "crc32": "a397d23e",
+        "sha1": "83fdf9eb75fbf1673f00c3a95d59136e2ccdb085",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Z80em 1.00 (1995)(Warm Silence Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Warm Silence Software"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "tina",
+  "title": "Tina",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tina"
+    ],
+    "dumps": [
+      {
+        "name": "Tina (FR) 0.1 (2004)(Kevsoft)(Requires Speech module).zip",
+        "format": "zip",
+        "size": 53428,
+        "crc32": "f6e256ff",
+        "sha1": "1efb9c39cccc1dda1116ce8b665ae1e9170cd225",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tina (FR) 0.1 (2004)(Kevsoft)(Requires Speech module).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "Kevsoft",
+  "tags": [
+    "freeware"
+  ]
+}

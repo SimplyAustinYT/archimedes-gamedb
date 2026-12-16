@@ -1,0 +1,95 @@
+{
+  "id": "amplay",
+  "title": "AMPlay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AMPlay"
+    ],
+    "dumps": [
+      {
+        "name": "AMPlay (FR) 2.03 (2002)(Mike Sandells).zip",
+        "format": "zip",
+        "size": 856037,
+        "crc32": "88fe1768",
+        "sha1": "c3e3de574c1af2b72a2f33ae4c64137e381bdb73",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlay (FR) 2.03 - Skins (2002)(Mike Sandells).zip",
+        "format": "zip",
+        "size": 324900,
+        "crc32": "03a057b2",
+        "sha1": "09a438c61a027f50c5dddecc535458445c1c465d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlay (FR) 2.03 - Source Code(2002)(Mike Sandells).zip",
+        "format": "zip",
+        "size": 781198,
+        "crc32": "74dd792b",
+        "sha1": "eec2f4ce5e933ebd5eafc4c329bd9c144eec4c1a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlayUtils (FR) 2.00 (2005)(Mike Sandells).zip",
+        "format": "zip",
+        "size": 88594,
+        "crc32": "cad9fb95",
+        "sha1": "ac2a6d1fc396dcd7c9d1bfc78997a298c4fa4e8a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AMPlay (FR) 2.03 (2002)(Mike Sandells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Mike Sandells",
+  "tags": [
+    "freeware"
+  ]
+}

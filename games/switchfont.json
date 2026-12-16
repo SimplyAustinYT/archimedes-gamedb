@@ -1,0 +1,53 @@
+{
+  "id": "switchfont",
+  "title": "SwitchFont",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SwitchF"
+    ],
+    "dumps": [
+      {
+        "name": "SwitchFont (FR) 1.00 (1994)(Richard Atterer).zip",
+        "format": "zip",
+        "size": 11851,
+        "crc32": "0045446a",
+        "sha1": "e519851d165ecd4a837afc5c971498154300b8a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SwitchFont (FR) 1.00 (1994)(Richard Atterer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Richard Atterer",
+  "tags": [
+    "freeware"
+  ]
+}

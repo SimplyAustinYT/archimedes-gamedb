@@ -1,0 +1,85 @@
+{
+  "id": "abclibrary",
+  "title": "ABCLibrary",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ABCLibrary 4.04 (1996)().zip",
+        "format": "zip",
+        "size": 10042,
+        "crc32": "3eab38f1",
+        "sha1": "9ea4c9fa2c8f677f9fe4709e1e28622f4ba3404f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ABCLibrary 4.15 (2004)().zip",
+        "format": "zip",
+        "size": 10783,
+        "crc32": "229fa7bb",
+        "sha1": "6101f2d4ea8cb87719df6e3b6baf851041b9020c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ABCLibrary 4.17 (2016)().zip",
+        "format": "zip",
+        "size": 10789,
+        "crc32": "4da3a826",
+        "sha1": "bb2aab3d4f71bc32a4072f8a63df001f8d161509",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ABCLibrary 4.20 (2019)().zip",
+        "format": "zip",
+        "size": 10806,
+        "crc32": "d879265f",
+        "sha1": "6be893536dd7d2935e7744703593622c29762c7e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ABCLibrary 4.04 (1996)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996
+}

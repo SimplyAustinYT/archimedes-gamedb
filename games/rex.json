@@ -1,0 +1,53 @@
+{
+  "id": "rex",
+  "title": "rex",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "rex (FR) 0.38 (2014)(N Roberts).zip",
+        "format": "zip",
+        "size": 26837,
+        "crc32": "27f522b3",
+        "sha1": "d70707bd0ee36f1f056d0ebb2ecb19b8d2b533f5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: rex (FR) 0.38 (2014)(N Roberts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "N Roberts",
+  "tags": [
+    "freeware"
+  ]
+}

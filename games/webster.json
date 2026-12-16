@@ -1,0 +1,62 @@
+{
+  "id": "webster",
+  "title": "Webster",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Webster"
+    ],
+    "dumps": [
+      {
+        "name": "Webster 0.12 (1995)(A J Pullan).zip",
+        "format": "zip",
+        "size": 656741,
+        "crc32": "d1041c09",
+        "sha1": "11306cf1ebf3a0e4e48eaa93495f8ee2601dbfd3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Webster 0.20 (1997)(A J Pullan).zip",
+        "format": "zip",
+        "size": 526336,
+        "crc32": "8c6aecff",
+        "sha1": "7f07e2e4fb5523bcc67b7a9ff3f44f733250e921",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Webster 0.12 (1995)(A J Pullan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "A J Pullan"
+}

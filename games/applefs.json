@@ -1,0 +1,49 @@
+{
+  "id": "applefs",
+  "title": "AppleFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AppleFS"
+    ],
+    "dumps": [
+      {
+        "name": "AppleFS 1.22 (1995)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 134949,
+        "crc32": "1529cf22",
+        "sha1": "c1053c650a85ec4dc793740eb38588efa43069f2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AppleFS 1.22 (1995)(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Oregan Developments"
+}

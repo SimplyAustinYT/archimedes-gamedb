@@ -1,0 +1,49 @@
+{
+  "id": "safe",
+  "title": "Safe",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Safe"
+    ],
+    "dumps": [
+      {
+        "name": "Safe 1.02 (1990)(Type Mismatch).zip",
+        "format": "zip",
+        "size": 5705,
+        "crc32": "9afb3ec1",
+        "sha1": "7df20a70a39fd85e34f597a666ec6d2b0922098f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Safe 1.02 (1990)(Type Mismatch).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Type Mismatch"
+}

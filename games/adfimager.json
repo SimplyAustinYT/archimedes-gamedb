@@ -1,0 +1,53 @@
+{
+  "id": "adfimager",
+  "title": "ADFimager",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ADFimager"
+    ],
+    "dumps": [
+      {
+        "name": "ADFimager (FR) 1.00 (2000)(Douglas McKenzie).zip",
+        "format": "zip",
+        "size": 54147,
+        "crc32": "5929ea6d",
+        "sha1": "fa1edfd3b7394e630ab5af05ca8fecd10513bfbc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ADFimager (FR) 1.00 (2000)(Douglas McKenzie).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Douglas McKenzie",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "discinfo",
+  "title": "DiscInfo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DiscInfo"
+    ],
+    "dumps": [
+      {
+        "name": "DiscInfo (FR) 1.05 (1992)(Zeridajh).zip",
+        "format": "zip",
+        "size": 18067,
+        "crc32": "ccb997b3",
+        "sha1": "73ad34e9ea4afb83a46f4238872252654195f38c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DiscInfo (FR) 1.27 (1997)(Zeridajh).zip",
+        "format": "zip",
+        "size": 24212,
+        "crc32": "fe854d72",
+        "sha1": "9d7b13b042e0adf6d1c7db5af127f77e04a4e67e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DiscInfo (FR) 1.50 (2006)(Zeridajh).zip",
+        "format": "zip",
+        "size": 25337,
+        "crc32": "391b4b3e",
+        "sha1": "2d4be32ec9f95a1ea1c1f7f81150640b761243bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DiscInfo (FR) 1.05 (1992)(Zeridajh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Zeridajh",
+  "tags": [
+    "freeware"
+  ]
+}

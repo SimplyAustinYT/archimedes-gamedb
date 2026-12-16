@@ -1,0 +1,67 @@
+{
+  "id": "blakhole2",
+  "title": "BlakHole2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BlakHole2"
+    ],
+    "dumps": [
+      {
+        "name": "BlakHole2 (FR) 3.05 (1994)(Fat German Productions).zip",
+        "format": "zip",
+        "size": 132506,
+        "crc32": "33cd9141",
+        "sha1": "07329c26e76ba609a91c6e6265ecf0e23faeed56",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BlakHole2 (FR) 4.08 (1997)(Fat German Productions).zip",
+        "format": "zip",
+        "size": 415541,
+        "crc32": "34fd5580",
+        "sha1": "0ad921deb72db87393bcc92deb85e41043446bde",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BlakHole2 (FR) 3.05 (1994)(Fat German Productions).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Fat German Productions",
+  "tags": [
+    "freeware"
+  ]
+}

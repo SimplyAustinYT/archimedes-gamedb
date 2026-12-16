@@ -1,0 +1,51 @@
+{
+  "id": "rc5save-fr",
+  "title": "RC5Save ((FR)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RC5Save"
+    ],
+    "dumps": [
+      {
+        "name": "RC5Save (FR) 1.20 ()()(Requires AlphaSave).zip",
+        "format": "zip",
+        "size": 10079,
+        "crc32": "ef82cdbe",
+        "sha1": "aebd914db09b965ec5dd80a8717596ba252dc2ec",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RC5Save (FR) 1.20 ()()(Requires AlphaSave).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

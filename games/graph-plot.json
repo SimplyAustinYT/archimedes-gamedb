@@ -1,0 +1,49 @@
+{
+  "id": "graph-plot",
+  "title": "Graph Plot",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GraphPlot"
+    ],
+    "dumps": [
+      {
+        "name": "Graph Plot 1.21 (1991)(Philip Love).zip",
+        "format": "zip",
+        "size": 17050,
+        "crc32": "9af606cc",
+        "sha1": "1514e7314ef185e2be67ffe06945c8ef2257dcfa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Graph Plot 1.21 (1991)(Philip Love).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Philip Love"
+}

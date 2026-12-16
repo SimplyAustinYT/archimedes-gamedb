@@ -1,0 +1,47 @@
+{
+  "id": "wordwise",
+  "title": "WordWise+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Wordwise+ (1987)(Computer Concepts)(Requires 65Host).adl",
+        "format": "adl",
+        "size": 655360,
+        "crc32": "82533fc7",
+        "sha1": "fbf449aa64e4d4e4721a782532dfedc054644217",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Wordwise+ (1987)(Computer Concepts)(Requires 65Host).adl",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1987,
+  "publisher": "Computer Concepts"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "sqlite",
+  "title": "SQLite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SQLite (FR) 2.8.15 (2005)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 698621,
+        "crc32": "a4f2dddb",
+        "sha1": "b3b2178991b8cf05920242b2d4e9d43b54f82416",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SQLite (FR) 3.3.6 (2006)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 859888,
+        "crc32": "fcb9df52",
+        "sha1": "ab3cc99482c3867910215076a164797118d2c7d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SQLite (FR) 2.8.15 (2005)(The Really Small Software Company et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "The Really Small Software Company et al",
+  "tags": [
+    "freeware"
+  ]
+}

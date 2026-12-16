@@ -1,0 +1,62 @@
+{
+  "id": "draw-1",
+  "title": "Draw 1½",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Draw1½"
+    ],
+    "dumps": [
+      {
+        "name": "Draw 1½ 1.00 (1990)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 100874,
+        "crc32": "13e38c8f",
+        "sha1": "db4b6021288a1a4851187a8c6649e6c7d56d6400",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Draw3 1.3 (1990)(Me).zip",
+        "format": "zip",
+        "size": 116859,
+        "crc32": "68e457e6",
+        "sha1": "5ee1cfbe5c83d34855c87d38152f3d0118aaa107",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Draw 1½ 1.00 (1990)(Jonathan Marten).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Jonathan Marten"
+}

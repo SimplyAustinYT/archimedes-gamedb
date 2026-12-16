@@ -1,0 +1,67 @@
+{
+  "id": "stem-st-emulator",
+  "title": "STem (ST Emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FDImage"
+    ],
+    "dumps": [
+      {
+        "name": "STem (FR) 1.03 (1998)(Samuel Ellis).zip",
+        "format": "zip",
+        "size": 98158,
+        "crc32": "cddf1ae8",
+        "sha1": "b773d7afe8528f86e3d3bcc21251a060cd01089b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "STem (FR) 2.00 (1998)(Samuel Ellis).zip",
+        "format": "zip",
+        "size": 166500,
+        "crc32": "bd221ebc",
+        "sha1": "0f2973104845e4f540da3bd9fe7ee53897354d06",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: STem (FR) 1.03 (1998)(Samuel Ellis).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Samuel Ellis",
+  "tags": [
+    "freeware"
+  ]
+}

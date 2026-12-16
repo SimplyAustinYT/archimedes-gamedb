@@ -1,0 +1,53 @@
+{
+  "id": "volume",
+  "title": "Volume",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Volume"
+    ],
+    "dumps": [
+      {
+        "name": "Volume (FR) 1.00 (1995)(Wyddfa Software).zip",
+        "format": "zip",
+        "size": 7351,
+        "crc32": "18d0e0e3",
+        "sha1": "ac3b088bfb3b8274d88f209142922d8c939eaafc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Volume (FR) 1.00 (1995)(Wyddfa Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Wyddfa Software",
+  "tags": [
+    "freeware"
+  ]
+}

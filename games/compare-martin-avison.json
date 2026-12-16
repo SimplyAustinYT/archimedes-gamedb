@@ -1,0 +1,53 @@
+{
+  "id": "compare-martin-avison",
+  "title": "Compare Martin Avison",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Compare"
+    ],
+    "dumps": [
+      {
+        "name": "Compare (FR) 0.32 (2014)(Martin Avison).zip",
+        "format": "zip",
+        "size": 16522,
+        "crc32": "8018a14c",
+        "sha1": "82bce937a26e0b228b662c435bad85c3fdb8906b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Compare (FR) 0.32 (2014)(Martin Avison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Martin Avison",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "intergif",
+  "title": "InterGIF",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!InterGif"
+    ],
+    "dumps": [
+      {
+        "name": "InterGIF (FR) 5.01 (1997)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 30889,
+        "crc32": "87324abf",
+        "sha1": "fd53c28a2f34949c2b2cb811c5ebb7563190f004",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "InterGIF (FR) 6.01 - Source Code (1997)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 121503,
+        "crc32": "c4bfbcd5",
+        "sha1": "c10e6c30abb983eb56588feb6176e38f243ebd7b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "InterGIF (FR) 6.02 (1998)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 40642,
+        "crc32": "9c400733",
+        "sha1": "c94ffe0b450bbb7fc17d4af011185b49eb0dfc00",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "InterGIF (FR) 6.05 (1998)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 41968,
+        "crc32": "1f774ea3",
+        "sha1": "050ea6ef94f5c4d0a02e6323088f82a9e08acdfc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "InterGIF (FR) 6.07 (1999)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 65475,
+        "crc32": "99446671",
+        "sha1": "fd9add2385c2e93282daa350425088ba225fe653",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "InterGIF (FR) 6.08 (1999)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 42171,
+        "crc32": "60263161",
+        "sha1": "aca4dc0aa277fd48dc46f20683eec065eb16b8a2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "InterGIF (FR) 6.12 (2000)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 72830,
+        "crc32": "72220504",
+        "sha1": "e39dc763833d2db5174a966ff8992eaf23d3f8fd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "InterGIF (FR) 6.19 (2013)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 67151,
+        "crc32": "f5700156",
+        "sha1": "bb141b2c7c55eec520d038474a95c222059c0a3d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: InterGIF (FR) 5.01 (1997)(Peter Hartley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Peter Hartley",
+  "tags": [
+    "freeware"
+  ]
+}

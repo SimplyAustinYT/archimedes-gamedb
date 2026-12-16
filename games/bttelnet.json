@@ -1,0 +1,67 @@
+{
+  "id": "bttelnet",
+  "title": "BTTelnet",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BTTelnet"
+    ],
+    "dumps": [
+      {
+        "name": "BTTelnet (FR) 0.01 (2000)(Leo White).zip",
+        "format": "zip",
+        "size": 13736,
+        "crc32": "fb190e77",
+        "sha1": "fc27b46368c8f2887d17f7e0662a73b60189d3b1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BTTelnet (FR) 0.02 (1998)(Leo White).zip",
+        "format": "zip",
+        "size": 13720,
+        "crc32": "e71ae6f0",
+        "sha1": "c208582bfe32406fb98ad2e05d23547e1a27dfb9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BTTelnet (FR) 0.01 (2000)(Leo White).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Leo White",
+  "tags": [
+    "freeware"
+  ]
+}

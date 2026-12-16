@@ -1,0 +1,53 @@
+{
+  "id": "newchars",
+  "title": "NewChars",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NewChars"
+    ],
+    "dumps": [
+      {
+        "name": "NewChars (FR) 1.00 (1990)(Acorn Computer  & J RÖling).zip",
+        "format": "zip",
+        "size": 18615,
+        "crc32": "dbeaf9e3",
+        "sha1": "5afbf3c97e789bc8c1b330ff92e601ed76648046",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NewChars (FR) 1.00 (1990)(Acorn Computer  & J RÖling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Acorn Computer  & J RÖling",
+  "tags": [
+    "freeware"
+  ]
+}

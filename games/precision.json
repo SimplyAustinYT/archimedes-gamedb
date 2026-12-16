@@ -1,0 +1,47 @@
+{
+  "id": "precision",
+  "title": "Precision",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Precision (1996)(Open Sky Projects & Computer Concepts)(Artworks Add on).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b23a5d1a",
+        "sha1": "8b1e74089fd4e9adcc0bcc0bc335aad90419ecae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Precision (1996)(Open Sky Projects & Computer Concepts)(Artworks Add on).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Open Sky Projects & Computer Concepts"
+}

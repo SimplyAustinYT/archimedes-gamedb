@@ -1,0 +1,60 @@
+{
+  "id": "netfetch",
+  "title": "NetFetch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "NetFetch 32 1.32 (R-Comp)(2002).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "cfb46fc9",
+        "sha1": "f3238a483b896ff943d29d61c18e986d01c42f71",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NetFetch (FR) 1.30 (1998)(David Thomas).zip",
+        "format": "zip",
+        "size": 21276,
+        "crc32": "fd5fce3f",
+        "sha1": "c00862a051c4da33cc61191a8495ba7dd896537a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NetFetch 32 1.32 (R-Comp)(2002).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002
+}

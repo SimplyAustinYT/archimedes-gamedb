@@ -1,0 +1,53 @@
+{
+  "id": "multiaudio",
+  "title": "MultiAudio",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MultiAudio"
+    ],
+    "dumps": [
+      {
+        "name": "MultiAudio (FR) 1.00 (2016)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 753506,
+        "crc32": "c3263801",
+        "sha1": "5ada314c27ce0d56dc5e23afe4f80ebd135e4ba3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MultiAudio (FR) 1.00 (2016)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2016,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

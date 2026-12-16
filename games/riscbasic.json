@@ -1,0 +1,62 @@
+{
+  "id": "riscbasic",
+  "title": "RiscBASIC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Compiler"
+    ],
+    "dumps": [
+      {
+        "name": "RiscBASIC 3.07 (1992)(Silicon Vision).zip",
+        "format": "zip",
+        "size": 434168,
+        "crc32": "c74066b4",
+        "sha1": "107648d11a9703cfc6a2e738b6d986fc07e5c624",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RiscBASIC 3.25 (1995)(Silicon Vision).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6961fd2b",
+        "sha1": "23ab3e84e8d55a6da36340aa0f0ad563bd59cd15",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiscBASIC 3.07 (1992)(Silicon Vision).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Silicon Vision"
+}

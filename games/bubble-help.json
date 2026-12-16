@@ -1,0 +1,67 @@
+{
+  "id": "bubble-help",
+  "title": "Bubble Help",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "Bubble Help (FR) 2.02 (1994)(Miles Sabin).zip",
+        "format": "zip",
+        "size": 62813,
+        "crc32": "1e1f565e",
+        "sha1": "c7fd2549503aeb720426ff4d90fe104c889dfd53",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Bubble Help (FR) 2.11 (1995)(Miles Sabin).zip",
+        "format": "zip",
+        "size": 115065,
+        "crc32": "841e18f9",
+        "sha1": "33cc67aaa587d68e1c00fb37e124d8c7486deb4d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Bubble Help (FR) 2.02 (1994)(Miles Sabin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Miles Sabin",
+  "tags": [
+    "freeware"
+  ]
+}

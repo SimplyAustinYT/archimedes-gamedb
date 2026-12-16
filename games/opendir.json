@@ -1,0 +1,51 @@
+{
+  "id": "opendir",
+  "title": "OpenDir",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!OpenDir"
+    ],
+    "dumps": [
+      {
+        "name": "OpenDir (FR) ()(Tim Hill).zip",
+        "format": "zip",
+        "size": 11240,
+        "crc32": "f8d32bbb",
+        "sha1": "4f6de98f43d1916be972f48ae973946a55d102f2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: OpenDir (FR) ()(Tim Hill).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "filenuke",
+  "title": "FileNuke",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileNuke"
+    ],
+    "dumps": [
+      {
+        "name": "FileNuke (FR) 1.01 (2005)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 18489,
+        "crc32": "f00096b1",
+        "sha1": "f834650484d224951d01a0ef42fbc2c13e92493d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileNuke (FR) 1.01 (2005)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

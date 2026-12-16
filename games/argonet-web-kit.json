@@ -1,0 +1,53 @@
+{
+  "id": "argonet-web-kit",
+  "title": "Argonet Web Kit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!ReadMe!!"
+    ],
+    "dumps": [
+      {
+        "name": "Argonet Web Kit (FR) 3 (1996)(ArgoNet et al).zip",
+        "format": "zip",
+        "size": 165558,
+        "crc32": "753c9a9f",
+        "sha1": "1321d0e3d33fc81e8982260cf539e80faa4a37b6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Argonet Web Kit (FR) 3 (1996)(ArgoNet et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "ArgoNet et al",
+  "tags": [
+    "freeware"
+  ]
+}

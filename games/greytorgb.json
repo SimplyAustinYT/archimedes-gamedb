@@ -1,0 +1,53 @@
+{
+  "id": "greytorgb",
+  "title": "GreyToRGB",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GreyToRGB"
+    ],
+    "dumps": [
+      {
+        "name": "GreyToRGB (FR) 1.04 (1995)(David Thomas).zip",
+        "format": "zip",
+        "size": 19191,
+        "crc32": "0642cb71",
+        "sha1": "35718866a1d6bfe719712ba1d1c2854d3f69ee17",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GreyToRGB (FR) 1.04 (1995)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

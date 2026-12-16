@@ -1,0 +1,53 @@
+{
+  "id": "drawmerge",
+  "title": "DrawMerge",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawMerge"
+    ],
+    "dumps": [
+      {
+        "name": "DrawMerge (FR) 1.03 (1994)(Darren Salt).zip",
+        "format": "zip",
+        "size": 6682,
+        "crc32": "2ce61352",
+        "sha1": "fc643c48638db7d2d84d7442492afd47e9c0b40d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawMerge (FR) 1.03 (1994)(Darren Salt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Darren Salt",
+  "tags": [
+    "freeware"
+  ]
+}

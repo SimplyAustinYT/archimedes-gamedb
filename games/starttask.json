@@ -1,0 +1,49 @@
+{
+  "id": "starttask",
+  "title": "StartTask",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StartTask"
+    ],
+    "dumps": [
+      {
+        "name": "StartTask 0.81 (1989)(Martyn S Lovell).zip",
+        "format": "zip",
+        "size": 12255,
+        "crc32": "5996eeb6",
+        "sha1": "caec595d92e923d9196f50dd0decd00dd80a38f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StartTask 0.81 (1989)(Martyn S Lovell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Martyn S Lovell"
+}

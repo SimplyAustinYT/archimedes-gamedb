@@ -1,0 +1,51 @@
+{
+  "id": "ridiculous-rhymes",
+  "title": "Ridiculous Rhymes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Ridiculous Rhymes 1.26h (1996)(Sherston Software).iso.zip: Ridiculous Rhymes 1.26h (1996)(Sherston Software).iso",
+        "format": "iso",
+        "size": 146573312,
+        "crc32": "8d98158b",
+        "sha1": "fd11ca03f797719d8fd3269e65861edde4680c6f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Ridiculous Rhymes 1.26h (1996)(Sherston Software).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1996,
+  "publisher": "Sherston Software",
+  "tags": [
+    "cd-rom"
+  ]
+}

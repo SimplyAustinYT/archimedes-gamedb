@@ -1,0 +1,67 @@
+{
+  "id": "acidwarp",
+  "title": "AcidWarp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AcidWarp"
+    ],
+    "dumps": [
+      {
+        "name": "AcidWrap (FR) 1.00 (1994)(Jon Ribbens & DoggySoft).zip",
+        "format": "zip",
+        "size": 75128,
+        "crc32": "e8ffc46d",
+        "sha1": "f1a3f62f2a2e29b80194e771c457cda588b4cfab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AcidWarp (FR) 1.00 (1994)(Jon Ribbens).zip",
+        "format": "zip",
+        "size": 96960,
+        "crc32": "7e041c4d",
+        "sha1": "26610dba3606715ad893ac59d331bd486c90bef8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AcidWrap (FR) 1.00 (1994)(Jon Ribbens & DoggySoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Jon Ribbens & DoggySoft",
+  "tags": [
+    "freeware"
+  ]
+}

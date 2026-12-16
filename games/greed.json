@@ -1,0 +1,65 @@
+{
+  "id": "greed",
+  "title": "greed",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "greed (FR) 0.82+ BETA 1 sb4 (2001)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 74129,
+        "crc32": "0fa93168",
+        "sha1": "c0fe96c0227af0b9688799c0d1db51c5c844eee0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "greed (FR) 0.82+ BETA 1 sb4 - Source Code (2001)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 38456,
+        "crc32": "15a729e3",
+        "sha1": "ba7be3a5645785dd38ceab65174a486cf6c463ed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: greed (FR) 0.82+ BETA 1 sb4 (2001)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

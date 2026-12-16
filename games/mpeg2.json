@@ -1,0 +1,81 @@
+{
+  "id": "mpeg2",
+  "title": "MPEG2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MPEG2"
+    ],
+    "dumps": [
+      {
+        "name": "MPEG2 (FR) 1.04 (1997)(Peter Teichmann).zip",
+        "format": "zip",
+        "size": 50134,
+        "crc32": "ded7a16c",
+        "sha1": "94f4da08f3bf8860299ee94a3074b7b839861acb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MPEG2 (FR) 1.05 (1997)(Peter Teichmann).zip",
+        "format": "zip",
+        "size": 52453,
+        "crc32": "5c1a3d53",
+        "sha1": "727fc0fe99b90fa10ec42d6135f36b9a2295b631",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MPEG2 (FR) 1.06 (2000)(Peter Teichmann).zip",
+        "format": "zip",
+        "size": 72774,
+        "crc32": "f5964c5e",
+        "sha1": "510ff5192b03bb482bf4a0f7103be6d59802a0f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MPEG2 (FR) 1.04 (1997)(Peter Teichmann).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Peter Teichmann",
+  "tags": [
+    "freeware"
+  ]
+}

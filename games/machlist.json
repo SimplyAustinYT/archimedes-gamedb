@@ -1,0 +1,48 @@
+{
+  "id": "machlist",
+  "title": "MachList",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MachList"
+    ],
+    "dumps": [
+      {
+        "name": "MachList 2.02 (1992)().zip",
+        "format": "zip",
+        "size": 5990,
+        "crc32": "3c026f9d",
+        "sha1": "31590d37242be6f909c1d831d7372be72f55d9ce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MachList 2.02 (1992)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992
+}

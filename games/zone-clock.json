@@ -1,0 +1,49 @@
+{
+  "id": "zone-clock",
+  "title": "Zone Clock",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ZoneClock"
+    ],
+    "dumps": [
+      {
+        "name": "Zone Clock 1.01 (1990)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 11474,
+        "crc32": "8acc1e13",
+        "sha1": "b2c5c48d2dec32da546b6c65bbe65ac44a5fb26f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Zone Clock 1.01 (1990)(Alex Hopkins).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Alex Hopkins"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "fontselect",
+  "title": "FontSelect",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontSelect"
+    ],
+    "dumps": [
+      {
+        "name": "FontSelect (FR) 1.01b (2021)(Paul Sprangers).zip",
+        "format": "zip",
+        "size": 10434,
+        "crc32": "428d67ec",
+        "sha1": "5d11a59f59110652a18520b533b0ac9099afa8a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontSelect (FR) 1.01b (2021)(Paul Sprangers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Paul Sprangers",
+  "tags": [
+    "freeware"
+  ]
+}

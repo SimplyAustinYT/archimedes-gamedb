@@ -1,0 +1,53 @@
+{
+  "id": "dlmplay",
+  "title": "DLMplay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DLMplay"
+    ],
+    "dumps": [
+      {
+        "name": "DLMplay (FR) 0.01 (1998)(Keith Gaughan).zip",
+        "format": "zip",
+        "size": 19201,
+        "crc32": "811c8e55",
+        "sha1": "44fc4c0f9c6031497ceaed12a2056e33c9d74083",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DLMplay (FR) 0.01 (1998)(Keith Gaughan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Keith Gaughan",
+  "tags": [
+    "freeware"
+  ]
+}

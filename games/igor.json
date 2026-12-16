@@ -1,0 +1,53 @@
+{
+  "id": "igor",
+  "title": "Igor",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Igor"
+    ],
+    "dumps": [
+      {
+        "name": "Igor (FR) 0.01 (2005)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 68012,
+        "crc32": "c2d286d7",
+        "sha1": "344d2c3066920d4231e480fe2c2bff831dd61ad7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Igor (FR) 0.01 (2005)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "freeware"
+  ]
+}

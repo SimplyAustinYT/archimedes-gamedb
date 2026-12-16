@@ -1,0 +1,53 @@
+{
+  "id": "the-illustrated-holy-bible",
+  "title": "The Illustrated Holy Bible",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Bible"
+    ],
+    "dumps": [
+      {
+        "name": "Illustrated Holy Bible, The (FR) 1.25b (2007)(Animated Pixels & Paul Vigay)(Repack with program and data togehter).zip",
+        "format": "zip",
+        "size": 5049172,
+        "crc32": "da48d7ff",
+        "sha1": "bb95efe121950fdfaf56ae3a40168bef8e7bfc68",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Illustrated Holy Bible, The (FR) 1.25b (2007)(Animated Pixels & Paul Vigay)(Repack with program and data togehter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Animated Pixels & Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

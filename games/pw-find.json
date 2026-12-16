@@ -1,0 +1,49 @@
+{
+  "id": "pw-find",
+  "title": "PW_Find",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PW_Find"
+    ],
+    "dumps": [
+      {
+        "name": "PW_Find 1.00 (1990)(Leo Enticknap).zip",
+        "format": "zip",
+        "size": 3275,
+        "crc32": "2c655972",
+        "sha1": "90c7813437755ff08c3f51b34d816e756d46e527",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PW_Find 1.00 (1990)(Leo Enticknap).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Leo Enticknap"
+}

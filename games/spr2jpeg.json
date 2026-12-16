@@ -1,0 +1,53 @@
+{
+  "id": "spr2jpeg",
+  "title": "Spr2Jpeg",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Spr2Jpeg"
+    ],
+    "dumps": [
+      {
+        "name": "Spr2Jpeg (FR) 1.07 (1995)(David Rodgman).zip",
+        "format": "zip",
+        "size": 65073,
+        "crc32": "c519b21c",
+        "sha1": "dfc827e588e98c213885b72d205469178ce84d29",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spr2Jpeg (FR) 1.07 (1995)(David Rodgman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "David Rodgman",
+  "tags": [
+    "freeware"
+  ]
+}

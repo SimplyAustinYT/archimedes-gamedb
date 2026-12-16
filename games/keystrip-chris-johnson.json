@@ -1,0 +1,49 @@
+{
+  "id": "keystrip-chris-johnson",
+  "title": "KeyStrip (Chris Johnson)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!KeyStrip"
+    ],
+    "dumps": [
+      {
+        "name": "KeyStrip 1.00 (1989)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 12187,
+        "crc32": "cc800cc8",
+        "sha1": "089cfbda83545f22e1a8618a7128a26bbb0ce423",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KeyStrip 1.00 (1989)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Chris Johnson"
+}

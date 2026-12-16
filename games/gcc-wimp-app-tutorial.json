@@ -1,0 +1,138 @@
+{
+  "id": "gcc-wimp-app-tutorial",
+  "title": "GCC Wimp App Tutorial",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Compile"
+    ],
+    "dumps": [
+      {
+        "name": "Part 1 - WimpPoll.zip",
+        "format": "zip",
+        "size": 26991,
+        "crc32": "c185a212",
+        "sha1": "e1d37a62573a601a231e0773aa1602475c934d82",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Part 2 - Loader.zip",
+        "format": "zip",
+        "size": 32946,
+        "crc32": "9c4530f8",
+        "sha1": "0e8544abef57a46888471e60fe0e9cedcbe06642",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Part 3 - Iconbar.zip",
+        "format": "zip",
+        "size": 32894,
+        "crc32": "e004006b",
+        "sha1": "3f6d1ec2263def9d3645b1f52fe2c05661646d9e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Part 4 - Saver.zip",
+        "format": "zip",
+        "size": 35011,
+        "crc32": "ea1bdd0a",
+        "sha1": "cde0f52604e6c610b7b5d3649dbadda5e5df2cb3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Part 5 - WimpMenu.zip",
+        "format": "zip",
+        "size": 29009,
+        "crc32": "31b201d7",
+        "sha1": "08dc6d5e1de9c34f3a93d56a5982a3ca92c76ea4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Part 6 - WimpWin.zip",
+        "format": "zip",
+        "size": 67587,
+        "crc32": "61f35359",
+        "sha1": "71071c97a465b1b0b49d32d463ea5091f2d8cc0a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TapeFile.zip",
+        "format": "zip",
+        "size": 8837,
+        "crc32": "05c18df1",
+        "sha1": "4b32024121006fbd7664fd5e4ced629410818cda",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WimpClass.zip",
+        "format": "zip",
+        "size": 164121,
+        "crc32": "111f247c",
+        "sha1": "48fa115de56db9e2741ee736998267b772c6a627",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Part 1 - WimpPoll.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational"
+}

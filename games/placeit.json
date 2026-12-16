@@ -1,0 +1,49 @@
+{
+  "id": "placeit",
+  "title": "PlaceIt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PlaceIt"
+    ],
+    "dumps": [
+      {
+        "name": "PlaceIt 2.07 (1991)(Pop Mobility Freak).zip",
+        "format": "zip",
+        "size": 169857,
+        "crc32": "c80e5cb5",
+        "sha1": "1da69637367cdbd5fe776b93318ee96c0da202a5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PlaceIt 2.07 (1991)(Pop Mobility Freak).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Pop Mobility Freak"
+}

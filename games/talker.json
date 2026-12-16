@@ -1,0 +1,53 @@
+{
+  "id": "talker",
+  "title": "Talker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Talker"
+    ],
+    "dumps": [
+      {
+        "name": "Talker (FR) 0.23 (1998)(Jogu & Vulch).zip",
+        "format": "zip",
+        "size": 161492,
+        "crc32": "c05bf5e5",
+        "sha1": "ec69c3742cee0200048730978d43063e593d7697",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Talker (FR) 0.23 (1998)(Jogu & Vulch).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Jogu & Vulch",
+  "tags": [
+    "freeware"
+  ]
+}

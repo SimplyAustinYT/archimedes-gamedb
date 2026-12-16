@@ -1,0 +1,51 @@
+{
+  "id": "reggraph",
+  "title": "RegGraph",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!reggraph"
+    ],
+    "dumps": [
+      {
+        "name": "RegGraph (FR) 1.02 ()(Jan de Boer).zip",
+        "format": "zip",
+        "size": 567245,
+        "crc32": "92a142b5",
+        "sha1": "29c7fa7a7c8c8883ab4047ca9f96a7cebd70539e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RegGraph (FR) 1.02 ()(Jan de Boer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

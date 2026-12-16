@@ -1,0 +1,53 @@
+{
+  "id": "keymapper",
+  "title": "KeyMapper",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "KeyMapper (FR) 0.01 (2004)(James Peacock)(Requwires RISC OS 3.5 or later).zip",
+        "format": "zip",
+        "size": 1635,
+        "crc32": "a70267e1",
+        "sha1": "295d475e0b1bb9336553b64deb503981c7934bda",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KeyMapper (FR) 0.01 (2004)(James Peacock)(Requwires RISC OS 3.5 or later).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "James Peacock",
+  "tags": [
+    "freeware"
+  ]
+}

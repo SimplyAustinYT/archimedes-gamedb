@@ -1,0 +1,53 @@
+{
+  "id": "eazicopy",
+  "title": "EaziCopy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!EaziCopy"
+    ],
+    "dumps": [
+      {
+        "name": "EaziCopy (FR) 1.06 (1991)(Majid Anwar).zip",
+        "format": "zip",
+        "size": 10256,
+        "crc32": "383f08ae",
+        "sha1": "5ad149e3a813dad81879f705fa949c1adcd14a85",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EaziCopy (FR) 1.06 (1991)(Majid Anwar).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Majid Anwar",
+  "tags": [
+    "freeware"
+  ]
+}

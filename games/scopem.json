@@ -1,0 +1,53 @@
+{
+  "id": "scopem",
+  "title": "ScopeM+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ScopeM+"
+    ],
+    "dumps": [
+      {
+        "name": "ScopeM+ (FR) 1.40 (1998)(David A Brooks).zip",
+        "format": "zip",
+        "size": 27457,
+        "crc32": "dcd89c1c",
+        "sha1": "333b0171637d7840f11d3623b02a01b03e2c7ecb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ScopeM+ (FR) 1.40 (1998)(David A Brooks).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David A Brooks",
+  "tags": [
+    "freeware"
+  ]
+}

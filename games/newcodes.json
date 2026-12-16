@@ -1,0 +1,49 @@
+{
+  "id": "newcodes",
+  "title": "NewCodes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NewCodes"
+    ],
+    "dumps": [
+      {
+        "name": "NewCodes 1.00 (1990)(Darren Sillett).zip",
+        "format": "zip",
+        "size": 7031,
+        "crc32": "3a15b33c",
+        "sha1": "9ce59f4d86a625942a651be76dcb60d779a4c373",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NewCodes 1.00 (1990)(Darren Sillett).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Darren Sillett"
+}

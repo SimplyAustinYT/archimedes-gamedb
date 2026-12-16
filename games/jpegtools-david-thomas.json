@@ -1,0 +1,53 @@
+{
+  "id": "jpegtools-david-thomas",
+  "title": "JPEGTools David Thomas",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "JPEGTools (FR) - Source code (1995)(David Thomas et al).zip",
+        "format": "zip",
+        "size": 590988,
+        "crc32": "16d13c3f",
+        "sha1": "527d3547020e88c9936932f25035d5fb836604c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: JPEGTools (FR) - Source code (1995)(David Thomas et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "David Thomas et al",
+  "tags": [
+    "freeware"
+  ]
+}

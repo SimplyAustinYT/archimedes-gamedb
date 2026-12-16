@@ -1,0 +1,389 @@
+{
+  "id": "oslib",
+  "title": "OSLib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "OSLib (FR) 6.21 (2000)(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 891492,
+        "crc32": "e7fcf1fa",
+        "sha1": "e4051c20f33c983e86b03638e88250a6eb05bdd9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.80 ()(Jonathan Coxhead et al)(Requires gt 77 files per directory).zip",
+        "format": "zip",
+        "size": 1062198,
+        "crc32": "c7fb8a95",
+        "sha1": "b27d1a76dea52fb19e7cf6deaf06bf96db47aca2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.80 ()(Jonathan Coxhead et al)(cross compiler).zip",
+        "format": "zip",
+        "size": 1070789,
+        "crc32": "7a683792",
+        "sha1": "c1786f9b937caa598b3f8e7068a346efaa24ff2d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.80 ()(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 1070550,
+        "crc32": "70619c2c",
+        "sha1": "2496e647dffb0793b24e5e337e65311323b47c96",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.80 - Examples ()(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 31160,
+        "crc32": "ebe983aa",
+        "sha1": "6515de90d0517be2082da5d3d11e95b83726b36c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.80 - Source Code ()(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 827377,
+        "crc32": "b1335add",
+        "sha1": "1cdc34a9d64e3f678f4975d09dea448ca6e2d0a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.90 ()(Jonathan Coxhead et al)(Requires gt 77 files per directory).zip",
+        "format": "zip",
+        "size": 1064032,
+        "crc32": "21a31fdf",
+        "sha1": "55e9c7487db2a9518564bfe562aec26400810575",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.90 ()(Jonathan Coxhead et al)(cross compiler).zip",
+        "format": "zip",
+        "size": 1072624,
+        "crc32": "b0d7c4f7",
+        "sha1": "803bd6c47e0c68722260c5e5bd8736e0b2724480",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.90 ()(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 1072384,
+        "crc32": "5e7f1ad6",
+        "sha1": "a5bc5655d203dcf7616505ab28bd0b636afd155a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.90 - Examples ()(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 31152,
+        "crc32": "312eafef",
+        "sha1": "e91b5dccde6f736d194dd9d4f11223c6d3cbb63d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 6.90 - Source Code ()(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 828638,
+        "crc32": "6b4520ee",
+        "sha1": "58d8d8a4d1d2b9f4e89b4180c8d3c0cf95276e50",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 7.00 - Examples (2012)(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 75409,
+        "crc32": "4d295e38",
+        "sha1": "7770c2e4d9036f249491d98dc7acc87afe7e7281",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 7.00 - Source Code (2012)(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 826501,
+        "crc32": "130aa6e6",
+        "sha1": "106bcbee0c2883cba775d017363152ac6172094f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 7.00 - Vala Bindings (2012)(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 475958,
+        "crc32": "4f4ae63a",
+        "sha1": "737a36df359b1633a31111b046e9a6ab093ff0eb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 7.00 -aof (2012)(Jonathan Coxhead et al)(AcornNorcroft and GCCSDK GCC 3.4.x).zip",
+        "format": "zip",
+        "size": 1167088,
+        "crc32": "2e5af19a",
+        "sha1": "3679ae8a2943edc6a9f9ce04e56295439da9f3a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 7.00 -elf-scl-app-hardfloat (2012)(Jonathan Coxhead et al)(GCCSDK GCC 4.x using SharedCLibrary application (hard-float)).zip",
+        "format": "zip",
+        "size": 1165632,
+        "crc32": "6146b376",
+        "sha1": "5cd1cea2073a805730c7abfd8543a8c5db32c238",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 7.00 -elf-scl-mod-hardfloat (2012)(Jonathan Coxhead et al)(GCCSDK GCC 4.x using SharedCLibrary module (hard-float)).zip",
+        "format": "zip",
+        "size": 1165565,
+        "crc32": "be7a5682",
+        "sha1": "d1136f3924a01872e1a8c6856988e832ac58bfbb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLib (FR) 7.00 -elf-unixlib-softfloat (2012)(Jonathan Coxhead et al)(GCCSDK GCC 4.x using UnixLib (soft-float)).zip",
+        "format": "zip",
+        "size": 1165665,
+        "crc32": "dd1d0583",
+        "sha1": "f111a4d1ed38a0bf192641967f88498e4412d24f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLibSupport (FR) 6.70 ()(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 29766,
+        "crc32": "19b2f124",
+        "sha1": "c84089f15204976a028ae790b7def99dd79c3d07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLibSupport (FR) 6.80 ()(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 38200,
+        "crc32": "6fc68b01",
+        "sha1": "f91914eb30a26ad9548760a8fc10d055cdb75547",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLibSupport (FR) 6.90 ()(Jonathan Coxhead et al).zip",
+        "format": "zip",
+        "size": 31173,
+        "crc32": "a04b239a",
+        "sha1": "da80490c906eb88bf2236fd78009731b925dff94",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLibSupport (FR) 7.00 -aof  (2012)(Jonathan Coxhead et al)(AcornNorcroft and GCCSDK GCC 3.4.x).zip",
+        "format": "zip",
+        "size": 78051,
+        "crc32": "09fa8a04",
+        "sha1": "792e16415c37dc5172bef3e7f9362870f5fe3fc5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLibSupport (FR) 7.00 -elf-scl-app-hardfloat (2012)(Jonathan Coxhead et al)(GCCSDK GCC 4.x using SharedCLibrary application (hard-float)).zip",
+        "format": "zip",
+        "size": 78742,
+        "crc32": "f1ff6554",
+        "sha1": "c538deefb6f6650cf84d121a8db52f2e45d68ca0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLibSupport (FR) 7.00 -elf-scl-mod-hardfloat (2012)(Jonathan Coxhead et al)(GCCSDK GCC 4.x using SharedCLibrary module (hard-float)).zip",
+        "format": "zip",
+        "size": 78567,
+        "crc32": "d544d890",
+        "sha1": "e7060597ae514247d5320da1580993244cfaf2c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OSLibSupport (FR) 7.00 -elf-unixlib-softfloat (2012)(Jonathan Coxhead et al)(GCCSDK GCC 4.x using UnixLib (soft-float)).zip",
+        "format": "zip",
+        "size": 78719,
+        "crc32": "e4ec1d64",
+        "sha1": "01fa6c26376385e50346ae7424dafb491dd18618",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: OSLib (FR) 6.21 (2000)(Jonathan Coxhead et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Jonathan Coxhead et al",
+  "tags": [
+    "freeware"
+  ]
+}

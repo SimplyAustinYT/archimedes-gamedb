@@ -1,0 +1,49 @@
+{
+  "id": "indices",
+  "title": "Indices³",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Indices3"
+    ],
+    "dumps": [
+      {
+        "name": "Indices³ 0.80 (1993)(Tracy & Svlad).zip",
+        "format": "zip",
+        "size": 50900,
+        "crc32": "4fcf6728",
+        "sha1": "6e679de5ed0766e0f7aef2bd90226b7bc431f0e2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Indices³ 0.80 (1993)(Tracy & Svlad).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Tracy & Svlad"
+}

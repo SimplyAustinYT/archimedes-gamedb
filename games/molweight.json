@@ -1,0 +1,53 @@
+{
+  "id": "molweight",
+  "title": "MolWeight",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MolWeight"
+    ],
+    "dumps": [
+      {
+        "name": "MolWeight (FR) 1.33 (2002)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 39807,
+        "crc32": "a36c52bb",
+        "sha1": "410654d40b3b85eb5370893f7341cfe1a81b88e6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MolWeight (FR) 1.33 (2002)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "possum",
+  "title": "Possum",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!possum"
+    ],
+    "dumps": [
+      {
+        "name": "Possum (FR) 1.12 (1997)(Peter Gaunt).zip",
+        "format": "zip",
+        "size": 17873,
+        "crc32": "5ad40687",
+        "sha1": "ec09d07d1fa468509a160c48117e6d6dc41fdebc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Possum (FR) 1.12 (1997)(Peter Gaunt).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Peter Gaunt",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

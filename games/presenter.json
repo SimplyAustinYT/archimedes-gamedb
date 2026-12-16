@@ -1,0 +1,62 @@
+{
+  "id": "presenter",
+  "title": "Presenter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CSVformat"
+    ],
+    "dumps": [
+      {
+        "name": "Presenter 2.0 (1989)(Software Solutions - Lingenuity).zip",
+        "format": "zip",
+        "size": 272333,
+        "crc32": "37c66079",
+        "sha1": "4cd735fd859aaf7c797289d2e8c6181e1aeac6d5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Presenter 2.01 (1989)(Software Solutions - Lingenuity).zip",
+        "format": "zip",
+        "size": 61022,
+        "crc32": "151907f5",
+        "sha1": "80c7f878ad128cb22c8be87cf9c594a445b1ec1e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Presenter 2.0 (1989)(Software Solutions - Lingenuity).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Software Solutions - Lingenuity"
+}

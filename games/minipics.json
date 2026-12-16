@@ -1,0 +1,53 @@
+{
+  "id": "minipics",
+  "title": "MiniPics",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MiniPics+"
+    ],
+    "dumps": [
+      {
+        "name": "MiniPics (FR) 1.00 (1998)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 7540,
+        "crc32": "cbad7c75",
+        "sha1": "15e2273376f47676490027ed76147ce9afaae2de",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MiniPics (FR) 1.00 (1998)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

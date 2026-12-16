@@ -1,0 +1,53 @@
+{
+  "id": "findfiles",
+  "title": "FindFiles",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FindFiles"
+    ],
+    "dumps": [
+      {
+        "name": "FindFiles (FR) 1.05 (1996)(Justin Fletcher).zip",
+        "format": "zip",
+        "size": 29206,
+        "crc32": "76c68c8d",
+        "sha1": "ffb41bb9f0417541d117cc2deac865ceaf63716b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FindFiles (FR) 1.05 (1996)(Justin Fletcher).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Justin Fletcher",
+  "tags": [
+    "freeware"
+  ]
+}

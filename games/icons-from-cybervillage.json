@@ -1,0 +1,50 @@
+{
+  "id": "icons-from-cybervillage",
+  "title": "Icons from Cybervillage",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Icons from Cybervillages (FR) ()().zip",
+        "format": "zip",
+        "size": 160032,
+        "crc32": "83c624d8",
+        "sha1": "4708a72836d1a5cf6c6ab4b5c00e8159e3cf143a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Icons from Cybervillages (FR) ()().zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme",
+    "freeware"
+  ]
+}

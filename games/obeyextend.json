@@ -1,0 +1,51 @@
+{
+  "id": "obeyextend",
+  "title": "ObeyExtend",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ObeyExtend (FR) 1.10 (1998)(Mark Seaborn).zip",
+        "format": "zip",
+        "size": 49701,
+        "crc32": "abc2d341",
+        "sha1": "f8a6445e1dc29631c04eaa80417d79db12a03ce8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ObeyExtend (FR) 1.10 (1998)(Mark Seaborn).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Mark Seaborn",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "arttospr",
+  "title": "ArtToSpr",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArtToSpr"
+    ],
+    "dumps": [
+      {
+        "name": "ArtToSpr (FR) 2.21 (2003)(Tony Houghton)(Requires AWViewer).zip",
+        "format": "zip",
+        "size": 31955,
+        "crc32": "4ade30d1",
+        "sha1": "b5b5bb6947626bca912ca12bad1cedce153898a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArtToSpr (FR) 2.21 - Source Code (2003)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 47600,
+        "crc32": "0273983e",
+        "sha1": "2668755f9dc67dda003d1ea732adb7e959ce5b0b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArtToSpr (FR) 2.21 (2003)(Tony Houghton)(Requires AWViewer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Tony Houghton",
+  "tags": [
+    "freeware"
+  ]
+}

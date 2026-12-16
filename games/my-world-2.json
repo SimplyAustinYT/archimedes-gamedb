@@ -1,0 +1,90 @@
+{
+  "id": "my-world-2",
+  "title": "My World 2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "My World 2 (1992)(SEMERC)(Disk 1 of 4).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "d3ce8435",
+        "sha1": "a6a4d02bcefd3d1463a516bc90bab4c7a7b6ec80",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "My World 2 (1992)(SEMERC)(Disk 2 of 4).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "40045584",
+        "sha1": "739ffc2b138974e63d991a355db02ccab383b7bf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "My World 2 (1992)(SEMERC)(Disk 3 of 4).hfe",
+        "format": "hfe",
+        "size": 2063360,
+        "crc32": "746606a5",
+        "sha1": "6ad2a86ae0b9ede8781d8901c0b8a4345939f835",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 3
+      },
+      {
+        "name": "My World 2 (1992)(SEMERC)(Disk 4 of 4).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "7522bf2c",
+        "sha1": "bd530895369dced9c6f65415b92cca2e2e8bf321",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 4
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: My World 2 (1992)(SEMERC)(Disk 1 of 4).hfe",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1992,
+  "publisher": "SEMERC"
+}

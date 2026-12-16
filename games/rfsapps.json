@@ -1,0 +1,53 @@
+{
+  "id": "rfsapps",
+  "title": "RFSApps",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RFSApps"
+    ],
+    "dumps": [
+      {
+        "name": "RFSApps (FR) 0.92 (2006)(Steve Drain).zip",
+        "format": "zip",
+        "size": 5363,
+        "crc32": "eacbf76b",
+        "sha1": "c4b6953bfbadb9f0544e226168becb363ef6f1cd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RFSApps (FR) 0.92 (2006)(Steve Drain).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "Steve Drain",
+  "tags": [
+    "freeware"
+  ]
+}

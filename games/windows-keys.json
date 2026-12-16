@@ -1,0 +1,67 @@
+{
+  "id": "windows-keys",
+  "title": "Windows Keys",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WinKeys"
+    ],
+    "dumps": [
+      {
+        "name": "Windows Keys (FR) 0.23 (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 18766,
+        "crc32": "c446e9b8",
+        "sha1": "ea5f28d6ec9f8357c5b45b0e3da9cba1d239b115",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Windows Keys (FR) 0.23 - Source Code (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 20420,
+        "crc32": "37c810ad",
+        "sha1": "99dd5d3907c5a3c1375e5586371eb7a6737f66e5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Windows Keys (FR) 0.23 (2014)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

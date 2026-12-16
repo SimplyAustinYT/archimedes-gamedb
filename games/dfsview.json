@@ -1,0 +1,49 @@
+{
+  "id": "dfsview",
+  "title": "DFSView",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DFSView"
+    ],
+    "dumps": [
+      {
+        "name": "DFSView 1.00 (1989)(Merlyn Kline).zip",
+        "format": "zip",
+        "size": 10577,
+        "crc32": "a06bfaa5",
+        "sha1": "ed813995a4621fe8453e8a7397193e3af1ee7c0f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DFSView 1.00 (1989)(Merlyn Kline).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Merlyn Kline"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "titlemenu",
+  "title": "TitleMenu",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TitleMenu"
+    ],
+    "dumps": [
+      {
+        "name": "TitleMenu (FR) 3.04 (2003)(Vincent Lefèvre).zip",
+        "format": "zip",
+        "size": 23375,
+        "crc32": "54ccb73c",
+        "sha1": "a434abaa8d2535282ae13541a9d24f0887004b23",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TitleMenu (FR) 3.04 (2003)(Vincent Lefèvre).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Vincent Lefèvre",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "jpeg2spr",
+  "title": "Jpeg2Spr",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "Jpeg2Spr (FR) 1.11 (2003)(Tony Houghton)(Requires SpriteExtend).zip",
+        "format": "zip",
+        "size": 14753,
+        "crc32": "5ee47751",
+        "sha1": "963adb1fce62ac4351dfd478e993164c4def1d12",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Jpeg2Spr (FR) 1.11 (2003)(Tony Houghton)(Requires SpriteExtend).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Tony Houghton",
+  "tags": [
+    "freeware"
+  ]
+}

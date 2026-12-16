@@ -1,0 +1,53 @@
+{
+  "id": "keywindow",
+  "title": "KeyWindow",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!KeyWindow"
+    ],
+    "dumps": [
+      {
+        "name": "KeyWindow (FR) 1.63 (2002)(Richard Hallas).zip",
+        "format": "zip",
+        "size": 88429,
+        "crc32": "65756a8d",
+        "sha1": "8ae3626091a2f3d277f12a999311ae353f262dce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KeyWindow (FR) 1.63 (2002)(Richard Hallas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Richard Hallas",
+  "tags": [
+    "freeware"
+  ]
+}

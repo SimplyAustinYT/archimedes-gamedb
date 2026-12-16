@@ -1,0 +1,53 @@
+{
+  "id": "superbooter",
+  "title": "SuperBooter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "SuperBooter (FR) 7.25e (1996)(Marc Warne).zip",
+        "format": "zip",
+        "size": 56704,
+        "crc32": "54e14c5e",
+        "sha1": "0f31fe66e782eba50e6cbe9aca9aa03e1eda6841",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SuperBooter (FR) 7.25e (1996)(Marc Warne).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Marc Warne",
+  "tags": [
+    "freeware"
+  ]
+}

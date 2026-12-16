@@ -1,0 +1,73 @@
+{
+  "id": "fontfx",
+  "title": "FontFX",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "FontFX 4.08 (1990)(Data Store Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "405a1c0d",
+        "sha1": "0a74b0dde5126ee4e124bb25254112fd2f43031a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FontFX 6.02R (1998)(Data Store Software).zip",
+        "format": "zip",
+        "size": 148509,
+        "crc32": "91153e4b",
+        "sha1": "920df4c2114a8212bfa9858d62402fedef7624fe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FontFx 5.05 (1992)(Data Store Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "225565f3",
+        "sha1": "26c4baae588c98fd8cb3994ed30bdf6230d661c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontFX 4.08 (1990)(Data Store Software).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Data Store Software"
+}

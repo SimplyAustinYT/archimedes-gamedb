@@ -1,0 +1,49 @@
+{
+  "id": "locksmith",
+  "title": "LockSmith",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LockSmith"
+    ],
+    "dumps": [
+      {
+        "name": "LockSmith 2.41 (1990)(SRM Software).zip",
+        "format": "zip",
+        "size": 8289,
+        "crc32": "bdde5453",
+        "sha1": "82a9b3f913aade0558791ca2a116a8b62681e520",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LockSmith 2.41 (1990)(SRM Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "SRM Software"
+}

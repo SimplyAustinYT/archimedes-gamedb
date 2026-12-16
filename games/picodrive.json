@@ -1,0 +1,93 @@
+{
+  "id": "picodrive",
+  "title": "PicoDrive",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PicoDrive"
+    ],
+    "dumps": [
+      {
+        "name": "PicoDrive (FR) 0.10 ()(PicoDrive authors).zip",
+        "format": "zip",
+        "size": 184875,
+        "crc32": "11ae5acd",
+        "sha1": "49de68a67530470a2b9f9e9091029cf7d0a6d935",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PicoDrive (FR) 0.10 - Source Code ()(PicoDrive authors).zip",
+        "format": "zip",
+        "size": 206646,
+        "crc32": "14466e2a",
+        "sha1": "da0fe87104e6260ab77e365cd8f0e741a09bbac8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PicoDrive (FR) 0.11 ()(PicoDrive authors).zip",
+        "format": "zip",
+        "size": 185215,
+        "crc32": "1e549f51",
+        "sha1": "b2db69ea8f1d65317f443cd439fff6dd5614a55a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PicoDrive (FR) 0.11 - Source Code ()(PicoDrive authors).zip",
+        "format": "zip",
+        "size": 207048,
+        "crc32": "fee8f219",
+        "sha1": "1a410d7cd1ef4839a023c784772f2b839521994c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PicoDrive (FR) 0.10 ()(PicoDrive authors).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

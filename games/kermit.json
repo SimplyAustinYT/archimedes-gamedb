@@ -1,0 +1,64 @@
+{
+  "id": "kermit",
+  "title": "Kermit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Kermit (1988)(David Pilling).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "25f281d2",
+        "sha1": "ee89a6f970d3da84ecf9dcf7061ad6d5d80a4f55",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Kermit (FR) 1.06 (2002)(David Pilling).zip",
+        "format": "zip",
+        "size": 54409,
+        "crc32": "c60d08ad",
+        "sha1": "06f6345bee95fa945b6d60f372fead17bcdba760",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Kermit (1988)(David Pilling).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

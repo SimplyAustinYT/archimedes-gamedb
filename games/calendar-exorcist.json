@@ -1,0 +1,49 @@
+{
+  "id": "calendar-exorcist",
+  "title": "Calendar (Exorcist)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Calender"
+    ],
+    "dumps": [
+      {
+        "name": "Calendar 2.10 (1989)(Exorcist).zip",
+        "format": "zip",
+        "size": 5299,
+        "crc32": "090a24b3",
+        "sha1": "9e26ee746fe2b05daacb47c555b3270bda7bd706",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Calendar 2.10 (1989)(Exorcist).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Exorcist"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "grabber",
+  "title": "Grabber",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Grabber"
+    ],
+    "dumps": [
+      {
+        "name": "Grabber (FR) 1.03 (1993)(G J Lee).zip",
+        "format": "zip",
+        "size": 12436,
+        "crc32": "54f74c48",
+        "sha1": "9204b1cfb6b7654e89afd79a81db488c4d077f2c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Grabber (FR) 1.03 (1993)(G J Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "G J Lee",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "rinetd",
+  "title": "rinetd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "rinetd (FR) 0.62-sb3 (2003)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 53183,
+        "crc32": "91b8c2b5",
+        "sha1": "db5bff40f067f3070823a236b789f8c6aab76705",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "rinetd (FR) 0.62-sb3 - Source Code (2003)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 28816,
+        "crc32": "5a026987",
+        "sha1": "19f4590d1c6e5a1937b8271664c0c59f72a28bbb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: rinetd (FR) 0.62-sb3 (2003)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "dread-dragon-droom-2",
+  "title": "Dread Dragon Droom",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DROOM"
+    ],
+    "dumps": [
+      {
+        "name": "Dread Dragon Droom ()().zip",
+        "format": "zip",
+        "size": 224197,
+        "crc32": "209c5a76",
+        "sha1": "e47f9f1b507e738471beca505cc340387235f772",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dread Dragon Droom ()().zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational"
+}

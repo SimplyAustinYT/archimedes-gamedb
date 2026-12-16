@@ -1,0 +1,46 @@
+{
+  "id": "numbertime-in-numberland",
+  "title": "Numbertime in Numberland",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Numbertime in Numberland 1.03 (1995) (Logotron and BBC).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f8b5ac7d",
+        "sha1": "8345163d7a35b8293d0aabe4f70015cd27904077",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Numbertime in Numberland 1.03 (1995) (Logotron and BBC).adf",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1995
+}

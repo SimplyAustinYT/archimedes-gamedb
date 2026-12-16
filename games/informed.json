@@ -1,0 +1,53 @@
+{
+  "id": "informed",
+  "title": "informED",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!InformED3"
+    ],
+    "dumps": [
+      {
+        "name": "informED (FR) 3,31 (2015)(3QD Developments).zip",
+        "format": "zip",
+        "size": 100017,
+        "crc32": "54ad5a16",
+        "sha1": "33c53fdcd13ba050d4148d34cbe143ad1635dbbd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: informED (FR) 3,31 (2015)(3QD Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "3QD Developments",
+  "tags": [
+    "freeware"
+  ]
+}

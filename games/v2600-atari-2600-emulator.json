@@ -1,0 +1,51 @@
+{
+  "id": "v2600-atari-2600-emulator",
+  "title": "v2600 (Atari 2600 emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!v2600"
+    ],
+    "dumps": [
+      {
+        "name": "v2600 (FR) 0.81 ()()(includes source code).zip",
+        "format": "zip",
+        "size": 183623,
+        "crc32": "8e7eb9b9",
+        "sha1": "2e835f54a6fb0751e5ed4c3dbdfe8cc238c537fa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: v2600 (FR) 0.81 ()()(includes source code).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

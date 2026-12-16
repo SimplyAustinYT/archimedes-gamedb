@@ -1,0 +1,49 @@
+{
+  "id": "forth",
+  "title": "FORTH",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FORTH"
+    ],
+    "dumps": [
+      {
+        "name": "FORTH 1.10 (1989)(Mike Atkinson).zip",
+        "format": "zip",
+        "size": 25900,
+        "crc32": "7cdccb00",
+        "sha1": "5b8fb7d2ef1258ebe11648b5633a6c3961a1bad7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FORTH 1.10 (1989)(Mike Atkinson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Mike Atkinson"
+}

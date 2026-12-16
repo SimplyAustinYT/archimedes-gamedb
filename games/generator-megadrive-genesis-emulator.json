@@ -1,0 +1,51 @@
+{
+  "id": "generator-megadrive-genesis-emulator",
+  "title": "Generator (Megadrive-Genesis emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Generator (FR) 0.16 (2000)(David McEwan).zip",
+        "format": "zip",
+        "size": 210580,
+        "crc32": "acd405d7",
+        "sha1": "bb9be68182170ca81e9d02eb3320caec0f46bb1b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Generator (FR) 0.16 (2000)(David McEwan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "David McEwan",
+  "tags": [
+    "freeware"
+  ]
+}

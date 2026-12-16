@@ -1,0 +1,67 @@
+{
+  "id": "wimppoly",
+  "title": "WimpPoly",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WimpPoly"
+    ],
+    "dumps": [
+      {
+        "name": "WimpPoly (FR) 2.00 (1992)(K M Crennell).zip",
+        "format": "zip",
+        "size": 340816,
+        "crc32": "4df1cafd",
+        "sha1": "e689bb4206a7dd9cf09ffa4f10a035969998cd55",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WimpPoly (FR) 2.01 (1993)(K M Crennell).zip",
+        "format": "zip",
+        "size": 365906,
+        "crc32": "00822859",
+        "sha1": "c02193ee432d276f6392fcdf58b09ef6b0ac6dfd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WimpPoly (FR) 2.00 (1992)(K M Crennell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "K M Crennell",
+  "tags": [
+    "freeware"
+  ]
+}

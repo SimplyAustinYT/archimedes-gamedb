@@ -1,0 +1,49 @@
+{
+  "id": "fileex",
+  "title": "FileEx",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileEx"
+    ],
+    "dumps": [
+      {
+        "name": "FileEx 2.10 (1998)(The Event Horizon).zip",
+        "format": "zip",
+        "size": 83059,
+        "crc32": "85092e0f",
+        "sha1": "4dfdd6320adbd39b8cb864fd044f6b49a1f98e91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileEx 2.10 (1998)(The Event Horizon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "The Event Horizon"
+}

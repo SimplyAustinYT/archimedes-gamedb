@@ -1,0 +1,48 @@
+{
+  "id": "pendown-plus",
+  "title": "PenDown Plus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fonts"
+    ],
+    "dumps": [
+      {
+        "name": "PenDown Plus (1.13)(1992).zip",
+        "format": "zip",
+        "size": 573038,
+        "crc32": "fe2288a8",
+        "sha1": "5530f9aaf99cb9d8d523d9d43d49bb1e46967826",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PenDown Plus (1.13)(1992).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992
+}

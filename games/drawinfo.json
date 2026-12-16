@@ -1,0 +1,49 @@
+{
+  "id": "drawinfo",
+  "title": "DrawInfo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawInfo"
+    ],
+    "dumps": [
+      {
+        "name": "DrawInfo 0.02 (1989)(Alastair France).zip",
+        "format": "zip",
+        "size": 2694,
+        "crc32": "2c9ea02b",
+        "sha1": "4b5a49f0bb6c6442aba676d8cf16895db47f7de5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawInfo 0.02 (1989)(Alastair France).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Alastair France"
+}

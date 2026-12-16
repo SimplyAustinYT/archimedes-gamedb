@@ -1,0 +1,53 @@
+{
+  "id": "webite-demo",
+  "title": "Webite Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Webite"
+    ],
+    "dumps": [
+      {
+        "name": "Webite Demo 1.23 (1995)(DoggySoft).zip",
+        "format": "zip",
+        "size": 146155,
+        "crc32": "28e9c535",
+        "sha1": "1a119a571b840efdbf51f84f8eefe64a33bf30e2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Webite Demo 1.23 (1995)(DoggySoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "DoggySoft",
+  "tags": [
+    "freeware"
+  ]
+}

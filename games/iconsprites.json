@@ -1,0 +1,67 @@
+{
+  "id": "iconsprites",
+  "title": "IconSprites",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IconSprites"
+    ],
+    "dumps": [
+      {
+        "name": "IconSprites (FR) 0.01 (2001)(Richard Butler).zip",
+        "format": "zip",
+        "size": 5845,
+        "crc32": "5c11fc4d",
+        "sha1": "be56049f61521f83f9f5092782d1b840ec0f7404",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "IconSprites (FR) 0.01 - Source Code (2001)(Richard Butler).zip",
+        "format": "zip",
+        "size": 8256,
+        "crc32": "38d47e5f",
+        "sha1": "3b4eb4a9c55907540d1e80de42c6fa49a3697292",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IconSprites (FR) 0.01 (2001)(Richard Butler).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Richard Butler",
+  "tags": [
+    "freeware"
+  ]
+}

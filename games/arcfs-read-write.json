@@ -1,0 +1,75 @@
+{
+  "id": "arcfs-read-write",
+  "title": "ArcFS read-write",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArcFSr/w"
+    ],
+    "dumps": [
+      {
+        "name": "ArcFS read-write 2.26 (1994)(Software 42 - Vertical Twist).zip",
+        "format": "zip",
+        "size": 201002,
+        "crc32": "298780ce",
+        "sha1": "ebf57131711e208a79269495422d63b26758d8a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFS read-write 2.52 (1994)(Software 42 - Vertical Twist).zip",
+        "format": "zip",
+        "size": 34808,
+        "crc32": "a06193d2",
+        "sha1": "24672f200d7d650db7542c0ea233964aa46b2d48",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFS read-write 2.56 (1996)(Software 42 - Vertical Twist).zip",
+        "format": "zip",
+        "size": 35417,
+        "crc32": "7ec1d1e3",
+        "sha1": "bff2a91326ff47b5de8f3cd2fc8208b6cd0f1d20",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArcFS read-write 2.26 (1994)(Software 42 - Vertical Twist).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Software 42 - Vertical Twist"
+}

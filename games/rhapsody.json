@@ -33,6 +33,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Rhapsody 1.00 (1990)(Clares Micro Supplies).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f8ba2d4e",
+        "sha1": "671c69a0374f86a412260e1df877a1ef19cd6fdf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -41,6 +54,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

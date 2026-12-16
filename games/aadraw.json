@@ -1,0 +1,53 @@
+{
+  "id": "aadraw",
+  "title": "AADraw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AADraw"
+    ],
+    "dumps": [
+      {
+        "name": "AADraw (FR) 1.00FE (1997)(Peter Hartley & Alasdair MacDiarmid).zip",
+        "format": "zip",
+        "size": 22638,
+        "crc32": "944883a8",
+        "sha1": "66aa8a6d5613a10c04e77d722a185410dc2d7d50",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AADraw (FR) 1.00FE (1997)(Peter Hartley & Alasdair MacDiarmid).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Peter Hartley & Alasdair MacDiarmid",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "q-lock",
+  "title": "Q-Lock",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Q-Lock (FR) 1.5.1a (2014)(Nat Queen).zip",
+        "format": "zip",
+        "size": 205848,
+        "crc32": "b954f4a0",
+        "sha1": "0eb1dcb91ac731a3e7d7a0d811ec45d1285053fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Q-Lock (FR) 1.5.1a - Virtual Acorn version (2014)(Nat Queen).zip",
+        "format": "zip",
+        "size": 197482,
+        "crc32": "3db9336d",
+        "sha1": "fcdda4d5d5e6d12bc00a8073a38d77b5c2f8eb8f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Q-Lock (FR) 1.5.1a (2014)(Nat Queen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Nat Queen",
+  "tags": [
+    "freeware"
+  ]
+}

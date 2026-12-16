@@ -1,0 +1,53 @@
+{
+  "id": "printertx",
+  "title": "PrinterTx",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Printertx"
+    ],
+    "dumps": [
+      {
+        "name": "PrinterTx (FR) 2.04 (1990)(Nigel Gent).zip",
+        "format": "zip",
+        "size": 10001,
+        "crc32": "01f61fbf",
+        "sha1": "1cde5c1c9b796e7cc9a8aeb46d0bba326dfdb2fe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PrinterTx (FR) 2.04 (1990)(Nigel Gent).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Nigel Gent",
+  "tags": [
+    "freeware"
+  ]
+}

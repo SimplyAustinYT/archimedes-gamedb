@@ -1,0 +1,53 @@
+{
+  "id": "eclipse-product-database",
+  "title": "Eclipse Product Database",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Eclipse"
+    ],
+    "dumps": [
+      {
+        "name": "Eclipse Product Database (FR) (1995)(Eclipse).zip",
+        "format": "zip",
+        "size": 1286102,
+        "crc32": "e03b81ae",
+        "sha1": "d7333b08664a38711777b6f991c043124ef3753b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Eclipse Product Database (FR) (1995)(Eclipse).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Eclipse",
+  "tags": [
+    "freeware"
+  ]
+}

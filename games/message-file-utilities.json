@@ -1,0 +1,63 @@
+{
+  "id": "message-file-utilities",
+  "title": "Message File Utilities",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Message File Utilities (FR) ()(Richard Atterer).zip",
+        "format": "zip",
+        "size": 6094,
+        "crc32": "df67c082",
+        "sha1": "f92cff68cb77d0c0f6540e29ff6aa40c8e9a3bc6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Message File Utilities (FR) - Source Code ()(Richard Atterer).zip",
+        "format": "zip",
+        "size": 2658,
+        "crc32": "a5d1e237",
+        "sha1": "b7e17b0805d43dd2427787c9615249a12ab8dad8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Message File Utilities (FR) ()(Richard Atterer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

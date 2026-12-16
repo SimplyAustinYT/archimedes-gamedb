@@ -1,0 +1,49 @@
+{
+  "id": "worktop",
+  "title": "WorkTop",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WorkTop"
+    ],
+    "dumps": [
+      {
+        "name": "WorkTop 1.15 (1998)(Graham Crow).zip",
+        "format": "zip",
+        "size": 181445,
+        "crc32": "8138e45b",
+        "sha1": "e3df8f54371b864155793c227d1c8cea35a8be14",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WorkTop 1.15 (1998)(Graham Crow).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Graham Crow"
+}

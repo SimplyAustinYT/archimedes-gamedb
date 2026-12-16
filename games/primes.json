@@ -1,0 +1,65 @@
+{
+  "id": "primes",
+  "title": "Primes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Primes"
+    ],
+    "dumps": [
+      {
+        "name": "Primes (FR) ()(Jan de Boer).zip",
+        "format": "zip",
+        "size": 55599,
+        "crc32": "0dc2e2b6",
+        "sha1": "1404647a36b49340db2d73acbc5b3d56460eb74a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Primes+ (FR) 2.00 (2021)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 15559,
+        "crc32": "352c05e9",
+        "sha1": "15c0653af053c63611b69b3a9d6d106d22f9a9bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Primes (FR) ()(Jan de Boer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

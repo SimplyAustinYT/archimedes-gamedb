@@ -1,0 +1,67 @@
+{
+  "id": "free-memory",
+  "title": "Free Memory",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FreeMem"
+    ],
+    "dumps": [
+      {
+        "name": "Free Memory (FR) 0.02 (2002)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 5202,
+        "crc32": "7884e13e",
+        "sha1": "ec5535aa81d218604e82410515d832a89d5b31d4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Free Memory (FR) 0.02 - Source Code (2002)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 13903,
+        "crc32": "76035da9",
+        "sha1": "c5fe4f087d0e399aee4fa22a3bfed7d892d8d88f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Free Memory (FR) 0.02 (2002)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

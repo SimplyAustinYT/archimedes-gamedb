@@ -1,0 +1,95 @@
+{
+  "id": "ifping",
+  "title": "IfPing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe1st"
+    ],
+    "dumps": [
+      {
+        "name": "IfPing (FR) 1.19b (2005)(Alex Macfarlane Smith).zip",
+        "format": "zip",
+        "size": 9609,
+        "crc32": "c66cd9b9",
+        "sha1": "ef380a3bebc4ce8ea683ee30a3dba2b5de006943",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "IfPing (FR) 1.19b (2015)(Alex Macfarlane Smith & David Pitt)(ARMv7 version).zip",
+        "format": "zip",
+        "size": 8615,
+        "crc32": "9c62cea6",
+        "sha1": "bc6e95d208b898d18c1d0947f6078c25d876de61",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "IfPing (FR) 1.19b - Source Code (2005)(Alex Macfarlane Smith).zip",
+        "format": "zip",
+        "size": 8759,
+        "crc32": "6eee4bd1",
+        "sha1": "fc9f8eb6ddb8ffec314fd5da4df7e943d42fdb72",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "IfPing (FR) 1.19b - Source Code (2015)(Alex Macfarlane Smith & David Pitt)(ARMv7 version).zip",
+        "format": "zip",
+        "size": 9207,
+        "crc32": "69eacd32",
+        "sha1": "fd228d0c476b90f6b79f4fb353775b215ca7af47",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IfPing (FR) 1.19b (2005)(Alex Macfarlane Smith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Alex Macfarlane Smith",
+  "tags": [
+    "freeware"
+  ]
+}

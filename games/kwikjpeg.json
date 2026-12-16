@@ -1,0 +1,65 @@
+{
+  "id": "kwikjpeg",
+  "title": "KwikJPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Kwikjpeg"
+    ],
+    "dumps": [
+      {
+        "name": "KwikJPEG (FR) 1.06 ()(Paul F Johnson).zip",
+        "format": "zip",
+        "size": 77415,
+        "crc32": "eb286e68",
+        "sha1": "44278e7e575bb088f694d8574d50e3af570f5885",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "KwikJPEG (FR) 1.07 ()(Paul F Johnson).zip",
+        "format": "zip",
+        "size": 57124,
+        "crc32": "8250b2fc",
+        "sha1": "64cffbf5204817297df374d509c4993594e13819",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KwikJPEG (FR) 1.06 ()(Paul F Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

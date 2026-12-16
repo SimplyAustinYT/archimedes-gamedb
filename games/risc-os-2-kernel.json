@@ -1,0 +1,50 @@
+{
+  "id": "risc-os-2-kernel",
+  "title": "RISC OS 2 Kernel",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISC OS 2 Kernel (1988)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 1600393,
+        "crc32": "74447ed0",
+        "sha1": "9a3fc74dbb3417cc0529588c32efd6e62722ee9f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RISC OS 2 Kernel (1988)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1988,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "source-code"
+  ]
+}

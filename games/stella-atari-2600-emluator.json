@@ -1,0 +1,53 @@
+{
+  "id": "stella-atari-2600-emluator",
+  "title": "Stella (Atari 2600 emluator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Stella"
+    ],
+    "dumps": [
+      {
+        "name": "Stella (FR) 1.0 (1998)(David McEwen et al).zip",
+        "format": "zip",
+        "size": 311009,
+        "crc32": "b307ced1",
+        "sha1": "4b9bb490cf0d706de180eab8f0eea880cbac57df",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Stella (FR) 1.0 (1998)(David McEwen et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David McEwen et al",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "sch123",
+  "title": "Sch123",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Sch123"
+    ],
+    "dumps": [
+      {
+        "name": "Sch123 0.12 (1990)(CRM).zip",
+        "format": "zip",
+        "size": 68621,
+        "crc32": "c1eecbeb",
+        "sha1": "556cf635a23242707c0894e66f2d22e2729ff5bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sch123 0.12 (1990)(CRM).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "CRM"
+}

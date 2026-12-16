@@ -1,0 +1,320 @@
+{
+  "id": "pcem",
+  "title": "PCEm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn DOS Support Disc - v2.img",
+        "format": "img",
+        "size": 737280,
+        "crc32": "4239b37c",
+        "sha1": "1307e2b0873a55c4be54560204422e582af1b63c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acorn DOS Support Disc.img",
+        "format": "img",
+        "size": 737280,
+        "crc32": "f7a0bed6",
+        "sha1": "99ea4206a28e8a19b4b9f0859398a0b27a6167b7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acorn PC Emulator - DOS Support disc.img",
+        "format": "img",
+        "size": 737280,
+        "crc32": "d87c4ceb",
+        "sha1": "0eabe5b9022f1cfe047b2ffee33668bb1987a432",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Archimedes Microsoft MS-DOS Boot Disk - V2.img",
+        "format": "img",
+        "size": 737280,
+        "crc32": "1e5da257",
+        "sha1": "f1d8dbfd5cf80ebf651755dfeaf6f48c29a05802",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Archimedes Microsoft MS-DOS Boot Disk.img",
+        "format": "img",
+        "size": 737280,
+        "crc32": "fc93c3f2",
+        "sha1": "c8f89e9dbf4cb62249be86ae4cf2c6e20fc8c95a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DR DOS 5.0 (1991)(Digital Research - Acorn Computers)(Disc 1 of 2).img",
+        "format": "img",
+        "size": 737280,
+        "crc32": "043d1589",
+        "sha1": "9f99c476c141e1c274bdd0c0f4331436bcd2f77b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "DR DOS 5.0 (1991)(Digital Research - Acorn Computers)(Disc 2 of 2).img",
+        "format": "img",
+        "size": 737280,
+        "crc32": "e5b014b5",
+        "sha1": "2aee3cb31a8e31c9456738a3b255229cd6c0e0e7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "MS-DOS 3.30 AC30103.img",
+        "format": "img",
+        "size": 737280,
+        "crc32": "9196ff18",
+        "sha1": "5e8be5b530e5e93743d8a95f30861a98c3d58d4d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC Emulator - CGA Single Tasking ()(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "25b355eb",
+        "sha1": "2db2ef9d20eaf00a7289ab94e2269432c1948502",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC Emulator - MDA-CGA-EGA ()(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "319258db",
+        "sha1": "9af623c8b1dd88f4009e7f244d118a895b41956f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.60 - Multi Tasking ()(Acorn Compuuters).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5f79b492",
+        "sha1": "c9946f6d331d9beee9457dbc12126fe1e1b4816e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.60 - Multi Tasking (alternate) ()(Acorn Compuuters).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0115291e",
+        "sha1": "ff3ca1cf38c10d1f92774823cf187c2aa7ccdd8a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.60 - Single Tasking ()(Acorn Compuuters).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "aee57462",
+        "sha1": "3a6eed0cd0a480cc47b08f947929783d5705798e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.70 (1991)(Acorn Computers)(With preinstalled 5MB HD).zip",
+        "format": "zip",
+        "size": 753289,
+        "crc32": "3f799938",
+        "sha1": "c2ce6dfd6866ba510aaaee51b4b20201eb0006c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.81 - Multi Tasking ()(Acorn Compuuters).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b7e0a3f1",
+        "sha1": "44bc1f22bf5493f7f133881b3c97e813be31eca3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.81 - Single Tasking ()(Acorn Compuuters).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9f036d2d",
+        "sha1": "3e6767dbdf32d6c42f9b0702059e8a818bf42d84",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.82 - Multi Tasking ()(Acorn Compuuters).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "95a4f925",
+        "sha1": "4820863cb08b9eb58124e83c0dd164bb7c6bbc16",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.82 - Multi-Single Tasking ()(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "95ec5dae",
+        "sha1": "e29d0b56813f3ade2277b3ce1336ef203065764d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.82 - Single Tasking ()(Acorn Compuuters).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4f7edc37",
+        "sha1": "aa539c4a70653b5630efe18a463d565c84bc30e5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.86 - Multi Tasking (unofficial) ()(Acorn Compuuters).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d16e4718",
+        "sha1": "eda8c1aaa93a15b38c276c3c09d9f7d50d93e1ec",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm 1.86 - Multi Tasking (unofficial)(alternate) ()(Acorn Compuuters).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "28188887",
+        "sha1": "44c116a166d7b5f16ad351af735ec7f8b54ab366",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCEm CDROM-Supplement - 10104 ()().img",
+        "format": "img",
+        "size": 737280,
+        "crc32": "24b0b5be",
+        "sha1": "e8f6d9e073e87261015c5769ac87f07f76288fa0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Acorn DOS Support Disc - v2.img",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

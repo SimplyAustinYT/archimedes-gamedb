@@ -1,0 +1,75 @@
+{
+  "id": "smartcd-plus",
+  "title": "SmartCD Plus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SmartCD+"
+    ],
+    "dumps": [
+      {
+        "name": "SmartCD Plus 2.00d (1994)(ALT-itude).zip",
+        "format": "zip",
+        "size": 55402,
+        "crc32": "b51d73a3",
+        "sha1": "ed059ce32a6041d7b36eb0d5d628707ef567c709",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SmartCD Plus 2.04 (1994)(ALT-itude).zip",
+        "format": "zip",
+        "size": 119663,
+        "crc32": "677ec7df",
+        "sha1": "ad1cbfcf830ecb2216aa717aa441df67c355477a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SmartCD Plus 2.06 beta (1995)(ALT-itude).zip",
+        "format": "zip",
+        "size": 187499,
+        "crc32": "e6ee00ac",
+        "sha1": "c6db74cebfcb0b7d5af24c1951dfe4fb3896ff2f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SmartCD Plus 2.00d (1994)(ALT-itude).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "ALT-itude"
+}

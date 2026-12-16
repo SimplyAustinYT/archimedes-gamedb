@@ -1,0 +1,53 @@
+{
+  "id": "rover",
+  "title": "Rover",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Rover"
+    ],
+    "dumps": [
+      {
+        "name": "Rover (FR) 1.07 (2008)(Martin Avison).zip",
+        "format": "zip",
+        "size": 73067,
+        "crc32": "c5d81b82",
+        "sha1": "99ae5849c4e598b1a9a4f5f7f5fb5ba20434a865",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Rover (FR) 1.07 (2008)(Martin Avison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Martin Avison",
+  "tags": [
+    "freeware"
+  ]
+}

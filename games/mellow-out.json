@@ -1,0 +1,49 @@
+{
+  "id": "mellow-out",
+  "title": "Mellow Out",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MellowOut"
+    ],
+    "dumps": [
+      {
+        "name": "MellowOut 0.10 (1994)(Peter Hartley & Iota Software).zip",
+        "format": "zip",
+        "size": 62588,
+        "crc32": "268e455d",
+        "sha1": "99beb7cc9a0778cb4c361793b7d055343d0f2d07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MellowOut 0.10 (1994)(Peter Hartley & Iota Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Peter Hartley & Iota Software"
+}

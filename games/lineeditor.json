@@ -1,0 +1,53 @@
+{
+  "id": "lineeditor",
+  "title": "LineEditor",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "LineEditor (FR) 2.71 (1996)(Olly Betts).zip",
+        "format": "zip",
+        "size": 33698,
+        "crc32": "10a8638b",
+        "sha1": "734476f6d0fa9bf362d1b65e751503a7c78c275a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LineEditor (FR) 2.71 (1996)(Olly Betts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Olly Betts",
+  "tags": [
+    "freeware"
+  ]
+}

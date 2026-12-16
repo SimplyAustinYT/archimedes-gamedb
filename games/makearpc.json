@@ -1,0 +1,54 @@
+{
+  "id": "makearpc",
+  "title": "MakeARPC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MakeARPC"
+    ],
+    "dumps": [
+      {
+        "name": "MakeARPC (FR) 1.11 (1996)(Dave Thomas & Justin Fletcher).zip",
+        "format": "zip",
+        "size": 35588,
+        "crc32": "2501cc00",
+        "sha1": "30d0d9780214bdafc905610007e8d972b400d89f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeARPC (FR) 1.11 (1996)(Dave Thomas & Justin Fletcher).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Dave Thomas & Justin Fletcher",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "discedit-chris-poole",
+  "title": "DiscEdit (Chris Poole)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DiscEdit"
+    ],
+    "dumps": [
+      {
+        "name": "DiscEdit (FR) 2.23 (1996)(Chris Poole)(unregistered copy).zip",
+        "format": "zip",
+        "size": 63828,
+        "crc32": "8a4f93cd",
+        "sha1": "5eb20aca8860a80f2f36e470f4b6f828cb246e10",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DiscEdit (FR) 2.29 (1997)(Chris Poole)(unregistered copy).zip",
+        "format": "zip",
+        "size": 72042,
+        "crc32": "129bc42d",
+        "sha1": "da8562c1b5a5c318fad4cedee08c4240e2881c5a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DiscEdit (FR) 2.23 (1996)(Chris Poole)(unregistered copy).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Chris Poole",
+  "tags": [
+    "freeware"
+  ]
+}

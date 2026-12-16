@@ -1,0 +1,67 @@
+{
+  "id": "realcount",
+  "title": "RealCount",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RealCount"
+    ],
+    "dumps": [
+      {
+        "name": "RealCount (FR) 1.02c (1995)(Sergio Monesi).zip",
+        "format": "zip",
+        "size": 34518,
+        "crc32": "c4549cb7",
+        "sha1": "5078ca7ef48ec94337f1da3f038971c458f067d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RealCount (FR) 1.02h (1998)(Sergio Monesi).zip",
+        "format": "zip",
+        "size": 47052,
+        "crc32": "7b89a603",
+        "sha1": "83d5e450ce169504e17555311c03c98486418497",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RealCount (FR) 1.02c (1995)(Sergio Monesi).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Sergio Monesi",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "leslaw",
+  "title": "Leslaw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Leslaw"
+    ],
+    "dumps": [
+      {
+        "name": "Leslaw (FR) ()().zip",
+        "format": "zip",
+        "size": 27867,
+        "crc32": "89937fa8",
+        "sha1": "305baa1fae800edc1632e5d8987eaa7ad53bac47",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Leslaw (FR) ()().zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "tags": [
+    "freeware"
+  ]
+}

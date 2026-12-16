@@ -1,0 +1,62 @@
+{
+  "id": "antterm",
+  "title": "ANTterm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ANTterm"
+    ],
+    "dumps": [
+      {
+        "name": "ANTterm 0.62 (1996)(ANT).zip",
+        "format": "zip",
+        "size": 104323,
+        "crc32": "00b5005c",
+        "sha1": "e0c20a59d0d253cb87c512d58e0e0322a8367bff",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ANTterm 0.73 (1997)(ANT).zip",
+        "format": "zip",
+        "size": 63432,
+        "crc32": "ee14e289",
+        "sha1": "2856a1f9c637ab8232ea8fd4f80aa0bdb2745662",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ANTterm 0.62 (1996)(ANT).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "ANT"
+}

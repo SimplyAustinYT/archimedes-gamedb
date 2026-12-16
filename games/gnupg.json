@@ -1,0 +1,95 @@
+{
+  "id": "gnupg",
+  "title": "GnuPG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GnuPG"
+    ],
+    "dumps": [
+      {
+        "name": "GnuPG (FR) 1.4.9-sb1 (2008)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 1484749,
+        "crc32": "0b07f269",
+        "sha1": "db55413342fbe6484a5f8ff19343e44d27abbf6b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GnuPG (FR) 1.4.9-sb1 - IDEA add on (2008)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 59979,
+        "crc32": "c2a2e32f",
+        "sha1": "ed2264fb1a1b32efc27cdd1bba0dcedb0c88ad9f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GnuPG (FR) 1.4.9-sb1 - Partially linked version for IDEA algoryhm (2008)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 758277,
+        "crc32": "47fcc393",
+        "sha1": "d7ce09e580fc53571717738e7998474fe060625a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GnuPG (FR) 1.4.9-sb1 - Source Code (2008)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 1324009,
+        "crc32": "078b7b74",
+        "sha1": "b7badab06f29fe9f9f8cc18243517e8580f687cf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GnuPG (FR) 1.4.9-sb1 (2008)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

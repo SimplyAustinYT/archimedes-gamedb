@@ -1,0 +1,93 @@
+{
+  "id": "zidefs",
+  "title": "ZIDEFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ZIDEFS (FR) 1.10 (2006)(John Kortink).zip",
+        "format": "zip",
+        "size": 44063,
+        "crc32": "5a410baf",
+        "sha1": "f37b00672066f2fedb59c89f35035d6326d7e49a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ZIDEFS (FR) 1.10 - Interface 0 (2006)(John Kortink).zip",
+        "format": "zip",
+        "size": 23801,
+        "crc32": "f61307a8",
+        "sha1": "347576dd729ae1bb48c4cc2738e486e8b0a469d5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ZIDEFS (FR) 1.10 - Interface 3 (2006)(John Kortink).zip",
+        "format": "zip",
+        "size": 24147,
+        "crc32": "c1651e1d",
+        "sha1": "4b0ad53148b2599744c61482cdb65dacdb170785",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ZIDEFS (FR) 1.10 - Interface 4 (2006)(John Kortink).zip",
+        "format": "zip",
+        "size": 8097,
+        "crc32": "532ce3b0",
+        "sha1": "923bd0eb848ccf32d3da9cc7af18511612828427",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ZIDEFS (FR) 1.10 (2006)(John Kortink).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "John Kortink",
+  "tags": [
+    "freeware"
+  ]
+}

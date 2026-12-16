@@ -1,0 +1,53 @@
+{
+  "id": "arcplay",
+  "title": "ArcPlay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArcPlay"
+    ],
+    "dumps": [
+      {
+        "name": "ArcPlay (FR) 1.19 (1999)(Archifishal Software).zip",
+        "format": "zip",
+        "size": 109690,
+        "crc32": "13fb9ecd",
+        "sha1": "b86d59f70cd0b14cef01532dcbdb7b6f70d1466a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArcPlay (FR) 1.19 (1999)(Archifishal Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Archifishal Software",
+  "tags": [
+    "freeware"
+  ]
+}

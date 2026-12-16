@@ -1,0 +1,49 @@
+{
+  "id": "filetypes-mark-thompson",
+  "title": "FileTypes (Mark Thompson)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileTypes"
+    ],
+    "dumps": [
+      {
+        "name": "FileTypes 3.07 (1992)(Mark Thompson).zip",
+        "format": "zip",
+        "size": 71242,
+        "crc32": "0209ff79",
+        "sha1": "0e964e939442eff1cafd8a90c083aee2a8544578",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileTypes 3.07 (1992)(Mark Thompson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Mark Thompson"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "gol",
+  "title": "GoL",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GoL"
+    ],
+    "dumps": [
+      {
+        "name": "GoL (FR) 2.01 (2021)(Paul Sprangers).zip",
+        "format": "zip",
+        "size": 745948,
+        "crc32": "7d299ccd",
+        "sha1": "584b856350791ce5a0da081719c1d06fe6ae1d7c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GoL (FR) 2.01 (2021)(Paul Sprangers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Paul Sprangers",
+  "tags": [
+    "freeware"
+  ]
+}

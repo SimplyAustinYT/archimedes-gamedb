@@ -1,0 +1,53 @@
+{
+  "id": "closefiles",
+  "title": "CloseFiles",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CloseFiles"
+    ],
+    "dumps": [
+      {
+        "name": "CloseFiles (FR) 1.03 (2007)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 10269,
+        "crc32": "6a4f56cf",
+        "sha1": "d9b3b1c97d6f9e1e8310edcfeaa392aa0771bb34",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CloseFiles (FR) 1.03 (2007)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

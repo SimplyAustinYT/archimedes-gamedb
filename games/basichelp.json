@@ -1,0 +1,53 @@
+{
+  "id": "basichelp",
+  "title": "BASICHelp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BasicHelp"
+    ],
+    "dumps": [
+      {
+        "name": "BASICHelp (FR) 0.30 (2013)(Steve Drain).zip",
+        "format": "zip",
+        "size": 19385,
+        "crc32": "36937ba2",
+        "sha1": "29a73a5c4cde845d9c3b3a8e5a7275dacec85276",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BASICHelp (FR) 0.30 (2013)(Steve Drain).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2013,
+  "publisher": "Steve Drain",
+  "tags": [
+    "freeware"
+  ]
+}

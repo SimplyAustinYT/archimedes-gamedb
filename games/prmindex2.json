@@ -1,0 +1,49 @@
+{
+  "id": "prmindex2",
+  "title": "PRMindex2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PRMindex2"
+    ],
+    "dumps": [
+      {
+        "name": "PRMindex2 2.10 (1993)(Andrew Brooks & Martin Würthner).zip",
+        "format": "zip",
+        "size": 182717,
+        "crc32": "cc7400e0",
+        "sha1": "f73b973892550901d22688096685ffd1da77b738",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PRMindex2 2.10 (1993)(Andrew Brooks & Martin Würthner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Andrew Brooks & Martin Würthner"
+}

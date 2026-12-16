@@ -1,0 +1,53 @@
+{
+  "id": "chip-8",
+  "title": "Chip-8",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Chip-8"
+    ],
+    "dumps": [
+      {
+        "name": "Chip-8 (FR) (1998)(Pervect).zip",
+        "format": "zip",
+        "size": 7040,
+        "crc32": "146de9e3",
+        "sha1": "97fda9dbdc9211da9e871f63c93f935811ff9e8f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Chip-8 (FR) (1998)(Pervect).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Pervect",
+  "tags": [
+    "freeware"
+  ]
+}

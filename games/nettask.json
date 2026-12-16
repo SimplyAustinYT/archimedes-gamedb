@@ -1,0 +1,51 @@
+{
+  "id": "nettask",
+  "title": "NetTask",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NetTask"
+    ],
+    "dumps": [
+      {
+        "name": "NetTask (FR) ()(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 6207,
+        "crc32": "f2dca14b",
+        "sha1": "099d998691bc60c9807b43532ac433b4a201e536",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NetTask (FR) ()(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

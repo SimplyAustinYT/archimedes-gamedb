@@ -1,0 +1,49 @@
+{
+  "id": "b-to-t",
+  "title": "B to T",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!B_to_T"
+    ],
+    "dumps": [
+      {
+        "name": "B to T A 1.00 (1989)(David Spencer).zip",
+        "format": "zip",
+        "size": 5163,
+        "crc32": "7dd1b18e",
+        "sha1": "73832cb023f3927366befc96247f7b0196773255",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: B to T A 1.00 (1989)(David Spencer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "David Spencer"
+}

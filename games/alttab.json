@@ -1,0 +1,51 @@
+{
+  "id": "alttab",
+  "title": "AltTab",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AltTab (FR) 1.00 (1998)(Thomas Leonard).zip",
+        "format": "zip",
+        "size": 2220,
+        "crc32": "03fcd6f7",
+        "sha1": "35d8cf7c2f9b258f80cd109fc27c6c2f6781d975",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AltTab (FR) 1.00 (1998)(Thomas Leonard).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Thomas Leonard",
+  "tags": [
+    "freeware"
+  ]
+}

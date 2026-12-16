@@ -1,0 +1,53 @@
+{
+  "id": "risc-os-2-risc-os-2-downgrade",
+  "title": "RISC OS 2 (RISC OS 2 Downgrade)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RO2_4all"
+    ],
+    "dumps": [
+      {
+        "name": "RISC OS 2 (FR) (1993)(David Sharp & Acorn Computers).zip",
+        "format": "zip",
+        "size": 178569,
+        "crc32": "ef3f61d8",
+        "sha1": "b092632060fdf344e2fd6dc4571b405c3974c9e6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RISC OS 2 (FR) (1993)(David Sharp & Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "David Sharp & Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "level-4-file-server",
+  "title": "Level 4 File Server",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MailMan"
+    ],
+    "dumps": [
+      {
+        "name": "Level 4 File Server (1993)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 383829,
+        "crc32": "fbadf43a",
+        "sha1": "7216040f2fe9406f6706ed6c34930138b26f6d92",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Level 4 File Server Release 2 - AUN Software Disc (1993)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 246467,
+        "crc32": "f2355761",
+        "sha1": "8de078a91acf7083ca39095c20f1c6316d833ee8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Level 4 File Server (1993)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Acorn Computers"
+}

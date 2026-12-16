@@ -36,6 +36,45 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "PenDown 1.49 (1991)(Longman Logotron).zip",
+        "format": "zip",
+        "size": 168847,
+        "crc32": "28e26290",
+        "sha1": "58624fbd2471d80af9cc0443fe049f2701b13c37",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PenDown Guide Disk ()().adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b9405609",
+        "sha1": "ee61a6f6d47f6654a19319d4464982a485c5d4a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Talking PenDown 1.78T (1993)(Longman Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e73ac41b",
+        "sha1": "c7cd96caabce947f42d1618ffb66706e3a496dd7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -52,6 +91,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

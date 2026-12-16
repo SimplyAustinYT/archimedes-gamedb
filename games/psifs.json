@@ -1,0 +1,77 @@
+{
+  "id": "psifs",
+  "title": "PsiFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PsiFS (FR) - Additional Source Code - Alexlib ()(A Thoukydides).zip",
+        "format": "zip",
+        "size": 963294,
+        "crc32": "23fd1446",
+        "sha1": "42bf1d83b22dd12956d190395ee55b2469e2b89d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PsiFS (FR) - Source Code ()(A Thoukydides).zip",
+        "format": "zip",
+        "size": 1462104,
+        "crc32": "0a23399a",
+        "sha1": "b15a1e9e0f163e0839d9b88102915216b73f2c8e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PsiFS (FR) 1.60 (2002)(A Thoukydides).zip",
+        "format": "zip",
+        "size": 587532,
+        "crc32": "d82c9ed9",
+        "sha1": "923b3371be896910b2380389f317a432d01cac6a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PsiFS (FR) - Additional Source Code - Alexlib ()(A Thoukydides).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

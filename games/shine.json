@@ -1,0 +1,53 @@
+{
+  "id": "shine",
+  "title": "Shine+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Shine+"
+    ],
+    "dumps": [
+      {
+        "name": "Shine+ (FR) 1.00 (2005)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 32289,
+        "crc32": "a1a7ef0f",
+        "sha1": "602a25e1ace3da9c49e27dcb7f9d4032c14be6b4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Shine+ (FR) 1.00 (2005)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

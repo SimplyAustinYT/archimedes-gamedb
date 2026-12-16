@@ -1,0 +1,53 @@
+{
+  "id": "snestool",
+  "title": "SNEStool",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SNEStool"
+    ],
+    "dumps": [
+      {
+        "name": "SNEStool (FR) 0.09 (1998)(Icebird console division).zip",
+        "format": "zip",
+        "size": 12270,
+        "crc32": "f67be9c7",
+        "sha1": "bc7c748466a6cfe53c9d5e8641dc93252265b811",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SNEStool (FR) 0.09 (1998)(Icebird console division).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Icebird console division",
+  "tags": [
+    "freeware"
+  ]
+}

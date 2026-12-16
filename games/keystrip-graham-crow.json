@@ -1,0 +1,49 @@
+{
+  "id": "keystrip-graham-crow",
+  "title": "KeyStrip (Graham Crow)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!KeyStrip"
+    ],
+    "dumps": [
+      {
+        "name": "KeyStrip 1.0 (1989)(Graham Crow).zip",
+        "format": "zip",
+        "size": 12046,
+        "crc32": "972ee7df",
+        "sha1": "bbcde950159c85801e425ac598d6fd3c51e3e90f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KeyStrip 1.0 (1989)(Graham Crow).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Graham Crow"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "keymap-front-end",
+  "title": "KeyMap (Front End)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!KeyMap"
+    ],
+    "dumps": [
+      {
+        "name": "KeyMap - Front End (FR) 1.04 (2012)(Paul Sprangers).zip",
+        "format": "zip",
+        "size": 720984,
+        "crc32": "b757f73e",
+        "sha1": "4226be2bf15267e85c3e791862047d73f46a943e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KeyMap - Front End (FR) 1.04 (2012)(Paul Sprangers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "Paul Sprangers",
+  "tags": [
+    "freeware"
+  ]
+}

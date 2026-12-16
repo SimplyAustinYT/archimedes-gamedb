@@ -1,0 +1,66 @@
+{
+  "id": "pgplot",
+  "title": "PGPlot",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PGPlot"
+    ],
+    "dumps": [
+      {
+        "name": "PGPlot (FR) (2007)().zip",
+        "format": "zip",
+        "size": 205380,
+        "crc32": "92fe7716",
+        "sha1": "ca4fe5c3fcc0de40cd7bc6f5cfb2717f118ea9c6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PGPlot (FR) 5.11 (1996)().zip",
+        "format": "zip",
+        "size": 422944,
+        "crc32": "b2bcd0e5",
+        "sha1": "ccfde958229a5fe1c3739e5de47862d3a90d93e5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PGPlot (FR) (2007)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "tags": [
+    "freeware"
+  ]
+}

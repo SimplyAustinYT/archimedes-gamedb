@@ -52,6 +52,20 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "All About Handwriting & All About Planes (1997)(Topologika).iso.zip: All About Handwriting & All About Planes (1997)(Topologika).iso",
+        "format": "iso",
+        "size": 70281216,
+        "crc32": "f41fe816",
+        "sha1": "4162940fcc8d3088fd71374919bce915cc81d79c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
       }
     ]
   },
@@ -60,6 +74,10 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

@@ -1,0 +1,49 @@
+{
+  "id": "locus",
+  "title": "Locus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Locus"
+    ],
+    "dumps": [
+      {
+        "name": "Locus 1.12 (1997)(Richard Sharpe).zip",
+        "format": "zip",
+        "size": 277313,
+        "crc32": "ead9ba8a",
+        "sha1": "0b135c75af5ec06b6216d356d979f29503ce502d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Locus 1.12 (1997)(Richard Sharpe).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Richard Sharpe"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "verify",
+  "title": "Verify",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Verify"
+    ],
+    "dumps": [
+      {
+        "name": "Verify (FR) 1.01 (1996)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 4382,
+        "crc32": "4a11ea0f",
+        "sha1": "1922e6b94abad17a390a3916251da435e7aafbe7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Verify (FR) 1.02 (1997)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 4377,
+        "crc32": "ae1bdcaf",
+        "sha1": "e086c8ee94d61b47983da7ec2c81c1eb19a5b98b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Verify (FR) 1.01 (1996)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

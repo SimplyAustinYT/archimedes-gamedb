@@ -1,0 +1,53 @@
+{
+  "id": "bascat",
+  "title": "bascat",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Manuals"
+    ],
+    "dumps": [
+      {
+        "name": "bascat (FR) (2001)(Darren Salt et al).zip",
+        "format": "zip",
+        "size": 10570,
+        "crc32": "45f86d8c",
+        "sha1": "1f53b5728fa4e6dfd693012c01969cc5f22fd5d4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: bascat (FR) (2001)(Darren Salt et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Darren Salt et al",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "oregano3",
+  "title": "Oregano3",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cassia"
+    ],
+    "dumps": [
+      {
+        "name": "Cassia 3.13.5r1 (2008)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 3370430,
+        "crc32": "2c6cc434",
+        "sha1": "9fa2f7579c5e96618f951a2dd812eb3ea814a6ca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano3 3.1.0r1 (2005)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 3090060,
+        "crc32": "f279787f",
+        "sha1": "89312319c7ac251386a2ec018c37ce96950e19c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano3 3.11.24r1 7807 (2008)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 3403602,
+        "crc32": "43b11aaa",
+        "sha1": "ff0321af2f2ee5a96dee40e61a3399af850e5e30",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano3 3.8.38r1 7807 (2007)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 4525301,
+        "crc32": "2ed68f9a",
+        "sha1": "58c733f9b0f247e91c51d6bdf973c0afac4e3020",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cassia 3.13.5r1 (2008)(Oregan Networks).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Oregan Networks"
+}

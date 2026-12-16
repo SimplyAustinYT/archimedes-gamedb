@@ -1,0 +1,49 @@
+{
+  "id": "binprolog",
+  "title": "BinProlog",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BinPro330"
+    ],
+    "dumps": [
+      {
+        "name": "BinProlog 3.30 (1994)(Paul Tarau).zip",
+        "format": "zip",
+        "size": 75463,
+        "crc32": "130acc9d",
+        "sha1": "6c7ccb0888d74504f8b67cec4308a53256bab360",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BinProlog 3.30 (1994)(Paul Tarau).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Paul Tarau"
+}

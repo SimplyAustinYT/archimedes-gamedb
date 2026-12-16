@@ -1,0 +1,49 @@
+{
+  "id": "dialup-lite",
+  "title": "DialUp Lite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DialUp"
+    ],
+    "dumps": [
+      {
+        "name": "DialUp Lite 1.04 (2002)(RComp).zip",
+        "format": "zip",
+        "size": 308758,
+        "crc32": "46d4e159",
+        "sha1": "853c9287941a0aab24e2ed0adf38849bce17d4df",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DialUp Lite 1.04 (2002)(RComp).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "RComp"
+}

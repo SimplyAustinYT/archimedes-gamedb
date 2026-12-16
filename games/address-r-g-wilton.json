@@ -1,0 +1,53 @@
+{
+  "id": "address-r-g-wilton",
+  "title": "Address (R G Wilton)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Address"
+    ],
+    "dumps": [
+      {
+        "name": "Address (FR) 1.01 (1996)(R G Wilton).zip",
+        "format": "zip",
+        "size": 14434,
+        "crc32": "9f4dd3e7",
+        "sha1": "bd5905655461c8594f1a47fe468e5bd88b3633c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Address (FR) 1.01 (1996)(R G Wilton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "R G Wilton",
+  "tags": [
+    "freeware"
+  ]
+}

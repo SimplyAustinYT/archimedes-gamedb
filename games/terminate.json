@@ -1,0 +1,53 @@
+{
+  "id": "terminate",
+  "title": "Terminate",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "Terminate (FR) 1.06 (2003)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 14524,
+        "crc32": "cfacea4f",
+        "sha1": "65591fd3017b0ca209f9b118a961efe596a349e7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Terminate (FR) 1.06 (2003)(Stefan Bellon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Stefan Bellon",
+  "tags": [
+    "freeware"
+  ]
+}

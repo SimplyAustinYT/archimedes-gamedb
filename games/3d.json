@@ -1,0 +1,53 @@
+{
+  "id": "3d",
+  "title": "3D",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!3dwindow"
+    ],
+    "dumps": [
+      {
+        "name": "3D (FR) 1.05 (1997)(J R Peterzon).zip",
+        "format": "zip",
+        "size": 425820,
+        "crc32": "12292d42",
+        "sha1": "0d7f978442008119f78e4aabe6dcf878623894d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 3D (FR) 1.05 (1997)(J R Peterzon).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1997,
+  "publisher": "J R Peterzon",
+  "tags": [
+    "freeware"
+  ]
+}

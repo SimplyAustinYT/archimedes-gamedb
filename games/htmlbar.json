@@ -1,0 +1,53 @@
+{
+  "id": "htmlbar",
+  "title": "HTMLBar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!HTMLbar"
+    ],
+    "dumps": [
+      {
+        "name": "HTMLBar (FR) 1.22 (2020)(Matt Belamy).zip",
+        "format": "zip",
+        "size": 26737,
+        "crc32": "f1c686fe",
+        "sha1": "d3f1bea694643a42e895e720a5726cc145402c03",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HTMLBar (FR) 1.22 (2020)(Matt Belamy).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Matt Belamy",
+  "tags": [
+    "freeware"
+  ]
+}

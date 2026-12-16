@@ -1,0 +1,54 @@
+{
+  "id": "pv-demo",
+  "title": "PV Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PV_Demo"
+    ],
+    "dumps": [
+      {
+        "name": "PV Demo (FR) 1.04 (2006)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 9121,
+        "crc32": "37c2b9e4",
+        "sha1": "5798ff8c6d81a943507780b4d25ac81ccd03e025",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PV Demo (FR) 1.04 (2006)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 2006,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

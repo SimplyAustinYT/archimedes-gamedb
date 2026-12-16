@@ -1,0 +1,67 @@
+{
+  "id": "mgear-master-system-game-gear-emulator",
+  "title": "MGear (Master System-Game Gear emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MGear"
+    ],
+    "dumps": [
+      {
+        "name": "MGear (FR) 1.1 (1998)(Marat Fayzullin & David McEwen).zip",
+        "format": "zip",
+        "size": 69722,
+        "crc32": "7b960536",
+        "sha1": "b1a0933000ab040b80519317d23a915a772a64c9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MGear (FR) 1.32 (1998)(Marat Fayzullin & David McEwen).zip",
+        "format": "zip",
+        "size": 101164,
+        "crc32": "e2dc3cec",
+        "sha1": "ae426dcbb4f2e239094144b7cf7d01db899000a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MGear (FR) 1.1 (1998)(Marat Fayzullin & David McEwen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Marat Fayzullin & David McEwen",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "7bupstats",
+  "title": "7bupstats",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!7bupstats"
+    ],
+    "dumps": [
+      {
+        "name": "7bupstats (FR) 0.37 (2011)(Chris Johnson)(Requires 7backup).zip",
+        "format": "zip",
+        "size": 68230,
+        "crc32": "eda4038f",
+        "sha1": "c4c43aac262f177047be129b319b3c753639a72b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 7bupstats (FR) 0.37 (2011)(Chris Johnson)(Requires 7backup).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2011,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

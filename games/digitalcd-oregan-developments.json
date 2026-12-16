@@ -1,0 +1,49 @@
+{
+  "id": "digitalcd-oregan-developments",
+  "title": "DigitalCD (Oregan Developments)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DigitalCD"
+    ],
+    "dumps": [
+      {
+        "name": "DigitalCD 1.00 (1993)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 31949,
+        "crc32": "a262eb57",
+        "sha1": "a6deff14cb8b2c778b739ff15b91ead0fea89ea9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DigitalCD 1.00 (1993)(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Oregan Developments"
+}

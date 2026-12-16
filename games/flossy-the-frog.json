@@ -1,0 +1,49 @@
+{
+  "id": "flossy-the-frog",
+  "title": "Flossy the Frog",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fonts"
+    ],
+    "dumps": [
+      {
+        "name": "Flossy the Frog 1.01 (1994)(4Mation).zip",
+        "format": "zip",
+        "size": 2311387,
+        "crc32": "2cc3f7ac",
+        "sha1": "495dde9c5f12d84752fb62f605f7c9a7b07ba9d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Flossy the Frog 1.01 (1994)(4Mation).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "4Mation"
+}

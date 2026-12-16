@@ -1,0 +1,58 @@
+{
+  "id": "special-access-utilities",
+  "title": "Special Access Utilities",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Special Access Utilties - RISC OS 2 ()(Acorn computers).zip",
+        "format": "zip",
+        "size": 172271,
+        "crc32": "75550897",
+        "sha1": "796d4fe457221f0b087418694912844b355e470a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Special Access Utilties - RISC OS 3 ()(Acorn computers).zip",
+        "format": "zip",
+        "size": 150946,
+        "crc32": "20bcebaf",
+        "sha1": "f0f373b911050ca1822325c4167583851fad9200",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Special Access Utilties - RISC OS 2 ()(Acorn computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

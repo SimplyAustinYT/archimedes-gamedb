@@ -1,0 +1,67 @@
+{
+  "id": "reflect",
+  "title": "Reflect",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Reflect"
+    ],
+    "dumps": [
+      {
+        "name": "Reflect (FR) 1.00 (1993)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 20237,
+        "crc32": "f9b88926",
+        "sha1": "5d8e5d2f4461310f2d9612ce05b774d29b60e342",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Reflect (FR) 1.01 (2003)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 18250,
+        "crc32": "d13944de",
+        "sha1": "dc168114fa45b6bb24c4cbeb9fda1133b486d6c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Reflect (FR) 1.00 (1993)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "backpics",
+  "title": "BackPics+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BackPics+"
+    ],
+    "dumps": [
+      {
+        "name": "BackPics+ (FR) 1.00 (2001)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 1230912,
+        "crc32": "34ccf986",
+        "sha1": "50e256b560bd399f73a220d6145c1265b000a9d0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BackPics+ (FR) 1.00 (2001)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

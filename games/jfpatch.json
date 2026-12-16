@@ -1,0 +1,75 @@
+{
+  "id": "jfpatch",
+  "title": "JFPatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!JFPatch"
+    ],
+    "dumps": [
+      {
+        "name": "JFPatch 2.40B (1997)(Justin Fletcher)(Requires JFShared).zip",
+        "format": "zip",
+        "size": 168863,
+        "crc32": "3ad1cef8",
+        "sha1": "e1dc58b8f0d26ca60640d3618a27c9adf5ce9c64",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "JFPatch 2.51B (1997)(Justin Fletcher)(Requires JFShared).zip",
+        "format": "zip",
+        "size": 254744,
+        "crc32": "afcb91f4",
+        "sha1": "f83869e3177498b0969fe1701281eae7850306d7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "JFPatch 2.53B (1997)(Justin Fletcher)(Requires JFShared).zip",
+        "format": "zip",
+        "size": 199496,
+        "crc32": "6ee6ab16",
+        "sha1": "1c1431a7352db0057d606df95bbf830824933470",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: JFPatch 2.40B (1997)(Justin Fletcher)(Requires JFShared).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Justin Fletcher"
+}

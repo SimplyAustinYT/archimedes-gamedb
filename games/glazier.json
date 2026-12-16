@@ -1,0 +1,53 @@
+{
+  "id": "glazier",
+  "title": "Glazier",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Glazier"
+    ],
+    "dumps": [
+      {
+        "name": "Glazier (FR) 0.30B (1993)(Tim Browse).zip",
+        "format": "zip",
+        "size": 107559,
+        "crc32": "8d6134af",
+        "sha1": "af30fb9090ba058a8603762d76c7dabc0a6df11b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Glazier (FR) 0.30B (1993)(Tim Browse).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Tim Browse",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "dtype",
+  "title": "dType",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!dType"
+    ],
+    "dumps": [
+      {
+        "name": "dType (FR) 1.0 (2005)(Matt Belamy).zip",
+        "format": "zip",
+        "size": 37081,
+        "crc32": "3db47673",
+        "sha1": "dea6373a68891b2d6d9336930edcd6f90a8cedf0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: dType (FR) 1.0 (2005)(Matt Belamy).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Matt Belamy",
+  "tags": [
+    "freeware"
+  ]
+}

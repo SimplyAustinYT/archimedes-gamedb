@@ -1,0 +1,67 @@
+{
+  "id": "basicgrab",
+  "title": "BASICGrab",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BASICGrab"
+    ],
+    "dumps": [
+      {
+        "name": "BASICGrab (FR) 1.01 (1996)(Jim Hawkins).zip",
+        "format": "zip",
+        "size": 5315,
+        "crc32": "41f52d89",
+        "sha1": "1183fa75cd8ba24ded918ee2745d4edcd4f9dcd3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BASICGrab (FR) 1.05 (1997)(Jim Hawkins).zip",
+        "format": "zip",
+        "size": 5638,
+        "crc32": "9a35c83c",
+        "sha1": "d896e3ce1ab7d87d312a77a8c3ab52d1ab7ca176",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BASICGrab (FR) 1.01 (1996)(Jim Hawkins).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Jim Hawkins",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "printemul",
+  "title": "PrintEmul",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Printemul"
+    ],
+    "dumps": [
+      {
+        "name": "PrintEmul 1.02 (1991)(John Tytgat & BASS).zip",
+        "format": "zip",
+        "size": 12017,
+        "crc32": "6de8f6c3",
+        "sha1": "6cf9bc9b67b60f53be809b0fa4e77cd14614c13a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PrintEmul 1.02 (1991)(John Tytgat & BASS).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "John Tytgat & BASS"
+}

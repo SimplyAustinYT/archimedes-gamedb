@@ -1,0 +1,95 @@
+{
+  "id": "65host",
+  "title": "65Host",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!65Host"
+    ],
+    "dumps": [
+      {
+        "name": "65Host (FR) 1.14 (1989)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 66637,
+        "crc32": "5ceda9c0",
+        "sha1": "8fa5d6e62b0e5bd20a70d2c1545ef33f539dc04a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "65Host (FR) 1.17 (1990)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 63407,
+        "crc32": "b47bc40f",
+        "sha1": "4496d4ee491947fbc8e60ec57011e355fd05e9a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "65Host (FR) 1.20 (1992)(Acorn Computers)(with extra Beeb ROMs).zip",
+        "format": "zip",
+        "size": 193951,
+        "crc32": "25d70243",
+        "sha1": "11f48c794b4b956be7ed92b81848c8682ba24e25",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "65Host (FR) 1.20 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 65259,
+        "crc32": "82c42e6f",
+        "sha1": "daaf2e478844b7ab418e53b41ab0e9e2b7de729c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 65Host (FR) 1.14 (1989)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

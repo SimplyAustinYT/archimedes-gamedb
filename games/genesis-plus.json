@@ -52,6 +52,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Genesis Plus 2.27 (1991)(Oak Solutions).zip",
+        "format": "zip",
+        "size": 836691,
+        "crc32": "0a1686cc",
+        "sha1": "a5b2069abaa6b45a38f97fb83c4b29021767c437",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -60,6 +73,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

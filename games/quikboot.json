@@ -1,0 +1,53 @@
+{
+  "id": "quikboot",
+  "title": "QuikBoot",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!QuikBoot"
+    ],
+    "dumps": [
+      {
+        "name": "QuikBoot (FR) 1.20 (1998)(Marc Warne).zip",
+        "format": "zip",
+        "size": 13726,
+        "crc32": "907ea0c1",
+        "sha1": "4cc330602ff51cda0fd2da3c545ad0c88f9704a6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QuikBoot (FR) 1.20 (1998)(Marc Warne).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Marc Warne",
+  "tags": [
+    "freeware"
+  ]
+}

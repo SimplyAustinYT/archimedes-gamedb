@@ -1,0 +1,125 @@
+{
+  "id": "srcfiler",
+  "title": "SrcFiler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SrcFiler 0.11 (1991)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 170481,
+        "crc32": "b68e581f",
+        "sha1": "ef33a8965ad428f02e94fa1f353ef4adf72b770c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SrcFiler 0.15 (1993)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 157844,
+        "crc32": "18c525d9",
+        "sha1": "8e3efa1bc81f00e6cdb18b24321de70c6935d6ac",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SrcFiler 0.17 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 176263,
+        "crc32": "a65e9139",
+        "sha1": "b3a6386a8bebd8451d273209db1f3a1c11e54b90",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SrcFiler 0.21 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 185467,
+        "crc32": "1fa4bbec",
+        "sha1": "253cca5e4139105e840b9c92cfa2ef7dd13ded37",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SrcFiler 0.24 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 209784,
+        "crc32": "b697f075",
+        "sha1": "900d8c8fc13a035c34b3435c06046f12dc623245",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SrcFiler 0.25 (1996)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 265173,
+        "crc32": "f13e6875",
+        "sha1": "6180826330396fe84836de0f314f834e3c328078",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SrcFiler 0.26 (1996)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 208377,
+        "crc32": "e4dbccd8",
+        "sha1": "c0d19f42f5998815e217ebb254292f5a922d59ca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SrcFiler 0.11 (1991)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Acorn Computers"
+}

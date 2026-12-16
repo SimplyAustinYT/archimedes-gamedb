@@ -1,0 +1,49 @@
+{
+  "id": "disccat",
+  "title": "DiscCat",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DiscCat"
+    ],
+    "dumps": [
+      {
+        "name": "DiscCat 1.01 (1990)(M J Spearpoint).zip",
+        "format": "zip",
+        "size": 31897,
+        "crc32": "bafc5665",
+        "sha1": "ffd8daf3bb83ed496a469145fbe49e129a16677a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DiscCat 1.01 (1990)(M J Spearpoint).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "M J Spearpoint"
+}

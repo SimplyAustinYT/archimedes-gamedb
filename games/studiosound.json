@@ -1,0 +1,79 @@
+{
+  "id": "studiosound",
+  "title": "StudioSound",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StudioSnd"
+    ],
+    "dumps": [
+      {
+        "name": "StudioSound (FR) 1.02 (2002)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 346290,
+        "crc32": "53b2bbd2",
+        "sha1": "72e4f85252ed12ec6252ef2dc0afc0e61493ef4b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StudioSound 0.40 (1997)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 306973,
+        "crc32": "d35fb225",
+        "sha1": "168f0fee45ff375c9bbf40448c58e41947e50918",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StudioSound 1.00 (1997)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 484531,
+        "crc32": "c21578bf",
+        "sha1": "ba7cb4e301d9682075862e930e414b5024155e2b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StudioSound (FR) 1.02 (2002)(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Oregan Developments",
+  "tags": [
+    "freeware"
+  ]
+}

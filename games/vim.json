@@ -1,0 +1,79 @@
+{
+  "id": "vim",
+  "title": "Vim",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Vim (FR) (1994)(Bran Moolenaar & Alun Jones).zip",
+        "format": "zip",
+        "size": 233309,
+        "crc32": "8f0b9778",
+        "sha1": "47c23eeb68961636a202c5ea5eae982dda09c0fe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Vim (FR) - Source Code (1994)(Bran Moolenaar & Alun Jones).zip",
+        "format": "zip",
+        "size": 525953,
+        "crc32": "a2d947aa",
+        "sha1": "6be79373400fd3fbf07006493f24a160210c4bfb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Vim (FR) 5.3 (1998)(Bran Moolenaar & Thomas Leonard).zip",
+        "format": "zip",
+        "size": 1351206,
+        "crc32": "62064bce",
+        "sha1": "6d8762959de43bd432968c2ec5774e8584f1f24a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Vim (FR) (1994)(Bran Moolenaar & Alun Jones).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Bran Moolenaar & Alun Jones",
+  "tags": [
+    "freeware"
+  ]
+}

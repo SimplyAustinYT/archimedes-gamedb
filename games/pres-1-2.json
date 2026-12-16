@@ -1,0 +1,49 @@
+{
+  "id": "pres-1-2",
+  "title": "Pres 1-2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Pres1-2"
+    ],
+    "dumps": [
+      {
+        "name": "Pres 1-2 1.0 (1989)(Software Solutions & Lingenuity).zip",
+        "format": "zip",
+        "size": 12210,
+        "crc32": "bcab154c",
+        "sha1": "309ec602a395c325b6e5de383055b9a7a6698e67",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Pres 1-2 1.0 (1989)(Software Solutions & Lingenuity).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Software Solutions & Lingenuity"
+}

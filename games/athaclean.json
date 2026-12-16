@@ -1,0 +1,65 @@
+{
+  "id": "athaclean",
+  "title": "AthaClean",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AthaClean (FR) 2.06 (2001)(Richard Butler).zip",
+        "format": "zip",
+        "size": 4611,
+        "crc32": "fd51e0e9",
+        "sha1": "015829b47e0b7ecaecbe0cfded2c4bab51873b2d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AthaClean (FR) 2.06 - Source Code (2001)(Richard Butler).zip",
+        "format": "zip",
+        "size": 4967,
+        "crc32": "bac011b1",
+        "sha1": "cc81eebf404d22c1fabd3c9fa8b0792d6e68ce48",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AthaClean (FR) 2.06 (2001)(Richard Butler).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Richard Butler",
+  "tags": [
+    "freeware"
+  ]
+}

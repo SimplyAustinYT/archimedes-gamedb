@@ -1,0 +1,53 @@
+{
+  "id": "spconv",
+  "title": "SPConv",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SPConv"
+    ],
+    "dumps": [
+      {
+        "name": "SPConv (FR) 1.10 (1995)(Tim Moore & Henk de Groot).zip",
+        "format": "zip",
+        "size": 65999,
+        "crc32": "373cb5f7",
+        "sha1": "4d1cdb6dce4704ade75bd3e5fe66a87273351c9c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SPConv (FR) 1.10 (1995)(Tim Moore & Henk de Groot).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Tim Moore & Henk de Groot",
+  "tags": [
+    "freeware"
+  ]
+}

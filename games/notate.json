@@ -52,6 +52,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Notate 1.00 (1991)(Longman Logotron).zip",
+        "format": "zip",
+        "size": 1019430,
+        "crc32": "f98ed5fb",
+        "sha1": "6a921192d3c2e702e58662e20a36063c6fda3593",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -60,6 +73,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

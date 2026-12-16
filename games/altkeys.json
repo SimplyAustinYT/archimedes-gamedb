@@ -1,0 +1,79 @@
+{
+  "id": "altkeys",
+  "title": "AltKeys",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AltKeys (FR) 3.00 (2002)(X-Ample).zip",
+        "format": "zip",
+        "size": 7149,
+        "crc32": "85fa87f6",
+        "sha1": "eb10b4817b24334794405e3231d06a8d89bfa83d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AltSetup (FR) 3.10 (2014)(X-Ample)(RISC OS 4 Configure plugin version).zip",
+        "format": "zip",
+        "size": 43505,
+        "crc32": "7d26ef43",
+        "sha1": "48a6d7436ac5deb3bfdbd40328f619c7ec3c0cc1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AltSetup (FR) 3.10 (2014)(X-Ample).zip",
+        "format": "zip",
+        "size": 41785,
+        "crc32": "5dfa5d98",
+        "sha1": "2977a63347b078ccc7d2b8ea0907c0fc4384f70a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AltKeys (FR) 3.00 (2002)(X-Ample).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "X-Ample",
+  "tags": [
+    "freeware"
+  ]
+}

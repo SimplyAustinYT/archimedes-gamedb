@@ -1,0 +1,151 @@
+{
+  "id": "amplayer",
+  "title": "AMPlayer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Amplayer"
+    ],
+    "dumps": [
+      {
+        "name": "AMPlayer (FR) 1.26 (1999)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 52581,
+        "crc32": "20b2382b",
+        "sha1": "3d18352c126c2bd82db066b31ff24c84cb4e3f5f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlayer (FR) 1.33 - AmpAmp (2002)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 117668,
+        "crc32": "6e0ce1cb",
+        "sha1": "c25bd8ffe696a7085258afc2e3ba49914951d2a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlayer (FR) 1.33 - FrontEnd (2002)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 40713,
+        "crc32": "f88c2918",
+        "sha1": "c6e961d7030566f8e49b70e6e9e00325dbf67d4f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlayer (FR) 1.33 - Modules (2002)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 123268,
+        "crc32": "2673a7f6",
+        "sha1": "299113665f2a499c5328bf64d140689ecc1bb4ab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlayer (FR) 1.39 (2002)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 282537,
+        "crc32": "292a4dde",
+        "sha1": "cecd38d79c6aa1644ca0e8f36e8f4317a84c96e1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlayer (FR) 1.40 (2015)(AMPlayer Developers).zip",
+        "format": "zip",
+        "size": 446986,
+        "crc32": "b7853add",
+        "sha1": "ed9c9ee2080f4f74efcb534b076297148ce5123f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlayer (FR) 1.41 (2016)(AMPlayer Developers).zip",
+        "format": "zip",
+        "size": 529178,
+        "crc32": "85964d2f",
+        "sha1": "d929bb3d987fd67466634fc293c853c52414c6c9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMPlayer (FR) 1.42 (2017)(AMPlayer Developers).zip",
+        "format": "zip",
+        "size": 529223,
+        "crc32": "53309f36",
+        "sha1": "983f26339485aa267550ad9836f7a0e2ae29df73",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AMPlayer (FR) 1.26 (1999)(Thomas Olsson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Thomas Olsson",
+  "tags": [
+    "freeware"
+  ]
+}

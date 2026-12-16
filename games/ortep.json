@@ -1,0 +1,53 @@
+{
+  "id": "ortep",
+  "title": "Ortep",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Ortep"
+    ],
+    "dumps": [
+      {
+        "name": "Ortep (FR) (1996)(Kate Crennell & Oak Ridge National Laboratory).zip",
+        "format": "zip",
+        "size": 251476,
+        "crc32": "3a4edb81",
+        "sha1": "d7b7c461b8c74dc4db9926d87cb51fc8600c7b61",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Ortep (FR) (1996)(Kate Crennell & Oak Ridge National Laboratory).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Kate Crennell & Oak Ridge National Laboratory",
+  "tags": [
+    "freeware"
+  ]
+}

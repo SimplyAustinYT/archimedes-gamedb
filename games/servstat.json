@@ -1,0 +1,81 @@
+{
+  "id": "servstat",
+  "title": "SERVstat",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SERVstat"
+    ],
+    "dumps": [
+      {
+        "name": "SERVstat (FR) 0.10 (1998)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 122062,
+        "crc32": "26a1c6c7",
+        "sha1": "74d29dd262ee1d0a661da5c576aad11f79da2b76",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SERVstat (FR) 1.01 (2002)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 31778,
+        "crc32": "2368f893",
+        "sha1": "3046a1bdf126fd2089d4acf13275a8caf81ae72f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SERVstat (FR) 1.20 (2021)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 32464,
+        "crc32": "cdb04f10",
+        "sha1": "32fefb1d43d8ed8a0f1445f90c3107a6cdba6a1c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SERVstat (FR) 0.10 (1998)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

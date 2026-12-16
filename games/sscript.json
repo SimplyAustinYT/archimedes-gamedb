@@ -1,0 +1,77 @@
+{
+  "id": "sscript",
+  "title": "SScript",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SScript (FR) 2.00 ()(Richard Butler).zip",
+        "format": "zip",
+        "size": 2849,
+        "crc32": "d2740fd7",
+        "sha1": "cc783ad5a4a105e7e104c02068b470edf835b818",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SScript (FR) 2.00 - Example ()(Richard Butler).zip",
+        "format": "zip",
+        "size": 1061,
+        "crc32": "8c935688",
+        "sha1": "bb640d17ffaae2b17b25c786e8fd9ad896b3628e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SScript (FR) 2.00 - Source Code ()(Richard Butler).zip",
+        "format": "zip",
+        "size": 3431,
+        "crc32": "4b5ce3bb",
+        "sha1": "0d89e9e23e808d571b347551ccfd7e56b02c6998",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SScript (FR) 2.00 ()(Richard Butler).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

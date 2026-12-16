@@ -1,0 +1,95 @@
+{
+  "id": "scicalc-e-spier",
+  "title": "SciCalc (E Spier)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SciCalc"
+    ],
+    "dumps": [
+      {
+        "name": "SciCalc (E Spier) (FR) 1.04 (1990)(E Spier).zip",
+        "format": "zip",
+        "size": 19968,
+        "crc32": "17cbe417",
+        "sha1": "90957236a4b4652ffaf3ac030238e8d3f84fa04e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (E Spier) (FR) 1.06 (1990)(E Spier).zip",
+        "format": "zip",
+        "size": 22503,
+        "crc32": "0e7c81cf",
+        "sha1": "4d86f3668c81bee943bb9a1b4752f204ed527be6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (E Spier) (FR) 1.06c (1990)(E Spier).zip",
+        "format": "zip",
+        "size": 22442,
+        "crc32": "476c56ea",
+        "sha1": "ea4a6792b0a99d6dd58e9aa8d5638a0b4ac2f89c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (E Spier) (FR) 1.07 (1993)(E Spier).zip",
+        "format": "zip",
+        "size": 28881,
+        "crc32": "106ad275",
+        "sha1": "42f5a1c36ab86e42595cf8a6cbe78352851e44ff",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SciCalc (E Spier) (FR) 1.04 (1990)(E Spier).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "E Spier",
+  "tags": [
+    "freeware"
+  ]
+}

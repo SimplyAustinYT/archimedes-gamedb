@@ -1,0 +1,53 @@
+{
+  "id": "dgamma",
+  "title": "DGamma",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DGamma"
+    ],
+    "dumps": [
+      {
+        "name": "DGamma (FR) 1.10 (1998)(David Thomas).zip",
+        "format": "zip",
+        "size": 5112,
+        "crc32": "9ac72ca8",
+        "sha1": "e07ad8f6acf9b4c2cc55579d5cfe9c9b521b5f44",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DGamma (FR) 1.10 (1998)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

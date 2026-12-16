@@ -1,0 +1,121 @@
+{
+  "id": "snes9x-snes-emulator",
+  "title": "Snes9X (SNES Emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Snes9X (FR) 1.05 (1998)(Gareth S Long et al).zip",
+        "format": "zip",
+        "size": 192852,
+        "crc32": "890a939f",
+        "sha1": "550f0382b785442d7d218af5d7910405b2e44c63",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Snes9X (FR) 1.10-1.34a (2001)(David McEwan et al).zip",
+        "format": "zip",
+        "size": 507373,
+        "crc32": "9a296ac5",
+        "sha1": "45f6f6cbd0246036062ed402d22e9590651d8f9c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Snes9X (FR) 1.15 (1998)(David McEwan et al).zip",
+        "format": "zip",
+        "size": 233775,
+        "crc32": "16df30b1",
+        "sha1": "211a89b61bc7c90e9aab41675db9e80965e9d825",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Snes9X (FR) 1.26b4 (1998)(David McEwan et al).zip",
+        "format": "zip",
+        "size": 277523,
+        "crc32": "0824a478",
+        "sha1": "94913d1e2fec0347c113311949cebcf3fbb778dc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Snes9X (FR) 1.5-1.34a (2001)(David McEwan et al).zip",
+        "format": "zip",
+        "size": 455520,
+        "crc32": "1180de01",
+        "sha1": "31e1ee8dfa12b9cfaf3c26b032fc19aaed5a6fcb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Snes9X (FR) 1.6-1.349 (2001)(David McEwan et al).zip",
+        "format": "zip",
+        "size": 483168,
+        "crc32": "5dc10787",
+        "sha1": "e40041eaebfbe1fb11cd2d0aaa34eab177e237bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Snes9X (FR) 1.05 (1998)(Gareth S Long et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Gareth S Long et al",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "armbob",
+  "title": "ArmBob",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArmBob"
+    ],
+    "dumps": [
+      {
+        "name": "ArmBob (FR) 4.0 - ARMv3 version (2004)(G C Wraith et al).zip",
+        "format": "zip",
+        "size": 119655,
+        "crc32": "059e195b",
+        "sha1": "60e8e53256cb01dea4e8f6cf9027aee0e50118c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArmBob (FR) 4.0 - ARMv7 version (2004)(G C Wraith et al).zip",
+        "format": "zip",
+        "size": 119721,
+        "crc32": "19860fac",
+        "sha1": "4e01809038217ee8cd1af4fc6bad68cc6d8ca74f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArmBob (FR) 4.0 - Source Code (2004)(G C Wraith et al).zip",
+        "format": "zip",
+        "size": 44546,
+        "crc32": "fa3509ba",
+        "sha1": "6a12ae14240463fc353be0103d044d55ebace0df",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArmBob (FR) 4.0 - ARMv3 version (2004)(G C Wraith et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "G C Wraith et al",
+  "tags": [
+    "freeware"
+  ]
+}

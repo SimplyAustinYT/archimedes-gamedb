@@ -1,0 +1,53 @@
+{
+  "id": "icoext",
+  "title": "IcoExt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IcoExt"
+    ],
+    "dumps": [
+      {
+        "name": "IcoExt (FR) (1998)(Humbug Software).zip",
+        "format": "zip",
+        "size": 84166,
+        "crc32": "888d1fdd",
+        "sha1": "ff5f9e1c35e03b9857546df881e3357cb064058d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IcoExt (FR) (1998)(Humbug Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Humbug Software",
+  "tags": [
+    "freeware"
+  ]
+}

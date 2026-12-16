@@ -1,0 +1,53 @@
+{
+  "id": "mimeman",
+  "title": "MimeMan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MimeMan"
+    ],
+    "dumps": [
+      {
+        "name": "MimeMan (FR) 1.30 (2007)(Adam Richardson)(Requires RISC OS 4 or later).zip",
+        "format": "zip",
+        "size": 715615,
+        "crc32": "a3b32766",
+        "sha1": "240f3efe7db66cf2018be4efb0bafb53d95c8922",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MimeMan (FR) 1.30 (2007)(Adam Richardson)(Requires RISC OS 4 or later).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Adam Richardson",
+  "tags": [
+    "freeware"
+  ]
+}

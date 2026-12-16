@@ -1,0 +1,67 @@
+{
+  "id": "iconv",
+  "title": "Iconv",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Iconv"
+    ],
+    "dumps": [
+      {
+        "name": "Iconv (FR) (2002)(Paul F Johnson et al).zip",
+        "format": "zip",
+        "size": 446684,
+        "crc32": "60df4ad0",
+        "sha1": "0f1538661d9f97192e61d6fda13ff1ea5894c390",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Iconv (FR) 0.04 (2005)(John-Mark Bell).zip",
+        "format": "zip",
+        "size": 237626,
+        "crc32": "42280c51",
+        "sha1": "10a4963585cd8172c416837a1bf1f425d655d855",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Iconv (FR) (2002)(Paul F Johnson et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Paul F Johnson et al",
+  "tags": [
+    "freeware"
+  ]
+}

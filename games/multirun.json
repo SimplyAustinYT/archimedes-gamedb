@@ -1,0 +1,53 @@
+{
+  "id": "multirun",
+  "title": "Multirun",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Multirun"
+    ],
+    "dumps": [
+      {
+        "name": "Multirun (FR) 0.6 (2002)(Matt Bellamy).zip",
+        "format": "zip",
+        "size": 17125,
+        "crc32": "820bb70e",
+        "sha1": "c1711c00850cd836ba9d7c76d52bb3a274fc4334",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Multirun (FR) 0.6 (2002)(Matt Bellamy).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Matt Bellamy",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "bbcfonted",
+  "title": "BBCFontEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BBCFontEd"
+    ],
+    "dumps": [
+      {
+        "name": "BBCFontEd (FR) 0.54 (1991)(Nicolas Waddell).zip",
+        "format": "zip",
+        "size": 33871,
+        "crc32": "374beb54",
+        "sha1": "e779984b1b2a18b09858ce6ed01b0f5e4f008f62",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BBCFontEd (FR) 0.54 (1991)(Nicolas Waddell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Nicolas Waddell",
+  "tags": [
+    "freeware"
+  ]
+}

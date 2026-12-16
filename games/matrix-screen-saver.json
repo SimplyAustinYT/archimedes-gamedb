@@ -1,0 +1,53 @@
+{
+  "id": "matrix-screen-saver",
+  "title": "Matrix Screen Saver",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Matrix"
+    ],
+    "dumps": [
+      {
+        "name": "Matrix Screen Saver (FR) 1.02 (2021)(Richard Coleman).zip",
+        "format": "zip",
+        "size": 21119,
+        "crc32": "3d97d564",
+        "sha1": "452839041a6e697802f0f6a136475732c42a2a63",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Matrix Screen Saver (FR) 1.02 (2021)(Richard Coleman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Richard Coleman",
+  "tags": [
+    "freeware"
+  ]
+}

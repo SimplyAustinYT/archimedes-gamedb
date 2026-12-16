@@ -1,0 +1,49 @@
+{
+  "id": "cruncher",
+  "title": "Cruncher",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cruncher"
+    ],
+    "dumps": [
+      {
+        "name": "Cruncher 1.22 (1991)(ACE & Arc Angels).zip",
+        "format": "zip",
+        "size": 19789,
+        "crc32": "bc1bded1",
+        "sha1": "9b359086434e019d722ba1975092df291a778f28",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cruncher 1.22 (1991)(ACE & Arc Angels).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "ACE & Arc Angels"
+}

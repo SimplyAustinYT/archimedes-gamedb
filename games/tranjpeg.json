@@ -1,0 +1,67 @@
+{
+  "id": "tranjpeg",
+  "title": "TranJPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TranJPEG"
+    ],
+    "dumps": [
+      {
+        "name": "TranJPEG (FR) 1.35 (2018)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 254790,
+        "crc32": "63d56b00",
+        "sha1": "81a8f052d164072a72aee5a426ac85bcb3140cd6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TranJPEG (FR) 1.35 - Source Code (2018)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 46786,
+        "crc32": "a92bacb3",
+        "sha1": "1044a0f9f6cee6205caf4ff48c84a6a01fc730df",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TranJPEG (FR) 1.35 (2018)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2018,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

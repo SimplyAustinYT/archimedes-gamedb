@@ -1,0 +1,53 @@
+{
+  "id": "stopclose0",
+  "title": "StopClose0",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StopClose0"
+    ],
+    "dumps": [
+      {
+        "name": "StopClose0 (FR) 0.04 (2019)(Martin Avison).zip",
+        "format": "zip",
+        "size": 2304,
+        "crc32": "6f28372f",
+        "sha1": "e242af989b3f0fdf9e1c9a90a82c0e292e554832",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StopClose0 (FR) 0.04 (2019)(Martin Avison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2019,
+  "publisher": "Martin Avison",
+  "tags": [
+    "freeware"
+  ]
+}

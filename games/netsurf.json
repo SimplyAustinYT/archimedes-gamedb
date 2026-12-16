@@ -1,0 +1,310 @@
+{
+  "id": "netsurf",
+  "title": "NetSurf",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "netsurf-1.0.zip",
+        "format": "zip",
+        "size": 2414407,
+        "crc32": "ed5568d6",
+        "sha1": "913b1a5819d848dfc807e6f2ec1103ebb6a22e9a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-1.1.zip",
+        "format": "zip",
+        "size": 2424926,
+        "crc32": "bc88cdf9",
+        "sha1": "aa510491cd51251549d8f58b3c7e7646be13f89c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-1.2.zip",
+        "format": "zip",
+        "size": 2270121,
+        "crc32": "78159db2",
+        "sha1": "abffc8601c24e021155f7ad665b9c014fb9ceaca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-2.0.zip",
+        "format": "zip",
+        "size": 2609748,
+        "crc32": "d16269a9",
+        "sha1": "208281356b63702f755cfad3c64b353d5075698b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-2.1.zip",
+        "format": "zip",
+        "size": 2609062,
+        "crc32": "6c3b5d99",
+        "sha1": "1e52918e8bfca7ea33ea217873ed2dd4252aee9b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-2.5.zip",
+        "format": "zip",
+        "size": 2699362,
+        "crc32": "5b7dcd4f",
+        "sha1": "1f4aca9f3ab9c8597a21f0d8b7d8e4275cd15a02",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-2.6.zip",
+        "format": "zip",
+        "size": 2796667,
+        "crc32": "bc3cb842",
+        "sha1": "e4a38e9ccccdbf55e102b26de5837ee05482cfe2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-2.7.zip",
+        "format": "zip",
+        "size": 2907788,
+        "crc32": "b80884f4",
+        "sha1": "9a03723172ca54e482e94086fee8cec5336de78d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-2.8.zip",
+        "format": "zip",
+        "size": 2930218,
+        "crc32": "8262d1d7",
+        "sha1": "4952f19108d136e4e59ec5af241bd61dd9bd28a2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-2.9.zip",
+        "format": "zip",
+        "size": 2951555,
+        "crc32": "efd27428",
+        "sha1": "d6c7bc12c0f2e58747e0fa70fb29cb0720863cc8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.0.zip",
+        "format": "zip",
+        "size": 3002412,
+        "crc32": "373183a6",
+        "sha1": "0072cd5d0d72c2b74b074bbe83ba21a0dafc550c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.1.zip",
+        "format": "zip",
+        "size": 3470815,
+        "crc32": "2002531e",
+        "sha1": "916ce8992338042ea691608617c7b5c8c2ea363d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.10.zip",
+        "format": "zip",
+        "size": 4307728,
+        "crc32": "b3d151c8",
+        "sha1": "41aa4851576f0f4f72d9d2640fff3e074944b99a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.2.zip",
+        "format": "zip",
+        "size": 3623789,
+        "crc32": "d1abbeb8",
+        "sha1": "b4c1db847c35bff3ccc8d9655f705c2823ef0ce2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.3.zip",
+        "format": "zip",
+        "size": 3656790,
+        "crc32": "d634b1ae",
+        "sha1": "e335514ebd05ae0c9fb58e059205e101bf54efe3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.4.zip",
+        "format": "zip",
+        "size": 3842227,
+        "crc32": "24c527be",
+        "sha1": "79ec7be98cc3c037933b6fea47ae0f3c57bd8fa4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.5.zip",
+        "format": "zip",
+        "size": 3828372,
+        "crc32": "839feb1f",
+        "sha1": "829f9ec31596e16344b6ec91491ab0b3221c5b4b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.6.zip",
+        "format": "zip",
+        "size": 3888864,
+        "crc32": "16b662f7",
+        "sha1": "412c7dafc22d2f1a5d8b02b29523861f5a92f551",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.7.zip",
+        "format": "zip",
+        "size": 4029591,
+        "crc32": "9fa4f7b4",
+        "sha1": "89cdba2581be30216740c5a97ca957b8c50eac69",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.8.zip",
+        "format": "zip",
+        "size": 4133388,
+        "crc32": "0820c2f5",
+        "sha1": "4a4f0937a7f546ce284af85bdb21b57cf4326a06",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netsurf-3.9.zip",
+        "format": "zip",
+        "size": 4180517,
+        "crc32": "53f09896",
+        "sha1": "ccff2be17f6c0c111ce2f4dae1e573bde28eab9e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: netsurf-1.0.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

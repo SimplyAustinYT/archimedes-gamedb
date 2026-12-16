@@ -1,0 +1,49 @@
+{
+  "id": "librarian",
+  "title": "Librarian",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "Librarian 1.00 (1994)(Emerald Publishing).zip",
+        "format": "zip",
+        "size": 1138883,
+        "crc32": "7007829d",
+        "sha1": "d4c387226cd60af76dcce0fb0e21d66909211041",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Librarian 1.00 (1994)(Emerald Publishing).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Emerald Publishing"
+}

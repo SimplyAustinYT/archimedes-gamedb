@@ -1,0 +1,53 @@
+{
+  "id": "periodic",
+  "title": "Periodic",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Periodic"
+    ],
+    "dumps": [
+      {
+        "name": "Periodic (FR) 1.40 (2017)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 128481,
+        "crc32": "d409372f",
+        "sha1": "c691afd69098aeeb1ad88f9ea09a98e986e4faee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Periodic (FR) 1.40 (2017)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2017,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

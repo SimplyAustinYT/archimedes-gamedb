@@ -1,0 +1,53 @@
+{
+  "id": "slowdown",
+  "title": "SlowDown",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SlowDown"
+    ],
+    "dumps": [
+      {
+        "name": "SlowDown (FR) 1.01 (1994)(Pervect).zip",
+        "format": "zip",
+        "size": 4379,
+        "crc32": "6850da70",
+        "sha1": "5f8abc4ec95dc08cff37228249ebbcbedfbd8493",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SlowDown (FR) 1.01 (1994)(Pervect).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Pervect",
+  "tags": [
+    "freeware"
+  ]
+}

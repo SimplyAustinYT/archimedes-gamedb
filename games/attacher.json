@@ -1,0 +1,109 @@
+{
+  "id": "attacher",
+  "title": "Attacher",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Attacher"
+    ],
+    "dumps": [
+      {
+        "name": "Attacher (FR) 1.01 (1997)(John Allen).zip",
+        "format": "zip",
+        "size": 63347,
+        "crc32": "da51b279",
+        "sha1": "a91a93f95a4f2fe2ddbcaad571eea704825cf6cc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Attacher (FR) 1.03a (2000)(John Allen).zip",
+        "format": "zip",
+        "size": 63358,
+        "crc32": "1e3e9a85",
+        "sha1": "c8f12f2c87f8560a73b7751dbaea29f8f339f8cd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Attacher (FR) 1.03pre4 (1999)(John Allen).zip",
+        "format": "zip",
+        "size": 119845,
+        "crc32": "a9ed74fc",
+        "sha1": "ee14f9ff023779e02c77eecc6307a233e4d0f0be",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Attacher (FR) 1.04 (2002)(John Allen).zip",
+        "format": "zip",
+        "size": 104634,
+        "crc32": "a6566db2",
+        "sha1": "7c944cc8100fe353585c1e4636afeecf1dac1224",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Attacher (FR) 1.05 (2007)(John Allen & Frank de Brujin).zip",
+        "format": "zip",
+        "size": 105043,
+        "crc32": "e052253c",
+        "sha1": "e7de322f649dbb32b11625c1032b921ef9abf734",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Attacher (FR) 1.01 (1997)(John Allen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "John Allen",
+  "tags": [
+    "freeware"
+  ]
+}

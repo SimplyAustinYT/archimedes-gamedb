@@ -1,0 +1,81 @@
+{
+  "id": "taskusage",
+  "title": "TaskUsage",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TaskUsage"
+    ],
+    "dumps": [
+      {
+        "name": "TaskUsage (FR) 1.51 (2002)(Martin Avison).zip",
+        "format": "zip",
+        "size": 61077,
+        "crc32": "125891a7",
+        "sha1": "873fecfe6cbf53b93ed2de72b2faab0db6a500fd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TaskUsage (FR) 1.61 (2003)(Martin Avison).zip",
+        "format": "zip",
+        "size": 59768,
+        "crc32": "17601b66",
+        "sha1": "a726bc91984704c4b6b415d59a812fd42be6eac8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TaskUsage (FR) 1.63 (2016)(Martin Avison).zip",
+        "format": "zip",
+        "size": 59960,
+        "crc32": "d58fbfb2",
+        "sha1": "9c3c6d756c7cb7f76f726a9a70d4ebc2b043930a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TaskUsage (FR) 1.51 (2002)(Martin Avison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Martin Avison",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "editmp3",
+  "title": "EditMP3",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!EditMP3"
+    ],
+    "dumps": [
+      {
+        "name": "EditMP3 (FR) 1.00 (2013)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 344371,
+        "crc32": "96d494a9",
+        "sha1": "a9eb4eddd6e2048046f8296b2a043d243edffb2d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EditMP3 (FR) 1.00 (2013)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2013,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

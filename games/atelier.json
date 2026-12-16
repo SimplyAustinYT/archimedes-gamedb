@@ -1,0 +1,48 @@
+{
+  "id": "atelier",
+  "title": "Atelier",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Atelier"
+    ],
+    "dumps": [
+      {
+        "name": "Atelier 1.01 (1989)().zip",
+        "format": "zip",
+        "size": 503065,
+        "crc32": "24e2f5c3",
+        "sha1": "09809408cb4340103e32abc889202b4641be394c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Atelier 1.01 (1989)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989
+}

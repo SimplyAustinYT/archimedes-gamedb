@@ -1,0 +1,53 @@
+{
+  "id": "rompatch",
+  "title": "RomPatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!ROMPatch"
+    ],
+    "dumps": [
+      {
+        "name": "RomPatch (FR) 2.04 (1996)(Acorn Computers)(For 3.60, 3.70 and 3.71).zip",
+        "format": "zip",
+        "size": 10876,
+        "crc32": "2501d468",
+        "sha1": "c57ca7f4c1a4e94eb291a100c6b22b275ab8be8b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RomPatch (FR) 2.04 (1996)(Acorn Computers)(For 3.60, 3.70 and 3.71).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

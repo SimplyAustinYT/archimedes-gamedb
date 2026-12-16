@@ -1,0 +1,49 @@
+{
+  "id": "appmaker",
+  "title": "AppMaker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AppMaker"
+    ],
+    "dumps": [
+      {
+        "name": "AppMaker 0.99 (1994)(Ian Giblin).zip",
+        "format": "zip",
+        "size": 26186,
+        "crc32": "fea2dce0",
+        "sha1": "e26cb7c6098071942fb4ccd0784e56edee058726",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AppMaker 0.99 (1994)(Ian Giblin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Ian Giblin"
+}

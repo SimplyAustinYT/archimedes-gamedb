@@ -1,0 +1,49 @@
+{
+  "id": "tcp-ip-protocol-suite",
+  "title": "TCP-IP Protocol Suite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BootNet"
+    ],
+    "dumps": [
+      {
+        "name": "TCP-IP Protocol Suite 1.01 (1990)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 857157,
+        "crc32": "7bc37551",
+        "sha1": "4d5cc90bcdab70a5f9ec7ec57a5acf3062d123f1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TCP-IP Protocol Suite 1.01 (1990)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Acorn Computers"
+}

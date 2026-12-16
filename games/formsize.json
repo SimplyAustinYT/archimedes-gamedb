@@ -1,0 +1,49 @@
+{
+  "id": "formsize",
+  "title": "FormSize",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FormSize"
+    ],
+    "dumps": [
+      {
+        "name": "FormSize 1.02 (1990)(Mark J Collier).zip",
+        "format": "zip",
+        "size": 4374,
+        "crc32": "e175a5bc",
+        "sha1": "ccf2c3077c85c7fabbb214b77cf1b19ab84a3b56",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FormSize 1.02 (1990)(Mark J Collier).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Mark J Collier"
+}

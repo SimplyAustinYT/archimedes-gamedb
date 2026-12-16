@@ -1,0 +1,53 @@
+{
+  "id": "isomass",
+  "title": "IsoMass",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IsoMass"
+    ],
+    "dumps": [
+      {
+        "name": "IsoMass (FR) 1.32 (2002)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 50329,
+        "crc32": "08796ed8",
+        "sha1": "bce027efb733e3485f7e5b4343c6bef2822e08bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IsoMass (FR) 1.32 (2002)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

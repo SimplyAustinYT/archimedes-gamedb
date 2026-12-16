@@ -1,0 +1,53 @@
+{
+  "id": "vatgst",
+  "title": "vatgst",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!vatgst"
+    ],
+    "dumps": [
+      {
+        "name": "vatgst (FR) 1.01 (2021)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 250618,
+        "crc32": "6d457ca1",
+        "sha1": "5c6bc63a100f2a78a691e578f582e13988039e13",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: vatgst (FR) 1.01 (2021)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

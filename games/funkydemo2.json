@@ -1,0 +1,53 @@
+{
+  "id": "funkydemo2",
+  "title": "FunkyDemo2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FunkyDmo2"
+    ],
+    "dumps": [
+      {
+        "name": "FunkyDemo2 (FR) 2.00 (1992)(John Graley).zip",
+        "format": "zip",
+        "size": 316503,
+        "crc32": "8ef3f2bb",
+        "sha1": "f9c4165f4b082fff1a6c6473520cb5ff109172cd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FunkyDemo2 (FR) 2.00 (1992)(John Graley).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1992,
+  "publisher": "John Graley",
+  "tags": [
+    "freeware"
+  ]
+}

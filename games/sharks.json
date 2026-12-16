@@ -1,0 +1,50 @@
+{
+  "id": "sharks",
+  "title": "Sharks",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Sharks"
+    ],
+    "dumps": [
+      {
+        "name": "Sharks ()().zip",
+        "format": "zip",
+        "size": 3958,
+        "crc32": "ae99db9d",
+        "sha1": "c665689b57090d4639164401c8a1e471f88f0c80",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sharks ()().zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "novelty"
+  ]
+}

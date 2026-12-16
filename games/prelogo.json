@@ -1,0 +1,53 @@
+{
+  "id": "prelogo",
+  "title": "preLogo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "preLogo (FR) 1.04 (2005)(Richard Coleman).zip",
+        "format": "zip",
+        "size": 70810,
+        "crc32": "a1954e3a",
+        "sha1": "6301e58d9288a8ddfb88e7b0866f38f4fa1d8e22",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: preLogo (FR) 1.04 (2005)(Richard Coleman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Richard Coleman",
+  "tags": [
+    "freeware"
+  ]
+}

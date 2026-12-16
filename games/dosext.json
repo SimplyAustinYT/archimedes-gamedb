@@ -1,0 +1,53 @@
+{
+  "id": "dosext",
+  "title": "DosExt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DosExt"
+    ],
+    "dumps": [
+      {
+        "name": "DosExt (FR) 0.01 (2008)(Howard Dawson).zip",
+        "format": "zip",
+        "size": 20676,
+        "crc32": "6fd565ec",
+        "sha1": "991df16cdf3549657baa9b52d7fb8a73bfe91a07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DosExt (FR) 0.01 (2008)(Howard Dawson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Howard Dawson",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "trimmer",
+  "title": "Trimmer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Trimmer"
+    ],
+    "dumps": [
+      {
+        "name": "Trimmer (FR) (1996)(Rob Davison).zip",
+        "format": "zip",
+        "size": 29916,
+        "crc32": "77995c22",
+        "sha1": "a449e2182673a4102dfa5a77384d4f1d405cc9c7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Trimmer (FR) (1996)(Rob Davison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Rob Davison",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "windowman",
+  "title": "WindowMan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WINDOWMAN"
+    ],
+    "dumps": [
+      {
+        "name": "Windowman (FR) 1.08 (1999)(Chris Bell).zip",
+        "format": "zip",
+        "size": 31489,
+        "crc32": "a75fec1b",
+        "sha1": "9d4950c1eb7a0975cb8c809b6a6162dc9ae3aa8f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Windowman (FR) 1.08 (1999)(Chris Bell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Chris Bell",
+  "tags": [
+    "freeware"
+  ]
+}

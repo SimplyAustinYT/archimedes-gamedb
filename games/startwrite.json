@@ -37,6 +37,19 @@
           "bad"
         ],
         "status": "bad"
+      },
+      {
+        "name": "StartWrite 1.06 (1993)(Icon Technology).zip",
+        "format": "zip",
+        "size": 493298,
+        "crc32": "db392420",
+        "sha1": "1b0a5396a903870ee47f45019f3c9a6d54bae586",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -53,6 +66,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

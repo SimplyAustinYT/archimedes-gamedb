@@ -1,0 +1,47 @@
+{
+  "id": "solidcad",
+  "title": "SolidCAD",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SolidCAD"
+    ],
+    "dumps": [
+      {
+        "name": "SolidCAD 1.3 ()().zip",
+        "format": "zip",
+        "size": 278239,
+        "crc32": "9c015f9b",
+        "sha1": "bdc74ec4fadf5ac2788e860076db70b9308c157f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SolidCAD 1.3 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

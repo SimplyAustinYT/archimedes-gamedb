@@ -1,0 +1,51 @@
+{
+  "id": "another-image-manager",
+  "title": "Another Image Manager",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!aim"
+    ],
+    "dumps": [
+      {
+        "name": "Another Image Manager (FR) 2.01 ()().zip",
+        "format": "zip",
+        "size": 459948,
+        "crc32": "0af5affb",
+        "sha1": "c1687e0bb050b04a6e1277ed8270df26d7ec5266",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Another Image Manager (FR) 2.01 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

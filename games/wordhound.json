@@ -1,0 +1,171 @@
+{
+  "id": "wordhound",
+  "title": "WordHound",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "WordHound (FR) 1.25 - Upgrade (1997)(Ian Palmer)(Requires earlier version).zip",
+        "format": "zip",
+        "size": 83175,
+        "crc32": "89aa2c67",
+        "sha1": "7fd41e27a844e94fac75b78e5dbeabbdd318795b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordHound (FR) 1.25 - Upgrade Extras (1997)(Ian Palmer)(Requires base program).zip",
+        "format": "zip",
+        "size": 18940,
+        "crc32": "306d1168",
+        "sha1": "71c54ba616b260380759938e3fc6f6b15c374c93",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordHound 1.10 (1992)(Ian Palmer)(Part 1 of 5).zip",
+        "format": "zip",
+        "size": 505656,
+        "crc32": "867db0a5",
+        "sha1": "75f2e946b7948fa448f3977808868b04ea02cd82",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordHound 1.10 (1992)(Ian Palmer)(Part 2 of 5).zip",
+        "format": "zip",
+        "size": 794986,
+        "crc32": "9769ec08",
+        "sha1": "3e5b8d30f6bb6e0b244256047d2e7d256364e030",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordHound 1.10 (1992)(Ian Palmer)(Part 3 of 5).zip",
+        "format": "zip",
+        "size": 655403,
+        "crc32": "a2dee0d7",
+        "sha1": "e94375de20dc1f732d134c334efce8ad581b639e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordHound 1.10 (1992)(Ian Palmer)(Part 4 of 5).zip",
+        "format": "zip",
+        "size": 655403,
+        "crc32": "465d8134",
+        "sha1": "5c423a515bffe1724e875664103c3dfe9f0386f0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordHound 1.10 (1992)(Ian Palmer)(Part 5 of 5).zip",
+        "format": "zip",
+        "size": 646274,
+        "crc32": "bb3ea671",
+        "sha1": "aad1923867c467f16da0d25efcef9af171f56abc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordHound 1.10 - Install Instructions (1992)(Ian Palmer).zip",
+        "format": "zip",
+        "size": 1462,
+        "crc32": "671a220c",
+        "sha1": "ebdca0fae7d06f8b3d0f742814c0f5abd0c5c523",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordHound 1.15 (1992)(Ian Palmer).zip",
+        "format": "zip",
+        "size": 2949293,
+        "crc32": "32ea22c9",
+        "sha1": "d0d4688d10ac066a7c3cacba2b15dad91b39976b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordHound 1.17 (1992)(Ian Palmer).zip",
+        "format": "zip",
+        "size": 3437894,
+        "crc32": "0b6aafaa",
+        "sha1": "741e211d065bc818c913c4ae58467196ca248a1b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WordHound (FR) 1.25 - Upgrade (1997)(Ian Palmer)(Requires earlier version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Ian Palmer",
+  "tags": [
+    "freeware"
+  ]
+}

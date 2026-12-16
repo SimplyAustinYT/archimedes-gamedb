@@ -1,0 +1,48 @@
+{
+  "id": "teletext",
+  "title": "Teletext",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TeleText"
+    ],
+    "dumps": [
+      {
+        "name": "TeleText 2.01 (1990)().zip",
+        "format": "zip",
+        "size": 33807,
+        "crc32": "e8930b9b",
+        "sha1": "c7681de37a89af5888690198a0287b5db3bd6e92",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TeleText 2.01 (1990)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990
+}

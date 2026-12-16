@@ -1,0 +1,53 @@
+{
+  "id": "woum-library",
+  "title": "WOUM Library",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WOUM"
+    ],
+    "dumps": [
+      {
+        "name": "WOUM Librar (FR) (2008)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 591650,
+        "crc32": "c5812850",
+        "sha1": "b8f224b19176a877a9f83eed2cc4a91615deb84a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WOUM Librar (FR) (2008)(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Jeffrey Lee",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "qrcode",
+  "title": "QrCode",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!QrCode"
+    ],
+    "dumps": [
+      {
+        "name": "QrCode (FR) 2.01 (2021)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 688033,
+        "crc32": "c6d208e1",
+        "sha1": "db78ec5095c7b300e3699d90262e115e3e82034e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QrCode (FR) 2.01 (2021)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

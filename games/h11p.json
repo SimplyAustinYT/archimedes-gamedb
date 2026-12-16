@@ -1,0 +1,51 @@
+{
+  "id": "h11p",
+  "title": "h11p",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "h11p (FR) 1.31 (2006)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 6303,
+        "crc32": "4b8938ce",
+        "sha1": "b71f84390a69674dbfab95ed19176242064bd40a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: h11p (FR) 1.31 (2006)(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "Jeffrey Lee",
+  "tags": [
+    "freeware"
+  ]
+}

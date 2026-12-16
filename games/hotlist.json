@@ -1,0 +1,49 @@
+{
+  "id": "hotlist",
+  "title": "HotList",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!HotList"
+    ],
+    "dumps": [
+      {
+        "name": "HotList 1.17 (1996)(ANT).zip",
+        "format": "zip",
+        "size": 79649,
+        "crc32": "aef19f35",
+        "sha1": "982eb3fd39fb46806421ad8c7c3eaf38777b032d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HotList 1.17 (1996)(ANT).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "ANT"
+}

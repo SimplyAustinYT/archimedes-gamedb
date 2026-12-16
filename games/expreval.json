@@ -1,0 +1,51 @@
+{
+  "id": "expreval",
+  "title": "ExprEval",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ExprEval (FR) 1.00 (2005)(The Really Small Software Company).zip",
+        "format": "zip",
+        "size": 84502,
+        "crc32": "04534da1",
+        "sha1": "936dfbb858e50514dfb7ad829a4d7d3194048a70",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ExprEval (FR) 1.00 (2005)(The Really Small Software Company).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "The Really Small Software Company",
+  "tags": [
+    "freeware"
+  ]
+}

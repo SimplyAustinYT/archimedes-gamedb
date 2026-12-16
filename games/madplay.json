@@ -1,0 +1,53 @@
+{
+  "id": "madplay",
+  "title": "MadPlay+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MadPlay+"
+    ],
+    "dumps": [
+      {
+        "name": "MadPlay+ (FR) 1.00 (2012)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 343714,
+        "crc32": "3a20ca1b",
+        "sha1": "8a28747b857bd04f9f70049f885e311dcd916e10",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MadPlay+ (FR) 1.00 (2012)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

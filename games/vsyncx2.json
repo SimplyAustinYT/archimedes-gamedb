@@ -1,0 +1,53 @@
+{
+  "id": "vsyncx2",
+  "title": "VSyncX2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VSyncx2"
+    ],
+    "dumps": [
+      {
+        "name": "VSyncX2 (FR) (1996)(Paradise).zip",
+        "format": "zip",
+        "size": 2384,
+        "crc32": "927b5fee",
+        "sha1": "2536e762926c9e0f1f75b155d5567435707ad36d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VSyncX2 (FR) (1996)(Paradise).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Paradise",
+  "tags": [
+    "freeware"
+  ]
+}

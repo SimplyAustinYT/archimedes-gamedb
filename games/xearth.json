@@ -1,0 +1,52 @@
+{
+  "id": "xearth",
+  "title": "XEarth",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "XEarth (FR) 0.11b (2006)Kirk Johson & Matthew Bloch().zip",
+        "format": "zip",
+        "size": 410811,
+        "crc32": "31eb7c75",
+        "sha1": "113597dbb8843c489f0525614f881b0810a4e53d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: XEarth (FR) 0.11b (2006)Kirk Johson & Matthew Bloch().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "tags": [
+    "freeware"
+  ]
+}

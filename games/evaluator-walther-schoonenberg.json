@@ -1,0 +1,49 @@
+{
+  "id": "evaluator-walther-schoonenberg",
+  "title": "Evaluator (Walther Schoonenberg)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Evaluator"
+    ],
+    "dumps": [
+      {
+        "name": "Evaluator 1.10 (1989)(Walther Schoonenberg).zip",
+        "format": "zip",
+        "size": 7411,
+        "crc32": "a4e1d00a",
+        "sha1": "a78b335ad691d40462aec11ce444af3125fe8045",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Evaluator 1.10 (1989)(Walther Schoonenberg).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Walther Schoonenberg"
+}

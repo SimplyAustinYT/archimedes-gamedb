@@ -1,0 +1,53 @@
+{
+  "id": "zipdebug",
+  "title": "ZIPDebug",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ZIPDebug"
+    ],
+    "dumps": [
+      {
+        "name": "ZIPDebug (FR) 0.6n (1993)(Frank Lancaster).zip",
+        "format": "zip",
+        "size": 46020,
+        "crc32": "f313c468",
+        "sha1": "99ad79182cdc83ff5ef4256f7f14d306d9e4f112",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ZIPDebug (FR) 0.6n (1993)(Frank Lancaster).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Frank Lancaster",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "unit",
+  "title": "Unit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Unit"
+    ],
+    "dumps": [
+      {
+        "name": "Unit (FR) 0.30 (1998)(Kevin R Soulsby).zip",
+        "format": "zip",
+        "size": 10198,
+        "crc32": "5f21e2b0",
+        "sha1": "c8b6d8822ae7e6236570d5354cc7129f5d13aa9b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Unit (FR) 0.30 (1998)(Kevin R Soulsby).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Kevin R Soulsby",
+  "tags": [
+    "freeware"
+  ]
+}

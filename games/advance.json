@@ -90,6 +90,47 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Acorn Advance 1.01 (1993)(Acorn Computers)(Disk 1 of 2) - Data.adf",
+        "format": "adf",
+        "size": 716800,
+        "crc32": "e984d2a6",
+        "sha1": "91b9443504f1567723f7ca05685545957dbdc421",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Acorn Advance 1.01 (1993)(Acorn Computers)(Disk 2 of 2) - Data.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "26fc8466",
+        "sha1": "23bf80ccc8ed373db535e1231c7258ed98e15cc1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "Acorn Advance 1.01 (1993)(Acorn Computers)- StrongARM Patch.zip",
+        "format": "zip",
+        "size": 880,
+        "crc32": "7a6a7c1a",
+        "sha1": "affc01988a21c7b3d1177a07526a69952370a8da",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -98,6 +139,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

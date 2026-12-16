@@ -1,0 +1,67 @@
+{
+  "id": "locate",
+  "title": "Locate",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Locate"
+    ],
+    "dumps": [
+      {
+        "name": "Locate (FR) 2.12 (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 163868,
+        "crc32": "d9749948",
+        "sha1": "ef0156895e24f8a81074f858b4731178e2c3de87",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Locate (FR) 2.12 - Source Code (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 245893,
+        "crc32": "8262a90c",
+        "sha1": "8d888d909416eedba78093e354ca56eb9e9f8dff",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Locate (FR) 2.12 (2020)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "alarm",
+  "title": "Alarm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Alarm"
+    ],
+    "dumps": [
+      {
+        "name": "Alarm (FR) 0.97 (1988)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 30741,
+        "crc32": "285a1e46",
+        "sha1": "73201d223a50a2449b0ed545dd61090bba17ad9f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Alarm (FR) 2.60 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 33792,
+        "crc32": "35022cf6",
+        "sha1": "96658b93385ed9c139fbeda45616d540318ee656",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Alarm (FR) 0.97 (1988)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

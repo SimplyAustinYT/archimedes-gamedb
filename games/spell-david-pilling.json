@@ -1,0 +1,53 @@
+{
+  "id": "spell-david-pilling",
+  "title": "Spell (David Pilling)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Spell"
+    ],
+    "dumps": [
+      {
+        "name": "Spell (FR) 3.16 (2011)(David Pilling).zip",
+        "format": "zip",
+        "size": 43421,
+        "crc32": "fde2ef82",
+        "sha1": "94e42897462482218a13163f65da381e42244f59",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spell (FR) 3.16 (2011)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2011,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

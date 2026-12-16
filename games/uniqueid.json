@@ -1,0 +1,51 @@
+{
+  "id": "uniqueid",
+  "title": "UniqueID",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!UniqueID"
+    ],
+    "dumps": [
+      {
+        "name": "UniqueID (FR) 1.2a ()(Douglas McKenzie).zip",
+        "format": "zip",
+        "size": 33941,
+        "crc32": "4b694272",
+        "sha1": "ef2e8a3261c6d0bd2ab0d08c685fec4f8bbe768d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: UniqueID (FR) 1.2a ()(Douglas McKenzie).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

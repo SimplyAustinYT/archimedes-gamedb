@@ -1,0 +1,49 @@
+{
+  "id": "scoredraw",
+  "title": "ScoreDraw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ScoreDraw"
+    ],
+    "dumps": [
+      {
+        "name": "ScoreDraw 1.00 (1991)(Andy Harding).zip",
+        "format": "zip",
+        "size": 188133,
+        "crc32": "06328391",
+        "sha1": "40b00efebc4b9d5db890982223fa2b6cda46aab5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ScoreDraw 1.00 (1991)(Andy Harding).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Andy Harding"
+}

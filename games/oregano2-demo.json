@@ -1,0 +1,92 @@
+{
+  "id": "oregano2-demo",
+  "title": "Oregano2 Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Oregano2"
+    ],
+    "dumps": [
+      {
+        "name": "Oregano2 Demo 2.2.13 (2003)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 1765821,
+        "crc32": "e404aa3c",
+        "sha1": "366db07532a43572ef6125e141c715411186438a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano2 Demo 2.2.14 (2003)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 1771146,
+        "crc32": "603f3818",
+        "sha1": "9f90c2704ed4ff4a56f079201e543f482a337d3c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano2 Demo 2.2.15r2 (2003)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 1832797,
+        "crc32": "482b2305",
+        "sha1": "236dbb9fefdd89403a0ea4737859f11c92c70aca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregano2 Demo 2.2.15r4 (2003)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 1834400,
+        "crc32": "01bfb890",
+        "sha1": "9fcb4d342193b09dd985b26ab745167744d93688",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Oregano2 Demo 2.2.13 (2003)(Oregan Networks).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Oregan Networks"
+}

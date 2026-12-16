@@ -1,0 +1,107 @@
+{
+  "id": "calibre",
+  "title": "Calibre",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Calibre (FR) 3.20 - Manual HTML Format (2009)(Ray Farve).zip",
+        "format": "zip",
+        "size": 2929970,
+        "crc32": "8ec6391b",
+        "sha1": "3d2eb026be4da4475b64c62d5de3aca321b2e509",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Calibre (FR) 3.20 - Manual Impression Format (2009)(Ray Farve).zip",
+        "format": "zip",
+        "size": 2047594,
+        "crc32": "3c687d95",
+        "sha1": "09d4cc3b92fd10b3b98f8eabd1ef2b1150d04f3c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Calibre (FR) 3.20 - Manual Ovation Format (2009)(Ray Farve).zip",
+        "format": "zip",
+        "size": 2205163,
+        "crc32": "6e3eea23",
+        "sha1": "2e5518b9010e54f6d5aee6d43d9f9f5341cf6cb1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Calibre (FR) 3.23 (2012)(Ray Farve).zip",
+        "format": "zip",
+        "size": 259394,
+        "crc32": "7ded40c7",
+        "sha1": "7455ba19d99bcbaad4b21266b650a3438693c3b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Calibre (FR) 3.23 - Source Code (2012)(Ray Farve).zip",
+        "format": "zip",
+        "size": 226651,
+        "crc32": "620227da",
+        "sha1": "f398ae03c59f331687cf3de48a07bafb0842e8e0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Calibre (FR) 3.20 - Manual HTML Format (2009)(Ray Farve).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2009,
+  "publisher": "Ray Farve",
+  "tags": [
+    "freeware"
+  ]
+}

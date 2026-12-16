@@ -1,0 +1,62 @@
+{
+  "id": "quickcam",
+  "title": "QuickCam",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ARInstall"
+    ],
+    "dumps": [
+      {
+        "name": "QuickCam 0.15 (1996)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 142691,
+        "crc32": "864d29e2",
+        "sha1": "3fba5da7eabfc4df14ec0960624ce092d98ca608",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "QuickCam Colour 0.04 (1997)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 201241,
+        "crc32": "1dd8b41b",
+        "sha1": "a83f9d294a23906ce6fae29c845df0e6baf9028d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QuickCam 0.15 (1996)(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Oregan Developments"
+}

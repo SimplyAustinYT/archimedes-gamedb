@@ -1,0 +1,119 @@
+{
+  "id": "arcfax",
+  "title": "ArcFax",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ArcFax (FR) - Class1VA Driver (1998)(David Pilling).zip",
+        "format": "zip",
+        "size": 8598,
+        "crc32": "93f50654",
+        "sha1": "2b11df71241a10b329b4ce71ed2905c8c75e7784",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFax (FR) - Class1VJ Driver (1998)(David Pilling).zip",
+        "format": "zip",
+        "size": 8607,
+        "crc32": "9034cf38",
+        "sha1": "3b32ea6135e389bd83e0fe2a44f644d485053205",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFax (FR) 1.21 (2003)(David Pilling).zip",
+        "format": "zip",
+        "size": 343860,
+        "crc32": "52c9b7a1",
+        "sha1": "ac97257426326941dee656d8f31a62eb26d7caf8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFax (FR) 1.21 - Source Code (2003)(David Pilling).zip",
+        "format": "zip",
+        "size": 1104417,
+        "crc32": "127f4ba8",
+        "sha1": "43cc818bc87fa505ed5da9b322a4391ce097ca7f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFax - FunFax (1992)(David Pilling).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "00277a76",
+        "sha1": "6ac22a45108b2808267b8ecfc36ede39301586d6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcFax 1.12 (1994)(David Pilling).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3776ad6c",
+        "sha1": "f4edf8c5abe729c7307f02cf5dbc51751e25eeee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArcFax (FR) - Class1VA Driver (1998)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

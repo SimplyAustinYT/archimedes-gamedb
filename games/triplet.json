@@ -1,0 +1,54 @@
+{
+  "id": "triplet",
+  "title": "Triplet",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Triplet"
+    ],
+    "dumps": [
+      {
+        "name": "Triplet (FR) 1.00 (2018)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 19056,
+        "crc32": "f3284c47",
+        "sha1": "c5dac859a4bfdc0f2eec3ed188a29fac461cae9a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Triplet (FR) 1.00 (2018)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 2018,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "desktop-theme",
+    "freeware"
+  ]
+}

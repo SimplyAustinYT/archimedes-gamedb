@@ -1,0 +1,53 @@
+{
+  "id": "rothaigh",
+  "title": "Rothaigh",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Rothaigh"
+    ],
+    "dumps": [
+      {
+        "name": "Rothaigh (FR) 0.12 (1998)(DLM Design).zip",
+        "format": "zip",
+        "size": 16466,
+        "crc32": "78a5135a",
+        "sha1": "5da5ec5d011b225b0f13a825cc47bfc35c766786",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Rothaigh (FR) 0.12 (1998)(DLM Design).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "DLM Design",
+  "tags": [
+    "freeware"
+  ]
+}

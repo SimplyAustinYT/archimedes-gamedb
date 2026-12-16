@@ -1,0 +1,49 @@
+{
+  "id": "waveed",
+  "title": "WaveEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WaveEd"
+    ],
+    "dumps": [
+      {
+        "name": "WaveEd 1.00 (1989)(AB & GMF).zip",
+        "format": "zip",
+        "size": 72336,
+        "crc32": "d46e57f3",
+        "sha1": "8df2f7f70998bf1c0e7d77f1424e5cea79d3d0a6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WaveEd 1.00 (1989)(AB & GMF).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "AB & GMF"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "fontswitch",
+  "title": "FontSwitch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "FontSwitch (FR) 1.06 - Source Code ()(Alex Waugh).zip",
+        "format": "zip",
+        "size": 15482,
+        "crc32": "a7489131",
+        "sha1": "9e63ce03ef0a5582b540317864dc58ddf75ad0c2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FontSwitch (FR) 1.07 (2003)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 33971,
+        "crc32": "b0529941",
+        "sha1": "49f6c2a4585c09bba32f6b39cb77524f6b007b5b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontSwitch (FR) 1.06 - Source Code ()(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

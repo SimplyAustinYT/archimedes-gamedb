@@ -1,0 +1,53 @@
+{
+  "id": "dr-fonty",
+  "title": "Dr Fonty",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrFonty"
+    ],
+    "dumps": [
+      {
+        "name": "Dr Fonty (FR) 1.46 (2006)(iSV and APDL).zip",
+        "format": "zip",
+        "size": 859366,
+        "crc32": "2a6d1749",
+        "sha1": "c81aa23cbd65327ebaa79469bb8de9d3a0a56f79",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dr Fonty (FR) 1.46 (2006)(iSV and APDL).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "iSV and APDL",
+  "tags": [
+    "freeware"
+  ]
+}

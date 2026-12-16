@@ -1,0 +1,53 @@
+{
+  "id": "gnupg-wimp",
+  "title": "GnuPG Wimp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GnuPGwimp"
+    ],
+    "dumps": [
+      {
+        "name": "GnuPG Wimp (FR) 1.01 (2007)(Peter Gaunt & Harriet Bazley).zip",
+        "format": "zip",
+        "size": 19449,
+        "crc32": "2698b394",
+        "sha1": "19a1f670d1c6fc458c2fcb490256cead9eda76b9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GnuPG Wimp (FR) 1.01 (2007)(Peter Gaunt & Harriet Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Peter Gaunt & Harriet Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

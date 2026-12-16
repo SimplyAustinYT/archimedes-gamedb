@@ -1,0 +1,51 @@
+{
+  "id": "archiemu",
+  "title": "ArchiEmu",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "ArchiEmu (FR) ()(Jan de Boer).zip: AppsForEmu/!Riscos2/emr.ADF",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7fcc7174",
+        "sha1": "8ef69e28333e5891a664796fd917e0f26ddcc9b3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArchiEmu (FR) ()(Jan de Boer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "2dwaves",
+  "title": "2DWaves",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!2DWaves"
+    ],
+    "dumps": [
+      {
+        "name": "2DWaves (FR) (1992)(Jan Vlietinck).zip",
+        "format": "zip",
+        "size": 16087,
+        "crc32": "1b624268",
+        "sha1": "a6c55c7752d7c071692019bb3afc8b3b752b96f6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 2DWaves (FR) (1992)(Jan Vlietinck).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Jan Vlietinck",
+  "tags": [
+    "freeware"
+  ]
+}

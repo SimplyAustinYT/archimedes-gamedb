@@ -1,0 +1,53 @@
+{
+  "id": "easyanim",
+  "title": "EasyAnim",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!EasyAnim"
+    ],
+    "dumps": [
+      {
+        "name": "EasyAnim (FR) 1.05 (1998)(N Marriott & Alpha Programming).zip",
+        "format": "zip",
+        "size": 354536,
+        "crc32": "ce9b33ca",
+        "sha1": "d9c6d2c8607cf012d9fbbc0ed9101c2bc2f04094",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EasyAnim (FR) 1.05 (1998)(N Marriott & Alpha Programming).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "N Marriott & Alpha Programming",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "makeapp2",
+  "title": "MakeApp2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MakeApp2"
+    ],
+    "dumps": [
+      {
+        "name": "MakeApp2 (FR) 1.00 (1994)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 17886,
+        "crc32": "7d51d20f",
+        "sha1": "17c077cf22cf2d5396a9ed58a10d69e05882a435",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MakeApp2 (FR) 1.01 (1995)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 25849,
+        "crc32": "ececa502",
+        "sha1": "1edcf90413564e93b7058960335a8ec314e6b58f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeApp2 (FR) 1.00 (1994)(Dick Alstein).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Dick Alstein",
+  "tags": [
+    "freeware"
+  ]
+}

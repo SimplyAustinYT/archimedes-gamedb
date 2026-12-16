@@ -1,0 +1,67 @@
+{
+  "id": "draw2eps",
+  "title": "Draw2eps",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Draw2eps"
+    ],
+    "dumps": [
+      {
+        "name": "Draw2eps (FR) 0.00 (2000)(Peter Hilman).zip",
+        "format": "zip",
+        "size": 58700,
+        "crc32": "8e5b7bec",
+        "sha1": "11ff25509146bf0fe64967010ad7e68608a0db27",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Draw2eps (FR) 0.02 (2013)(Peter Hilman & EP).zip",
+        "format": "zip",
+        "size": 21645,
+        "crc32": "02cbe4ff",
+        "sha1": "400e0641856988aeee01d47ea935989c894fb804",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Draw2eps (FR) 0.00 (2000)(Peter Hilman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Peter Hilman",
+  "tags": [
+    "freeware"
+  ]
+}

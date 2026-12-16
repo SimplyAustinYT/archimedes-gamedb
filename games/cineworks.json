@@ -1,0 +1,49 @@
+{
+  "id": "cineworks",
+  "title": "CineWorks",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CineWorks"
+    ],
+    "dumps": [
+      {
+        "name": "CineWorks 1.07 (1996)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 798317,
+        "crc32": "9fb9c861",
+        "sha1": "94d018b1ea312e74a3a7a19061717131b049dae8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CineWorks 1.07 (1996)(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Oregan Developments"
+}

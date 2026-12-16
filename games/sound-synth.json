@@ -1,0 +1,47 @@
+{
+  "id": "sound-synth",
+  "title": "Sound Synth",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Sound Synth (1988)(ElectroMusic Research).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ce99d4b2",
+        "sha1": "e9fa1fd25d8eada38367926682a2deabea26f39b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sound Synth (1988)(ElectroMusic Research).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "ElectroMusic Research"
+}

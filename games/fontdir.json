@@ -1,0 +1,49 @@
+{
+  "id": "fontdir",
+  "title": "FontDir",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontDir"
+    ],
+    "dumps": [
+      {
+        "name": "FontDir 1.00 (1990)(LOOKsystems).zip",
+        "format": "zip",
+        "size": 6542,
+        "crc32": "ed5e99b2",
+        "sha1": "d73845343805836ec637c51ec3a0bf0a26040fa6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontDir 1.00 (1990)(LOOKsystems).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "LOOKsystems"
+}

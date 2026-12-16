@@ -1,0 +1,51 @@
+{
+  "id": "playkiss",
+  "title": "PlayKISS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PlayKISS"
+    ],
+    "dumps": [
+      {
+        "name": "PlayKISS (FR) ()(Nick Roberts).zip",
+        "format": "zip",
+        "size": 184540,
+        "crc32": "76fb1b29",
+        "sha1": "fbd9a984d5932f1d4293c1a5f5a6d60c58e77034",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PlayKISS (FR) ()(Nick Roberts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

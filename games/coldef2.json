@@ -1,0 +1,53 @@
+{
+  "id": "coldef2",
+  "title": "ColDef2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ColDef2"
+    ],
+    "dumps": [
+      {
+        "name": "ColDef2 (FR) 1.14 (1998)(A R Miskin).zip",
+        "format": "zip",
+        "size": 7175,
+        "crc32": "038b5027",
+        "sha1": "6b08a5f5f42d23eecbb496164850d797d5d4a803",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ColDef2 (FR) 1.14 (1998)(A R Miskin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "A R Miskin",
+  "tags": [
+    "freeware"
+  ]
+}

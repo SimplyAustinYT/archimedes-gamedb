@@ -1,0 +1,53 @@
+{
+  "id": "multiscrn",
+  "title": "MultiScrn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MultiScrn"
+    ],
+    "dumps": [
+      {
+        "name": "MultiScrn (FR) 1.06 (1993)(Michael R Ellis).zip",
+        "format": "zip",
+        "size": 19601,
+        "crc32": "1e2da6ea",
+        "sha1": "40491089e0bcdcbafcca0c9fbcb84f054181c37a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MultiScrn (FR) 1.06 (1993)(Michael R Ellis).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Michael R Ellis",
+  "tags": [
+    "freeware"
+  ]
+}

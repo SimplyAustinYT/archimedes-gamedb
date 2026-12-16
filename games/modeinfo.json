@@ -1,0 +1,67 @@
+{
+  "id": "modeinfo",
+  "title": "ModeInfo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ModeInfo"
+    ],
+    "dumps": [
+      {
+        "name": "ModeInfo (FR) 1.11 (1993)(John Kortink).zip",
+        "format": "zip",
+        "size": 17628,
+        "crc32": "281560fb",
+        "sha1": "6be247d1a4a6e43d65b303ab197d0c906ec5fa7d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ModeInfo (FR) 1.30 (2006)(John Kortink).zip",
+        "format": "zip",
+        "size": 18092,
+        "crc32": "9b763200",
+        "sha1": "99798358c774cdb7b3677c6a1017366cb0cf1e56",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ModeInfo (FR) 1.11 (1993)(John Kortink).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "John Kortink",
+  "tags": [
+    "freeware"
+  ]
+}

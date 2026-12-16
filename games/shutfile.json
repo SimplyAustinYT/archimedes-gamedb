@@ -1,0 +1,51 @@
+{
+  "id": "shutfile",
+  "title": "Shutfile",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Shutfile (FR) 1.02 (1998)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 5743,
+        "crc32": "46c5ac84",
+        "sha1": "fba3adf008e983ddc8bd518ef6a002c446ea567f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Shutfile (FR) 1.02 (1998)(Musus Umbra).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Musus Umbra",
+  "tags": [
+    "freeware"
+  ]
+}

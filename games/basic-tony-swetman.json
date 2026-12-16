@@ -1,0 +1,51 @@
+{
+  "id": "basic-tony-swetman",
+  "title": "Basic (Tony Swetman)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Basic"
+    ],
+    "dumps": [
+      {
+        "name": "Basic (FR) ()(R A Swetman).zip",
+        "format": "zip",
+        "size": 116971,
+        "crc32": "247c316d",
+        "sha1": "a8a510a5e3533995c9e1412bb6f4764cf37a8c42",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Basic (FR) ()(R A Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

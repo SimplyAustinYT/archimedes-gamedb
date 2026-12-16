@@ -1,0 +1,51 @@
+{
+  "id": "dy-dx",
+  "title": "dy-dx",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "dy-dx (FR) 1.00 (2004)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 18513,
+        "crc32": "f21d7816",
+        "sha1": "8fbec0d4284f06e9e443ebe73f44f26e9674ab55",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: dy-dx (FR) 1.00 (2004)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "freeware"
+  ]
+}

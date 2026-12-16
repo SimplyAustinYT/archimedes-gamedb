@@ -1,0 +1,53 @@
+{
+  "id": "dict-front-end",
+  "title": "Dict (Front End)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Dict"
+    ],
+    "dumps": [
+      {
+        "name": "Dict - Front End (FR) 1.29 (2012)(Paul Sprangers)(Requires dict)(Requires UnixHome)129.zip",
+        "format": "zip",
+        "size": 214120,
+        "crc32": "86771b73",
+        "sha1": "37a1ce3257f0b8f3683519cc102133a8d712b1a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dict - Front End (FR) 1.29 (2012)(Paul Sprangers)(Requires dict)(Requires UnixHome)129.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "Paul Sprangers",
+  "tags": [
+    "freeware"
+  ]
+}

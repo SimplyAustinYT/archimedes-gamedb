@@ -1,0 +1,81 @@
+{
+  "id": "workspace",
+  "title": "WorkSpace",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WKspaceDc"
+    ],
+    "dumps": [
+      {
+        "name": "WorkSpace (FR) 3.72 (1998)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 211086,
+        "crc32": "a9d12bbc",
+        "sha1": "7452aa5b8c0dcd17b4246ee6dbc5a88440de4d38",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WorkSpace (FR) 3.81 (2000)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 92504,
+        "crc32": "296db13e",
+        "sha1": "715c1bb835efb4e7d8a9ae864877913478e5770a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WorkSpace (FR) 3.87 (2015)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 87053,
+        "crc32": "f9bfde44",
+        "sha1": "da674eb79c54c51e37df0c62eaa918cb39c87711",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WorkSpace (FR) 3.72 (1998)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "mpdata",
+  "title": "MPdata",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MPdata"
+    ],
+    "dumps": [
+      {
+        "name": "MPdata (FR) 1.04 (2008)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 82005,
+        "crc32": "a980fb4b",
+        "sha1": "52da18dc838709cad29d5813cbda7004cd5108e0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MPdata+ (FR) 2.01 (2021)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 88285,
+        "crc32": "caf89607",
+        "sha1": "11822e61d1247bcbc9a59e82deb00e1d3d9f34b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MPdata (FR) 1.04 (2008)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "newarcchk",
+  "title": "NewArcChk",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NewArcChk"
+    ],
+    "dumps": [
+      {
+        "name": "NewArcChk (FR) (1992)(Robin Watts).zip",
+        "format": "zip",
+        "size": 3902,
+        "crc32": "a4587779",
+        "sha1": "bdf9c8cc3fe59ff7286005f54ba867022193f469",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NewArcChk (FR) (1992)(Robin Watts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Robin Watts",
+  "tags": [
+    "freeware"
+  ]
+}

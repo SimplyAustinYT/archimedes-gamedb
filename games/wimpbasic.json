@@ -1,0 +1,86 @@
+{
+  "id": "wimpbasic",
+  "title": "WimpBasic",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "WimpBasic - Extras (1998)(Höskuldur Hermansson).zip",
+        "format": "zip",
+        "size": 43044,
+        "crc32": "00aed96c",
+        "sha1": "7ce30fe6e3310bed1f94b7d667852775b6f4f92a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WimpBasic - Manual (2003)(ADPL & ProAction & H Hermansson).zip",
+        "format": "zip",
+        "size": 309778,
+        "crc32": "fcfc4fe5",
+        "sha1": "7a39976fb8eab50ebb8b3f5f5ebc41e95f8e9e3a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WimpBasic - Tutorials (1997)(Höskuldur Hermansson).zip",
+        "format": "zip",
+        "size": 60751,
+        "crc32": "62fa68ac",
+        "sha1": "2796c742abaa48599ca853df83b859b4ac86c1aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WimpBasic 2.14 (2018)().zip",
+        "format": "zip",
+        "size": 610320,
+        "crc32": "be19b881",
+        "sha1": "c25f0bdf1391419b2185d9382f9d4a10161696a5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WimpBasic - Extras (1998)(Höskuldur Hermansson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Höskuldur Hermansson"
+}

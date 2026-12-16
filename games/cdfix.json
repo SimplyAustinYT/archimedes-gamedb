@@ -1,0 +1,75 @@
+{
+  "id": "cdfix",
+  "title": "CDFix",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CDFix"
+    ],
+    "dumps": [
+      {
+        "name": "CDFix 1.51 (1996)(Warm Silence Software).zip",
+        "format": "zip",
+        "size": 11240,
+        "crc32": "8c1bcca4",
+        "sha1": "67b2af6ed2d5552f4e0dd6dd19028a3cbca192a5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CDFix 1.53 (1997)(Warm Silence Software).zip",
+        "format": "zip",
+        "size": 31610,
+        "crc32": "126950ca",
+        "sha1": "3abdbfa5f8cd33fe06fec7012412e276d728fbda",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CDFix 1.55 (1997)(Warm Silence Software).zip",
+        "format": "zip",
+        "size": 13055,
+        "crc32": "df550b23",
+        "sha1": "2d3d07d94a649eb607f0a62fc9e6d4d964b8db64",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CDFix 1.51 (1996)(Warm Silence Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Warm Silence Software"
+}

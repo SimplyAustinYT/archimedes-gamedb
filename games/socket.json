@@ -1,0 +1,67 @@
+{
+  "id": "socket",
+  "title": "socket",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe1st"
+    ],
+    "dumps": [
+      {
+        "name": "socket (FR) 1.1-sb2 (2003)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 95085,
+        "crc32": "ffdef499",
+        "sha1": "4ea94badc18f65b7e2f86ca87da0c7ad75f14af6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "socket (FR) 1.1-sb2 - Source Code (2003)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 22412,
+        "crc32": "bcc3cd2c",
+        "sha1": "8808942a6ca4e204ee4223d7c2fdbf7cdb8325c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: socket (FR) 1.1-sb2 (2003)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

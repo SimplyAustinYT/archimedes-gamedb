@@ -1,0 +1,51 @@
+{
+  "id": "dup",
+  "title": "Dup",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DUP"
+    ],
+    "dumps": [
+      {
+        "name": "Dup (FR) 1.01 ()(Softcorn).zip",
+        "format": "zip",
+        "size": 65959,
+        "crc32": "a601fb48",
+        "sha1": "727cb943fcfe80ba714e8ed8b6886e712f7b7113",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dup (FR) 1.01 ()(Softcorn).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "guardian-2",
+  "title": "Guardian",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Guardian3"
+    ],
+    "dumps": [
+      {
+        "name": "Guardian 3.09 (1992)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 53541,
+        "crc32": "7808f7f4",
+        "sha1": "77076a2fea4ebf468917d81b70cef6dc43465186",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Guardian 3.21 (1993)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 88698,
+        "crc32": "24f33bf7",
+        "sha1": "212c370b999978d96cec02063cd4e545c01e7615",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Guardian 3.09 (1992)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Paul Vigay"
+}

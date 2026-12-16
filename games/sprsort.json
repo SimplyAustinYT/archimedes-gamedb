@@ -1,0 +1,53 @@
+{
+  "id": "sprsort",
+  "title": "SprSort",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SprSort"
+    ],
+    "dumps": [
+      {
+        "name": "SprSort (FR) 1.01 (1998)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 24143,
+        "crc32": "a17b4b79",
+        "sha1": "596f9645620f892ff05c437e35cc88cf22d23652",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SprSort (FR) 1.01 (1998)(Nick Roberts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Nick Roberts",
+  "tags": [
+    "freeware"
+  ]
+}

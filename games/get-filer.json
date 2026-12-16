@@ -1,0 +1,67 @@
+{
+  "id": "get-filer",
+  "title": "Get Filer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GetFiler"
+    ],
+    "dumps": [
+      {
+        "name": "Get filer (FR) 1.03 (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 24117,
+        "crc32": "453f6ef4",
+        "sha1": "777d90fa1ef151bf284e5acea8f5180ad6aa0e07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Get filer (FR) 1.03 - Source Code (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 20072,
+        "crc32": "390beaef",
+        "sha1": "384687e60e220ba124a62f72d5e85d28e6e88376",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Get filer (FR) 1.03 (2020)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

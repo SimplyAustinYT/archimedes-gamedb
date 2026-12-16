@@ -1,0 +1,67 @@
+{
+  "id": "riscpcb",
+  "title": "RiscPCB",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RiscPCB"
+    ],
+    "dumps": [
+      {
+        "name": "RiscPCB (FR) 0.46 (2001)(T Swanborough).zip",
+        "format": "zip",
+        "size": 153195,
+        "crc32": "d2615928",
+        "sha1": "26fd33cbb1079d156bebd74382ed36d82da3a9a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RiscPCB (FR) 1.04b (2020)(T Swanborough).zip",
+        "format": "zip",
+        "size": 495032,
+        "crc32": "70bf8cc2",
+        "sha1": "d2bea41795826ae4ff5bf1bce1b2e72493c73f21",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiscPCB (FR) 0.46 (2001)(T Swanborough).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "T Swanborough",
+  "tags": [
+    "freeware"
+  ]
+}

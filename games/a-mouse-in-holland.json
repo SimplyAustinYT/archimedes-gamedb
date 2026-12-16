@@ -1,0 +1,73 @@
+{
+  "id": "a-mouse-in-holland",
+  "title": "A Mouse in Holland",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Mouse in Holland, A 1.00 (1994)(4Mation)(Disck 1 of 2).hfe",
+        "format": "hfe",
+        "size": 2061824,
+        "crc32": "0b978a2a",
+        "sha1": "c1cad4970f265fa19852161aa1c1fa18b7b73e08",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Mouse in Holland, A 1.00 (1994)(4Mation)(Disck 2 of 2).hfe",
+        "format": "hfe",
+        "size": 4117504,
+        "crc32": "b6efedaf",
+        "sha1": "217daf13c384bdfe3b7a12295344715000c885e5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Mouse in Holland, A 1.00 (1994)(4Mation).zip",
+        "format": "zip",
+        "size": 1289417,
+        "crc32": "7da4a3dc",
+        "sha1": "cf76fb0bc1b088d29f3a066b56b31063215dcfd1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mouse in Holland, A 1.00 (1994)(4Mation)(Disck 1 of 2).hfe",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "4Mation"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "mellow-demo",
+  "title": "Mellow Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MelloMsyn"
+    ],
+    "dumps": [
+      {
+        "name": "Mellow Demo (FR) 3.00 (2004)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 21200,
+        "crc32": "af3d82d2",
+        "sha1": "546812ff14996e5686b752a049615fad1691dbef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mellow Demo (FR) 3.00 (2004)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 2004,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "keystrip-andy-fedonczuk",
+  "title": "KeyStrip (Andy Fedonczuk)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!KeyStrip"
+    ],
+    "dumps": [
+      {
+        "name": "KeyStrip (1989)(Andy Fedonczuk).zip",
+        "format": "zip",
+        "size": 8001,
+        "crc32": "b658f0f2",
+        "sha1": "a3071614b57488c9f2b79601f219f056db3b12b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KeyStrip (1989)(Andy Fedonczuk).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Andy Fedonczuk"
+}

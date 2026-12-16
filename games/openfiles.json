@@ -1,0 +1,67 @@
+{
+  "id": "openfiles",
+  "title": "OpenFiles",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!OpenFiles"
+    ],
+    "dumps": [
+      {
+        "name": "OpenFiles (FR) 1.03 (1996)(David Thomas).zip",
+        "format": "zip",
+        "size": 10006,
+        "crc32": "03455852",
+        "sha1": "463e7fa06bdf3e3126c037708007d2736b21e18e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OpenFiles (FR) 1.04 (1997)(David Thomas).zip",
+        "format": "zip",
+        "size": 6052,
+        "crc32": "7c21b872",
+        "sha1": "336c43cae1706962b0e3b88a2c0b98d4d1b62c32",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: OpenFiles (FR) 1.03 (1996)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

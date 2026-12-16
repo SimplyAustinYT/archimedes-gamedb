@@ -1,0 +1,49 @@
+{
+  "id": "zippyzip",
+  "title": "ZippyZip",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ZippyZip"
+    ],
+    "dumps": [
+      {
+        "name": "ZippyZip (1996)(Argo Interactive).zip",
+        "format": "zip",
+        "size": 14669,
+        "crc32": "53e0a47b",
+        "sha1": "5a4a4231d9e5abc015d6b0ca00c909a1cdac6d99",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ZippyZip (1996)(Argo Interactive).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Argo Interactive"
+}

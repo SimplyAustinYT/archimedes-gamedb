@@ -1,0 +1,67 @@
+{
+  "id": "compose",
+  "title": "Compose",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Compose"
+    ],
+    "dumps": [
+      {
+        "name": "Compose (FR) 0.52 (2005)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 2105004,
+        "crc32": "aa269c6d",
+        "sha1": "5fedf95bc911dd323128ffdefb3e1bf7294fda6d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Compose (FR) 0.52 - Source Code (2005)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 3980371,
+        "crc32": "9a660815",
+        "sha1": "fab6c0bc6dfda14f86acab9a2e91d0f931f30201",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Compose (FR) 0.52 (2005)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "freeware"
+  ]
+}

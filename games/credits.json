@@ -1,0 +1,49 @@
+{
+  "id": "credits",
+  "title": "Credits",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Credits"
+    ],
+    "dumps": [
+      {
+        "name": "Credits 1.10a (1994)(John P Baker).zip",
+        "format": "zip",
+        "size": 4261101,
+        "crc32": "d3b9909c",
+        "sha1": "eed1aefceb700c03a35db63383b8bc6b31f51e6f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Credits 1.10a (1994)(John P Baker).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "John P Baker"
+}

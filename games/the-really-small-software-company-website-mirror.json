@@ -1,0 +1,52 @@
+{
+  "id": "the-really-small-software-company-website-mirror",
+  "title": "The Really Small Software Company (Website Mirror)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "The Really Small Software Company - Website Mirror (2005)(The Really Small Software Company).iso.zip: The Really Small Software Company - Website Mirror (2005)(The Really Small Software Company).iso",
+        "format": "iso",
+        "size": 39587840,
+        "crc32": "06c199fe",
+        "sha1": "a23e18aa1e54fa3e6b052a87b24d54cd84c6b17f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: The Really Small Software Company - Website Mirror (2005)(The Really Small Software Company).iso.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "year": 2005,
+  "publisher": "The Really Small Software Company",
+  "tags": [
+    "compilation",
+    "cd-rom"
+  ]
+}

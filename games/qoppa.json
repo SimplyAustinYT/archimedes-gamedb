@@ -1,0 +1,53 @@
+{
+  "id": "qoppa",
+  "title": "qoppa",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!qoppa"
+    ],
+    "dumps": [
+      {
+        "name": "qoppa (FR) (2020)(Gavin Wraith).zip",
+        "format": "zip",
+        "size": 75396,
+        "crc32": "cef06428",
+        "sha1": "120b3531692f52b5c87d433ca188c5fd4cee2e80",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: qoppa (FR) (2020)(Gavin Wraith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Gavin Wraith",
+  "tags": [
+    "freeware"
+  ]
+}

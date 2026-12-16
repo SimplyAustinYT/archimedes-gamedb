@@ -1,0 +1,67 @@
+{
+  "id": "printpdf",
+  "title": "PrintPDF",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PrintPDF"
+    ],
+    "dumps": [
+      {
+        "name": "PrintPDF (FR) 1.13 (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 145296,
+        "crc32": "3d25b9a9",
+        "sha1": "2dfae2c34af86a1b7acd8243aaf2bd63cc45ea8b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PrintPDF (FR) 1.13 - Source Code (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 153329,
+        "crc32": "93e877c1",
+        "sha1": "908c7dea6b7cf13fb4043f4839f0e794473c669a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PrintPDF (FR) 1.13 (2020)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

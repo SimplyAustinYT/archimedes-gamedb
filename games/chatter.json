@@ -1,0 +1,49 @@
+{
+  "id": "chatter",
+  "title": "Chatter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Chatter"
+    ],
+    "dumps": [
+      {
+        "name": "Chatter 1.01 (1992)(4Mation).zip",
+        "format": "zip",
+        "size": 193916,
+        "crc32": "7828ba84",
+        "sha1": "ed09e1fb8a103a3880f0740daba3ce1fbe5caef5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Chatter 1.01 (1992)(4Mation).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "4Mation"
+}

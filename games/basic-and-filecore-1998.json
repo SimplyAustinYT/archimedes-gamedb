@@ -1,0 +1,50 @@
+{
+  "id": "basic-and-filecore-1998",
+  "title": "BASIC and Filecore (1998)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "BASIC and Filecore (1998)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 397184,
+        "crc32": "b6b719b4",
+        "sha1": "836eae99c2617c8d8eaff9c9e42306b7af18ec29",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BASIC and Filecore (1998)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1998,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "source-code"
+  ]
+}

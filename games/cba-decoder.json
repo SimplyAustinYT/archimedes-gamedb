@@ -1,0 +1,49 @@
+{
+  "id": "cba-decoder",
+  "title": "CBA Decoder",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CBAdecode"
+    ],
+    "dumps": [
+      {
+        "name": "CBA Decoder 1.02 (1992)(Jason Williams).zip",
+        "format": "zip",
+        "size": 17032,
+        "crc32": "7919f32b",
+        "sha1": "64f85c97583f60701b867e2189d7ca2c585d823b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CBA Decoder 1.02 (1992)(Jason Williams).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Jason Williams"
+}

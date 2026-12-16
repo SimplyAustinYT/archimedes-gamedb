@@ -1,0 +1,51 @@
+{
+  "id": "acorn-education-directory",
+  "title": "Acorn Education Directory",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Education Directory Issues 4 (1993)(Acorn Computers).zip: Acorn Education Directory Issues 4 (1993)(Acorn Computers).iso",
+        "format": "iso",
+        "size": 171417600,
+        "crc32": "a58d3ba8",
+        "sha1": "e329bb0e0f77adfb12bc19c972b1b4fa657c9d43",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Acorn Education Directory Issues 4 (1993)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "cd-rom"
+  ]
+}

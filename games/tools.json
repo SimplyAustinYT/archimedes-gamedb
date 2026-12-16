@@ -1,0 +1,62 @@
+{
+  "id": "tools",
+  "title": "Tools",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tools"
+    ],
+    "dumps": [
+      {
+        "name": "Tools 0.00 (1990)(Ian Rawlings).zip",
+        "format": "zip",
+        "size": 9078,
+        "crc32": "8bde6787",
+        "sha1": "1c9f5b042dc74ca9c3debf2d6ce624720d01fd27",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Tools (1992)(Hugo Mills).zip",
+        "format": "zip",
+        "size": 47311,
+        "crc32": "66a6ee8b",
+        "sha1": "f3a054605223c24df82b0d015dfa7af3944e09c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tools 0.00 (1990)(Ian Rawlings).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Ian Rawlings"
+}

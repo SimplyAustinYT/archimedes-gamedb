@@ -1,0 +1,67 @@
+{
+  "id": "remoteprinterfs",
+  "title": "RemotePrinterFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "RemotePrinterFS (FR) 1.04 (2006)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 32718,
+        "crc32": "eb9ce31f",
+        "sha1": "daac7fce2b14491641d40c31464ddcfd01809e3c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RemotePrinterFS (FR) 1.04 - Source Code (2006)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 58874,
+        "crc32": "b083a443",
+        "sha1": "7c8debfaa6bf22f594ec3a1da0de71ea83bd2597",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RemotePrinterFS (FR) 1.04 (2006)(Stefan Bellon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "Stefan Bellon",
+  "tags": [
+    "freeware"
+  ]
+}

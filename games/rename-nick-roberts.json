@@ -1,0 +1,81 @@
+{
+  "id": "rename-nick-roberts",
+  "title": "Rename (Nick Roberts)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "Rename (FR) 1.11 (1997)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 47318,
+        "crc32": "1146de5a",
+        "sha1": "80070b3e5320e24d8e547d3c96c381596cac4173",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Rename (FR) 2.00B-1 (1998)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 34046,
+        "crc32": "694e4cdb",
+        "sha1": "5ab1f24c5e1ba1d91a93f696a261948cf25df8bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Rename (FR) 3.25 (2019)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 160689,
+        "crc32": "e3990f8c",
+        "sha1": "b798ffc573328a63cd7b819b660a6e2004e2ebb8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Rename (FR) 1.11 (1997)(Nick Roberts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Nick Roberts",
+  "tags": [
+    "freeware"
+  ]
+}

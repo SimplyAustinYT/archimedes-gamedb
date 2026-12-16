@@ -1,0 +1,51 @@
+{
+  "id": "the-tekkie-disc",
+  "title": "The Tekkie Disc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Tekkie Disc, The (1993)(Emerald Publishing)(Requires Librarian).iso.zip: Tekkie Disc, The (1993)(Emerald Publishing)(Requires Librarian).iso",
+        "format": "iso",
+        "size": 27672576,
+        "crc32": "0c9ba21a",
+        "sha1": "66f61e1ad536579c6102ade2b68ba24cfceddc91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tekkie Disc, The (1993)(Emerald Publishing)(Requires Librarian).iso.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Emerald Publishing",
+  "tags": [
+    "cd-rom"
+  ]
+}

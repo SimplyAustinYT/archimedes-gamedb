@@ -1,0 +1,52 @@
+{
+  "id": "swinger",
+  "title": "Swinger",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Swinger"
+    ],
+    "dumps": [
+      {
+        "name": "Swinger 0.10 (1991)(Merlyn Kline).zip",
+        "format": "zip",
+        "size": 2797,
+        "crc32": "5e36b9c1",
+        "sha1": "ffce86feb4ed77f405da41b17bff82f677bed7d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Swinger 0.10 (1991)(Merlyn Kline).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Merlyn Kline",
+  "tags": [
+    "novelty"
+  ]
+}

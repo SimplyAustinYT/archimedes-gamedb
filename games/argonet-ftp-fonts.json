@@ -1,0 +1,646 @@
+{
+  "id": "argonet-ftp-fonts",
+  "title": "Argonet FTP Fonts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AVANTGARDE.ARC",
+        "format": "arc",
+        "size": 26368,
+        "crc32": "4704cacb",
+        "sha1": "9813211ab1d5ec891b2a28ad43977e69ce46528a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BATH.ARC",
+        "format": "arc",
+        "size": 102504,
+        "crc32": "193857cf",
+        "sha1": "ccd2705c7d3fa822a8bb817a0f396930d94d1adc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BOOKMAN.ARC",
+        "format": "arc",
+        "size": 35740,
+        "crc32": "0e4aee71",
+        "sha1": "8c386568edaa07469101cba1b514ecb1bb003359",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BRISTOL.ARC",
+        "format": "arc",
+        "size": 82456,
+        "crc32": "0ea642ef",
+        "sha1": "d03ce2e9e56ddc3b4ce842f7de33a78716dded8b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BUCKINGHAM.ARC",
+        "format": "arc",
+        "size": 62100,
+        "crc32": "4ec6c1b7",
+        "sha1": "4565958159878f4cbe14a72c14b6094624bc2f90",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CYRILLIC.SPK",
+        "format": "spk",
+        "size": 179146,
+        "crc32": "56841e9f",
+        "sha1": "90dc5803b85ab1313e74fad1f6a6cc265ef3cf63",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HELVETICA.ARC",
+        "format": "arc",
+        "size": 170200,
+        "crc32": "7a66abcb",
+        "sha1": "26394cc3348096373901840be4da79a172ad53f2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "JARMANHA.SPK",
+        "format": "spk",
+        "size": 20886,
+        "crc32": "1b416e97",
+        "sha1": "2996fd9c5c8483f17556f95bed8c0b543932f000",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "JARMAN_COLLECTION.SPK",
+        "format": "spk",
+        "size": 176586,
+        "crc32": "8c8ad8ad",
+        "sha1": "8a2a711d1fe12308b855ead1b506eaee39c067ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LONDON.ARC",
+        "format": "arc",
+        "size": 55664,
+        "crc32": "9b458855",
+        "sha1": "6be91f54a20ca84062e7671ac7f27bb08105f00e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MILTONKEYNES.ARC",
+        "format": "arc",
+        "size": 77904,
+        "crc32": "7f1fb666",
+        "sha1": "7fa176007623d13551c49e13f12690c622397444",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NOTTINGHAM.ARC",
+        "format": "arc",
+        "size": 51164,
+        "crc32": "78de3aee",
+        "sha1": "678c0e7ecfe24d6ee5eca2a9d01cf53a29638190",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OLD_TYPE_FACES.SPK",
+        "format": "spk",
+        "size": 1167307,
+        "crc32": "a9c9534e",
+        "sha1": "305a569a2b822b1f95afa9c60c63938fd2f15ffe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PALATINO.ARC",
+        "format": "arc",
+        "size": 68636,
+        "crc32": "b7d369c2",
+        "sha1": "36e36d8a1cff050d24e681ec244c43c5822157e3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SYMBOL.ARC",
+        "format": "arc",
+        "size": 15688,
+        "crc32": "2206ee06",
+        "sha1": "d73fbe60c64471e0b64ba22fbe452fdee87ad277",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TIMES.ARC",
+        "format": "arc",
+        "size": 57860,
+        "crc32": "99368ceb",
+        "sha1": "f9a4bd5c5c437589768189695e39f0d3605bd029",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ADAMSKY.ARC",
+        "format": "arc",
+        "size": 40745,
+        "crc32": "cc951f1c",
+        "sha1": "1c01bcb15f0723cabe8625ff30e43a4422cae181",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ARCADIAN.ARC",
+        "format": "arc",
+        "size": 33928,
+        "crc32": "6f97fda4",
+        "sha1": "82b4ef54cd141c03e6c6d8d89a4bcf8edd2c47cf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BANKNOTE.ARC",
+        "format": "arc",
+        "size": 119468,
+        "crc32": "38d28f6c",
+        "sha1": "8c534e5e6165b972b5c2db61da47e1504ea42061",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BARD.ARC",
+        "format": "arc",
+        "size": 103232,
+        "crc32": "ed5ff189",
+        "sha1": "0fd1e1d283804d3f03f8e34a394467a9d90d8ea4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BENJAMIN.ARC",
+        "format": "arc",
+        "size": 53313,
+        "crc32": "1861c50b",
+        "sha1": "6159566f38ca43de6f9ddf1a294d1c2c8c5710d2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BILLBOARD.ARC",
+        "format": "arc",
+        "size": 52774,
+        "crc32": "858dfd1e",
+        "sha1": "a08d06d14c00eecebd2f83ddfd102c34e0f4dc55",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CHILDSPLAY.ARC",
+        "format": "arc",
+        "size": 35227,
+        "crc32": "1747398d",
+        "sha1": "b4e79cc2c32bf0c79cb69d9583666878f154095f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CHOPIN.ARC",
+        "format": "arc",
+        "size": 65922,
+        "crc32": "153f52e0",
+        "sha1": "ccdb2da2afa3b0bf1403b4db08ec5c29ade6c304",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CRESCENT.ARC",
+        "format": "arc",
+        "size": 64183,
+        "crc32": "1292968b",
+        "sha1": "56a20add6ebb84e2a150a8ed03ff2a3d532f3a80",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DOTMATRIX.ARC",
+        "format": "arc",
+        "size": 16616,
+        "crc32": "ad4c3009",
+        "sha1": "91add82192ce34f86c09664678699057f6c3ced5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ECCENTRIC.ARC",
+        "format": "arc",
+        "size": 40004,
+        "crc32": "fafed881",
+        "sha1": "4c5064ecdea604fdfa83be4707f6d07532d28edf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ENYA.ARC",
+        "format": "arc",
+        "size": 29252,
+        "crc32": "640c6772",
+        "sha1": "da6d7138c1f395874e7d4dbed26cb49943ce5ed6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GROENING.ARC",
+        "format": "arc",
+        "size": 27198,
+        "crc32": "277f4349",
+        "sha1": "bfd7feeab98b9a545bb85cf89ef7f63c49ec2fde",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HARPOON.ARC",
+        "format": "arc",
+        "size": 53488,
+        "crc32": "8ece2556",
+        "sha1": "793caed656049ac31ebe7be545a8dcea35018c02",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HOLYMOLY.ARC",
+        "format": "arc",
+        "size": 62799,
+        "crc32": "110f1acf",
+        "sha1": "cd62c35f7a55b1e9389e03e98d7c8fb98b7cebcd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HORST.ARC",
+        "format": "arc",
+        "size": 53306,
+        "crc32": "72946ab2",
+        "sha1": "91e9506d47516e78ef16605c95226a796b6a7729",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "JURASSIC.ARC",
+        "format": "arc",
+        "size": 82835,
+        "crc32": "7ab0941d",
+        "sha1": "f99584c3b393e90708b139700038682a5226ab09",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "KONANUR.ARC",
+        "format": "arc",
+        "size": 54091,
+        "crc32": "da3c72ba",
+        "sha1": "36c4a41211801bab87995750f1bcd2c7d66ccf3a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "KRAMER.ARC",
+        "format": "arc",
+        "size": 82397,
+        "crc32": "553d4da3",
+        "sha1": "bbb8946e7d026eb0d19f00edd7bc638612862df8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MARKERFI.ARC",
+        "format": "arc",
+        "size": 71530,
+        "crc32": "9966df47",
+        "sha1": "fef80fd734a6ace42dc03635da951ffb55ed003e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MCGAREYF.ARC",
+        "format": "arc",
+        "size": 81908,
+        "crc32": "cf704aab",
+        "sha1": "74d1838989d7c57e38fdc76cf60832891c7fbf26",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NEWFOUND.ARC",
+        "format": "arc",
+        "size": 55792,
+        "crc32": "38f23822",
+        "sha1": "42105ca300fdd750bb143544166671add0ed32f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NEWORDER.ARC",
+        "format": "arc",
+        "size": 108360,
+        "crc32": "bdeeffc7",
+        "sha1": "41db8521a368de378db1bcb5a37964a0e20fb2a4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RANDSOMP.ARC",
+        "format": "arc",
+        "size": 45297,
+        "crc32": "fb2c8ac1",
+        "sha1": "a978fc0ae163ea128801f781505ba2aa19996e02",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ROTHMAN.ARC",
+        "format": "arc",
+        "size": 23080,
+        "crc32": "ef615ca9",
+        "sha1": "1202aac8d6cee53dde7e2e032542e6f7d4d29bab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ATLANTA1.ZIP",
+        "format": "zip",
+        "size": 92014,
+        "crc32": "ed9a6b33",
+        "sha1": "559eb0ac8a6f85c8409a822d8df8e8d9fae0a7f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTED03.SPK",
+        "format": "spk",
+        "size": 175059,
+        "crc32": "71d8e78f",
+        "sha1": "31ad6790f3c31863f86718131f28026890f5ca2c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTEDPATCH.SPK",
+        "format": "spk",
+        "size": 1065,
+        "crc32": "33b30ba0",
+        "sha1": "4da7dc5916632c66cc9c467d10ee5ccedd6844d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTFIND.ZIP",
+        "format": "zip",
+        "size": 16489,
+        "crc32": "31baf8d7",
+        "sha1": "e8e1cc7a19990c6b4f8c3257d253e636d8b84e10",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WINCHESTER.ARC",
+        "format": "arc",
+        "size": 39268,
+        "crc32": "099407c6",
+        "sha1": "8cfa21b27555567d3921feb9e2de16eb069c03d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ZAP_FONT.ARC",
+        "format": "arc",
+        "size": 37076,
+        "crc32": "0369d310",
+        "sha1": "4944c6af0f1ae82231c0f516937790ff03e1efdc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AVANTGARDE.ARC",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "fonts"
+  ]
+}

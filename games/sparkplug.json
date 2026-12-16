@@ -1,0 +1,165 @@
+{
+  "id": "sparkplug",
+  "title": "SparkPlug",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SparkPlug"
+    ],
+    "dumps": [
+      {
+        "name": "SparkPlug (FR) 2.11 (1990)(David Pilling).zip",
+        "format": "zip",
+        "size": 69956,
+        "crc32": "74c603b8",
+        "sha1": "5238e692fb4736918ea7bdfb6697711fa3da10fc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkPlug (FR) 2.22 (1992)(David Pilling).zip",
+        "format": "zip",
+        "size": 71725,
+        "crc32": "063abfa2",
+        "sha1": "015152bed790edc56f8d55abff37b64ba0dccddd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkPlug (FR) 2.22XL (1992)(David Pilling).zip",
+        "format": "zip",
+        "size": 30376,
+        "crc32": "dbde16c7",
+        "sha1": "ad987b05b46a65e8a314e82fdc266b2a03c4a350",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkPlug (FR) 2.23 (1993)(David Pilling).zip",
+        "format": "zip",
+        "size": 74302,
+        "crc32": "d04f5df4",
+        "sha1": "b61ee4b87eb03eabf40986fbfeb750677f7c4388",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkPlug (FR) 2.25 (1996)(David Pilling)(Self extracting, set filetype to BASIC).bas",
+        "format": "bas",
+        "size": 86468,
+        "crc32": "2cd119fe",
+        "sha1": "99db1d7531b9bd5ed616dc084dbb7e519d7596a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkPlug (FR) 2.26 (1997)(David Pilling)(Self extracting, set filetype to BASIC).bas",
+        "format": "bas",
+        "size": 82681,
+        "crc32": "b3e2215b",
+        "sha1": "19015ba8a9efd73fea65fe180596271640893d1b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkPlug (FR) 2.26 (1997)(David Pilling).zip",
+        "format": "zip",
+        "size": 72766,
+        "crc32": "33293a73",
+        "sha1": "a04775476b82342097c8badcca13c858ddc4f15f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkPlug (FR) 2.29 (2010)(David Pilling)(Self extracting, set filetype to BASIC).bas",
+        "format": "bas",
+        "size": 108806,
+        "crc32": "de91b021",
+        "sha1": "0ead7441ba5e8ba51fb4b24993251f148ed5f47c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SparkPlug (FR) 2.29 (2010)(David Pilling).zip",
+        "format": "zip",
+        "size": 96118,
+        "crc32": "0a062bc2",
+        "sha1": "f5dc19d7de38d1adb5d814019cf8167f4fa01c6e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SparkPlug (FR) 2.11 (1990)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

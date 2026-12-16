@@ -1,0 +1,60 @@
+{
+  "id": "lintrack",
+  "title": "Lintrack",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Lintrack"
+    ],
+    "dumps": [
+      {
+        "name": "Lintrack 0.1p ()().zip",
+        "format": "zip",
+        "size": 215345,
+        "crc32": "6e29ba79",
+        "sha1": "a42e4dc75e5c8f3995f5c88fd0a13d1c43f7e212",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Lintrack PCB Design v1.3s (1988)(Linear Graphics).adl",
+        "format": "adl",
+        "size": 655360,
+        "crc32": "2833db56",
+        "sha1": "47798bcbdaa35ab3a54e1d9efdc838034df4d9a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Lintrack 0.1p ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "thump",
+  "title": "Thump",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Thump"
+    ],
+    "dumps": [
+      {
+        "name": "Thump (FR) 1.20 (1998)(Rick Hudson).zip",
+        "format": "zip",
+        "size": 332523,
+        "crc32": "2322cd21",
+        "sha1": "d4e3455703a0065e14c1e6860b24b78ac8675071",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Thump (FR) 1.37 (1999)(Rick Hudson).zip",
+        "format": "zip",
+        "size": 267539,
+        "crc32": "f640056a",
+        "sha1": "f787a328147409191f608c46968f7f51af99ced0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Thump (FR) 1.46B2 (2001)(Rick Hudson).zip",
+        "format": "zip",
+        "size": 489318,
+        "crc32": "5283f91b",
+        "sha1": "325688fb648c27c278067c8b72fa59e03ae4c941",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Thump (FR) 1.56 a12 (2020)(Rick Hudson).zip",
+        "format": "zip",
+        "size": 315728,
+        "crc32": "3b02371e",
+        "sha1": "443823308053c3b9d8c3671683d491232d6e13db",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Thump (FR) 1.20 (1998)(Rick Hudson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Rick Hudson",
+  "tags": [
+    "freeware"
+  ]
+}

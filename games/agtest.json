@@ -1,0 +1,51 @@
+{
+  "id": "agtest",
+  "title": "AgTest",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AgTest (FR) 0.20 (1997)(Lee Greygoose).zip",
+        "format": "zip",
+        "size": 17887,
+        "crc32": "71369fba",
+        "sha1": "5eefb4bf49e7613df08ee98761469f9cb1166b18",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AgTest (FR) 0.20 (1997)(Lee Greygoose).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1997,
+  "publisher": "Lee Greygoose",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "filehelp",
+  "title": "FileHelp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileHelp"
+    ],
+    "dumps": [
+      {
+        "name": "FileHelp 0.96 (1990)(Jason Williams).zip",
+        "format": "zip",
+        "size": 8426,
+        "crc32": "f920d851",
+        "sha1": "62f4460df80e7b5aa7bc0f0df929c2362196806c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileHelp 0.96 (1990)(Jason Williams).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Jason Williams"
+}

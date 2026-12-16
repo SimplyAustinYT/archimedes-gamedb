@@ -1,0 +1,49 @@
+{
+  "id": "texts",
+  "title": "TexTS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TexTS"
+    ],
+    "dumps": [
+      {
+        "name": "TexTS 0.04 (1994)(Jonathan Allin & Acorn Computers).zip",
+        "format": "zip",
+        "size": 74446,
+        "crc32": "38e7704a",
+        "sha1": "d67aa6f2deb03b290f4e263df3908d63544d9055",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TexTS 0.04 (1994)(Jonathan Allin & Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Jonathan Allin & Acorn Computers"
+}

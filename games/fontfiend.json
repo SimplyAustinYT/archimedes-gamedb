@@ -1,0 +1,53 @@
+{
+  "id": "fontfiend",
+  "title": "FontFiend",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontFiend"
+    ],
+    "dumps": [
+      {
+        "name": "FontFiend (FR) 2.53 (2015)(3QD Development).zip",
+        "format": "zip",
+        "size": 1529633,
+        "crc32": "2dfb2e18",
+        "sha1": "359511f3d789aab6937cb620a3af2d0a94a72681",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontFiend (FR) 2.53 (2015)(3QD Development).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "3QD Development",
+  "tags": [
+    "freeware"
+  ]
+}

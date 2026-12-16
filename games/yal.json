@@ -1,0 +1,53 @@
+{
+  "id": "yal",
+  "title": "yal",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!yal"
+    ],
+    "dumps": [
+      {
+        "name": "yal (FR) (2018)(Gavin Wraith).zip",
+        "format": "zip",
+        "size": 84434,
+        "crc32": "692c8f8f",
+        "sha1": "0e8e88e883b19d23955d3c72e0a603650bfe2f1d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: yal (FR) (2018)(Gavin Wraith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2018,
+  "publisher": "Gavin Wraith",
+  "tags": [
+    "freeware"
+  ]
+}

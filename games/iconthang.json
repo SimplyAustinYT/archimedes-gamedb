@@ -1,0 +1,53 @@
+{
+  "id": "iconthang",
+  "title": "IconThang",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IconThang"
+    ],
+    "dumps": [
+      {
+        "name": "IconThang (FR) 3.52 (1998)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 49374,
+        "crc32": "2c304736",
+        "sha1": "a70fac4e719a3656838beaf5bc297555156e7932",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IconThang (FR) 3.52 (1998)(Musus Umbra).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Musus Umbra",
+  "tags": [
+    "freeware"
+  ]
+}

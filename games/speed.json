@@ -1,0 +1,49 @@
+{
+  "id": "speed",
+  "title": "Speed!",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Animation"
+    ],
+    "dumps": [
+      {
+        "name": "Speed! (1996)(Clares Micro Supplies).zip",
+        "format": "zip",
+        "size": 473369,
+        "crc32": "f23cf358",
+        "sha1": "29fac6a1a079448e9a98dc00feb0d69688b4dbbf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Speed! (1996)(Clares Micro Supplies).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Clares Micro Supplies"
+}

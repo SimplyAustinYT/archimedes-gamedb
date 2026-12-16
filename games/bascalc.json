@@ -1,0 +1,67 @@
+{
+  "id": "bascalc",
+  "title": "BASCalc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BASCalc"
+    ],
+    "dumps": [
+      {
+        "name": "BASCalc (FR) 1.01 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 13081,
+        "crc32": "a2a07c8f",
+        "sha1": "694635381330533d8d170ff7e8f15549831fa86e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BASCalc (FR) 1.06 (2008)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 12936,
+        "crc32": "63ecb621",
+        "sha1": "fc553337e4d42b45cabd96e3b2fb0cc3d600bc0c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BASCalc (FR) 1.01 (1999)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

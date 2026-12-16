@@ -1,0 +1,75 @@
+{
+  "id": "revelation-2-2",
+  "title": "Revelation",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fonts"
+    ],
+    "dumps": [
+      {
+        "name": "Revelation 1.52 (1990)().zip",
+        "format": "zip",
+        "size": 607683,
+        "crc32": "17f5dadb",
+        "sha1": "a1f76239e942832d9a806a29606333f127e02942",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Revelation 2.50 (1991)(Longman Logotron).iso.zip: Revalation 2.50 (1991)(Longman Logotron).iso",
+        "format": "iso",
+        "size": 75304960,
+        "crc32": "1ad5a694",
+        "sha1": "7aa11dfd7a1f548478070c896d39397661d6d1e4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      },
+      {
+        "name": "Revelation 2.52 (1991)().zip",
+        "format": "zip",
+        "size": 202788,
+        "crc32": "e6ef995c",
+        "sha1": "959105ade6ffabbe16de048e3ce9e8cfd19efd2b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Revelation 1.52 (1990)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990
+}

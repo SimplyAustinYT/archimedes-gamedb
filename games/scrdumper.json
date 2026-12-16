@@ -1,0 +1,53 @@
+{
+  "id": "scrdumper",
+  "title": "ScrDumper",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ScrDumper"
+    ],
+    "dumps": [
+      {
+        "name": "ScrDumper (FR) 0.06 (1997)(Stanislas Renan).zip",
+        "format": "zip",
+        "size": 4309,
+        "crc32": "5188194e",
+        "sha1": "87ccc3596eeef728be0f3c184e5f55d38e53d6f5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ScrDumper (FR) 0.06 (1997)(Stanislas Renan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Stanislas Renan",
+  "tags": [
+    "freeware"
+  ]
+}

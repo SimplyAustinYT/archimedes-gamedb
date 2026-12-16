@@ -1,0 +1,53 @@
+{
+  "id": "colgrab",
+  "title": "ColGrab",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ColGrab"
+    ],
+    "dumps": [
+      {
+        "name": "ColGrab (FR) 0.01 (2000)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 18223,
+        "crc32": "78c3e6e6",
+        "sha1": "4cb82496f9792f48271d24604369b20f73cb13f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ColGrab (FR) 0.01 (2000)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

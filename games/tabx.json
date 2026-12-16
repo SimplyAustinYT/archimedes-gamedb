@@ -1,0 +1,53 @@
+{
+  "id": "tabx",
+  "title": "TabX",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TabX"
+    ],
+    "dumps": [
+      {
+        "name": "TabX (FR) 1.10 (1997)(LogiX).zip",
+        "format": "zip",
+        "size": 17105,
+        "crc32": "044646e0",
+        "sha1": "c23b1a87b9f5184f30a502f86919c24a1c73810e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TabX (FR) 1.10 (1997)(LogiX).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "LogiX",
+  "tags": [
+    "freeware"
+  ]
+}

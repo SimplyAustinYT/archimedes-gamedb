@@ -1,0 +1,50 @@
+{
+  "id": "edswind4",
+  "title": "EdsWind4",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!EdsWind4"
+    ],
+    "dumps": [
+      {
+        "name": "EdsWind4 ()().zip",
+        "format": "zip",
+        "size": 6736,
+        "crc32": "80564209",
+        "sha1": "605383dc019b38db3ca548afe84b72b658855a0e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EdsWind4 ()().zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme"
+  ]
+}

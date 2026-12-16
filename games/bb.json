@@ -1,0 +1,49 @@
+{
+  "id": "bb",
+  "title": "BB",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!bb"
+    ],
+    "dumps": [
+      {
+        "name": "BB 1.04b (1992)(Philip Colmer).zip",
+        "format": "zip",
+        "size": 87810,
+        "crc32": "6a3d3674",
+        "sha1": "bb8d1417cef078417e929beb902e5d072e01fc64",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BB 1.04b (1992)(Philip Colmer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Philip Colmer"
+}

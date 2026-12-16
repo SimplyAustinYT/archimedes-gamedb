@@ -1,0 +1,67 @@
+{
+  "id": "pcalc",
+  "title": "PCalc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PCalc"
+    ],
+    "dumps": [
+      {
+        "name": "PCalc (FR) 1.00 (1996)(William Harris).zip",
+        "format": "zip",
+        "size": 14192,
+        "crc32": "3f1bcc96",
+        "sha1": "c46f06d17dc9e52aa58572e4a3774b3b542359ce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PCalc (FR) 1.01 (1997)(William Harris).zip",
+        "format": "zip",
+        "size": 13564,
+        "crc32": "13bf6ead",
+        "sha1": "09c2a4bdf83ad947f5f9514c8b33d242b22b470d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PCalc (FR) 1.00 (1996)(William Harris).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "William Harris",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "mess-multi-system-emulator",
+  "title": "MESS (Multi system emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MESS (FR) 0.02b4 (1998)(Gareth Long et al).zip",
+        "format": "zip",
+        "size": 589883,
+        "crc32": "241a9558",
+        "sha1": "697e36b9c4b87d6c409d4a4f14bab86a2589b849",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MESS (FR) 0.02b4 (1998)(Gareth Long et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Gareth Long et al",
+  "tags": [
+    "freeware"
+  ]
+}

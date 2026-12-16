@@ -1,0 +1,53 @@
+{
+  "id": "groupcheck",
+  "title": "Groupcheck",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GroupChck"
+    ],
+    "dumps": [
+      {
+        "name": "Groupcheck (FR) 0.8 (2009)(Richard Porter).zip",
+        "format": "zip",
+        "size": 5790,
+        "crc32": "16144440",
+        "sha1": "d995246c592cdb0aa5040db9400783133d5dc002",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Groupcheck (FR) 0.8 (2009)(Richard Porter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2009,
+  "publisher": "Richard Porter",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ideutils",
+  "title": "IDEutils",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IDEutils"
+    ],
+    "dumps": [
+      {
+        "name": "IDEutils (FR) 0.01 (1998)(Keith Gaughan).zip",
+        "format": "zip",
+        "size": 10381,
+        "crc32": "d108d2eb",
+        "sha1": "4fc4d21645ad3bc6e0ed74bd0694d1f33287bcd2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IDEutils (FR) 0.01 (1998)(Keith Gaughan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Keith Gaughan",
+  "tags": [
+    "freeware"
+  ]
+}

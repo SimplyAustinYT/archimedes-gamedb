@@ -1,0 +1,53 @@
+{
+  "id": "deldynarea",
+  "title": "DelDynArea",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DelDynAre"
+    ],
+    "dumps": [
+      {
+        "name": "DelDynArea (FR) 1.00 (1996)(Tom Tanner).zip",
+        "format": "zip",
+        "size": 9767,
+        "crc32": "4a83d2fb",
+        "sha1": "f6345a1f5d1a42e54b18352da11c817e40ef56f7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DelDynArea (FR) 1.00 (1996)(Tom Tanner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Tom Tanner",
+  "tags": [
+    "freeware"
+  ]
+}

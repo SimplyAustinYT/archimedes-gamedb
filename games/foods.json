@@ -1,0 +1,67 @@
+{
+  "id": "foods",
+  "title": "Foods",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Foods"
+    ],
+    "dumps": [
+      {
+        "name": "Foods (FR) 1.06 (1995)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 65367,
+        "crc32": "bdfcddd2",
+        "sha1": "8879040d90bb17800ffab56a2ad153fc16d279b8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Foods (FR) 1.07 (2003)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 65571,
+        "crc32": "358e70d0",
+        "sha1": "eecc3a1775b061985d025105744d4128efed8edf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Foods (FR) 1.06 (1995)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

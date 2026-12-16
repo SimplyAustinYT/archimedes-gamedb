@@ -1,0 +1,51 @@
+{
+  "id": "keyboard-jan-de-boer",
+  "title": "Keyboard (Jan de Boer)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Keyboard"
+    ],
+    "dumps": [
+      {
+        "name": "Keyboard (FR) 1.11 ()(Jan de Boer).zip",
+        "format": "zip",
+        "size": 33412,
+        "crc32": "4217b97c",
+        "sha1": "1ccadc9f20aed42b2f7dca946f16467e322110b3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Keyboard (FR) 1.11 ()(Jan de Boer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

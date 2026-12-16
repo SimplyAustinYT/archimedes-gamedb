@@ -1,0 +1,207 @@
+{
+  "id": "digitalcd-andr-timmermans",
+  "title": "DigitalCD (André Timmermans)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DigitalCD"
+    ],
+    "dumps": [
+      {
+        "name": "DigitalCD (FR) 2.28 (1998)(André Timmermans).zip",
+        "format": "zip",
+        "size": 191741,
+        "crc32": "242db32d",
+        "sha1": "9a67c9386b47e34791af1bd191a612f6cda8ff10",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DigitalCD (FR) 2.35 (1998)(André Timmermans).zip",
+        "format": "zip",
+        "size": 212298,
+        "crc32": "bb3a24c8",
+        "sha1": "18a83b6ad13e8291183e60643c0e833dc40db5e4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DigitalCD (FR) 2.41 (1999)(André Timmermans).zip",
+        "format": "zip",
+        "size": 398912,
+        "crc32": "c775ca6a",
+        "sha1": "0835a8b87168426715bbab28e39b88601dda0285",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DigitalCD (FR) 2.54B3 (2002)(André Timmermans).zip",
+        "format": "zip",
+        "size": 1064316,
+        "crc32": "7bd92eea",
+        "sha1": "acd6217e403ea7b49e5607584ff74aaa906a8d52",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DigitalCD (FR) 3.13 (2020)(André Timmermans).zip",
+        "format": "zip",
+        "size": 828679,
+        "crc32": "4e323351",
+        "sha1": "92174603b5fbc9e42713617d52d7281feca5d5d3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DigitalCD (FR) 3.13 - Module Documentation and Source Code (2020)(André Timmermans).zip",
+        "format": "zip",
+        "size": 2762586,
+        "crc32": "1bf0c0be",
+        "sha1": "224956679373d17782afe529ef75a6d55044071b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DigitalCD (FR) 3.13 - Source Code (2020)(André Timmermans).zip",
+        "format": "zip",
+        "size": 1894582,
+        "crc32": "9d08008b",
+        "sha1": "1fb7abff9527772359599eea5afb2053d934be01",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DigitalCD (FR) 3.14 (2021)(André Timmermans).zip",
+        "format": "zip",
+        "size": 829919,
+        "crc32": "e336ae92",
+        "sha1": "88e2ca2adeb8f193bcaa52aa1a0feed6e9bec684",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DigitalCD (FR) 3.14 - Module Documentation and Source Code (2020)(André Timmermans).zip",
+        "format": "zip",
+        "size": 2638235,
+        "crc32": "aaeb7e25",
+        "sha1": "ccbbc8663321cf24a76ad00228455f975231a434",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DigitalCD (FR) 3.14 - Source Code (2021)(André Timmermans).zip",
+        "format": "zip",
+        "size": 1533403,
+        "crc32": "e138aa4a",
+        "sha1": "91eae04cc0f7d4a1bf7ed897a81f350f9dd68558",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Support Modules (FR) ()()(AudioMPEG 0.33, Vorbis 0.19, DiskSample 0.55 and TimPlayer 1.27).zip",
+        "format": "zip",
+        "size": 990103,
+        "crc32": "71514530",
+        "sha1": "2d6f163ea5b8b11cb7d92be1c7f41e87d8623aba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Support Modules (FR) ()()(AudioMPEG 0.34, Vorbis 0.20, DiskSample 0.56 and TimPlayer 1.28).zip",
+        "format": "zip",
+        "size": 995200,
+        "crc32": "dd20731f",
+        "sha1": "8f738966417cfb1502cc47610baa90bdbc1ee6b2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DigitalCD (FR) 2.28 (1998)(André Timmermans).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "André Timmermans",
+  "tags": [
+    "freeware"
+  ]
+}

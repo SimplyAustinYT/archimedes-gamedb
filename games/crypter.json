@@ -1,0 +1,53 @@
+{
+  "id": "crypter",
+  "title": "Crypter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!crypter"
+    ],
+    "dumps": [
+      {
+        "name": "Crypter (FR) 1.1 (1996)(MEWsoft).zip",
+        "format": "zip",
+        "size": 14144,
+        "crc32": "31d3f414",
+        "sha1": "bf99562c79dcbcb71c414586ec5ed01d7dffda2b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Crypter (FR) 1.1 (1996)(MEWsoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "MEWsoft",
+  "tags": [
+    "freeware"
+  ]
+}

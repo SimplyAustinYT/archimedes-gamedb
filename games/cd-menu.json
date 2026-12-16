@@ -1,0 +1,53 @@
+{
+  "id": "cd-menu",
+  "title": "CD Menu",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "CD Menu (FR) (1999)(Richard Coleman)(Requires Director).zip",
+        "format": "zip",
+        "size": 11864,
+        "crc32": "ca3ab9fb",
+        "sha1": "59d3944c2b4e10dd37bd4038565e329fca334c0a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CD Menu (FR) (1999)(Richard Coleman)(Requires Director).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Richard Coleman",
+  "tags": [
+    "freeware"
+  ]
+}

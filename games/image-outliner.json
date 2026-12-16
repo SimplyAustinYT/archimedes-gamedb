@@ -1,0 +1,49 @@
+{
+  "id": "image-outliner",
+  "title": "Image Outliner",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!imageout"
+    ],
+    "dumps": [
+      {
+        "name": "Image Outliner 1.00  (1992)(Iota Software).zip",
+        "format": "zip",
+        "size": 121331,
+        "crc32": "d74e2654",
+        "sha1": "727f791375d8bd61d2942673a7c1cbf8a82b626b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Image Outliner 1.00  (1992)(Iota Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Iota Software"
+}

@@ -1,0 +1,177 @@
+{
+  "id": "hform",
+  "title": "HForm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "HForm (FR) 1.72 (1989)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 10361,
+        "crc32": "68e723bf",
+        "sha1": "818f9d325ca8cfa1b063211ed6f6b072857bd9e4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HForm (FR) 2.12 (1991)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 11245,
+        "crc32": "b1e79199",
+        "sha1": "22ab19ba99c900053602b7db0b34ca658a2b7326",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HForm (FR) 2.19 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 14346,
+        "crc32": "03b45e63",
+        "sha1": "75041e27767b3f752564f0acea6a9baca3a6e098",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HForm (FR) 2.23 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 14431,
+        "crc32": "9afb1836",
+        "sha1": "772d65f244eae627f2cea5524711e10f5cf9a926",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HForm (FR) 2.44 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 16590,
+        "crc32": "cfc84d94",
+        "sha1": "37047cd7c3ee47eaf1791619407ee587124440f5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HForm (FR) 2.46 (1996)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 16639,
+        "crc32": "96665be8",
+        "sha1": "4ca2bce52c1d706f59346081f21649457ee65ad0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HForm (FR) 2.48 (1997)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 16630,
+        "crc32": "bf482363",
+        "sha1": "1489dc97a2d064f2994838aa052d756978b32fab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HForm (FR) 2.50 (1998)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 17379,
+        "crc32": "0e61f98b",
+        "sha1": "c5c8d5f70f7ebbde9b08f1854f9fc004994d833f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HForm (FR) 2.51 (1999)().zip",
+        "format": "zip",
+        "size": 17920,
+        "crc32": "a13894b9",
+        "sha1": "63d75e821290d936d1c5f85c6f2dae6372cc1680",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HForm (FR) 2.56 (2002)().zip",
+        "format": "zip",
+        "size": 27648,
+        "crc32": "5185c503",
+        "sha1": "4c48cba986663e21ebecf1977c0b9779eed6fd51",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HForm (FR) 1.72 (1989)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

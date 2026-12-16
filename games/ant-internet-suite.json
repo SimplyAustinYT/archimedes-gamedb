@@ -1,0 +1,77 @@
+{
+  "id": "ant-internet-suite",
+  "title": "ANT Internet Suite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Install"
+    ],
+    "dumps": [
+      {
+        "name": "ANT Internet Suite 1.31 (1998)(ANT).zip",
+        "format": "zip",
+        "size": 3197773,
+        "crc32": "8f1f63f2",
+        "sha1": "d6fbe257319c0e82157b5be6a46f52370a0eaf0f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ANT Internet Suite Release 2 1.14 (1997)(ANT Limited)(Disc 1 of 2).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "cc60d9c3",
+        "sha1": "4b7aa8eb4055455da5bfa375575361743be543e6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "ANT Internet Suite Release 2 1.14 (1997)(ANT Limited)(Disc 2 of 2).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "745efc20",
+        "sha1": "94a1f8591a95e06c7a4e3e469ac3d8cebfeead1c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ANT Internet Suite 1.31 (1998)(ANT).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "ANT"
+}

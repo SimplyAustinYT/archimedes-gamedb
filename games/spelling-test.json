@@ -1,0 +1,53 @@
+{
+  "id": "spelling-test",
+  "title": "Spelling Test",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SpellTest"
+    ],
+    "dumps": [
+      {
+        "name": "Spelling Test (FR) 0.50B (1996)(Mike Smith).zip",
+        "format": "zip",
+        "size": 865735,
+        "crc32": "cd2d2244",
+        "sha1": "d0fccd1769b41d34b2fc089e919268c461e7fa1c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spelling Test (FR) 0.50B (1996)(Mike Smith).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1996,
+  "publisher": "Mike Smith",
+  "tags": [
+    "freeware"
+  ]
+}

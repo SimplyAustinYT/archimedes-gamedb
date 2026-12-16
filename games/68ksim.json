@@ -1,0 +1,53 @@
+{
+  "id": "68ksim",
+  "title": "68kSim",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!68kSim"
+    ],
+    "dumps": [
+      {
+        "name": "68kSim (FR) 0.01 (2000)(Keith Gaughan).zip",
+        "format": "zip",
+        "size": 39631,
+        "crc32": "b1ec6862",
+        "sha1": "c52fde38618b8417f671ad59d43d34084b5534e1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 68kSim (FR) 0.01 (2000)(Keith Gaughan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Keith Gaughan",
+  "tags": [
+    "freeware"
+  ]
+}

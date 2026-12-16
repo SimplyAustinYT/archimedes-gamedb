@@ -1,0 +1,65 @@
+{
+  "id": "discdup",
+  "title": "DiscDup",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DiscDup"
+    ],
+    "dumps": [
+      {
+        "name": "DiscDup (FR) 1.00 ()(Softcorn).zip",
+        "format": "zip",
+        "size": 65629,
+        "crc32": "1eb89034",
+        "sha1": "54371c2755ae4556518d4b1d61430ac9689e34c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DiscDup (FR) 1.01 ()(Softcorn).zip",
+        "format": "zip",
+        "size": 65865,
+        "crc32": "bc7caed7",
+        "sha1": "d0ff2578fe912599841075c540521f571b20b4b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DiscDup (FR) 1.00 ()(Softcorn).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

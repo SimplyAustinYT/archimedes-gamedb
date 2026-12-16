@@ -1,0 +1,67 @@
+{
+  "id": "spritefix",
+  "title": "SpriteFix",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SpriteFix"
+    ],
+    "dumps": [
+      {
+        "name": "SpriteFix (FR) 1.10 (1996)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 40788,
+        "crc32": "e739e24e",
+        "sha1": "c377c53f8ebbbac90c5fdca538008a4ef95a35c1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SpriteFix (FR) 1.20 (1997)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 45766,
+        "crc32": "12071a0b",
+        "sha1": "fe331c0fba5e2f4e99c00a085436075d48a798ab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SpriteFix (FR) 1.10 (1996)(Jonathan Marten).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Jonathan Marten",
+  "tags": [
+    "freeware"
+  ]
+}

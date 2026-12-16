@@ -1,0 +1,81 @@
+{
+  "id": "soundcon",
+  "title": "SoundCon",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SoundCon"
+    ],
+    "dumps": [
+      {
+        "name": "SoundCon (FR) 1.60 (1995)(Rick Hudson).zip",
+        "format": "zip",
+        "size": 103439,
+        "crc32": "7e3df56d",
+        "sha1": "f25deec3223be80e38e3a694d211a7ba7bdaab1d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SoundCon (FR) 1.61 (1996)(Rick Hudson).zip",
+        "format": "zip",
+        "size": 97664,
+        "crc32": "e7c4f558",
+        "sha1": "5e64b3c89d113317f71091e06867b5ed345462b4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SoundCon (FR) 1.63 (1996)(Rick Hudson).zip",
+        "format": "zip",
+        "size": 131264,
+        "crc32": "4b8b7ad8",
+        "sha1": "32cc862a1e0fec3a8fa1b9c7314bf41a64169437",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SoundCon (FR) 1.60 (1995)(Rick Hudson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Rick Hudson",
+  "tags": [
+    "freeware"
+  ]
+}

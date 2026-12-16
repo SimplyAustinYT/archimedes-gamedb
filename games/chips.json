@@ -1,0 +1,52 @@
+{
+  "id": "chips",
+  "title": "Chips",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Chips"
+    ],
+    "dumps": [
+      {
+        "name": "Chips (FR) ()().zip",
+        "format": "zip",
+        "size": 4047,
+        "crc32": "8448dec8",
+        "sha1": "bcfb6af7633d2579431d4fff4d7b588be9523f53",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Chips (FR) ()().zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

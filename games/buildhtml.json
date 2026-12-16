@@ -1,0 +1,53 @@
+{
+  "id": "buildhtml",
+  "title": "BuildHTML",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BuildHTML"
+    ],
+    "dumps": [
+      {
+        "name": "BuildHTML (FR) 1.10n (2003)(Iain W Logan).zip",
+        "format": "zip",
+        "size": 22150,
+        "crc32": "2b3ca9bf",
+        "sha1": "27789e13910f08a47198b08991b2369a9aebd6be",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BuildHTML (FR) 1.10n (2003)(Iain W Logan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Iain W Logan",
+  "tags": [
+    "freeware"
+  ]
+}

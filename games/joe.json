@@ -1,0 +1,52 @@
+{
+  "id": "joe",
+  "title": "Joe",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Joe"
+    ],
+    "dumps": [
+      {
+        "name": "Joe (1989)(Joe Pineapples).zip",
+        "format": "zip",
+        "size": 4149,
+        "crc32": "c56a71c1",
+        "sha1": "f78524ee2db02961beecb399d1a764c9733afe8c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Joe (1989)(Joe Pineapples).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Joe Pineapples",
+  "tags": [
+    "novelty"
+  ]
+}

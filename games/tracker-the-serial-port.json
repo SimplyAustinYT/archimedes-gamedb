@@ -1,0 +1,86 @@
+{
+  "id": "tracker-the-serial-port",
+  "title": "Tracker (The Serial Port)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Tracker - Music Disk 1 (1990)(The Serial Port).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d57c89df",
+        "sha1": "3ab7971c132e4b81ae741596393f8860ad27f1d9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Tracker - Program Disc (1990)(The Serial Port).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fc01cfa0",
+        "sha1": "61adbffc57a8c12aaad1205d888d0f7c0719d35c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Tracker - Sample Disk 1 (1990)(The Serial Port).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9e144012",
+        "sha1": "bdc28d25259892d212777fe8e896ecc9de80ae07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Tracker - Sample Disk 2 (1990)(The Serial Port).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4651f271",
+        "sha1": "3d4168c6fef42e00647da94321a427868b7f5c04",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tracker - Music Disk 1 (1990)(The Serial Port).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "The Serial Port"
+}

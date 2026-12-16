@@ -1,0 +1,62 @@
+{
+  "id": "allocate",
+  "title": "Allocate",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Allocate"
+    ],
+    "dumps": [
+      {
+        "name": "Allocate 1.03 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 47862,
+        "crc32": "25f4d69a",
+        "sha1": "364d9d624fdb99cf71945815fe9e87d4ede825d5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Allocate 1.14 (2003)(Pace Microtechnology).zip",
+        "format": "zip",
+        "size": 54802,
+        "crc32": "ab732393",
+        "sha1": "41bd064c0dfb6d68c218d5d9a99bc091800b7c26",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Allocate 1.03 (1994)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Acorn Computers"
+}

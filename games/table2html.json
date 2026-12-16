@@ -1,0 +1,67 @@
+{
+  "id": "table2html",
+  "title": "Table2HTML",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Table2HTM"
+    ],
+    "dumps": [
+      {
+        "name": "Table2HTML (FR) 0.03 (1997)(Victor Markwart).zip",
+        "format": "zip",
+        "size": 11173,
+        "crc32": "45345da6",
+        "sha1": "0c9c53e6dca098786fb5f432c0a2dc2908ec3073",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Table2HTML (FR) 0.04 (1997)(Victor Markwart).zip",
+        "format": "zip",
+        "size": 55125,
+        "crc32": "bdd25c5f",
+        "sha1": "be36a9114caa2e3a8ec8e022ebe5ab27d72fded7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Table2HTML (FR) 0.03 (1997)(Victor Markwart).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Victor Markwart",
+  "tags": [
+    "freeware"
+  ]
+}

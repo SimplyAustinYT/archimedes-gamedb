@@ -1,0 +1,49 @@
+{
+  "id": "vncserve",
+  "title": "VNCServe",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VNCServe"
+    ],
+    "dumps": [
+      {
+        "name": "VNCServe 0.03 (1998)(Paul Corke).zip",
+        "format": "zip",
+        "size": 16529,
+        "crc32": "460237a7",
+        "sha1": "fd4e5b4065a00c9d79b1d12b7bee6eeb5320fa22",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VNCServe 0.03 (1998)(Paul Corke).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Paul Corke"
+}

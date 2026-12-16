@@ -1,0 +1,51 @@
+{
+  "id": "makethumb",
+  "title": "MakeThumb",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MakeThumb (FR) 1.00 (1997)(Robert Gast-Animal Networks).zip",
+        "format": "zip",
+        "size": 52789,
+        "crc32": "bd72a2ae",
+        "sha1": "33b25b90640ad05d299f6e48f7fbdea02c49d4d0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeThumb (FR) 1.00 (1997)(Robert Gast-Animal Networks).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Robert Gast-Animal Networks",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "schema-2",
+  "title": "Schema 2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Schema 2 - Convertors (2012)().zip",
+        "format": "zip",
+        "size": 289177,
+        "crc32": "0bc9f405",
+        "sha1": "8ec8dcf726ab67b7fcfd89ad2882ef25cf3923c2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Schema 2 - Examples (1994)().zip",
+        "format": "zip",
+        "size": 62048,
+        "crc32": "95c80839",
+        "sha1": "78d4b25a42ed044ee5ec2c6754f1fa3df006a7aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Schema 2 - Macro Editor (2012)().zip",
+        "format": "zip",
+        "size": 80251,
+        "crc32": "8121e440",
+        "sha1": "4299c7a8abd72520786ba015a82481a57fc04ed4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Schema 2 - Macros (200)().zip",
+        "format": "zip",
+        "size": 101771,
+        "crc32": "e11d6078",
+        "sha1": "eadc5eb245ec916bfc5485e2ce0dffe49b1f77d2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Schema 2 - Tutorials (1994)().zip",
+        "format": "zip",
+        "size": 16759,
+        "crc32": "c6c780b3",
+        "sha1": "70251d50aedaa9e58f0b37aa704cdcd996eb518b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Schema 2 1.03 (1994)(Colin Ross Malone).zip",
+        "format": "zip",
+        "size": 971483,
+        "crc32": "2cdb7598",
+        "sha1": "9c878d86c287264a23a5024589cae285eb78847a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Schema 2 1.24 (2021)().zip",
+        "format": "zip",
+        "size": 425333,
+        "crc32": "7b77accc",
+        "sha1": "2508b8941f862d799bad6f1cec06b07b5639ae05",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Schema 2 - Convertors (2012)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012
+}

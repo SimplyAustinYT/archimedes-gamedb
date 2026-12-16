@@ -1,0 +1,51 @@
+{
+  "id": "tubewhackomatic",
+  "title": "TubeWhackOMatic",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TubeWhackOMatic (FR) 2 (2011)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 20137,
+        "crc32": "31e72eba",
+        "sha1": "25f1b3937db0b300f653e58c7af278adca476239",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TubeWhackOMatic (FR) 2 (2011)(Martin Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2011,
+  "publisher": "Martin Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

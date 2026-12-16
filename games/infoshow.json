@@ -1,0 +1,47 @@
+{
+  "id": "infoshow",
+  "title": "InfoShow",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!InfoShow"
+    ],
+    "dumps": [
+      {
+        "name": "InfoShow 1.00 ()(A E Hersee).zip",
+        "format": "zip",
+        "size": 4743,
+        "crc32": "02c1dfca",
+        "sha1": "c9eadbb52e84409c72ad4c04719188d077e8007a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: InfoShow 1.00 ()(A E Hersee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

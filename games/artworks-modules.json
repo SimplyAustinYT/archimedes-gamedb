@@ -1,0 +1,117 @@
+{
+  "id": "artworks-modules",
+  "title": "Artworks Modules",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MadnessT"
+    ],
+    "dumps": [
+      {
+        "name": "Artworks Modules - Madness 1.00 (1997)(Martin Würthner).zip",
+        "format": "zip",
+        "size": 6541,
+        "crc32": "70633a08",
+        "sha1": "65a63d2f6797b7a04edb576d9b7a5cb1bcbc8936",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Artworks Modules - Polygon 1.20 (1997)(Martin Würthner).zip",
+        "format": "zip",
+        "size": 42354,
+        "crc32": "e07221f0",
+        "sha1": "7ecf10fd9feaf2146c88e960d74dc22dfbd16c10",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Artworks Modules - Quickcopy 1.03b (1998)(Martin Würthner).zip",
+        "format": "zip",
+        "size": 32726,
+        "crc32": "8f86456b",
+        "sha1": "e3d90e9c07021180aa2e1fe2629c54984898302c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Artworks Modules - ShowXY 1.00 (1997)(Martin Würthner).zip",
+        "format": "zip",
+        "size": 4612,
+        "crc32": "513a691a",
+        "sha1": "32d0a3051d1d6911332796f7bbeb546823baf515",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Artworks Modules - Splatter (1994)(Richard Millican).zip",
+        "format": "zip",
+        "size": 9225,
+        "crc32": "b5cab9c9",
+        "sha1": "7f45abb69b40df6e3b13a87a7c4f56051a86c877",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Artworks Modules - Translate 1.04 (1997)(Martin Würthner).zip",
+        "format": "zip",
+        "size": 8613,
+        "crc32": "1fb837ab",
+        "sha1": "9103689f73dcb6b4bd3362cec9fcb5146342237f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Artworks Modules - Madness 1.00 (1997)(Martin Würthner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Martin Würthner",
+  "tags": [
+    "freeware"
+  ]
+}

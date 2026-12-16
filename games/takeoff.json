@@ -1,0 +1,53 @@
+{
+  "id": "takeoff",
+  "title": "TakeOff",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TakeOff"
+    ],
+    "dumps": [
+      {
+        "name": "TakeOff (FR) 1.01 (1994)(Topix).zip",
+        "format": "zip",
+        "size": 8348,
+        "crc32": "be42b714",
+        "sha1": "b98ab1e8f57143f752ed09c5bcb0632339f2a252",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TakeOff (FR) 1.01 (1994)(Topix).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Topix",
+  "tags": [
+    "freeware"
+  ]
+}

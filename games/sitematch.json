@@ -1,0 +1,65 @@
+{
+  "id": "sitematch",
+  "title": "SiteMatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SiteMatch (FR) 2.47 (2020)(Dave Edwards & Richard Porter).zip",
+        "format": "zip",
+        "size": 84305,
+        "crc32": "434398cc",
+        "sha1": "bb2d11fe037f8806656f27ffc705b6543e955015",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SiteMatch (FR) 2.48 Beta (2021)(Dave Edwards & Richard Porter).zip",
+        "format": "zip",
+        "size": 84363,
+        "crc32": "c7b67942",
+        "sha1": "2b9f45bb9aa7098bcdf4d9551b0715bfff68541b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SiteMatch (FR) 2.47 (2020)(Dave Edwards & Richard Porter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Dave Edwards & Richard Porter",
+  "tags": [
+    "freeware"
+  ]
+}

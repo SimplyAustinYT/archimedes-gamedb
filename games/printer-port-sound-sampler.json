@@ -1,0 +1,58 @@
+{
+  "id": "printer-port-sound-sampler",
+  "title": "Printer Port Sound Sampler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Printer Port Sound Sampler ()(Vertical Twist).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "73f6073a",
+        "sha1": "430039fea853365304c45d3ed3da63a7321f19fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Printer Port Sound Sampler (1994) (vti) (Program Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2461341f",
+        "sha1": "b7494a199e690ae1e3e834ab536546712c67a51b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Printer Port Sound Sampler ()(Vertical Twist).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

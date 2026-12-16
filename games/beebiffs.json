@@ -1,0 +1,53 @@
+{
+  "id": "beebiffs",
+  "title": "BeebIfFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BeebItFS"
+    ],
+    "dumps": [
+      {
+        "name": "BeebItFS (FR) 0.33 (2005)(James Lampard).zip",
+        "format": "zip",
+        "size": 44449,
+        "crc32": "c07a1846",
+        "sha1": "92ab9f5d4afbf7519194f363455c4ce4e332e5d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BeebItFS (FR) 0.33 (2005)(James Lampard).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "James Lampard",
+  "tags": [
+    "freeware"
+  ]
+}

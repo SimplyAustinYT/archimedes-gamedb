@@ -1,0 +1,52 @@
+{
+  "id": "revenger",
+  "title": "Revenger",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Revenger"
+    ],
+    "dumps": [
+      {
+        "name": "Revenger 0.01 (1990)(Garf).zip",
+        "format": "zip",
+        "size": 109766,
+        "crc32": "2663b5bb",
+        "sha1": "3bab0066bcd1b79f29b7d7c2c36efa0b69c04a1f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Revenger 0.01 (1990)(Garf).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Garf",
+  "tags": [
+    "novelty"
+  ]
+}

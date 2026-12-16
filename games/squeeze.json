@@ -1,0 +1,49 @@
+{
+  "id": "squeeze",
+  "title": "Squeeze",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Squeeze"
+    ],
+    "dumps": [
+      {
+        "name": "Squeeze 1.01 (1991)(Stuart Hickinbottom).zip",
+        "format": "zip",
+        "size": 8310,
+        "crc32": "bb763a6c",
+        "sha1": "135be45d6aa97ce00156dbbd13105c282d2178ab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Squeeze 1.01 (1991)(Stuart Hickinbottom).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Stuart Hickinbottom"
+}

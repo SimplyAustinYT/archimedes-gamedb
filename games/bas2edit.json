@@ -1,0 +1,49 @@
+{
+  "id": "bas2edit",
+  "title": "Bas2Edit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Bas2Edit"
+    ],
+    "dumps": [
+      {
+        "name": "Bas2Edit 0.30 (1989)(Solent Computer Products).zip",
+        "format": "zip",
+        "size": 31702,
+        "crc32": "72c2b7dc",
+        "sha1": "a74ee094f1d08709763dd9680ed0350fe18c9b22",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Bas2Edit 0.30 (1989)(Solent Computer Products).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Solent Computer Products"
+}

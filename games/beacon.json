@@ -1,0 +1,51 @@
+{
+  "id": "beacon",
+  "title": "Beacon",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Beacon (FR) 0.52 (2005)(David Llewellyn-Jones).zip",
+        "format": "zip",
+        "size": 419718,
+        "crc32": "522be705",
+        "sha1": "e291edb5bf462d6af6b625d69bb81b1e9e40bbcc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Beacon (FR) 0.52 (2005)(David Llewellyn-Jones).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "David Llewellyn-Jones",
+  "tags": [
+    "freeware"
+  ]
+}

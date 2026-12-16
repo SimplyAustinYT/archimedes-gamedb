@@ -1,0 +1,60 @@
+{
+  "id": "imagemaster",
+  "title": "ImageMaster",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ImageMaster -TWAIN - Epson GT 1.10 (1996)(David Pilling).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "79a2e277",
+        "sha1": "439f1100675dac2bc330dab2f5a9dfdf82463857",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ImageMaster 1.07 (1996)(David Pilling).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a92aee11",
+        "sha1": "57aa4147ce44147cd10750ad625c083682581bf8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ImageMaster -TWAIN - Epson GT 1.10 (1996)(David Pilling).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "David Pilling"
+}

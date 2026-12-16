@@ -1,0 +1,53 @@
+{
+  "id": "ti8x-ti-calculator-emulator",
+  "title": "TI8x (TI Calculator emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TI8x"
+    ],
+    "dumps": [
+      {
+        "name": "TI8x (FR) 0.10 (1999)(David McEwen et al).zip",
+        "format": "zip",
+        "size": 501041,
+        "crc32": "f31b554e",
+        "sha1": "97d05bf6fca670eab5d4b3bcedaa2f3b19267b91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TI8x (FR) 0.10 (1999)(David McEwen et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "David McEwen et al",
+  "tags": [
+    "freeware"
+  ]
+}

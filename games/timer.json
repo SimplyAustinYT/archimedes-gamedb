@@ -1,0 +1,49 @@
+{
+  "id": "timer",
+  "title": "Timer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Timer"
+    ],
+    "dumps": [
+      {
+        "name": "Timer 1.01 (1989)(Jason Williams).zip",
+        "format": "zip",
+        "size": 4860,
+        "crc32": "e76f3ff9",
+        "sha1": "8d45b7c1e59d1e9d46606a1745ad3db1dd94283d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Timer 1.01 (1989)(Jason Williams).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Jason Williams"
+}

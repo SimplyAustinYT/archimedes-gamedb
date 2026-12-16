@@ -1,0 +1,53 @@
+{
+  "id": "sqltool",
+  "title": "SQLTool",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SQLTool"
+    ],
+    "dumps": [
+      {
+        "name": "SQLTool (FR) 0.65 (2016)(The Really Small Software Company)(Requires iODBC).zip",
+        "format": "zip",
+        "size": 126390,
+        "crc32": "b61900bb",
+        "sha1": "2005333bb81d232ffb62c45ddd930f3f33edd75b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SQLTool (FR) 0.65 (2016)(The Really Small Software Company)(Requires iODBC).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2016,
+  "publisher": "The Really Small Software Company",
+  "tags": [
+    "freeware"
+  ]
+}

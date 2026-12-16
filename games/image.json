@@ -1,0 +1,67 @@
+{
+  "id": "image",
+  "title": "Image",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!Read Now"
+    ],
+    "dumps": [
+      {
+        "name": "Image (FR) 1.65 (1996)(Ian Palmer).zip",
+        "format": "zip",
+        "size": 538577,
+        "crc32": "62816a12",
+        "sha1": "82fdd13a3a9306db38db18ae3d01cb70d0954b0a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Image (FR) 1.70 (1997)(Ian Palmer).zip",
+        "format": "zip",
+        "size": 538947,
+        "crc32": "9243ecf0",
+        "sha1": "1043aaa5b0182f5fa35e81d945c69de69487ff8a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Image (FR) 1.65 (1996)(Ian Palmer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Ian Palmer",
+  "tags": [
+    "freeware"
+  ]
+}

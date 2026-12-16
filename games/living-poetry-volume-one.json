@@ -1,0 +1,51 @@
+{
+  "id": "living-poetry-volume-one",
+  "title": "Living Poetry (Volume One)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Living Poetry - Volume One 1.05 (1994)(Anited Pixels Production).iso.zip: Living Poetry - Volume One 1.05 (1994)(Anited Pixels Production).iso",
+        "format": "iso",
+        "size": 225044480,
+        "crc32": "e07cf1de",
+        "sha1": "2a08f46893a557d3014bde9bfe73c0f7876c6afe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Living Poetry - Volume One 1.05 (1994)(Anited Pixels Production).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "Anited Pixels Production",
+  "tags": [
+    "cd-rom"
+  ]
+}

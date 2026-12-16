@@ -1,0 +1,49 @@
+{
+  "id": "raw",
+  "title": "Raw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Raw"
+    ],
+    "dumps": [
+      {
+        "name": "Raw 1.00 (1991)(Stuart Oglesby).zip",
+        "format": "zip",
+        "size": 3962,
+        "crc32": "951da18d",
+        "sha1": "f0962163ed299d893e1dc283e6e48bd132a27376",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Raw 1.00 (1991)(Stuart Oglesby).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Stuart Oglesby"
+}

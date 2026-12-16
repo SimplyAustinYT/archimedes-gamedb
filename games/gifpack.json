@@ -1,0 +1,51 @@
+{
+  "id": "gifpack",
+  "title": "GifPack",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "GifPack (FR) (1995)(Simon Truss).zip",
+        "format": "zip",
+        "size": 52104,
+        "crc32": "cd5d8a01",
+        "sha1": "580be5c03fe6939bd969ac4e268b1ab212e1b900",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GifPack (FR) (1995)(Simon Truss).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Simon Truss",
+  "tags": [
+    "freeware"
+  ]
+}

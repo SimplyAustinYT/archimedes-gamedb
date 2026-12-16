@@ -1,0 +1,67 @@
+{
+  "id": "launcher-steve-fryatt",
+  "title": "Launcher (Steve Fryatt)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Launcher"
+    ],
+    "dumps": [
+      {
+        "name": "launcher (FR) 1.20 (2021)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 67379,
+        "crc32": "17e64bd4",
+        "sha1": "eb82d1640d9f9532290098c43a15c7f507f822a6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "launcher (FR) 1.20 - Source Code (2021)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 86392,
+        "crc32": "cea0d0f0",
+        "sha1": "93128f787dab7db33a7129cbb1e432234dd2321a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: launcher (FR) 1.20 (2021)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

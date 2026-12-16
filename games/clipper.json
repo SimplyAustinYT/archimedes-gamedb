@@ -1,0 +1,81 @@
+{
+  "id": "clipper",
+  "title": "Clipper",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Clipboard"
+    ],
+    "dumps": [
+      {
+        "name": "Clipboard (FR) 0.10 (1999)(Thomas Leonard).zip",
+        "format": "zip",
+        "size": 11850,
+        "crc32": "a11e5044",
+        "sha1": "3872097c3099667fde7d73e9ec4c4c44a447f29b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Clipper (FR) 0.31 (2020)(Thomas Leonard & Steve Fryatt).zip",
+        "format": "zip",
+        "size": 32119,
+        "crc32": "9e728ddb",
+        "sha1": "db18efce602e4e9f7584fcdaedde3af2e803173e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Clipper (FR) 0.31 - Source Code (2020)(Thomas Leonard & Steve Fryatt).zip",
+        "format": "zip",
+        "size": 35027,
+        "crc32": "f844fb30",
+        "sha1": "150286188c2aa798c5f1caebe5c48d8b99addea8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Clipboard (FR) 0.10 (1999)(Thomas Leonard).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Thomas Leonard",
+  "tags": [
+    "freeware"
+  ]
+}

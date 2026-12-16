@@ -1,0 +1,53 @@
+{
+  "id": "typer",
+  "title": "Typer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Typer"
+    ],
+    "dumps": [
+      {
+        "name": "Typer (FR) 1.03 (2011)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 28356,
+        "crc32": "8cfe8a74",
+        "sha1": "ddc7e0c310a9ab16a591d5d5188b4069c0c9dca0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Typer (FR) 1.03 (2011)(Martin Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2011,
+  "publisher": "Martin Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

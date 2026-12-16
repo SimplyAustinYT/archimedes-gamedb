@@ -1,0 +1,62 @@
+{
+  "id": "archivist-pro",
+  "title": "Archivist Pro",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Archivist"
+    ],
+    "dumps": [
+      {
+        "name": "Archivist Pro 5.50 (1993)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 694064,
+        "crc32": "4437a13c",
+        "sha1": "338117df6e17de02207ee05b26141bc2f7ed0ff8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Archivist Pro 5.50 SA (1997)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 398639,
+        "crc32": "513f870a",
+        "sha1": "0d2d02a78674a53fe3c0621206b51b1ce64c8f6a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Archivist Pro 5.50 (1993)(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Oregan Developments"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dfsfiler-alan-glover",
+  "title": "DFSFiler (Alan Glover)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DFSFiler"
+    ],
+    "dumps": [
+      {
+        "name": "DFSFiler 0.03 (1990)(Alan Glover).zip",
+        "format": "zip",
+        "size": 26347,
+        "crc32": "dc04ddd3",
+        "sha1": "945e38d4430bcc89ca9315dd5f239fd73ea05480",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DFSFiler 0.03 (1990)(Alan Glover).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Alan Glover"
+}

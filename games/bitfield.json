@@ -1,0 +1,67 @@
+{
+  "id": "bitfield",
+  "title": "BitField",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BitField"
+    ],
+    "dumps": [
+      {
+        "name": "BitField (FR) 1.10 (2002)(Mike Sandells)(Requres WBModules).zip",
+        "format": "zip",
+        "size": 16563,
+        "crc32": "29dcae19",
+        "sha1": "3aaef044385b5744fadb9fdd78cf50f28b661976",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BitField (FR) 1.10 - Source Code (2002)(Mike Sandells).zip",
+        "format": "zip",
+        "size": 14281,
+        "crc32": "48d6d112",
+        "sha1": "db8712269feab6f8c6166f1d413bc36c9f6e8a32",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BitField (FR) 1.10 (2002)(Mike Sandells)(Requres WBModules).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Mike Sandells",
+  "tags": [
+    "freeware"
+  ]
+}

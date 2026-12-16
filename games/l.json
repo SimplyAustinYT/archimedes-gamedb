@@ -1,0 +1,50 @@
+{
+  "id": "l",
+  "title": "L",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LindWind"
+    ],
+    "dumps": [
+      {
+        "name": "LindWind ()(Andrew Lindsey).zip",
+        "format": "zip",
+        "size": 2393,
+        "crc32": "01b7fad7",
+        "sha1": "fc739f765c38e0e449a536869bae2a0ac2d4ed12",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LindWind ()(Andrew Lindsey).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme"
+  ]
+}

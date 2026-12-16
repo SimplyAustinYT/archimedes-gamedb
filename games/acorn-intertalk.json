@@ -1,0 +1,60 @@
+{
+  "id": "acorn-intertalk",
+  "title": "Acorn Intertalk",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Intertalk (1995)(Acorn Computers) - Network.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4c46130e",
+        "sha1": "73fed6bf59768b6e5d108cb252bd36949de86c20",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acorn Intertalk (1995)(Acorn Computers) - Software.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c952ef2d",
+        "sha1": "29dc9648d07c276e08600c2bdda4be6be7e31dc3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Acorn Intertalk (1995)(Acorn Computers) - Network.adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Acorn Computers"
+}

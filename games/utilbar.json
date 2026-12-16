@@ -1,0 +1,47 @@
+{
+  "id": "utilbar",
+  "title": "UtilBar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!UtilBar"
+    ],
+    "dumps": [
+      {
+        "name": "UtilBar ()().zip",
+        "format": "zip",
+        "size": 12836,
+        "crc32": "e5e62136",
+        "sha1": "fb045ad45cbe224a5110e1cac6e36386aa4dc193",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: UtilBar ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

@@ -1,0 +1,92 @@
+{
+  "id": "spark",
+  "title": "Spark",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Spark"
+    ],
+    "dumps": [
+      {
+        "name": "Spark (FR) 2.29 (2010)(David Pilling).zip",
+        "format": "zip",
+        "size": 92714,
+        "crc32": "6afefeac",
+        "sha1": "aea72b83839c0bc9e8386b0cec1573874f0fb51b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Spark 2.00 (1990)(David Pilling).zip",
+        "format": "zip",
+        "size": 90591,
+        "crc32": "975d2fcd",
+        "sha1": "a5121e0927cae11f8b9cfdea584a6d2014295f88",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Spark 2.14 (1990)(David Pilling).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "000b0616",
+        "sha1": "54476fae51fa2d25c57e83ba105d7dd829034377",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Spark 2.23 (1993)(David Pilling).zip",
+        "format": "zip",
+        "size": 74793,
+        "crc32": "3b010d50",
+        "sha1": "68b94063361be146ba901b54363dde905921e29d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spark (FR) 2.29 (2010)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2010,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

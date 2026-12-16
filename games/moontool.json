@@ -1,0 +1,107 @@
+{
+  "id": "moontool",
+  "title": "MoonTool",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MoonTool"
+    ],
+    "dumps": [
+      {
+        "name": "MoonTool (FR) ()(John Walker & Edouard Poor).zip",
+        "format": "zip",
+        "size": 24670,
+        "crc32": "b46a2c8f",
+        "sha1": "5b41fd12b032845519e6927eef7d3b6b3ee984fa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MoonTool (FR) 3.24 (1999)(Edouard Poor & Musus Umbra).zip",
+        "format": "zip",
+        "size": 48683,
+        "crc32": "b6ba8a9d",
+        "sha1": "75f1c9965f6a9a0a2befc2e8cf0cbaf63fb5f330",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MoonTool (FR) 3.25 (1999)(Edouard Poor & Musus Umbra).zip",
+        "format": "zip",
+        "size": 48738,
+        "crc32": "2d6f15c6",
+        "sha1": "f5027a0ecdf816b53ae0043bb5fe74f6f75e999d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MoonTool (FR) 3.26 (1999)(Edouard Poor & Musus Umbra).zip",
+        "format": "zip",
+        "size": 51388,
+        "crc32": "c2eab167",
+        "sha1": "b505876a666b620ce9eba6a66493881c28c60e13",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MoonTool (FR) 3.27 (2003)(Edouard Poor & Musus Umbra).zip",
+        "format": "zip",
+        "size": 52107,
+        "crc32": "49ecb093",
+        "sha1": "ce675086258bb80821218b6409f828b0fbbe0217",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MoonTool (FR) ()(John Walker & Edouard Poor).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

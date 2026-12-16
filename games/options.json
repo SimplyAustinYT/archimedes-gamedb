@@ -1,0 +1,53 @@
+{
+  "id": "options",
+  "title": "Options",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Options"
+    ],
+    "dumps": [
+      {
+        "name": "Options (FR) 0.06 (1989)(Steve Costin).zip",
+        "format": "zip",
+        "size": 12889,
+        "crc32": "81620578",
+        "sha1": "15a99b427102a87813757ea6a9c8fca689cd12b8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Options (FR) 0.06 (1989)(Steve Costin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Steve Costin",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "vdesk",
+  "title": "VDesk",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VDesk"
+    ],
+    "dumps": [
+      {
+        "name": "VDesk (FR) 2.00 (1998)(R&D of SymbioSYS).zip",
+        "format": "zip",
+        "size": 8268,
+        "crc32": "08232a1d",
+        "sha1": "c1fa14865fc7b5c811cf3c5ca5478338be1ee1be",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VDesk (FR) 2.50 (1998)(R&D of SymbioSYS).zip",
+        "format": "zip",
+        "size": 8955,
+        "crc32": "a7bc064b",
+        "sha1": "fdac6647bfc2110bb656285cfaad110be8a50cce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VDesk (FR) 2.00 (1998)(R&D of SymbioSYS).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "R&D of SymbioSYS",
+  "tags": [
+    "freeware"
+  ]
+}

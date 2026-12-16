@@ -1,0 +1,51 @@
+{
+  "id": "absolutely",
+  "title": "Absolutely",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Absolutely (FR) 1.03 (2004)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 6763,
+        "crc32": "b4f8220b",
+        "sha1": "05c9cd780d7a95b049196eeeedddad271974c58b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Absolutely (FR) 1.03 (2004)(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "Jeffrey Lee",
+  "tags": [
+    "freeware"
+  ]
+}

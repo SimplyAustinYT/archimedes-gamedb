@@ -1,0 +1,53 @@
+{
+  "id": "emul6502",
+  "title": "emul6502",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!help"
+    ],
+    "dumps": [
+      {
+        "name": "emul6502 (FR) 0.05 (1998)(Alain Brobecker).zip",
+        "format": "zip",
+        "size": 23672,
+        "crc32": "a48959fd",
+        "sha1": "488ef91f0f79ab824eabfef8c36e064690131b5d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: emul6502 (FR) 0.05 (1998)(Alain Brobecker).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Alain Brobecker",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "dfs",
+  "title": "DFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DFS"
+    ],
+    "dumps": [
+      {
+        "name": "DFS (FR) 0.99 (1989)(Richard Averill).zip",
+        "format": "zip",
+        "size": 23463,
+        "crc32": "0f6be2d2",
+        "sha1": "4f5eb14da0efd145d53343664cd5f2712fec1bd1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DFS (FR) 1.01 (1990)(Richard Averill).zip",
+        "format": "zip",
+        "size": 58634,
+        "crc32": "3553999a",
+        "sha1": "7b07a60a5a4514001d570406ba41281d03724ab8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DFS (FR) 1.21 (1990)(Richard Averill).zip",
+        "format": "zip",
+        "size": 64193,
+        "crc32": "e4947a57",
+        "sha1": "56751bdc3ab03f5ba1e57127e83619ef23b9c8d2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DFS (FR) 0.99 (1989)(Richard Averill).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Richard Averill",
+  "tags": [
+    "freeware"
+  ]
+}

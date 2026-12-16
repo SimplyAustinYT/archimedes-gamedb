@@ -1,0 +1,67 @@
+{
+  "id": "type",
+  "title": "Type",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Type"
+    ],
+    "dumps": [
+      {
+        "name": "Type (FR) 2.01 (2006)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 21323,
+        "crc32": "f0b169fc",
+        "sha1": "1c761a5a93c12db2bb96b3afcdf1f442b13a696c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Type (FR) 2.03 (2007)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 22061,
+        "crc32": "3d32a298",
+        "sha1": "1b131c438d7c6636c2f85da5083417b0dce3967c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Type (FR) 2.01 (2006)(Martin Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "Martin Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

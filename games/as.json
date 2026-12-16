@@ -1,0 +1,65 @@
+{
+  "id": "as",
+  "title": "AS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AS (FR) 1.30 (1999)(Darren Salt).zip",
+        "format": "zip",
+        "size": 50629,
+        "crc32": "c34aa430",
+        "sha1": "8582cc84235396c1b4062877e0fa460fd5d1db53",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ASmhg (FR) 0.02 - Module Header Generator (2000)(Darren Salt).zip",
+        "format": "zip",
+        "size": 11654,
+        "crc32": "96a16928",
+        "sha1": "290ea1ec754243c2cc1f76d311ea3312e57b7912",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AS (FR) 1.30 (1999)(Darren Salt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Darren Salt",
+  "tags": [
+    "freeware"
+  ]
+}

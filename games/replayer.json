@@ -1,0 +1,53 @@
+{
+  "id": "replayer",
+  "title": "Replayer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Debug"
+    ],
+    "dumps": [
+      {
+        "name": "Replayer (FR) 1.0.0 (1998)(Mark Seaborn).zip",
+        "format": "zip",
+        "size": 88370,
+        "crc32": "320abf3f",
+        "sha1": "926f1fe3dcaa80fdbc1ba435d477cc89496fa9f2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Replayer (FR) 1.0.0 (1998)(Mark Seaborn).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Mark Seaborn",
+  "tags": [
+    "freeware"
+  ]
+}

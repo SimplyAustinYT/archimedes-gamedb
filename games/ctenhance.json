@@ -1,0 +1,53 @@
+{
+  "id": "ctenhance",
+  "title": "CTenhance",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CTenhance"
+    ],
+    "dumps": [
+      {
+        "name": "CTenhance (FR) 2.00 (1994)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 160677,
+        "crc32": "a31a7cd8",
+        "sha1": "6b4e0925352b1388567d40c2a3dc118f93ae8890",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CTenhance (FR) 2.00 (1994)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

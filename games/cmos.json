@@ -1,0 +1,67 @@
+{
+  "id": "cmos",
+  "title": "CMOS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CMOS"
+    ],
+    "dumps": [
+      {
+        "name": "CMOS (FR) 1.05 (2001)(Richard Butler).zip",
+        "format": "zip",
+        "size": 1899,
+        "crc32": "9c169b69",
+        "sha1": "58bf5c45136fb91772719903b58f68a9f09b3449",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CMOS (FR) 1.05 - Source Code (2001)(Richard Butler).zip",
+        "format": "zip",
+        "size": 2624,
+        "crc32": "9381d8cd",
+        "sha1": "a451c55fcef45729680bc9c1d2a0fe415b63324c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CMOS (FR) 1.05 (2001)(Richard Butler).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Richard Butler",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dialcode",
+  "title": "DialCode",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DialCode"
+    ],
+    "dumps": [
+      {
+        "name": "DialCode 1.10 (1989)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 66281,
+        "crc32": "358fea0a",
+        "sha1": "888c1d9c5955419070293dfd2c1ecb85a326fdcf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DialCode 1.10 (1989)(Jonathan Marten).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Jonathan Marten"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "textease",
+  "title": "TextEase",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TextEase - Misc Utilities.adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "d0a19b10",
+        "sha1": "131cd62978e7f6011315e9a9c5e73d77729dac1d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TextEase 1.33 (1995)(Softease).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f2d14b8a",
+        "sha1": "e524bfafee0dc6ea775866cc447ae26b4ed7febb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TextEase 5.34 (2000)(Softease).zip",
+        "format": "zip",
+        "size": 1119023,
+        "crc32": "3ed07bf4",
+        "sha1": "4688c7c377bc611cae763ff6e9f5dba22d5fa2dd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TextEase - Misc Utilities.adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

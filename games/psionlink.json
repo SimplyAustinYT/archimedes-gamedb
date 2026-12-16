@@ -1,0 +1,53 @@
+{
+  "id": "psionlink",
+  "title": "PsionLink",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PsionLink"
+    ],
+    "dumps": [
+      {
+        "name": "PsionLink (FR) 2.00 (1994)(John Allen).zip",
+        "format": "zip",
+        "size": 21340,
+        "crc32": "cdd3f237",
+        "sha1": "210410e4ca8d7b994b07de2f79dd6124d5875249",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PsionLink (FR) 2.00 (1994)(John Allen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "John Allen",
+  "tags": [
+    "freeware"
+  ]
+}

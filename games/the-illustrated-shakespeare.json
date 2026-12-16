@@ -1,0 +1,53 @@
+{
+  "id": "the-illustrated-shakespeare",
+  "title": "The Illustrated Shakespeare",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Shakes"
+    ],
+    "dumps": [
+      {
+        "name": "Illustrated Shakespeare, The (FR) 1.17b (2007)(Animated Pixels & Paul Vigay)(Repack with program and data togehter).zip",
+        "format": "zip",
+        "size": 17031949,
+        "crc32": "2dbfa676",
+        "sha1": "54ada5e024151f02b9b65f15ca6c5584cb071fa2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Illustrated Shakespeare, The (FR) 1.17b (2007)(Animated Pixels & Paul Vigay)(Repack with program and data togehter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Animated Pixels & Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

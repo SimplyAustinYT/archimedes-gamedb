@@ -1,0 +1,53 @@
+{
+  "id": "philssong",
+  "title": "PhilsSong",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PhilsSong"
+    ],
+    "dumps": [
+      {
+        "name": "PhilsSong (FR) 6.66 (1993)(Topix).zip",
+        "format": "zip",
+        "size": 437631,
+        "crc32": "092c9393",
+        "sha1": "72afdd8eacbde27f31776576d8a03195b49068c3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PhilsSong (FR) 6.66 (1993)(Topix).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1993,
+  "publisher": "Topix",
+  "tags": [
+    "freeware"
+  ]
+}

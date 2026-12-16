@@ -1,0 +1,53 @@
+{
+  "id": "serialmse",
+  "title": "SerialMse",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SerialMse"
+    ],
+    "dumps": [
+      {
+        "name": "SerialMse (FR) 3.05 (1997)(Stuart Tyrell Developments).zip",
+        "format": "zip",
+        "size": 15074,
+        "crc32": "6b1f64eb",
+        "sha1": "13d5b16b947034aa852aabe13e86a65fc9d572db",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SerialMse (FR) 3.05 (1997)(Stuart Tyrell Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Stuart Tyrell Developments",
+  "tags": [
+    "freeware"
+  ]
+}

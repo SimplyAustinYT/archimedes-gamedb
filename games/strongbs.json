@@ -1,0 +1,81 @@
+{
+  "id": "strongbs",
+  "title": "StrongBS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StrongBS"
+    ],
+    "dumps": [
+      {
+        "name": "StrongBS (FR) 1.75 (1997)(Mohsen Alshayef).zip",
+        "format": "zip",
+        "size": 169568,
+        "crc32": "3f1310c8",
+        "sha1": "cdea935d5dba593e2a9e21848bd9fce3736deec0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongBS (FR) 2.10 (1998)(Mohsen Alshayef).zip",
+        "format": "zip",
+        "size": 154242,
+        "crc32": "f5f94572",
+        "sha1": "0e578b55e60ca8717f40102c5d789c157103951d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongBS (FR) 3.05 (2009)(Mohsen Alshayef).zip",
+        "format": "zip",
+        "size": 170531,
+        "crc32": "ef33039e",
+        "sha1": "5c334f6cf1a33e62b62fb2fe22b557c5c70f2c99",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StrongBS (FR) 1.75 (1997)(Mohsen Alshayef).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Mohsen Alshayef",
+  "tags": [
+    "freeware"
+  ]
+}

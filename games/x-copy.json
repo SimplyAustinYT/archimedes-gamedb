@@ -1,0 +1,47 @@
+{
+  "id": "x-copy",
+  "title": "X-Copy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BitCopy"
+    ],
+    "dumps": [
+      {
+        "name": "X-Copy ()(Svlad Cjelli).zip",
+        "format": "zip",
+        "size": 79712,
+        "crc32": "091872d5",
+        "sha1": "6a689a42fbfa278517850e08abd1a9850ff6118b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: X-Copy ()(Svlad Cjelli).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

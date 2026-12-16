@@ -1,0 +1,47 @@
+{
+  "id": "basic-m-c",
+  "title": "Basic-M-C",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Basic-M.C"
+    ],
+    "dumps": [
+      {
+        "name": "Basic-M-C ()().zip",
+        "format": "zip",
+        "size": 2272,
+        "crc32": "7ad1353c",
+        "sha1": "317e49af5e7d8977e28f577509b8ebf86de33303",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Basic-M-C ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

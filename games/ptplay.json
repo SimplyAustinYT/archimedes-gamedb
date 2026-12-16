@@ -1,0 +1,53 @@
+{
+  "id": "ptplay",
+  "title": "PTplay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PTplay"
+    ],
+    "dumps": [
+      {
+        "name": "PTplay (FR) 0.02 (1999)(Keith Gaughan).zip",
+        "format": "zip",
+        "size": 11233,
+        "crc32": "5f3a74f9",
+        "sha1": "01e1ec6f91b84891b47410eb317058564dd235fa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PTplay (FR) 0.02 (1999)(Keith Gaughan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Keith Gaughan",
+  "tags": [
+    "freeware"
+  ]
+}

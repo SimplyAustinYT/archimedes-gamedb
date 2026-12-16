@@ -1,0 +1,47 @@
+{
+  "id": "basicaof",
+  "title": "BasicAOF",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "BasicAOF 1.20 (1994)(Oregan Developments).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a8806d4d",
+        "sha1": "f23a6e7aef9fdc244c70a6294b517a7b44895f16",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BasicAOF 1.20 (1994)(Oregan Developments).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Oregan Developments"
+}

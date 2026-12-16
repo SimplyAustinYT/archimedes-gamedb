@@ -1,0 +1,53 @@
+{
+  "id": "cache-paul-vigay",
+  "title": "Cache (Paul Vigay)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "Cache (FR) 1.00 (2008)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 15615,
+        "crc32": "b75c64d4",
+        "sha1": "c6325834352b7b2d78dfa55208eacad1f91ebe43",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cache (FR) 1.00 (2008)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

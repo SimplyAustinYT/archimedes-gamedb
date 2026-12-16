@@ -1,0 +1,49 @@
+{
+  "id": "tbafsfix",
+  "title": "TBAFSfix",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TBAFSfix"
+    ],
+    "dumps": [
+      {
+        "name": "TBAFSfix 1.00 (1996)(TBA Software).zip",
+        "format": "zip",
+        "size": 5938,
+        "crc32": "09da6048",
+        "sha1": "06eaafc551631dd1146e1a3312049c6281e525a4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TBAFSfix 1.00 (1996)(TBA Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "TBA Software"
+}

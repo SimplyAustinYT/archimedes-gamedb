@@ -1,0 +1,53 @@
+{
+  "id": "ishclock",
+  "title": "IshClock",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IshClock"
+    ],
+    "dumps": [
+      {
+        "name": "IshClock (FR) 1.07 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 9283,
+        "crc32": "97f0b42f",
+        "sha1": "9a7b7bf4dd2a545046325a28c5b0fffdbfcaa8b0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IshClock (FR) 1.07 (1999)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

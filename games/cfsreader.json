@@ -1,0 +1,67 @@
+{
+  "id": "cfsreader",
+  "title": "CfsReader",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CfsReader"
+    ],
+    "dumps": [
+      {
+        "name": "CfsReader (FR) 1.18 (1996)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 17964,
+        "crc32": "624f9b56",
+        "sha1": "3377ef910002d8269d7c9ef39ad1ff5a35f62bcc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CfsReader (FR) 1.19 (1996)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 16099,
+        "crc32": "4acdad55",
+        "sha1": "9fc56b8870e1876ef9ecb27ff6ac7a9d64333189",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CfsReader (FR) 1.18 (1996)(Computer Concepts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Computer Concepts",
+  "tags": [
+    "freeware"
+  ]
+}

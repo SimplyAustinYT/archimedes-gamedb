@@ -1,0 +1,177 @@
+{
+  "id": "zap-2",
+  "title": "Zap",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Zap"
+    ],
+    "dumps": [
+      {
+        "name": "Zap (FR) 0.70 ()(Dominic Symes).zip",
+        "format": "zip",
+        "size": 48847,
+        "crc32": "5d429ba2",
+        "sha1": "dc111e12eac7c7230bd351bf4941b0915db1e177",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zap (FR) 1.00 ()(Dominic Symes).zip",
+        "format": "zip",
+        "size": 193489,
+        "crc32": "448fb8fd",
+        "sha1": "4f24404052d56759c17c7e5372faf4519dd4153b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zap (FR) 1.10 ()(Dominic Symes).zip",
+        "format": "zip",
+        "size": 296200,
+        "crc32": "827a98c8",
+        "sha1": "5fe9fb0f00bdd6017178f58e0d5fadcd25882ec2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zap (FR) 1.20 (1994)(Dominic Symes).zip",
+        "format": "zip",
+        "size": 511287,
+        "crc32": "f5c54daf",
+        "sha1": "c10fe760f032f9592d509d860010a5801a60126b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zap (FR) 1.30 (1995)(Dominic Symes).zip",
+        "format": "zip",
+        "size": 647581,
+        "crc32": "38a6692d",
+        "sha1": "e519b09a5e7e69db07d88fadc983c2d8d84d5c54",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zap (FR) 1.35 (1996)(Dominic Symes et al).zip",
+        "format": "zip",
+        "size": 961305,
+        "crc32": "c839078b",
+        "sha1": "17304f0134ae49fcbb9b2e734d906886f6b14329",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zap (FR) 1.40 (1998)(Dominic Symes et al).zip",
+        "format": "zip",
+        "size": 655265,
+        "crc32": "1cbcf132",
+        "sha1": "a327161afa7a5dcf3fa1c368c03e6a33185b5517",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zap (FR) 1.40 Extras (1998)(Dominic Symes et al).zip",
+        "format": "zip",
+        "size": 563980,
+        "crc32": "a1b9a222",
+        "sha1": "5ed665e0e73a74c63d68367294f647cdd2b67c98",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zap (FR) 1.45 (2002)(Dominic Symes et al).zip",
+        "format": "zip",
+        "size": 2574539,
+        "crc32": "bfc484f4",
+        "sha1": "1fcf7cfa9dade901101022c8f856b7db934ad4f4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zap (FR) 1.46 (2003)(Dominic Symes et al).zip",
+        "format": "zip",
+        "size": 2584460,
+        "crc32": "611313b3",
+        "sha1": "7ac1a9c43a52e52e149fb76984087eb7fb6a1e6e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Zap (FR) 0.70 ()(Dominic Symes).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

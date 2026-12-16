@@ -1,0 +1,49 @@
+{
+  "id": "infoscoop",
+  "title": "InfoScoop",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!InfoScoop"
+    ],
+    "dumps": [
+      {
+        "name": "InfoScoop 1.12 (1993)(Dirk Willem van Gulik).zip",
+        "format": "zip",
+        "size": 16025,
+        "crc32": "5211b337",
+        "sha1": "a5e66bc4226e4c413570cc0b7ee88a4181a856dd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: InfoScoop 1.12 (1993)(Dirk Willem van Gulik).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Dirk Willem van Gulik"
+}

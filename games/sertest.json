@@ -1,0 +1,53 @@
+{
+  "id": "sertest",
+  "title": "SerTest",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SerTest"
+    ],
+    "dumps": [
+      {
+        "name": "SerTest (FR) 1.00 (1995)(Hugo Fiennes).zip",
+        "format": "zip",
+        "size": 9316,
+        "crc32": "4b2a34cc",
+        "sha1": "ce221b0a27d2f545659a02f76b9cfe023e4d0c08",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SerTest (FR) 1.00 (1995)(Hugo Fiennes).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Hugo Fiennes",
+  "tags": [
+    "freeware"
+  ]
+}

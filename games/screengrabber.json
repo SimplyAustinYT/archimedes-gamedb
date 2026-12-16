@@ -1,0 +1,53 @@
+{
+  "id": "screengrabber",
+  "title": "ScreenGrabber",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ScGrabber"
+    ],
+    "dumps": [
+      {
+        "name": "ScreenGrabber (FR) 2,26 (2012)(Christopher Bazley).zip",
+        "format": "zip",
+        "size": 97049,
+        "crc32": "1ef2d5e9",
+        "sha1": "dd2ff43d9f60932b969cafa0afb7d34023c15fe6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ScreenGrabber (FR) 2,26 (2012)(Christopher Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "Christopher Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

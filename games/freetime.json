@@ -1,0 +1,67 @@
+{
+  "id": "freetime",
+  "title": "FreeTime",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FreeTime"
+    ],
+    "dumps": [
+      {
+        "name": "FreeTime (FR) 1.03 (1997)(Joseph Hennan).zip",
+        "format": "zip",
+        "size": 39097,
+        "crc32": "80523ada",
+        "sha1": "d69015b177112d24711cb3f2a17fbbb828ebc206",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FreeTime (FR) 1.10 (1998)(Joseph Hennan).zip",
+        "format": "zip",
+        "size": 54610,
+        "crc32": "0e794d74",
+        "sha1": "41e26a09fd3f30e8ebda4daa42e3e7254e65f503",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FreeTime (FR) 1.03 (1997)(Joseph Hennan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Joseph Hennan",
+  "tags": [
+    "freeware"
+  ]
+}

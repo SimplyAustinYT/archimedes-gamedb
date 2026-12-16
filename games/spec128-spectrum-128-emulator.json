@@ -1,0 +1,53 @@
+{
+  "id": "spec128-spectrum-128-emulator",
+  "title": "Spec128 (Spectrum 128 emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Spec128"
+    ],
+    "dumps": [
+      {
+        "name": "Spec128 (FR) 0.15 (2000)(Joe Kelleher).zip",
+        "format": "zip",
+        "size": 78936,
+        "crc32": "23b96baf",
+        "sha1": "cad1fffee915c177b299b77c2a76bea1555703b8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spec128 (FR) 0.15 (2000)(Joe Kelleher).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Joe Kelleher",
+  "tags": [
+    "freeware"
+  ]
+}

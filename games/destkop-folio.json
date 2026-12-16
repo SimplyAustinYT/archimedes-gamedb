@@ -1,0 +1,149 @@
+{
+  "id": "destkop-folio",
+  "title": "Destkop Folio",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Desktop Folio - Christmas Theme Pack - Library Disc ()(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5c6a7133",
+        "sha1": "e6352a1e4205978351917cf8ed930a7322699032",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Folio - Christmas Theme Pack - Work Disc ()(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d90c9089",
+        "sha1": "33cc0b1dcca2fb2b9ffbae6109600ea600328373",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Folio - Demonstration Disc ()(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "70d984cb",
+        "sha1": "3aee0c9cebd2e0fc30d7e72a23bbea9cd2c89ca5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Folio - Library Disc ()(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "773be9e9",
+        "sha1": "3bbffd6cc5f76825c8e6b929614525d3483425eb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Folio - Simple Screen Folio - Startup Disc ()(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "371713fa",
+        "sha1": "efcc90396d0c7393666d5a33cd984b5b2ba17b53",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Folio - Simple Screen Folio - Work Disc ()(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "05cbaa90",
+        "sha1": "5178d814ac4166ed95bf4d6fd2322d7bb0aca8da",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Folio - Startup Disc ()(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1051d1ee",
+        "sha1": "f6735064d732464259d65fe180110d76f68c9882",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Folio - Work Disc ()(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "84dc11eb",
+        "sha1": "cde8f07ecd3b50443310c7be4a0f0b387305a027",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Folio - Work Disc Creator ()(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0bc3799b",
+        "sha1": "af3ddd955ce489b6d0f75a935e4020e03a61094c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Desktop Folio - Christmas Theme Pack - Library Disc ()(ESM).adf",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational"
+}

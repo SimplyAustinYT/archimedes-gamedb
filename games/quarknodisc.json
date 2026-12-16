@@ -1,0 +1,51 @@
+{
+  "id": "quarknodisc",
+  "title": "QuarkNoDisc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!"
+    ],
+    "dumps": [
+      {
+        "name": "QuarkNoDisc (FR) ()(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 3823,
+        "crc32": "763e5178",
+        "sha1": "a939687a85f770cf615d95f2d54ca9bb80d771ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QuarkNoDisc (FR) ()(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

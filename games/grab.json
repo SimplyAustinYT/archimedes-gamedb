@@ -1,0 +1,53 @@
+{
+  "id": "grab",
+  "title": "Grab",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Grab"
+    ],
+    "dumps": [
+      {
+        "name": "Grab (FR) 2.02 (1992)(David Thomas).zip",
+        "format": "zip",
+        "size": 10473,
+        "crc32": "f4856a2a",
+        "sha1": "626132c629ec99c34bb7efa06836aa77c963b9a5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Grab (FR) 2.02 (1992)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

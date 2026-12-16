@@ -1,0 +1,52 @@
+{
+  "id": "science-demo",
+  "title": "Science Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!4stroke"
+    ],
+    "dumps": [
+      {
+        "name": "Science Demo (FR) ()(Omer Roucoux).zip",
+        "format": "zip",
+        "size": 5866,
+        "crc32": "db62522f",
+        "sha1": "4f7937495214ec0a6cc2620fb4b19a002a028a09",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Science Demo (FR) ()(Omer Roucoux).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "tags": [
+    "freeware"
+  ]
+}

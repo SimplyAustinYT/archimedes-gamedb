@@ -1,0 +1,53 @@
+{
+  "id": "brainfuck",
+  "title": "Brainfuck",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BF"
+    ],
+    "dumps": [
+      {
+        "name": "Brainfuck (FR) 2.02 (1999)(Keith Gaughan).zip",
+        "format": "zip",
+        "size": 12025,
+        "crc32": "1ffe0d8d",
+        "sha1": "95a0b847c54616d3cb21b64f406061171c55b196",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Brainfuck (FR) 2.02 (1999)(Keith Gaughan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Keith Gaughan",
+  "tags": [
+    "freeware"
+  ]
+}

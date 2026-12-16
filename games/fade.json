@@ -1,0 +1,67 @@
+{
+  "id": "fade",
+  "title": "Fade",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fade"
+    ],
+    "dumps": [
+      {
+        "name": "Fade (FR) 0.93 (2012)(The Really Small Software Company).zip",
+        "format": "zip",
+        "size": 145873,
+        "crc32": "3c018c5e",
+        "sha1": "63ca87b30ada8c1d583779a70a889217a70a6b21",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fade (FR) 0.94 (2016)(The Really Small Software Company).zip",
+        "format": "zip",
+        "size": 146214,
+        "crc32": "16e3b413",
+        "sha1": "e7c3298d83993bc2e91359729805da31c15b0d8c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fade (FR) 0.93 (2012)(The Really Small Software Company).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "The Really Small Software Company",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "zipee",
+  "title": "ZipEE",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ZipEE"
+    ],
+    "dumps": [
+      {
+        "name": "ZipEE (FR) 1.47 (1998)(John Pettigrew).zip",
+        "format": "zip",
+        "size": 162641,
+        "crc32": "0545d231",
+        "sha1": "49794bd5faec4286de116a8c4f182d2302f6f808",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ZipEE (FR) 1.48 (1998)(John Pettigrew).zip",
+        "format": "zip",
+        "size": 152577,
+        "crc32": "22b4343d",
+        "sha1": "2d945a92f78563cdcb2b45aa284320edea1e4d6d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ZipEE (FR) 1.47 (1998)(John Pettigrew).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "John Pettigrew",
+  "tags": [
+    "freeware"
+  ]
+}

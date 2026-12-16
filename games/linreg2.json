@@ -1,0 +1,53 @@
+{
+  "id": "linreg2",
+  "title": "LinReg2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LinReg2"
+    ],
+    "dumps": [
+      {
+        "name": "LinReg2 (FR) 1.09 (2001)(Paul F Johnson).zip",
+        "format": "zip",
+        "size": 50195,
+        "crc32": "d01271b5",
+        "sha1": "ba468f12095f397b837821436fe59c72641cc237",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LinReg2 (FR) 1.09 (2001)(Paul F Johnson).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 2001,
+  "publisher": "Paul F Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

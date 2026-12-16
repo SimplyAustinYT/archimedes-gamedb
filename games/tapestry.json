@@ -1,0 +1,53 @@
+{
+  "id": "tapestry",
+  "title": "Tapestry",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tapestry"
+    ],
+    "dumps": [
+      {
+        "name": "Tapestry (FR) 2.00 (2021)(Richard Swetman).zip",
+        "format": "zip",
+        "size": 7341,
+        "crc32": "03ec7bf5",
+        "sha1": "cd4ee76d578bf28b994a4731418b01f41946a82c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tapestry (FR) 2.00 (2021)(Richard Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Richard Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

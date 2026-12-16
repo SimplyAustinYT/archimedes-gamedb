@@ -1,0 +1,49 @@
+{
+  "id": "taskkeys",
+  "title": "TaskKeys",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!KeyDefnEd"
+    ],
+    "dumps": [
+      {
+        "name": "TaskKeys 1.10 (1993)(Paddy Spencer).zip",
+        "format": "zip",
+        "size": 50391,
+        "crc32": "ca4cc20c",
+        "sha1": "031cc5e491b9eca0316b17ad6060c606de8992a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TaskKeys 1.10 (1993)(Paddy Spencer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Paddy Spencer"
+}

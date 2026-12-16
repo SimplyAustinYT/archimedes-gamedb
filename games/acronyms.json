@@ -1,0 +1,81 @@
+{
+  "id": "acronyms",
+  "title": "Acronyms",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Acronyms"
+    ],
+    "dumps": [
+      {
+        "name": "Acronyms (FR) 3.75 (1996)(Gareth Duncan).zip",
+        "format": "zip",
+        "size": 23974,
+        "crc32": "61488538",
+        "sha1": "bfcc10d73d3bb6aae4f4926d8aab175f9dde7a14",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acronyms (FR) 5.52 (2002)(Gareth Duncan & Richard Butler).zip",
+        "format": "zip",
+        "size": 31557,
+        "crc32": "3cc8d910",
+        "sha1": "afe46125a791a5b24d583c49adfa9c4397c7ca6a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acronyms (FR) 5.52 - Source Code (2002)(Gareth Duncan & Richard Butler).zip",
+        "format": "zip",
+        "size": 87252,
+        "crc32": "e547d1dc",
+        "sha1": "86666c6803e8ba7e9e2d0f9b112a05b99848bbf8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Acronyms (FR) 3.75 (1996)(Gareth Duncan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Gareth Duncan",
+  "tags": [
+    "freeware"
+  ]
+}

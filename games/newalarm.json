@@ -1,0 +1,67 @@
+{
+  "id": "newalarm",
+  "title": "NewAlarm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NewAlarm"
+    ],
+    "dumps": [
+      {
+        "name": "NewAlarm (FR) 1.36 (2003)(Harriet Bazley).zip",
+        "format": "zip",
+        "size": 59283,
+        "crc32": "0bdfc7fe",
+        "sha1": "9c915730e0f575edd87b5a4b2ae6ff8c5c3c9324",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NewAlarm (FR) 1.38 (2005)(Harriet Bazley).zip",
+        "format": "zip",
+        "size": 62602,
+        "crc32": "7b15d5e4",
+        "sha1": "af3f0e6e326da896696bb5d8a6563d1c4c4e040a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NewAlarm (FR) 1.36 (2003)(Harriet Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Harriet Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

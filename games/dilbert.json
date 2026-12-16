@@ -1,0 +1,68 @@
+{
+  "id": "dilbert",
+  "title": "Dilbert",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Dilbert"
+    ],
+    "dumps": [
+      {
+        "name": "Dilbert (FR) 1.00 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 27162,
+        "crc32": "598f31de",
+        "sha1": "742cfa32a0f47f0f3f0155e1d32b576699522f4f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Dilbert (FR) 1.01 (2002)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 28943,
+        "crc32": "d8d99d09",
+        "sha1": "449007fc722f1e239091bdade2d57ff034354d85",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dilbert (FR) 1.00 (1999)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

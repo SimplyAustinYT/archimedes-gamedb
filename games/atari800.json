@@ -1,0 +1,67 @@
+{
+  "id": "atari800",
+  "title": "Atari800",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Atari800"
+    ],
+    "dumps": [
+      {
+        "name": "Atari800 (FR) 0.10 (1998)(David McEwen et al).zip",
+        "format": "zip",
+        "size": 136813,
+        "crc32": "22a008ec",
+        "sha1": "f51e449661f525511f330ba790424f39bb43725e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Atari800 (FR) 1.00 (2000)(David McEwen et al).zip",
+        "format": "zip",
+        "size": 164388,
+        "crc32": "ca4dec93",
+        "sha1": "bf0af18fe9911e758e89de479e0aeb833b663b2f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Atari800 (FR) 0.10 (1998)(David McEwen et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David McEwen et al",
+  "tags": [
+    "freeware"
+  ]
+}

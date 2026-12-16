@@ -1,0 +1,51 @@
+{
+  "id": "music-ripper-s-toolkit",
+  "title": "Music Ripper's Toolkit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Music Ripper's Toolkit (FR) 3 (2010)(Martin Bazley & Christopher Bazley).zip",
+        "format": "zip",
+        "size": 212188,
+        "crc32": "6e10d864",
+        "sha1": "fc06b0f294c86b4e890936afeefd0948e9fe0eb1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Music Ripper's Toolkit (FR) 3 (2010)(Martin Bazley & Christopher Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2010,
+  "publisher": "Martin Bazley & Christopher Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

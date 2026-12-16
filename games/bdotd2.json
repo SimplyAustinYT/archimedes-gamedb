@@ -1,0 +1,53 @@
+{
+  "id": "bdotd2",
+  "title": "BDotD2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BDotD2"
+    ],
+    "dumps": [
+      {
+        "name": "BDotD2 (FR) (1996)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 20488,
+        "crc32": "cf0399f4",
+        "sha1": "52987530efc12f027ac63afd82f2f60ddec0941f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BDotD2 (FR) (1996)(Musus Umbra).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Musus Umbra",
+  "tags": [
+    "freeware"
+  ]
+}

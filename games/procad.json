@@ -1,0 +1,72 @@
+{
+  "id": "procad",
+  "title": "ProCAD",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ProCAD (v1.02 evaluation) (1992) (Minerva Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4476cf98",
+        "sha1": "6b774d7b107afeccec8095de57cadb99b0b192b0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ProCAD 1.62 (1993)(Minerva).zip",
+        "format": "zip",
+        "size": 1742964,
+        "crc32": "05f15b98",
+        "sha1": "1e5596dc4d25d1ebc41257b8ca9f8fb7113b499d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ProCAD+ 1.02 (2000)(D Snell).zip",
+        "format": "zip",
+        "size": 671982,
+        "crc32": "d635f19a",
+        "sha1": "1d08fbde6bf62a945b67248aeafaeeba87ef7ac5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ProCAD (v1.02 evaluation) (1992) (Minerva Software).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992
+}

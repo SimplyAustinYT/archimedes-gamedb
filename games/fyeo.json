@@ -1,0 +1,178 @@
+{
+  "id": "fyeo",
+  "title": "FYEO",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FYEO"
+    ],
+    "dumps": [
+      {
+        "name": "FYEO (FR) 1.02 (1993)(Frank Lyonnet).zip",
+        "format": "zip",
+        "size": 60137,
+        "crc32": "abd515ba",
+        "sha1": "a25eca8b831e9274d563ca44777c07aac92e32ca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FYEO (FR) 2.00 (1994)(ARM's Tech).zip",
+        "format": "zip",
+        "size": 99394,
+        "crc32": "f69a319f",
+        "sha1": "f52aee59d80a5722416055fd456342654d8e5a23",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FYEO (FR) 2.01R (1994)(ARM's Tech).zip",
+        "format": "zip",
+        "size": 178215,
+        "crc32": "c95d99e2",
+        "sha1": "ff19159c15b26ec51593815c6c048c615885f904",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FYEO (FR) 2.01U (1994)(ARM's Tech).zip",
+        "format": "zip",
+        "size": 102938,
+        "crc32": "66440d16",
+        "sha1": "bd861618ed2b04eb1e7d50dbc5bf76c976b09dc4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FYEO (FR) 2.02 (1998)(ARM's Tech).zip",
+        "format": "zip",
+        "size": 187823,
+        "crc32": "d5211b41",
+        "sha1": "7c8581c7c96ce08013a5a52d586a27855d18ea39",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FYEO (FR) 2.05 (1998)().zip",
+        "format": "zip",
+        "size": 90814,
+        "crc32": "5a9a8786",
+        "sha1": "f4bd9462a06c8e5023b05640fa5fc15b61bc21da",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FYEO (FR) 2.05e (2004)(Frank Lyonnet et al).zip",
+        "format": "zip",
+        "size": 110053,
+        "crc32": "b4376683",
+        "sha1": "f4f98fd5de216ae52709be68241685b97a36faa0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FYEO (FR) 2.05e - Examples (2004)(Frank Lyonnet et al).zip",
+        "format": "zip",
+        "size": 606551,
+        "crc32": "0540faea",
+        "sha1": "9a13694384517a3d7ea2e4f2a40b63ac0f668bf2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FYEO (FR) 2.05e - Source Code (2004)(Frank Lyonnet et al).zip",
+        "format": "zip",
+        "size": 172475,
+        "crc32": "19fa7c9f",
+        "sha1": "b8b6a5391db0c2b3737c85126ba17d5f6b45a9a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "jpegtran.zip",
+        "format": "zip",
+        "size": 29703,
+        "crc32": "71f74f45",
+        "sha1": "142d2f4f550981f8ec74c998c0aab2b421a3d3b0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FYEO (FR) 1.02 (1993)(Frank Lyonnet).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Frank Lyonnet",
+  "tags": [
+    "freeware"
+  ]
+}

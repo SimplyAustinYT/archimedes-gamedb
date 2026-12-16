@@ -1,0 +1,81 @@
+{
+  "id": "appdock",
+  "title": "AppDock",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AppDock"
+    ],
+    "dumps": [
+      {
+        "name": "AppDock (FR) 1.06 (1992)(Martin Würthner).zip",
+        "format": "zip",
+        "size": 13676,
+        "crc32": "46770da3",
+        "sha1": "b82bfb3cc1b30346fc9e6b77c23d5009d6df53c3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AppDock (FR) 2.41 (1994)(Martin Würthner).zip",
+        "format": "zip",
+        "size": 26831,
+        "crc32": "cc901f91",
+        "sha1": "9604e71d2245ea249ab72f50595fa9897ef90bcf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AppDock (FR) 2.51 (2003)(Martin Würthner).zip",
+        "format": "zip",
+        "size": 27310,
+        "crc32": "e19bf796",
+        "sha1": "15e8338fd4b41e855a6666064231765ad1e39df8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AppDock (FR) 1.06 (1992)(Martin Würthner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Martin Würthner",
+  "tags": [
+    "freeware"
+  ]
+}

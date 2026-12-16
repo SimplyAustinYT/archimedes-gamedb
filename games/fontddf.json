@@ -1,0 +1,47 @@
+{
+  "id": "fontddf",
+  "title": "FontDDF",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontDDF"
+    ],
+    "dumps": [
+      {
+        "name": "FontDDF ()(Richard Boakes).zip",
+        "format": "zip",
+        "size": 2617,
+        "crc32": "b58699a3",
+        "sha1": "8eed2291e37befdb1660e3b9d309afb6b0035dfb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontDDF ()(Richard Boakes).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

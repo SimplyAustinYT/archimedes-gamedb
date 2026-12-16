@@ -1,0 +1,81 @@
+{
+  "id": "sshproxy",
+  "title": "SSHProxy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SSHProxy"
+    ],
+    "dumps": [
+      {
+        "name": "SSHProxy (FR) 0.08 (2000)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 42566,
+        "crc32": "68e35800",
+        "sha1": "1a5a2ab8777fb2b4dfc99f47d4aa6f072d28c50e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SSHProxy (FR) 0.20 (2004)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 89562,
+        "crc32": "fe8a9d64",
+        "sha1": "43d4ea05cae47261f811b9dc9dfd49c84e42ab9b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SSHProxy (FR) 0.20 - Source Code (2004)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 253663,
+        "crc32": "4eb28343",
+        "sha1": "6a43f4a14464ce3bbbb0f62d6b6ff48db86aea57",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SSHProxy (FR) 0.08 (2000)(Theo Markettos et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Theo Markettos et al",
+  "tags": [
+    "freeware"
+  ]
+}

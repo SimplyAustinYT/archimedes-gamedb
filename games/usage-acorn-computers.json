@@ -1,0 +1,65 @@
+{
+  "id": "usage-acorn-computers",
+  "title": "Usage (Acorn Computers)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Usage"
+    ],
+    "dumps": [
+      {
+        "name": "Usage (FR) ()(Acorn Computers).zip",
+        "format": "zip",
+        "size": 5619,
+        "crc32": "e1742c57",
+        "sha1": "7b1deab9e8349ec0022869550ba0e2b34d6b7450",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Usage (FR) 0.41 (1989)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 4262,
+        "crc32": "0009fcc6",
+        "sha1": "817d6d2ecec1c98056c7617950bab26d1e0b4435",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Usage (FR) ()(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "easy-font",
+  "title": "Easy Font",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Easy Font 2.02 (1994)(Fabis Computing)(Not RPC).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ee70a1c5",
+        "sha1": "cf63e00a528d620ac3ac134df86848d1885ed0aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Easy Font 2.02 (1994)(Fabis Computing)(Not RPC).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Fabis Computing"
+}

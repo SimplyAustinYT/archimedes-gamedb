@@ -1,0 +1,66 @@
+{
+  "id": "xperience-design-iconset",
+  "title": "Xperience Design Iconset",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Xperience Design Iconset (FR) (1998)(B Ludewig).zip",
+        "format": "zip",
+        "size": 156178,
+        "crc32": "08f53809",
+        "sha1": "2289a96327b3efa8d696b41b133898d10ab7b207",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Xperience Design Iconset (FR) (1999)(B Ludewig).zip",
+        "format": "zip",
+        "size": 168762,
+        "crc32": "63667b4f",
+        "sha1": "bcc30ac6473ead1b052b12dc8cea9dd0ac23deb8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Xperience Design Iconset (FR) (1998)(B Ludewig).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 1998,
+  "publisher": "B Ludewig",
+  "tags": [
+    "desktop-theme",
+    "freeware"
+  ]
+}

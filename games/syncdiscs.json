@@ -1,0 +1,81 @@
+{
+  "id": "syncdiscs",
+  "title": "SyncDiscs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SyncDiscs"
+    ],
+    "dumps": [
+      {
+        "name": "SyncDiscs (FR) 1.02 (1997)(David Pilling).zip",
+        "format": "zip",
+        "size": 44006,
+        "crc32": "4697f9e1",
+        "sha1": "ab57e68bbcc6515b65d87e219f05f1bcfa662034",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SyncDiscs (FR) 1.10 (2006)(David Pilling).zip",
+        "format": "zip",
+        "size": 48444,
+        "crc32": "d86c969e",
+        "sha1": "edda5baf453af7c82a1861edacfd9cfe4eeff9cf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SyncDiscs (FR) 1.29 (2020)(David Pilling & Chris Johnson).zip",
+        "format": "zip",
+        "size": 455583,
+        "crc32": "d0685168",
+        "sha1": "99d8309c3dab5940e55670792eb1a46c842cfd28",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SyncDiscs (FR) 1.02 (1997)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

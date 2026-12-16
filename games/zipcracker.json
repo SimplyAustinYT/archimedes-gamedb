@@ -1,0 +1,65 @@
+{
+  "id": "zipcracker",
+  "title": "zipcracker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "zipcracker (FR) 1.0-sb2 (2003)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 71564,
+        "crc32": "a6f4bd44",
+        "sha1": "5e8e327b003fad5331d3e9a50742c99fe0bb409c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "zipcracker (FR) 1.0-sb2 - Source Code (2003)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 126542,
+        "crc32": "853011e9",
+        "sha1": "72a418ee7998c4d644a85afd1a3e22770856efde",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: zipcracker (FR) 1.0-sb2 (2003)(Stefan Bellon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Stefan Bellon",
+  "tags": [
+    "freeware"
+  ]
+}

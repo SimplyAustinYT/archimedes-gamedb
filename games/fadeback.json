@@ -1,0 +1,53 @@
+{
+  "id": "fadeback",
+  "title": "FadeBack",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FadeBack"
+    ],
+    "dumps": [
+      {
+        "name": "FadeBack (FR) 0.03 (2002)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 1704454,
+        "crc32": "e045e74e",
+        "sha1": "b940ea6015302200ace66955a9f3693a043cb377",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FadeBack (FR) 0.03 (2002)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

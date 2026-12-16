@@ -1,0 +1,67 @@
+{
+  "id": "pup",
+  "title": "Pup",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Pup"
+    ],
+    "dumps": [
+      {
+        "name": "Pup (FR) 0.19β (1998)(A J Snell)(Requires PGP).zip",
+        "format": "zip",
+        "size": 22918,
+        "crc32": "30b82568",
+        "sha1": "afdb071bfbf652d7e43b3cd94e02464e6ef99e38",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Pup (FR) 0.20β (1998)(A J Snell)(Requires PGP).zip",
+        "format": "zip",
+        "size": 18879,
+        "crc32": "f8e186e2",
+        "sha1": "bc32335eab07750e60ddb297c19b1040b140ae2b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Pup (FR) 0.19β (1998)(A J Snell)(Requires PGP).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "A J Snell",
+  "tags": [
+    "freeware"
+  ]
+}

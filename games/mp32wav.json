@@ -1,0 +1,51 @@
+{
+  "id": "mp32wav",
+  "title": "MP32Wav",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MP32Wav (FR) (2000)(Dennis Ranke).zip",
+        "format": "zip",
+        "size": 2652,
+        "crc32": "9a1e9b00",
+        "sha1": "4df525ddc66a9c3d1717d84de5898150a6e0c514",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MP32Wav (FR) (2000)(Dennis Ranke).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Dennis Ranke",
+  "tags": [
+    "freeware"
+  ]
+}

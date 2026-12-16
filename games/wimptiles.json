@@ -1,0 +1,54 @@
+{
+  "id": "wimptiles",
+  "title": "WimpTiles",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WimpTiles"
+    ],
+    "dumps": [
+      {
+        "name": "WimpTiles (FR) 1.00 (1996)(David Thomas).zip",
+        "format": "zip",
+        "size": 28347,
+        "crc32": "1527547d",
+        "sha1": "a5187fc1244d3ba1b2861bf0d49c528955351755",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WimpTiles (FR) 1.00 (1996)(David Thomas).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 1996,
+  "publisher": "David Thomas",
+  "tags": [
+    "desktop-theme",
+    "freeware"
+  ]
+}

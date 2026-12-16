@@ -1,0 +1,49 @@
+{
+  "id": "setview",
+  "title": "SetView",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SetView"
+    ],
+    "dumps": [
+      {
+        "name": "SetView 1.00 (1990)(Phillip Colmer).zip",
+        "format": "zip",
+        "size": 3026,
+        "crc32": "7e68fc90",
+        "sha1": "9ad4b848cd56a8a46c9546eaa33698dbce3c0b7f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SetView 1.00 (1990)(Phillip Colmer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Phillip Colmer"
+}

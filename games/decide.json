@@ -1,0 +1,54 @@
+{
+  "id": "decide",
+  "title": "Decide",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Decide"
+    ],
+    "dumps": [
+      {
+        "name": "Decide (FR) 1.00 (1994)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 11419,
+        "crc32": "e626bb6f",
+        "sha1": "01ff87518310e5edb7f117915bc0d3e0a0ed3e97",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Decide (FR) 1.00 (1994)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "phototouch",
+  "title": "PhotoTouch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Photo"
+    ],
+    "dumps": [
+      {
+        "name": "PhotoTouch 1.02 (1994)(Oregan Software Developments).zip",
+        "format": "zip",
+        "size": 735444,
+        "crc32": "fc880fe1",
+        "sha1": "e37c262103ee6f033e46744a8c4cc9d47b4887f0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PhotoTouch 1.12 SA (1996)(Oregan Software Developments).zip",
+        "format": "zip",
+        "size": 874113,
+        "crc32": "7b88436e",
+        "sha1": "196ee1dd769596a00d01313ea5967c9b2fca6547",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PhotoTouch 1.02 (1994)(Oregan Software Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Oregan Software Developments"
+}

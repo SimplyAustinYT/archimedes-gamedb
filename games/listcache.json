@@ -1,0 +1,53 @@
+{
+  "id": "listcache",
+  "title": "ListCache",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ListCache"
+    ],
+    "dumps": [
+      {
+        "name": "ListCache (FR) 1.09 (2020)(Martin Avison).zip",
+        "format": "zip",
+        "size": 10349,
+        "crc32": "42601b07",
+        "sha1": "4053f0f8a1fd36c3b4566b3b4c0f630d533db0c5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ListCache (FR) 1.09 (2020)(Martin Avison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Martin Avison",
+  "tags": [
+    "freeware"
+  ]
+}

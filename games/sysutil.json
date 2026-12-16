@@ -1,0 +1,49 @@
+{
+  "id": "sysutil",
+  "title": "SysUtil",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SysUtil"
+    ],
+    "dumps": [
+      {
+        "name": "SysUtil 2.30 (1990)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 24706,
+        "crc32": "6e821041",
+        "sha1": "17ed36505196a022ab17095bd0a6b8bfb3c619d5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SysUtil 2.30 (1990)(Jonathan Marten).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Jonathan Marten"
+}

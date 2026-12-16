@@ -1,0 +1,48 @@
+{
+  "id": "wordz",
+  "title": "Wordz",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Wordz"
+    ],
+    "dumps": [
+      {
+        "name": "Wordz 1.01 (1993) (Colton Software).zip",
+        "format": "zip",
+        "size": 376227,
+        "crc32": "21adfbf6",
+        "sha1": "b803f618fd68b8287c1beb12e96f4ae1a2400e51",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Wordz 1.01 (1993) (Colton Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993
+}

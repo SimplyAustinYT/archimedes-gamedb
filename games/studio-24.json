@@ -1,0 +1,73 @@
+{
+  "id": "studio-24",
+  "title": "Studio 24",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Studio 24 (1996) (Pineapple Software) (Examples Disc) [b].adf",
+        "format": "adf",
+        "size": 496640,
+        "crc32": "1a82f8ba",
+        "sha1": "2c81479a128876ed0008a19d30349ade2da74592",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "bad",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Studio 24 (1996) (Pineapple Software) (Hints Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "38cca7cf",
+        "sha1": "7879ebea2499e671f61934ec93213be770559241",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Studio 24 (V1.10) (1996) (Pineapple Software) (Program Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7c93461e",
+        "sha1": "c12954769373cc31a192f2a34555c632045ca97f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Studio 24 (1996) (Pineapple Software) (Examples Disc) [b].adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996
+}

@@ -1,0 +1,49 @@
+{
+  "id": "naughty-stories-tina-s-terrible-trumpet",
+  "title": "Naughty Stories (Tina's Terrible Trumpet)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fonts"
+    ],
+    "dumps": [
+      {
+        "name": "Naughty Stories - Tina's Terrible Trumpet 1.00 (1993)(Sherston Software).zip",
+        "format": "zip",
+        "size": 587701,
+        "crc32": "74ea57c1",
+        "sha1": "165def8520f6962a09491b6854858e1bfe342626",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Naughty Stories - Tina's Terrible Trumpet 1.00 (1993)(Sherston Software).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Sherston Software"
+}

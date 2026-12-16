@@ -1,0 +1,52 @@
+{
+  "id": "dy-stort",
+  "title": "Dy Stort",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Dy_Stort"
+    ],
+    "dumps": [
+      {
+        "name": "Dy Stort 1.0 (1990)(Tomasso Leddi).zip",
+        "format": "zip",
+        "size": 23009,
+        "crc32": "1f1f7fd9",
+        "sha1": "15b7137396a7e296cdc2f39a77fc2b091127d8f5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dy Stort 1.0 (1990)(Tomasso Leddi).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Tomasso Leddi",
+  "tags": [
+    "novelty"
+  ]
+}

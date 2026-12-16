@@ -1,0 +1,49 @@
+{
+  "id": "filefind-jon-ribbens",
+  "title": "FileFind (Jon Ribbens)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileFind"
+    ],
+    "dumps": [
+      {
+        "name": "FileFind 0.05 (1992)(Jon Ribbens).zip",
+        "format": "zip",
+        "size": 17091,
+        "crc32": "ee3bb63e",
+        "sha1": "784f48b2148c7604cdf2754e908116ccd0ed7813",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileFind 0.05 (1992)(Jon Ribbens).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Jon Ribbens"
+}

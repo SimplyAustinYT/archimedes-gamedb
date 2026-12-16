@@ -1,0 +1,65 @@
+{
+  "id": "codepressor",
+  "title": "CodePressor",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "CodePressor (FR) 1.02 (2001)(Topix).zip",
+        "format": "zip",
+        "size": 121261,
+        "crc32": "2cc65e7e",
+        "sha1": "a3d6896448f55f3aa0367ad78c3064ef6b527731",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CodePressor (FR) 1.04-JL (2020)(Topix & Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 86556,
+        "crc32": "77455695",
+        "sha1": "01423355ea0749b6223f6f53f8a060cfa68572ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CodePressor (FR) 1.02 (2001)(Topix).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Topix",
+  "tags": [
+    "freeware"
+  ]
+}

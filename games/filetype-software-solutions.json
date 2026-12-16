@@ -1,0 +1,49 @@
+{
+  "id": "filetype-software-solutions",
+  "title": "FileType (Software Solutions)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileType"
+    ],
+    "dumps": [
+      {
+        "name": "FileType 1.00 (1989)(Software Solutions).zip",
+        "format": "zip",
+        "size": 7694,
+        "crc32": "ddc0c212",
+        "sha1": "026a77021c405da0f6f48f57dd1323cfe746c0a6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileType 1.00 (1989)(Software Solutions).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Software Solutions"
+}

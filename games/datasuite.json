@@ -1,0 +1,51 @@
+{
+  "id": "datasuite",
+  "title": "DataSuite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DataCalc"
+    ],
+    "dumps": [
+      {
+        "name": "DataSuite (FR) ()(P R Banks).zip",
+        "format": "zip",
+        "size": 132150,
+        "crc32": "60b900e1",
+        "sha1": "36b55fd974b5b49a2537d1fa3b38fe79c70494f7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DataSuite (FR) ()(P R Banks).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

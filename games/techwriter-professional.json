@@ -1,0 +1,87 @@
+{
+  "id": "techwriter-professional",
+  "title": "TechWriter Professional",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TechWrite"
+    ],
+    "dumps": [
+      {
+        "name": "TechWriter Professional 2.27 (1996) (Icon Technology).zip",
+        "format": "zip",
+        "size": 533790,
+        "crc32": "b8ff5a25",
+        "sha1": "5f379572917dd4f72aae5cd0680e51f201fc951a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TechWriter Professional 4.08 (1998) (Icon Technology).zip",
+        "format": "zip",
+        "size": 741556,
+        "crc32": "c64d4c90",
+        "sha1": "4a3f546fe9e7a39d8a57ebac146f6223d7341acf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TechWriter Professional 4.10 (1998) (Icon Technology).zip",
+        "format": "zip",
+        "size": 748676,
+        "crc32": "8c7aab6c",
+        "sha1": "49d454a545bdd8e3c1d0aa7b1f1a6327b9892806",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TechWriter Professional 7.10 (2000) (Icon Technology).zip",
+        "format": "zip",
+        "size": 854594,
+        "crc32": "1132c986",
+        "sha1": "bb5fb0ba8c9cd710184d64b2c005aa4f0ef7f244",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TechWriter Professional 2.27 (1996) (Icon Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996
+}

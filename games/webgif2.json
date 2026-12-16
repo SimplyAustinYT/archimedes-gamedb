@@ -1,0 +1,67 @@
+{
+  "id": "webgif2",
+  "title": "WebGif2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WebGif2"
+    ],
+    "dumps": [
+      {
+        "name": "WebGif2 (FR) 2.00 (1996)(Riscy Developments).zip",
+        "format": "zip",
+        "size": 92620,
+        "crc32": "9e9461f7",
+        "sha1": "0787925eae73e57367bf68f3a8d9e6019a503c26",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WebGif2 (FR) 2.30 (1996)(Riscy Developments).zip",
+        "format": "zip",
+        "size": 44962,
+        "crc32": "c62f6660",
+        "sha1": "5662da561c6706c79d9f6f71f46630907a28f385",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WebGif2 (FR) 2.00 (1996)(Riscy Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Riscy Developments",
+  "tags": [
+    "freeware"
+  ]
+}

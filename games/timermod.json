@@ -1,0 +1,65 @@
+{
+  "id": "timermod",
+  "title": "TimerMod",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TimerMod (FR) 3.00 (1996)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 3760,
+        "crc32": "14abb196",
+        "sha1": "77e2e36bb232cffae5c1c871ce1cecaae115d014",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TimerMod (FR) 4.19 (2020)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 3517,
+        "crc32": "381b5c00",
+        "sha1": "bf4340b52d56a98c2a202bb6d54aeb5a483b0d6f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TimerMod (FR) 3.00 (1996)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

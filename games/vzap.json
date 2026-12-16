@@ -52,6 +52,71 @@
           "bad"
         ],
         "status": "bad"
+      },
+      {
+        "name": "VZap 1.24 (1997)(Digital Phenomena)(Self extracting set type to absolute).bin",
+        "format": "bin",
+        "size": 117420,
+        "crc32": "cd63c364",
+        "sha1": "4fd908108dec0d16930d9d61035d8abd86d6f7ed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VZap 1.24 (1997)(Digital Phenomena).zip",
+        "format": "zip",
+        "size": 92287,
+        "crc32": "43b5231b",
+        "sha1": "d771a64b0a5e8662c8ea1ab5ca427856c94bba2d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VZap 1.33 (1998)(Digital Phenomena).zip",
+        "format": "zip",
+        "size": 98720,
+        "crc32": "8b662e4d",
+        "sha1": "f7286f7492141b87893d8c34f5cf98b4761554ab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VZap 1.37 (2001)(Digital Phenomena).zip",
+        "format": "zip",
+        "size": 101763,
+        "crc32": "2c424183",
+        "sha1": "b7534d3200a2c9ea00f9cdf4210325db0a9d88ac",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VZap 1.40 (2008)(Digital Phenomena).zip",
+        "format": "zip",
+        "size": 101589,
+        "crc32": "7ee43b28",
+        "sha1": "1448ed0d51449db5caebb11e67b8027b818ce0cf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -64,6 +129,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

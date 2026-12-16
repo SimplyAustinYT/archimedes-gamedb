@@ -1,0 +1,52 @@
+{
+  "id": "globe",
+  "title": "Globe",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Globe"
+    ],
+    "dumps": [
+      {
+        "name": "Globe (FR) ()(Clive Gringras & Mike McEnroe & R Molyneaux).zip",
+        "format": "zip",
+        "size": 10269,
+        "crc32": "849e84d6",
+        "sha1": "eb8983d2c3714ccafa0a518ae2153f152bc6993c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Globe (FR) ()(Clive Gringras & Mike McEnroe & R Molyneaux).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

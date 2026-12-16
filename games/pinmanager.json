@@ -1,0 +1,53 @@
+{
+  "id": "pinmanager",
+  "title": "PinManager",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PinManagr"
+    ],
+    "dumps": [
+      {
+        "name": "PinManager (FR) 0.02 (2004)(Howard Dawson).zip",
+        "format": "zip",
+        "size": 28221,
+        "crc32": "ee08e79d",
+        "sha1": "442cef9bb177d18ab156f419c285a640d0e1c8be",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PinManager (FR) 0.02 (2004)(Howard Dawson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "Howard Dawson",
+  "tags": [
+    "freeware"
+  ]
+}

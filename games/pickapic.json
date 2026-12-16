@@ -1,0 +1,49 @@
+{
+  "id": "pickapic",
+  "title": "PickAPic",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PickAPic"
+    ],
+    "dumps": [
+      {
+        "name": "PickAPic 1.03 (1992)(Hugh Eagle).zip",
+        "format": "zip",
+        "size": 38015,
+        "crc32": "695edc53",
+        "sha1": "df172d55404825e0c8d4fef51ff89a155702d883",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PickAPic 1.03 (1992)(Hugh Eagle).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Hugh Eagle"
+}

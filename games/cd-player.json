@@ -1,0 +1,67 @@
+{
+  "id": "cd-player",
+  "title": "CD Player",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CDPlayer"
+    ],
+    "dumps": [
+      {
+        "name": "CD Player (FR) 1.14 (1993)(Next Technology).zip",
+        "format": "zip",
+        "size": 29589,
+        "crc32": "3788ee64",
+        "sha1": "1d9ca27222079fa0616eca4c47b7c14f87fb3bc0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CD Player (FR) 1.14 (1995)(Next Technology)(Mr X Update).zip",
+        "format": "zip",
+        "size": 35866,
+        "crc32": "0f88ad4a",
+        "sha1": "703aff233a7ccdd1cf21bd2e23d98990e6f3c27e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CD Player (FR) 1.14 (1993)(Next Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Next Technology",
+  "tags": [
+    "freeware"
+  ]
+}

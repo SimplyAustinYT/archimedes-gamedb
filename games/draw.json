@@ -1,0 +1,53 @@
+{
+  "id": "draw",
+  "title": "Draw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Draw"
+    ],
+    "dumps": [
+      {
+        "name": "Draw (FR) 0.99 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 106305,
+        "crc32": "ee957e22",
+        "sha1": "95ad38ea9df6c0481c7b81694db7e80a7825287e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Draw (FR) 0.99 (1994)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "introvert",
+  "title": "Introvert",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Introvert"
+    ],
+    "dumps": [
+      {
+        "name": "Introvert (1991)(Stuart Tyrrell).zip",
+        "format": "zip",
+        "size": 3609,
+        "crc32": "09bbad3c",
+        "sha1": "28e2b8454868b48fcaad08270e5decdd2a6065e6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Introvert (1991)(Stuart Tyrrell).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Stuart Tyrrell",
+  "tags": [
+    "novelty"
+  ]
+}

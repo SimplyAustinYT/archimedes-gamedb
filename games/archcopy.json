@@ -1,0 +1,49 @@
+{
+  "id": "archcopy",
+  "title": "ArchCopy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArchCopy"
+    ],
+    "dumps": [
+      {
+        "name": "ArchCopy (1988)(Adrian Philip Look).zip",
+        "format": "zip",
+        "size": 4146,
+        "crc32": "9fba3337",
+        "sha1": "4c36669efbf4b28ebdae132eb51da8b6b8a93900",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArchCopy (1988)(Adrian Philip Look).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Adrian Philip Look"
+}

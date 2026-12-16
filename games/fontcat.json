@@ -1,0 +1,67 @@
+{
+  "id": "fontcat",
+  "title": "FontCat",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontCat"
+    ],
+    "dumps": [
+      {
+        "name": "FontCat (FR) 1.00 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 7146,
+        "crc32": "bdd6694d",
+        "sha1": "54b07892cf4d947a98cf0120e293740cf08d629b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FontCat (FR) 1.05 (2002)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 19289,
+        "crc32": "1e8834bc",
+        "sha1": "d102848311593dea4f8f095a675ae03ef8b8a6c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontCat (FR) 1.00 (1999)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

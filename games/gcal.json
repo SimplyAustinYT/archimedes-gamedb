@@ -1,0 +1,49 @@
+{
+  "id": "gcal",
+  "title": "GCal",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!gcal"
+    ],
+    "dumps": [
+      {
+        "name": "GCal 0.06 (1989)(Jonathan Allin at Acorn Computers).zip",
+        "format": "zip",
+        "size": 183370,
+        "crc32": "01b15e69",
+        "sha1": "523bac7af2d08574a6642f320e7e73f73ebac116",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GCal 0.06 (1989)(Jonathan Allin at Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Jonathan Allin at Acorn Computers"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "watchdog",
+  "title": "Watchdog",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Watchdog"
+    ],
+    "dumps": [
+      {
+        "name": "Watchdog (FR) 2.00 (1990)(Nick Smith).zip",
+        "format": "zip",
+        "size": 26160,
+        "crc32": "cc3ce59e",
+        "sha1": "6555875078f898423052af352badf3382312caf4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Watchdog (FR) 2.00 (1990)(Nick Smith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Nick Smith",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "stellate-demo",
+  "title": "Stellate (Demo)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Stellate"
+    ],
+    "dumps": [
+      {
+        "name": "Stellate - Demo (FR) (1999)(K M Crennell & D J Crennell).zip",
+        "format": "zip",
+        "size": 180121,
+        "crc32": "cd848515",
+        "sha1": "665d93bbeaf6ad65bb513fc165d43287f67971aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Stellate - Demo (FR) (1999)(K M Crennell & D J Crennell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "K M Crennell & D J Crennell",
+  "tags": [
+    "freeware"
+  ]
+}

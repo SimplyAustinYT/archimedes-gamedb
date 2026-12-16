@@ -1,0 +1,53 @@
+{
+  "id": "sprsearch",
+  "title": "SprSearch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SprSearch"
+    ],
+    "dumps": [
+      {
+        "name": "SprSearch (FR) 1.03 (2001)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 6574,
+        "crc32": "c5d74c59",
+        "sha1": "f77cdf3383fea43de1480359d448554d8c2f0dba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SprSearch (FR) 1.03 (2001)(Stefan Bellon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Stefan Bellon",
+  "tags": [
+    "freeware"
+  ]
+}

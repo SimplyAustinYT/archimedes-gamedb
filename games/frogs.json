@@ -1,0 +1,50 @@
+{
+  "id": "frogs",
+  "title": "Frogs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Frogs"
+    ],
+    "dumps": [
+      {
+        "name": "Frogs ()().zip",
+        "format": "zip",
+        "size": 2260,
+        "crc32": "23a2ce45",
+        "sha1": "7c7542374fbdeccdeb994f7279ccaa3fecfc3705",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Frogs ()().zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "novelty"
+  ]
+}

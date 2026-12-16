@@ -1,0 +1,53 @@
+{
+  "id": "d2eps",
+  "title": "D2EPS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!D2EPS"
+    ],
+    "dumps": [
+      {
+        "name": "D2EPS (FR) 1.00a (2006)(Iain Logan)(Requires Draw2EPS).zip",
+        "format": "zip",
+        "size": 9793,
+        "crc32": "76611546",
+        "sha1": "c7eb10d398b1b378b1c12e7d22ecb687cc707c7c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: D2EPS (FR) 1.00a (2006)(Iain Logan)(Requires Draw2EPS).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "Iain Logan",
+  "tags": [
+    "freeware"
+  ]
+}

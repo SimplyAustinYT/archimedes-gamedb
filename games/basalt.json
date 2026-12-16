@@ -1,0 +1,177 @@
+{
+  "id": "basalt",
+  "title": "Basalt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BasaltApp"
+    ],
+    "dumps": [
+      {
+        "name": "Basalt (FR) - Example - BasaltApp 0.04 ()().zip",
+        "format": "zip",
+        "size": 83102,
+        "crc32": "0320a59f",
+        "sha1": "28f1491900ef153c3ea71061b4d9a0cee863e35d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basalt (FR) - Example - FileDiff 0.10 ()().zip",
+        "format": "zip",
+        "size": 117436,
+        "crc32": "fc1589f4",
+        "sha1": "cf2d12f24bf0b5980d5ca9ddfa40bfa0da0dfcf2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basalt (FR) - Example - HongKong 1.67 ()().zip",
+        "format": "zip",
+        "size": 238318,
+        "crc32": "ccefb16e",
+        "sha1": "2830ed216c49a859b7be038a2ed51a9ff928a1f5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basalt (FR) - Example - MinApp 0.03 ()().zip",
+        "format": "zip",
+        "size": 34142,
+        "crc32": "0547ba0d",
+        "sha1": "e4f17c5c3ecf9ec6dd44691d090aef169ce41296",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basalt (FR) - Example - MouseInfo 1.50 ()().zip",
+        "format": "zip",
+        "size": 200283,
+        "crc32": "04cc06ef",
+        "sha1": "43ed5d6e47fc7c2b26b5794e4287844d22d51bf0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basalt (FR) - Example - OpenDirs 0.20 ()().zip",
+        "format": "zip",
+        "size": 33192,
+        "crc32": "62f2aa49",
+        "sha1": "bde076368944267fe9be7ca62210292e0c2776c2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basalt (FR) - Example - TBoxCalc 0.05 ()().zip",
+        "format": "zip",
+        "size": 15246,
+        "crc32": "5258631b",
+        "sha1": "1d06abcaa736aaf5ce7722234a26db36f644919e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basalt (FR) - Example - TypeFiles 0.10 ()().zip",
+        "format": "zip",
+        "size": 5215,
+        "crc32": "38f82dd5",
+        "sha1": "0256492b4d64da258ec1bc7e940bea0972d275ed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basalt (FR) 1.75 (2014)(Steve Drain).zip",
+        "format": "zip",
+        "size": 212813,
+        "crc32": "2d5f8376",
+        "sha1": "1525b5cb00ba56d56886b28b9f6157221d8c5e82",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basalt (FR) 1.75 - StrongHelp Manual (2014)(Steve Drain).zip",
+        "format": "zip",
+        "size": 161333,
+        "crc32": "fa7edfce",
+        "sha1": "0a69431eb239baddcf403c59ab086d263b0590b3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Basalt (FR) - Example - BasaltApp 0.04 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

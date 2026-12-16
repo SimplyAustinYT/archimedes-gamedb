@@ -1,0 +1,52 @@
+{
+  "id": "riscos",
+  "title": "RiscOS+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RiscOS+"
+    ],
+    "dumps": [
+      {
+        "name": "RiscOS+ 2.00 (1997)(James Shiell).zip",
+        "format": "zip",
+        "size": 130505,
+        "crc32": "f2e37c18",
+        "sha1": "e88dd36552196ccb6942e349318597ef763a076a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiscOS+ 2.00 (1997)(James Shiell).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 1997,
+  "publisher": "James Shiell",
+  "tags": [
+    "desktop-theme"
+  ]
+}

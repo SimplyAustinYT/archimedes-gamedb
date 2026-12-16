@@ -1,0 +1,67 @@
+{
+  "id": "signalbox",
+  "title": "SignalBox",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SignalBox"
+    ],
+    "dumps": [
+      {
+        "name": "SignalBox (FR) 15.6r (2001)(Chris Hall).zip",
+        "format": "zip",
+        "size": 1263895,
+        "crc32": "70a0cb5d",
+        "sha1": "bd09cddef458f357ee457cece01264961765f37e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SignalBox (FR) 42.92 RB (2014)(Chris Hall).zip",
+        "format": "zip",
+        "size": 12292678,
+        "crc32": "d184e54e",
+        "sha1": "cf731fcee9ab46333711a372a904614422a0b6bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SignalBox (FR) 15.6r (2001)(Chris Hall).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Chris Hall",
+  "tags": [
+    "freeware"
+  ]
+}

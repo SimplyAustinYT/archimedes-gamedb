@@ -1,0 +1,53 @@
+{
+  "id": "rename-tony-swetman",
+  "title": "ReName (Tony Swetman)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReName?"
+    ],
+    "dumps": [
+      {
+        "name": "ReName (FR) 1.00 (2004)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 8233,
+        "crc32": "8482e88a",
+        "sha1": "44b8393eb04fbbeadc57fe7c7853262f6df55c03",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ReName (FR) 1.00 (2004)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

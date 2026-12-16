@@ -1,0 +1,53 @@
+{
+  "id": "fasteron",
+  "title": "FasterOn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Faster"
+    ],
+    "dumps": [
+      {
+        "name": "FasterOn (FR) 0.01 (1993)(Pervect).zip",
+        "format": "zip",
+        "size": 2461,
+        "crc32": "e5563160",
+        "sha1": "8c077d463d0a9e48d271751d59336f40bf225cfc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FasterOn (FR) 0.01 (1993)(Pervect).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Pervect",
+  "tags": [
+    "freeware"
+  ]
+}

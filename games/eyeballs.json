@@ -1,0 +1,52 @@
+{
+  "id": "eyeballs",
+  "title": "Eyeballs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Eyeballs"
+    ],
+    "dumps": [
+      {
+        "name": "Eyeballs 1.00 (1990)(A M Flintham).zip",
+        "format": "zip",
+        "size": 4026,
+        "crc32": "7fb762e1",
+        "sha1": "1065416aae69c38c1f2ecf7085b89bd3ced4b2c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Eyeballs 1.00 (1990)(A M Flintham).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "A M Flintham",
+  "tags": [
+    "novelty"
+  ]
+}

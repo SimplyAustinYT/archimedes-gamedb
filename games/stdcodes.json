@@ -1,0 +1,49 @@
+{
+  "id": "stdcodes",
+  "title": "STDCodes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!STDCodes"
+    ],
+    "dumps": [
+      {
+        "name": "STDCodes 2.00 (1990)(Ewen Roberts).zip",
+        "format": "zip",
+        "size": 53872,
+        "crc32": "a97f29a7",
+        "sha1": "63974aee4216ea106295dec42f6daddd82236127",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: STDCodes 2.00 (1990)(Ewen Roberts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Ewen Roberts"
+}

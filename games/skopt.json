@@ -1,0 +1,51 @@
+{
+  "id": "skopt",
+  "title": "skopt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "skopt (FR) 0.1.0-1 (2018)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 285948,
+        "crc32": "fbb97d9f",
+        "sha1": "fcd348a85e50da0192851e797ee54b818f6678a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: skopt (FR) 0.1.0-1 (2018)(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2018,
+  "publisher": "Jeffrey Lee",
+  "tags": [
+    "freeware"
+  ]
+}

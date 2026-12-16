@@ -1,0 +1,81 @@
+{
+  "id": "xchars",
+  "title": "XChars",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!XChars"
+    ],
+    "dumps": [
+      {
+        "name": "XChars (FR) 1.04 (1996)(Martin Wüthner).zip",
+        "format": "zip",
+        "size": 35425,
+        "crc32": "83371ee1",
+        "sha1": "1f1356b6894d6e33f6b04f87be2ddafcaf787c3f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "XChars (FR) 1.07 (2001)(Martin Wüthner).zip",
+        "format": "zip",
+        "size": 46700,
+        "crc32": "6cd7dcd0",
+        "sha1": "c56e06e6e793eea6922887dffd822e15365461e2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "XChars (FR) 1.24 (2005)(Martin Wüthner).zip",
+        "format": "zip",
+        "size": 43911,
+        "crc32": "386feace",
+        "sha1": "375749d224d01765c48702ebf6391117ddbe1c43",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: XChars (FR) 1.04 (1996)(Martin Wüthner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Martin Wüthner",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "collision",
+  "title": "Collision",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Collision"
+    ],
+    "dumps": [
+      {
+        "name": "Collision (FR) 3.02 (1999)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 100768,
+        "crc32": "642cb20c",
+        "sha1": "3805d6afe1bff0a5d2ed381c8ef585f2a91bc120",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Collision (FR) 3.02 - Source Code (1999)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 133472,
+        "crc32": "49d08cf9",
+        "sha1": "f7a86cc410c21c8f5c32cd8961440899ee39192d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Collision (FR) 3.10 - Source Code ()(Alex Waugh).zip",
+        "format": "zip",
+        "size": 329192,
+        "crc32": "e54df476",
+        "sha1": "b71563bb308b1ecb8c262ff38d0568f1d8c1d393",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Collision (FR) 3.02 (1999)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1999,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

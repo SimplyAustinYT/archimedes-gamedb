@@ -1,0 +1,59 @@
+{
+  "id": "icon",
+  "title": "Icon",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Icon V8 ()().zip",
+        "format": "zip",
+        "size": 693832,
+        "crc32": "05f2ac94",
+        "sha1": "44242fb261204f6bc4b490be66e475e37f83b82c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Icon (FR) ()(quantum).zip",
+        "format": "zip",
+        "size": 1975519,
+        "crc32": "e037d804",
+        "sha1": "533abb0da761a37c5c710caf467401c85c46d3f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Icon V8 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

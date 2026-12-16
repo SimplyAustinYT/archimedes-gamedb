@@ -1,0 +1,47 @@
+{
+  "id": "falcon-analogue-joystick-interface",
+  "title": "Falcon Analogue Joystick Interface",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Falcon Analogue Joystick Interface 1.00 (1995)(Magnetic image).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ab375470",
+        "sha1": "d36c288ad00e16236ece3cc82b75f2f84b5f973b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Falcon Analogue Joystick Interface 1.00 (1995)(Magnetic image).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Magnetic image"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "fixupdown",
+  "title": "FixUpDown",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "FixUpDown (FR) 1.14 (2020)(nemo).zip",
+        "format": "zip",
+        "size": 1741,
+        "crc32": "bee60a86",
+        "sha1": "d4895c094f08b6b49c76395e75f319f5fd96786b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FixUpDown (FR) 1.14 (2020)(nemo).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "nemo",
+  "tags": [
+    "freeware"
+  ]
+}

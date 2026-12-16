@@ -1,0 +1,65 @@
+{
+  "id": "unrar",
+  "title": "unrar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "unrar (FR) 2.50 (2003)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 76668,
+        "crc32": "d3c5138f",
+        "sha1": "8c4deeb4a59f23b4e68967d61988d1ec8281df8c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "unrar (FR) 3.30 (2004)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 166811,
+        "crc32": "8ad59a0c",
+        "sha1": "70e4c771783ce6b196a4000801a4b4a922aff2a3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: unrar (FR) 2.50 (2003)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

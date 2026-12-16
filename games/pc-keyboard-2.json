@@ -1,0 +1,67 @@
+{
+  "id": "pc-keyboard-2",
+  "title": "PC Keyboard 2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PCKeys"
+    ],
+    "dumps": [
+      {
+        "name": "PC Keyboard 2 (FR) 2.12 (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 19388,
+        "crc32": "3a667657",
+        "sha1": "42bcd53d620e875f47f6562144a0416b88f73fef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC Keyboard 2 (FR) 2.12 - Source Code (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 22990,
+        "crc32": "8f71d36f",
+        "sha1": "c1e8a480213701d35db217d8a5fbef4e4b6c7427",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PC Keyboard 2 (FR) 2.12 (2020)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

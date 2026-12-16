@@ -1,0 +1,62 @@
+{
+  "id": "moviefs",
+  "title": "MovieFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MovieFS"
+    ],
+    "dumps": [
+      {
+        "name": "MovieFS 1.16 (1995)(Warm Silence Software).zip",
+        "format": "zip",
+        "size": 518008,
+        "crc32": "46988667",
+        "sha1": "9df3bbb435d56e669df8589a091eb044edf83dbe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MovieFS 1.23 (1996)(Warm Silence Software).zip",
+        "format": "zip",
+        "size": 50996,
+        "crc32": "50d987b1",
+        "sha1": "2520209bc9a35fd47da0f9c55ddd156bb9541ad7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MovieFS 1.16 (1995)(Warm Silence Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Warm Silence Software"
+}

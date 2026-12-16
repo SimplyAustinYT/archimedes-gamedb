@@ -1,0 +1,47 @@
+{
+  "id": "helixbasic",
+  "title": "HelixBasic",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cruncher"
+    ],
+    "dumps": [
+      {
+        "name": "HelixBasic 1.01 ()(Craddock Computer Systems).zip",
+        "format": "zip",
+        "size": 288675,
+        "crc32": "efed632f",
+        "sha1": "00f13dfb4ecf134310c31358bde7f3631e2f146c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HelixBasic 1.01 ()(Craddock Computer Systems).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

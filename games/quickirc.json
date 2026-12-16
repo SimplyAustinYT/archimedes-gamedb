@@ -1,0 +1,53 @@
+{
+  "id": "quickirc",
+  "title": "QuickIRC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!QuickIRC"
+    ],
+    "dumps": [
+      {
+        "name": "QuickIRC (FR) 1.2 (1997)(D Robinson).zip",
+        "format": "zip",
+        "size": 31701,
+        "crc32": "3e96a27c",
+        "sha1": "28beac7eeb583db10a505a4d26715d7ca86d3ecf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QuickIRC (FR) 1.2 (1997)(D Robinson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "D Robinson",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "playit",
+  "title": "PlayIt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PlayIt"
+    ],
+    "dumps": [
+      {
+        "name": "PlayIt (FR) 1.61 (1999)(Rick Hudson).zip",
+        "format": "zip",
+        "size": 83859,
+        "crc32": "6eca9e80",
+        "sha1": "261e07881f711d745397707ca5c62ce6e54dd68e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PlayIt (FR) 1.73 (2012)(Rick Hudson et al).zip",
+        "format": "zip",
+        "size": 266714,
+        "crc32": "d1b594c6",
+        "sha1": "0fa5863658d8833a50a17a1b06ef3ce0eaf65f69",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PlayIt (FR) 1.61 (1999)(Rick Hudson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Rick Hudson",
+  "tags": [
+    "freeware"
+  ]
+}

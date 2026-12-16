@@ -1,0 +1,67 @@
+{
+  "id": "ps2paper",
+  "title": "PS2Paper",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PS2Paper"
+    ],
+    "dumps": [
+      {
+        "name": "PS2Paper (FR) 0.11 (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 62490,
+        "crc32": "a1b9be87",
+        "sha1": "713dcd98f1c6912119c69faaa005837fa2706c69",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PS2Paper (FR) 0.11 - Source Code (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 50731,
+        "crc32": "dd7b7088",
+        "sha1": "bc5d1b6384f007074da807f9d537cda323b6d449",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PS2Paper (FR) 0.11 (2020)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

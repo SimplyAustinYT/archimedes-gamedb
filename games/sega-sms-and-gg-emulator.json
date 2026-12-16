@@ -1,0 +1,81 @@
+{
+  "id": "sega-sms-and-gg-emulator",
+  "title": "Sega (SMS and GG emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Sega"
+    ],
+    "dumps": [
+      {
+        "name": "Sega (FR) 0.16 (1996)(Maray Fayzullin & Gareth Moore)(RiscPC only).zip",
+        "format": "zip",
+        "size": 72974,
+        "crc32": "160ba870",
+        "sha1": "7b4b44c657a4e36923c71306b21c2586c10ed0ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Sega (FR) 0.50 (1997)(Maray Fayzullin & Gareth Moore)(RiscPC only).zip",
+        "format": "zip",
+        "size": 64082,
+        "crc32": "dda14395",
+        "sha1": "aec65112287be3c6b367339f0c8341cff0e1ff83",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Sega (FR) 0.71 (1997)(Maray Fayzullin & Gareth Moore)(RiscPC only).zip",
+        "format": "zip",
+        "size": 84860,
+        "crc32": "f1a8b484",
+        "sha1": "0650967ce3376f29bddd04150c561bee5656ad91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sega (FR) 0.16 (1996)(Maray Fayzullin & Gareth Moore)(RiscPC only).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Maray Fayzullin & Gareth Moore",
+  "tags": [
+    "freeware"
+  ]
+}

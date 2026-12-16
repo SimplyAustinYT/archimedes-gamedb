@@ -1,0 +1,81 @@
+{
+  "id": "musmus",
+  "title": "MusMus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Musmus"
+    ],
+    "dumps": [
+      {
+        "name": "Musmus (FR) 1.10 (1997)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 31990,
+        "crc32": "c92e2819",
+        "sha1": "71e2142c527dea27e2f4b42adf0c495b58c9c5ee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Musmus (FR) 1.24 (1998)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 36944,
+        "crc32": "b7328387",
+        "sha1": "c02d31d9c421cd4657767576db6a7b020aaf79d6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Musmus (FR) 1.24 - Source Code (1998)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 25783,
+        "crc32": "d208deed",
+        "sha1": "7176167b142762a956e3d6b58bfd1c6d5fc2cd19",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Musmus (FR) 1.10 (1997)(Musus Umbra).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Musus Umbra",
+  "tags": [
+    "freeware"
+  ]
+}

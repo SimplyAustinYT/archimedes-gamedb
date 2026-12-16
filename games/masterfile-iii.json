@@ -1,0 +1,59 @@
+{
+  "id": "masterfile-iii",
+  "title": "Masterfile III",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Masterfile III 1.37 (1995) (RISC Developments) (Example Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d21bbaa1",
+        "sha1": "ad2d3f9d50eb2c90d1dfed06f2b0cc07a8266a13",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Masterfile III 1.37 (1995) (RISC Developments) (Program Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a340466a",
+        "sha1": "42696875fdc95b38b6059691b4c7df5573389301",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Masterfile III 1.37 (1995) (RISC Developments) (Example Disc).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995
+}

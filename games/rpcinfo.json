@@ -1,0 +1,53 @@
+{
+  "id": "rpcinfo",
+  "title": "RPCInfo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RPCInfo"
+    ],
+    "dumps": [
+      {
+        "name": "RPCInfo (FR) 1.00 (1995)(A R Miskin).zip",
+        "format": "zip",
+        "size": 10489,
+        "crc32": "9ea84b74",
+        "sha1": "a4036670783211041e18bcbe642a304ad5a8458b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RPCInfo (FR) 1.00 (1995)(A R Miskin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "A R Miskin",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "clock",
+  "title": "Clock",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Clock"
+    ],
+    "dumps": [
+      {
+        "name": "Clock (FR) (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 5304,
+        "crc32": "2e395744",
+        "sha1": "968c3193bc044b5461e84aedc4592140c9cd46c2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Clock (FR) 0.23 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 5193,
+        "crc32": "a57e117d",
+        "sha1": "41a712814d1d3c2b73206e5a97273abfcd42c1ec",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Clock (FR) 1.00 (1990)(Acorn Computers & Roger Attrill).zip",
+        "format": "zip",
+        "size": 6778,
+        "crc32": "a074e054",
+        "sha1": "7cf318bb0fcb838763783a2fc370e75c8ce8979f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Clock (FR) (1992)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

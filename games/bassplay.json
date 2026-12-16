@@ -1,0 +1,53 @@
+{
+  "id": "bassplay",
+  "title": "BassPlay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BassPlay"
+    ],
+    "dumps": [
+      {
+        "name": "BassPlay (FR) 0.90 (1995)(Chris Davis).zip",
+        "format": "zip",
+        "size": 6326,
+        "crc32": "999f1d1b",
+        "sha1": "703aae62268c309e61d2fb468de3c83b21fe94c6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BassPlay (FR) 0.90 (1995)(Chris Davis).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Chris Davis",
+  "tags": [
+    "freeware"
+  ]
+}

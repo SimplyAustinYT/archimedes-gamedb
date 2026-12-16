@@ -1,0 +1,49 @@
+{
+  "id": "evaluate",
+  "title": "Evaluate",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Evaluate"
+    ],
+    "dumps": [
+      {
+        "name": "Evaluate 1.00 (1990)(Sandie the Walrus).zip",
+        "format": "zip",
+        "size": 8505,
+        "crc32": "ed31c6f6",
+        "sha1": "74b9eb68fc8342b14d5ccbd1b6b7d9bafb901067",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Evaluate 1.00 (1990)(Sandie the Walrus).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Sandie the Walrus"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "fdisplay",
+  "title": "FDisplay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FDisplay"
+    ],
+    "dumps": [
+      {
+        "name": "FDisplay (FR) 1.30 (1997)(Illusion Software).zip",
+        "format": "zip",
+        "size": 7281,
+        "crc32": "475f80da",
+        "sha1": "46a16a28957dc795239f2eb504c59abef9a940e4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FDisplay (FR) 1.30 (1997)(Illusion Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Illusion Software",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "memalloc",
+  "title": "MemAlloc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MemAlloc (FR) 0.11 (1988)().zip",
+        "format": "zip",
+        "size": 961,
+        "crc32": "20a354d2",
+        "sha1": "c2d3f03a139643b8a3340edaf1ac510aeb374405",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MemAlloc (FR) 2.00 (1997)(Christian Kohlschütter).zip",
+        "format": "zip",
+        "size": 1709,
+        "crc32": "9f4acf67",
+        "sha1": "8134b11408f348089d2d4469192aa4f4e4d91a47",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MemAlloc (FR) 0.11 (1988)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "reduce",
+  "title": "Reduce",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!R34"
+    ],
+    "dumps": [
+      {
+        "name": "Reduce R34 1.00 (1991)(Codemist).zip",
+        "format": "zip",
+        "size": 1520189,
+        "crc32": "bbc6034e",
+        "sha1": "3faa99f1c4c841098e26df4327e04c67c6526f19",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Reduce R34 1.00 (1991)(Codemist).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Codemist"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "syslog",
+  "title": "SysLog",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SysLog"
+    ],
+    "dumps": [
+      {
+        "name": "SysLog (FR) 0.17 (1997)(Doggysoft).zip",
+        "format": "zip",
+        "size": 21238,
+        "crc32": "f53607c7",
+        "sha1": "6cc1b346be523223f68e698607e07ea86c6eb39a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SysLog (FR) 0.17 (1997)(Doggysoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Doggysoft",
+  "tags": [
+    "freeware"
+  ]
+}

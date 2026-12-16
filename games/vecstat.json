@@ -1,0 +1,67 @@
+{
+  "id": "vecstat",
+  "title": "VECstat",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VECstat"
+    ],
+    "dumps": [
+      {
+        "name": "VECstat (FR) 1.02 (2002)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 40516,
+        "crc32": "1e008e8d",
+        "sha1": "77bdeaed15f047e754ab711a0fecf0aafda5c55f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VECstat (FR) 1.20 (2020)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 41265,
+        "crc32": "6fdf0268",
+        "sha1": "839d07c9435392a27b2a8dbe935abde34c655af1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VECstat (FR) 1.02 (2002)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

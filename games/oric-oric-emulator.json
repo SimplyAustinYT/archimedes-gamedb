@@ -1,0 +1,53 @@
+{
+  "id": "oric-oric-emulator",
+  "title": "Oric (Oric emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Oric"
+    ],
+    "dumps": [
+      {
+        "name": "Oric (FR) 1.2 (1997)(Thomas Olsson & Bent Valerius).zip",
+        "format": "zip",
+        "size": 161680,
+        "crc32": "39228d2a",
+        "sha1": "84ffed881f79546d2435ff3987a41f88976e8e2a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Oric (FR) 1.2 (1997)(Thomas Olsson & Bent Valerius).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Thomas Olsson & Bent Valerius",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ssort",
+  "title": "SSort",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SSort"
+    ],
+    "dumps": [
+      {
+        "name": "SSort (FR) 1.00 (1997)(Iain Waugh).zip",
+        "format": "zip",
+        "size": 16397,
+        "crc32": "37cf3b20",
+        "sha1": "74687ce13aa4dd857c5d14b6e68a907e9cb3ea9f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SSort (FR) 1.00 (1997)(Iain Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Iain Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

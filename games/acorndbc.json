@@ -1,0 +1,53 @@
+{
+  "id": "acorndbc",
+  "title": "AcornDBC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AcornDBC"
+    ],
+    "dumps": [
+      {
+        "name": "AcornDBC (FR) 1.00b (2003)(Iain Logan).zip",
+        "format": "zip",
+        "size": 9012,
+        "crc32": "de8f1ebc",
+        "sha1": "b3b99a9d49dd0b26f5084216b51ecb0b042051b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AcornDBC (FR) 1.00b (2003)(Iain Logan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Iain Logan",
+  "tags": [
+    "freeware"
+  ]
+}

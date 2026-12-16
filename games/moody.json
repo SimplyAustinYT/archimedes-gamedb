@@ -1,0 +1,52 @@
+{
+  "id": "moody",
+  "title": "Moody",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Moody"
+    ],
+    "dumps": [
+      {
+        "name": "Moody 1.0 (1991)(Pete Goodwin).zip",
+        "format": "zip",
+        "size": 17844,
+        "crc32": "68448cc9",
+        "sha1": "eebc7e52e4fec5be8639ae2659afc3f0700d0171",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Moody 1.0 (1991)(Pete Goodwin).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Pete Goodwin",
+  "tags": [
+    "novelty"
+  ]
+}

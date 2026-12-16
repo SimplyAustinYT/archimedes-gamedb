@@ -1,0 +1,47 @@
+{
+  "id": "arcbuffer",
+  "title": "ArcBuffer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ArcBuffer 2.00 (1998)(Clares Micro Supplies).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4bc937e8",
+        "sha1": "11292bd92a9e3c539ed7945dce13ff53722fccd9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArcBuffer 2.00 (1998)(Clares Micro Supplies).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Clares Micro Supplies"
+}

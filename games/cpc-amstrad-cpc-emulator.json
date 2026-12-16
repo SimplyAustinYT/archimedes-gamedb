@@ -1,0 +1,53 @@
+{
+  "id": "cpc-amstrad-cpc-emulator",
+  "title": "CPC (Amstrad CPC emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CPC"
+    ],
+    "dumps": [
+      {
+        "name": "CPC (FR) (1996)(Mark Rison).zip",
+        "format": "zip",
+        "size": 42552,
+        "crc32": "c74bfc34",
+        "sha1": "27770b98f4e6e5e79d251f666bdfe17f7ca67549",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CPC (FR) (1996)(Mark Rison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Mark Rison",
+  "tags": [
+    "freeware"
+  ]
+}

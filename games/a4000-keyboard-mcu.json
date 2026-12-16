@@ -1,0 +1,48 @@
+{
+  "id": "a4000-keyboard-mcu",
+  "title": "A4000 Keyboard MCU",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "A4000 Keyboard MCU ()(Acorn Computers).zip",
+        "format": "zip",
+        "size": 202615,
+        "crc32": "8f992ef5",
+        "sha1": "1f58a7e502800f12938b607c304ab1cd72a58fa1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: A4000 Keyboard MCU ()(Acorn Computers).zip",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "source-code"
+  ]
+}

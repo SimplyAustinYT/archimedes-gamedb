@@ -1,0 +1,52 @@
+{
+  "id": "365-days",
+  "title": "365 Days",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!365 Days"
+    ],
+    "dumps": [
+      {
+        "name": "365 Days 1.00 (1991)(A M Flintham).zip",
+        "format": "zip",
+        "size": 17589,
+        "crc32": "efb1981e",
+        "sha1": "17553232b01490be2ff3e82779673ee94ee51c12",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 365 Days 1.00 (1991)(A M Flintham).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "A M Flintham",
+  "tags": [
+    "novelty"
+  ]
+}

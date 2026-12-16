@@ -1,0 +1,47 @@
+{
+  "id": "c-a-dabhand-guide-programs-disc",
+  "title": "C A Dabhand Guide (Programs Disc)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "C A Dabhand Guide - Programs Disc - Archimedes (1988)(Mark Burgess & Dabs Press)(ADFS L Format).adl",
+        "format": "adl",
+        "size": 655360,
+        "crc32": "625b53a8",
+        "sha1": "c2dbbd5f5b2824ca6ad3e3618faaebed758a212b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: C A Dabhand Guide - Programs Disc - Archimedes (1988)(Mark Burgess & Dabs Press)(ADFS L Format).adl",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Mark Burgess & Dabs Press"
+}

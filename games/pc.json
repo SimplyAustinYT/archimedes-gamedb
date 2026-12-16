@@ -1,0 +1,215 @@
+{
+  "id": "pc",
+  "title": "PC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PC (FR) - Device Driver Kits ()()(For developing drivers).zip",
+        "format": "zip",
+        "size": 201568,
+        "crc32": "d3e8469a",
+        "sha1": "b1796e01561c59b1bb284941350c36ea1fd4628b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) - DivaCode ()()(Change program registration).zip",
+        "format": "zip",
+        "size": 27311,
+        "crc32": "edba6962",
+        "sha1": "27ac39af5fc815fe419f43941b373a93600e26d6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) - Driver Source Code ()().zip",
+        "format": "zip",
+        "size": 2734099,
+        "crc32": "801dfeb6",
+        "sha1": "a3be821056ed3b5b522724fd8bdb495f62cd6c91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) - Linux 486 Kernel ()().zip",
+        "format": "zip",
+        "size": 1197035,
+        "crc32": "7673332c",
+        "sha1": "780e848e325cd35b946743f577c957996819c48d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) 2.34 ()().zip",
+        "format": "zip",
+        "size": 777118,
+        "crc32": "1386fde8",
+        "sha1": "06f952b4a9dcdf65eb66ce039cefe64c63999066",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) 2.35 - Source Code ()().zip",
+        "format": "zip",
+        "size": 1744444,
+        "crc32": "47d26a12",
+        "sha1": "7b95779def6bcdead28a6f7dabba1f58aef93da0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) 3.06 ()().zip",
+        "format": "zip",
+        "size": 1574673,
+        "crc32": "165b01e8",
+        "sha1": "2755d5965f1b3d8d2b3c1d4a8b41357e644a9023",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) 3.06 - Source Code ()().zip",
+        "format": "zip",
+        "size": 3127071,
+        "crc32": "d909e4dd",
+        "sha1": "70bfdf2269f63dca637305b1c023a9a735add8a6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) 3.07 ()().zip",
+        "format": "zip",
+        "size": 1580334,
+        "crc32": "f18737ec",
+        "sha1": "f23dd25e05b0b61e4cc91d946cb74fd9c206cced",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) 3.08 ()().zip",
+        "format": "zip",
+        "size": 271372,
+        "crc32": "6f65a3f3",
+        "sha1": "993fbe81673221eab96a097a65ede2084227e9d2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC (FR) 3.08 - Source Code ()().zip",
+        "format": "zip",
+        "size": 2141432,
+        "crc32": "7a84f26f",
+        "sha1": "836e311b730bc3202846216ab0a29165d40bcdc8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC 1.50 (1994)(Aleph One).zip",
+        "format": "zip",
+        "size": 161139,
+        "crc32": "9c08c46e",
+        "sha1": "6056d7101842f3153be8da6926d192d39262e135",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PC 1.94 (1995)(Aleph One).zip",
+        "format": "zip",
+        "size": 435535,
+        "crc32": "94fc07a1",
+        "sha1": "ad7f61ce752e2eb8a1b45eada0fcaecca6ad5d21",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PC (FR) - Device Driver Kits ()()(For developing drivers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

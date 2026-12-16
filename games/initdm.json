@@ -1,0 +1,49 @@
+{
+  "id": "initdm",
+  "title": "InitDM",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!InitDM"
+    ],
+    "dumps": [
+      {
+        "name": "InitDM 1.00 (1990)(Walter Schoonenberg).zip",
+        "format": "zip",
+        "size": 11662,
+        "crc32": "55dc25cf",
+        "sha1": "8375bc05f16673dfed4163fceef337ea68bae1ff",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: InitDM 1.00 (1990)(Walter Schoonenberg).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Walter Schoonenberg"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "mzx-zx-spectrum-emulator",
+  "title": "MZX (ZX Spectrum Emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MZX"
+    ],
+    "dumps": [
+      {
+        "name": "MZX (FR) 1.02 (1994)(ARM Unlimited).zip",
+        "format": "zip",
+        "size": 88889,
+        "crc32": "a064620a",
+        "sha1": "11eb42335e89c6a668c0c5421222df106865a038",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MZX (FR) 1.10b (1994)(ARM Unlimited).zip",
+        "format": "zip",
+        "size": 58171,
+        "crc32": "58d30608",
+        "sha1": "fc696b0c66800fac2927e3007f58d87f1511b6fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MZX (FR) 1.02 (1994)(ARM Unlimited).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "ARM Unlimited",
+  "tags": [
+    "freeware"
+  ]
+}

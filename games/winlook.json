@@ -1,0 +1,53 @@
+{
+  "id": "winlook",
+  "title": "WinLook",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WinLook"
+    ],
+    "dumps": [
+      {
+        "name": "WinLook (FR) 1.09 (1993)(David Alan Gilbert).zip",
+        "format": "zip",
+        "size": 69527,
+        "crc32": "daf35843",
+        "sha1": "3f9f8839b8709d90d1b97fbb7f3d9d3c14ca7802",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WinLook (FR) 1.09 (1993)(David Alan Gilbert).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "David Alan Gilbert",
+  "tags": [
+    "freeware"
+  ]
+}

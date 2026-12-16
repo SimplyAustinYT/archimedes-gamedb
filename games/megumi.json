@@ -1,0 +1,53 @@
+{
+  "id": "megumi",
+  "title": "Megumi",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Megumi"
+    ],
+    "dumps": [
+      {
+        "name": "Megumi (FR) 2.00 (1998)(Dirk Krumbholz)(RiscPC only).zip",
+        "format": "zip",
+        "size": 148634,
+        "crc32": "1f8d7ad0",
+        "sha1": "f012d5d24ea31a8023cf0a2630f38c9bb72483af",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Megumi (FR) 2.00 (1998)(Dirk Krumbholz)(RiscPC only).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Dirk Krumbholz",
+  "tags": [
+    "freeware"
+  ]
+}

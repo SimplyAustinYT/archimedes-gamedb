@@ -1,0 +1,47 @@
+{
+  "id": "arcticulate-2",
+  "title": "Arcticulate",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Arcticulate (1991)(The Fourth Dimension).hfe",
+        "format": "hfe",
+        "size": 2008064,
+        "crc32": "96a0d1a5",
+        "sha1": "c748617c35417eba5738a48d2000a2025bc629b2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Arcticulate (1991)(The Fourth Dimension).hfe",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "The Fourth Dimension"
+}

@@ -1,0 +1,109 @@
+{
+  "id": "qtm",
+  "title": "QTM",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!QTheMusic"
+    ],
+    "dumps": [
+      {
+        "name": "QTM (FR) 1.40 (2001)(S Harrison).zip",
+        "format": "zip",
+        "size": 156941,
+        "crc32": "9bf4d359",
+        "sha1": "7ec25ce2d753442a4fe3b7281b4294d3a1d6c20c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "QTM (FR) 1.41 (2012)(S Harrison & Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 159921,
+        "crc32": "9ab8b106",
+        "sha1": "b6b3590249602235889aaa289896a627c2dcf527",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "QTM (FR) 1.42 (2013)(S Harrison & Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 160583,
+        "crc32": "7c53fc27",
+        "sha1": "345f71788d52826152eca397608b418d6144a6f9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "QTM (FR) 1.43 (2013)(S Harrison & Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 209514,
+        "crc32": "e8f1f6f3",
+        "sha1": "f5376ce8021aa929dd0fd3cefac3385c059e091d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "QTM (FR) 1.45 (2013)(S Harrison & Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 259165,
+        "crc32": "dbfe7f6d",
+        "sha1": "45d6f6d8ae2bd0829f15ab61eb23343faaa521bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QTM (FR) 1.40 (2001)(S Harrison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "S Harrison",
+  "tags": [
+    "freeware"
+  ]
+}

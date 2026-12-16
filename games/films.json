@@ -1,0 +1,53 @@
+{
+  "id": "films",
+  "title": "Films",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Films"
+    ],
+    "dumps": [
+      {
+        "name": "Films (FR) 1.25 (2011)(Harriet Bazley)(Requires ArmSort).zip",
+        "format": "zip",
+        "size": 26447,
+        "crc32": "f699e54a",
+        "sha1": "e56a2b106f901924d3a48febc4403011aca47627",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Films (FR) 1.25 (2011)(Harriet Bazley)(Requires ArmSort).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2011,
+  "publisher": "Harriet Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

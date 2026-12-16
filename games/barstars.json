@@ -1,0 +1,54 @@
+{
+  "id": "barstars",
+  "title": "BarStars",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BarStars"
+    ],
+    "dumps": [
+      {
+        "name": "BarStars (FR) 1.00 (1995)(Jonathan Hunt).zip",
+        "format": "zip",
+        "size": 7515,
+        "crc32": "63b47768",
+        "sha1": "6f7f94322c8a0f114d27c81d3624d624a3ef74a2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BarStars (FR) 1.00 (1995)(Jonathan Hunt).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Jonathan Hunt",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

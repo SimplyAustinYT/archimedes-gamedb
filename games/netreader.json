@@ -1,0 +1,65 @@
+{
+  "id": "netreader",
+  "title": "NetReader",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Install"
+    ],
+    "dumps": [
+      {
+        "name": "NetReader (FR) 1.15 ()(Paul Vigay).zip",
+        "format": "zip",
+        "size": 226801,
+        "crc32": "94cd53eb",
+        "sha1": "ad2ded1b3d4ab5e495b563f73b555683e4b263a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NetReader (FR) 1.16 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 232923,
+        "crc32": "1a868baa",
+        "sha1": "022f0926e66b1aef1858c03e1110347435e6d703",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NetReader (FR) 1.15 ()(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

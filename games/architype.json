@@ -1,0 +1,53 @@
+{
+  "id": "architype",
+  "title": "Architype",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Architype"
+    ],
+    "dumps": [
+      {
+        "name": "Architype (FR) 0.30 (1992)(David Holden).zip",
+        "format": "zip",
+        "size": 30455,
+        "crc32": "fd6f356d",
+        "sha1": "b8ec72671f9192e34687ef8a553a96f4c2c8efeb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Architype (FR) 0.30 (1992)(David Holden).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "David Holden",
+  "tags": [
+    "freeware"
+  ]
+}

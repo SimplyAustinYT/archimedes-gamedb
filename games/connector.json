@@ -1,0 +1,67 @@
+{
+  "id": "connector",
+  "title": "Connector",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Connector"
+    ],
+    "dumps": [
+      {
+        "name": "Connector (FR) 0.91 B (1996)(AMZ Soft).zip",
+        "format": "zip",
+        "size": 253187,
+        "crc32": "de09bc56",
+        "sha1": "cb7e855a1ee23bdab4324b9637cb85f58a7ae430",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Connector (FR) 1.03 (1998)(AMZ Soft).zip",
+        "format": "zip",
+        "size": 268268,
+        "crc32": "617c2e3c",
+        "sha1": "d37aca809dea618cb2863a72df6ac6a3119e2ed2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Connector (FR) 0.91 B (1996)(AMZ Soft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "AMZ Soft",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "arcvic-vic20-emulator",
+  "title": "Arcvic (VIC20 emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Arcvic"
+    ],
+    "dumps": [
+      {
+        "name": "Arcvic (FR) 0.3 (1998)(B W van Schooten).zip",
+        "format": "zip",
+        "size": 11132,
+        "crc32": "fce8af66",
+        "sha1": "b9c76b75ebec87ea278e5dfc3c69094631afc304",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Arcvic (FR) 0.3 (1998)(B W van Schooten).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "B W van Schooten",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "canontool",
+  "title": "CanonTool",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CanonTool"
+    ],
+    "dumps": [
+      {
+        "name": "CanonTool 1.00 (2001)(Castle Technology).zip",
+        "format": "zip",
+        "size": 12928,
+        "crc32": "816bc77a",
+        "sha1": "83500e3fb0eb5607c87bdf29924e5e7e8780d268",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CanonTool 1.00 (2001)(Castle Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Castle Technology"
+}

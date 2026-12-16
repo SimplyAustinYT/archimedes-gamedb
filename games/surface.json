@@ -1,0 +1,66 @@
+{
+  "id": "surface",
+  "title": "Surface",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Surface"
+    ],
+    "dumps": [
+      {
+        "name": "Surface (FR) 2.00 (2015)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 551910,
+        "crc32": "4413d578",
+        "sha1": "57e6bf7287dc79f7b04b547f30ef5bea0897c72e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Surface Data ().zip",
+        "format": "zip",
+        "size": 96704,
+        "crc32": "9b9eebfd",
+        "sha1": "66ba19051452ff9e8f684ea82ea58a2f3f95a33e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Surface (FR) 2.00 (2015)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

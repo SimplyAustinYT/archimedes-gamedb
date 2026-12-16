@@ -1,0 +1,54 @@
+{
+  "id": "coolyze",
+  "title": "Coolyze",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Coolyze"
+    ],
+    "dumps": [
+      {
+        "name": "Coolyze (FR) 1.15 (1996)(Tim Juretzki).zip",
+        "format": "zip",
+        "size": 14769,
+        "crc32": "89b4f7e0",
+        "sha1": "b61ed1c4018ec3fe7228816d9ae5b9f6c8a23945",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Coolyze (FR) 1.15 (1996)(Tim Juretzki).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Tim Juretzki",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

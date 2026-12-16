@@ -1,0 +1,67 @@
+{
+  "id": "desktop-photo",
+  "title": "Desktop Photo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Jackdaw"
+    ],
+    "dumps": [
+      {
+        "name": "Desktop Photo (FR) - Jackdaw (2016)(Tim Hill).zip",
+        "format": "zip",
+        "size": 1165881,
+        "crc32": "b5657c67",
+        "sha1": "a6d67cf637fa2438a918668b873237a6365ef264",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Photo (FR) - thrush (2016)(Tim Hill).zip",
+        "format": "zip",
+        "size": 611941,
+        "crc32": "cc1019ae",
+        "sha1": "ab3db768ddeb31c3b08d63b52ec73419592b34c1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Desktop Photo (FR) - Jackdaw (2016)(Tim Hill).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2016,
+  "publisher": "Tim Hill",
+  "tags": [
+    "freeware"
+  ]
+}

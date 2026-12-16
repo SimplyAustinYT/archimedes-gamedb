@@ -1,0 +1,81 @@
+{
+  "id": "65tube",
+  "title": "65Tube",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!65Tube"
+    ],
+    "dumps": [
+      {
+        "name": "65Tube (FR) 0.96 (1988)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 21261,
+        "crc32": "64ef5561",
+        "sha1": "990b2b06790bab25ad5d7167c411a4f2bcf3b1d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "65Tube (FR) 1.17 (1990)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 21894,
+        "crc32": "07aa5c14",
+        "sha1": "2e35880b3f72c6c6cb5afad82c572404f1226bc9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "65Tube (FR) 1.20 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 23442,
+        "crc32": "8c6ca243",
+        "sha1": "cf94a476d996df7411a82293565c2c244c49e3ed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 65Tube (FR) 0.96 (1988)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

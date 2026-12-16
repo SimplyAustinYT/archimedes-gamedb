@@ -1,0 +1,51 @@
+{
+  "id": "huffman-compression",
+  "title": "Huffman Compression",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Huffman"
+    ],
+    "dumps": [
+      {
+        "name": "Huffman Compression (FR) ()(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 5993,
+        "crc32": "dd21cbf1",
+        "sha1": "e0e989a5c5a65fc0e32d0914ee2cdff60c5c9451",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Huffman Compression (FR) ()(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "wilsnwind",
+  "title": "WilsnWind",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WilsnWind"
+    ],
+    "dumps": [
+      {
+        "name": "WilsnWind ()(Roger Wilson).zip",
+        "format": "zip",
+        "size": 3082,
+        "crc32": "0c7fffb0",
+        "sha1": "cec0709d638362fb7e1593d4ab747f59af8ae7ca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WilsnWind ()(Roger Wilson).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme"
+  ]
+}

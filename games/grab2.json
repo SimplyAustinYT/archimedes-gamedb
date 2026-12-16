@@ -1,0 +1,67 @@
+{
+  "id": "grab2",
+  "title": "Grab2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Grab2"
+    ],
+    "dumps": [
+      {
+        "name": "Grab2 (FR) 1.15 (2002)(Chris Bazley).zip",
+        "format": "zip",
+        "size": 28218,
+        "crc32": "53e689f2",
+        "sha1": "4ddf26cf698df673adca0b4c698c40edb9fced00",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Grab2 (FR) 1.19 (2015)(Chris Bazley).zip",
+        "format": "zip",
+        "size": 32216,
+        "crc32": "de5a2392",
+        "sha1": "1aaaa4c80d9f5eaaf2423584495a7aec9e526209",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Grab2 (FR) 1.15 (2002)(Chris Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Chris Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

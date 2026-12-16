@@ -1,0 +1,63 @@
+{
+  "id": "hangfire",
+  "title": "HangFire",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!HangFire"
+    ],
+    "dumps": [
+      {
+        "name": "HangFire (1991)(Edouard Poor).zip",
+        "format": "zip",
+        "size": 83269,
+        "crc32": "83e5105b",
+        "sha1": "da3572c2d482ffced679edf6c7e514a1f59a9463",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HangFire (FR) 0..52 (1991)(Edouard Poor).zip",
+        "format": "zip",
+        "size": 90471,
+        "crc32": "195253db",
+        "sha1": "a0891eb84d73cdc30edc9447c00360929323358c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HangFire (1991)(Edouard Poor).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Edouard Poor"
+}

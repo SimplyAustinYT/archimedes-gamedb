@@ -1,0 +1,53 @@
+{
+  "id": "thumbnail",
+  "title": "Thumbnail",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadNow"
+    ],
+    "dumps": [
+      {
+        "name": "Thumbnail (FR) R1.25 (1996)(Ian Palmer)(Read only Version).zip",
+        "format": "zip",
+        "size": 47969,
+        "crc32": "b53ebe70",
+        "sha1": "ad9a072851b1d4d7fedd12b69e0492f47ccd7424",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Thumbnail (FR) R1.25 (1996)(Ian Palmer)(Read only Version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Ian Palmer",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "fatpaint",
+  "title": "FatPaint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FatPaint"
+    ],
+    "dumps": [
+      {
+        "name": "FarPaint (FR) 0.0000001 (1998)(Fat German Production).zip",
+        "format": "zip",
+        "size": 102317,
+        "crc32": "25c49b03",
+        "sha1": "60f4aa41c345ff2b326732e26248b338c5eca346",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FarPaint (FR) 0.0000001 (1998)(Fat German Production).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Fat German Production",
+  "tags": [
+    "freeware"
+  ]
+}

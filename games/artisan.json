@@ -33,6 +33,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Artisan (1989)(Clares).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b8c9484f",
+        "sha1": "6eaded80b26955d6f87a7c6eeb98e4ccdbbbd6f4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -41,6 +54,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

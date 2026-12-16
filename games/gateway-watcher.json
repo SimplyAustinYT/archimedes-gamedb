@@ -1,0 +1,53 @@
+{
+  "id": "gateway-watcher",
+  "title": "Gateway watcher",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "Gateway watcher (FR) 0.02 (2000)(Andrew Booker).zip",
+        "format": "zip",
+        "size": 8787,
+        "crc32": "5c7571a6",
+        "sha1": "e95836d1092f57217d4f3178622bfc1b8d6dbdc7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Gateway watcher (FR) 0.02 (2000)(Andrew Booker).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Andrew Booker",
+  "tags": [
+    "freeware"
+  ]
+}

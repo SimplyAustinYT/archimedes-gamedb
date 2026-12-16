@@ -1,0 +1,67 @@
+{
+  "id": "jetdirectfs",
+  "title": "JetDirectFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "JetDirectFS (FR) 1.01 (2004)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 13014,
+        "crc32": "c3116cd2",
+        "sha1": "d37b19f7c10ce7e832179526baf90520aba1a983",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "JetDirectFS (FR) 1.01 - Source Code (2004)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 26967,
+        "crc32": "bfe09557",
+        "sha1": "1b53901080bab1fa16bfc671d2f3fe12097818a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: JetDirectFS (FR) 1.01 (2004)(Stefan Bellon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "Stefan Bellon",
+  "tags": [
+    "freeware"
+  ]
+}

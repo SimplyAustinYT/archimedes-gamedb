@@ -1,0 +1,49 @@
+{
+  "id": "drop",
+  "title": "Drop",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Drop"
+    ],
+    "dumps": [
+      {
+        "name": "Drop 1.01 (1990)(Warner H Hepping).zip",
+        "format": "zip",
+        "size": 18180,
+        "crc32": "e20074b3",
+        "sha1": "660386fceae50504a798ba8f2ddc42ba37866561",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Drop 1.01 (1990)(Warner H Hepping).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Warner H Hepping"
+}

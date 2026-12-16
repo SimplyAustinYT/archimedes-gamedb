@@ -1,0 +1,127 @@
+{
+  "id": "killer",
+  "title": "Killer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!killer"
+    ],
+    "dumps": [
+      {
+        "name": "Killer 1.26AW (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 51569,
+        "crc32": "950f912b",
+        "sha1": "e2e34ed77e02141ea1b36f8cd230f99229e32b07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Killer 1.900 (1994)(Pineapple Software).zip",
+        "format": "zip",
+        "size": 866441,
+        "crc32": "9e802987",
+        "sha1": "18ef614b3454dc584dc6ce9b268106a92d36ffc8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Killer 2.000 (1993)(Pineapple Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4965cf4e",
+        "sha1": "5c4c37977034da20380cb1038b194d177e8e3b09",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Killer 2.101 (1993)(Pineapple Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c7a1682e",
+        "sha1": "c431665180559243ad15463656d79bf931ccc253",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Killer 2.207 (1996)(Pineapple Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7f6b98ad",
+        "sha1": "98b5ee69c6190b7abce98fa8be7b275ab497d1b7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Killer 2.300 (1996)(Pineapple Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "dd7d1904",
+        "sha1": "3ed3f42f55d2195f1737eb433ba64e32f31ad207",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Killer 3.101 (1998)(Pineapple Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "36b347e8",
+        "sha1": "471f2db1622ea8c149b693b033b86fcc52146769",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Killer 1.26AW (1992)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Acorn Computers"
+}

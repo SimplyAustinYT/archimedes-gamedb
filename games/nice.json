@@ -1,0 +1,53 @@
+{
+  "id": "nice",
+  "title": "Nice",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "Nice (FR) 2.01 (2003)(Vincent Lefèrve).zip",
+        "format": "zip",
+        "size": 9547,
+        "crc32": "edaa3664",
+        "sha1": "2fb81ce10132877e77fe28c7ed7b269d5c78a77a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Nice (FR) 2.01 (2003)(Vincent Lefèrve).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Vincent Lefèrve",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "pc-access",
+  "title": "PC-Access",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PC-Access"
+    ],
+    "dumps": [
+      {
+        "name": "PC-Access 1.00 ()(Minerva).zip",
+        "format": "zip",
+        "size": 20744,
+        "crc32": "8c21715b",
+        "sha1": "3df4e3d4eeb5404854580f19b55cd532466be8c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PC-Access 1.00 ()(Minerva).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

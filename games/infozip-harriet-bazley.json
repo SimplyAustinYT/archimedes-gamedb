@@ -1,0 +1,67 @@
+{
+  "id": "infozip-harriet-bazley",
+  "title": "Infozip Harriet Bazley",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Infozip"
+    ],
+    "dumps": [
+      {
+        "name": "Infozip (FR) 3.05 (2003)(Harriet Bazley).zip",
+        "format": "zip",
+        "size": 294708,
+        "crc32": "3cbd02d7",
+        "sha1": "f0f90e8475af6aa3a477a1e649affe49b3ae49d7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Infozip (FR) 3.07 (2012)(Harriet Bazley).zip",
+        "format": "zip",
+        "size": 358326,
+        "crc32": "e85225f0",
+        "sha1": "b376fd83585b0e01a8aaf6daa3b98991b8695df6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Infozip (FR) 3.05 (2003)(Harriet Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Harriet Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

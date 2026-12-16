@@ -1,0 +1,49 @@
+{
+  "id": "timewatch",
+  "title": "TimeWatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TimeWatch"
+    ],
+    "dumps": [
+      {
+        "name": "TimeWatch 0.30 (1991)(Mitre Software).zip",
+        "format": "zip",
+        "size": 50989,
+        "crc32": "5f57ee19",
+        "sha1": "b36e6037cb4a8f266740ae5a4caea77a119edef0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TimeWatch 0.30 (1991)(Mitre Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Mitre Software"
+}

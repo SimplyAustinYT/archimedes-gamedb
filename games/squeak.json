@@ -1,0 +1,64 @@
+{
+  "id": "squeak",
+  "title": "Squeak",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Squeak"
+    ],
+    "dumps": [
+      {
+        "name": "Squeak (FR) 4,0 ()()(Requires HAL26).zip",
+        "format": "zip",
+        "size": 10505692,
+        "crc32": "73489f48",
+        "sha1": "8f8c416af561281eb65bb66aa79c6837530b7037",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Squeak-RISCOS-4-4-2.zip",
+        "format": "zip",
+        "size": 16054448,
+        "crc32": "b0e3000b",
+        "sha1": "a7e7055cd71ac914f13b05a9ebf33dd0a0d7d93b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Squeak (FR) 4,0 ()()(Requires HAL26).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

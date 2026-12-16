@@ -1,0 +1,53 @@
+{
+  "id": "arcnes-nes-emulator",
+  "title": "ARCNes (NES emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ARCNes"
+    ],
+    "dumps": [
+      {
+        "name": "ARCNes (FR) 0.60 (1998)(David McEwen).zip",
+        "format": "zip",
+        "size": 30368,
+        "crc32": "d0966d81",
+        "sha1": "0e591e23aea55f18d9c51fddc4aa4cd973e049ce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ARCNes (FR) 0.60 (1998)(David McEwen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David McEwen",
+  "tags": [
+    "freeware"
+  ]
+}

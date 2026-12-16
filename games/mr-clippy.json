@@ -1,0 +1,53 @@
+{
+  "id": "mr-clippy",
+  "title": "Mr Clippy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MrClippy"
+    ],
+    "dumps": [
+      {
+        "name": "Mr Clippy (FR) 2.20 (2006)(iSV Products & APDL).zip",
+        "format": "zip",
+        "size": 1007372,
+        "crc32": "fa62c3a0",
+        "sha1": "315c238fe1c9af3be724d418fdfc29b7815c3d36",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mr Clippy (FR) 2.20 (2006)(iSV Products & APDL).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "iSV Products & APDL",
+  "tags": [
+    "freeware"
+  ]
+}

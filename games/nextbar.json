@@ -1,0 +1,53 @@
+{
+  "id": "nextbar",
+  "title": "NeXTBar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NeXTBar"
+    ],
+    "dumps": [
+      {
+        "name": "NeXTBar (FR) 1.30 (2009)(Paul Vigay)(Unregistered Version).zip",
+        "format": "zip",
+        "size": 122668,
+        "crc32": "4ef5d228",
+        "sha1": "a88c6428ab3f362e42cc9a4b9eef3a0bab2e8724",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NeXTBar (FR) 1.30 (2009)(Paul Vigay)(Unregistered Version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2009,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

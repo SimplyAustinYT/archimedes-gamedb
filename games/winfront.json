@@ -1,0 +1,53 @@
+{
+  "id": "winfront",
+  "title": "WinFront",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "Winfront (FR) 0.03 (1999)(lrg & rjek).zip",
+        "format": "zip",
+        "size": 9198,
+        "crc32": "0fc26217",
+        "sha1": "7ee0c952309e2e395c4228188fffc43db0bec392",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Winfront (FR) 0.03 (1999)(lrg & rjek).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "lrg & rjek",
+  "tags": [
+    "freeware"
+  ]
+}

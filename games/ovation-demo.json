@@ -1,0 +1,54 @@
+{
+  "id": "ovation-demo",
+  "title": "Ovation Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!OvationD"
+    ],
+    "dumps": [
+      {
+        "name": "Ovation Demo (FR) 1.46D (1996)(RISC Developments).zip",
+        "format": "zip",
+        "size": 196281,
+        "crc32": "67233084",
+        "sha1": "dc7e27aee43574b37b32446c0b9e3ec00dd8706a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Ovation Demo (FR) 1.46D (1996)(RISC Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "RISC Developments",
+  "tags": [
+    "freeware"
+  ]
+}

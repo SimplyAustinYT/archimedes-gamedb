@@ -1,0 +1,81 @@
+{
+  "id": "irclient",
+  "title": "IRClient",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IRClient"
+    ],
+    "dumps": [
+      {
+        "name": "IRClient (FR) 0.24 (1996)(Matt Godbolt).zip",
+        "format": "zip",
+        "size": 99214,
+        "crc32": "303b5702",
+        "sha1": "c253a0e5e12166325daacb07af5d92b9dfd17dce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "IRClient (FR) 0.37 (1997)(Matt Godbolt & Justin Fletcher).zip",
+        "format": "zip",
+        "size": 193668,
+        "crc32": "682ae83d",
+        "sha1": "5a883b03d1d068e85e9f7f0d1ac164b7a4622081",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "IRClient (FR) 0.43 (1997)(Matt Godbolt & Justin Fletcher).zip",
+        "format": "zip",
+        "size": 277114,
+        "crc32": "bce2132a",
+        "sha1": "42b71e4768bbbae2b40c2a6352b8ff058c684f97",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IRClient (FR) 0.24 (1996)(Matt Godbolt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Matt Godbolt",
+  "tags": [
+    "freeware"
+  ]
+}

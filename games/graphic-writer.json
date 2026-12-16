@@ -1,0 +1,47 @@
+{
+  "id": "graphic-writer",
+  "title": "Graphic Writer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Graphic Writer 1.09 (1987)(Clares Micro Supplies).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7e3c5451",
+        "sha1": "658a95cf32da019c9838d8551a651c52cba3d929",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Graphic Writer 1.09 (1987)(Clares Micro Supplies).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1987,
+  "publisher": "Clares Micro Supplies"
+}

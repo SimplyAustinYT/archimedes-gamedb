@@ -1,0 +1,53 @@
+{
+  "id": "customrpc",
+  "title": "CustomRPC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CustomRPC"
+    ],
+    "dumps": [
+      {
+        "name": "CustomRPC (FR) 1.05 (1994)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 11723,
+        "crc32": "fbdfc49c",
+        "sha1": "1dc3bc75fa59bec66e2cb60552745d3c84628dd0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CustomRPC (FR) 1.05 (1994)(Thomas Olsson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Thomas Olsson",
+  "tags": [
+    "freeware"
+  ]
+}

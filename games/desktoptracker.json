@@ -1,0 +1,95 @@
+{
+  "id": "desktoptracker",
+  "title": "DesktopTracker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "DesktopTracker (FR) 1.00 - Digital Symphony version (2001)(Alex Macfarlane Smith).zip",
+        "format": "zip",
+        "size": 18480,
+        "crc32": "e9cf2bfa",
+        "sha1": "93161f0a398bebc708d07f837bf54862f7e8e72c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DesktopTracker (FR) 1.00 - Digital Symphony version - Source Code (2001)(Alex Macfarlane Smith).zip",
+        "format": "zip",
+        "size": 27920,
+        "crc32": "8337ab6b",
+        "sha1": "8db2b1936a6818588829b39b0e10a349a4d97ca5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DesktopTracker (FR) 1.00 - QTM version (2001)(Alex Macfarlane Smith).zip",
+        "format": "zip",
+        "size": 16988,
+        "crc32": "52cd5cb1",
+        "sha1": "7bb073a758715b2a574ef2e2938fa59cd5be67d4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DesktopTracker (FR) 1.00 - QTM version - Source Code (2001)(Alex Macfarlane Smith).zip",
+        "format": "zip",
+        "size": 28717,
+        "crc32": "25649465",
+        "sha1": "f01bb2275c2b1d62f1107cfbd3e2be09db8076cb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DesktopTracker (FR) 1.00 - Digital Symphony version (2001)(Alex Macfarlane Smith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Alex Macfarlane Smith",
+  "tags": [
+    "freeware"
+  ]
+}

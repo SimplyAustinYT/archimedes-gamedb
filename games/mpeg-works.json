@@ -1,0 +1,65 @@
+{
+  "id": "mpeg-works",
+  "title": "MPEG-Works",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MakeMPEG"
+    ],
+    "dumps": [
+      {
+        "name": "MPEG-Works (FR) ()(Søren Lange).zip",
+        "format": "zip",
+        "size": 160101,
+        "crc32": "aa5b549e",
+        "sha1": "58509ffd64eb6033ecfa0770608be246964b0b0f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MPEG-Works (FR) - alternate version ()(Søren Lange).zip",
+        "format": "zip",
+        "size": 145747,
+        "crc32": "1f77fcfa",
+        "sha1": "9e1c237e33f0c15921aba0210ea43eb64a9b612d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MPEG-Works (FR) ()(Søren Lange).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "translator",
+  "title": "Translator",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Translatr"
+    ],
+    "dumps": [
+      {
+        "name": "Translator (FR) 7.18 (1993)(John Kortink).zip",
+        "format": "zip",
+        "size": 165341,
+        "crc32": "a7bc95bf",
+        "sha1": "f978e6ca9d53e94d90b8f965a3206c9d8e936212",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Translator (FR) 8.03 (1999)(Zeridajh).zip",
+        "format": "zip",
+        "size": 731889,
+        "crc32": "eafc7a21",
+        "sha1": "c61da1dcc4a6cbaa0beadb14a4937df7af83d27d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Translator (FR) 8.10 (1999)(Zeridajh).zip",
+        "format": "zip",
+        "size": 410438,
+        "crc32": "81e9cfb2",
+        "sha1": "cc4f150c13946b06225a3788babeb68210183aed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Translator (FR) 8.30 (2006)(Zeridajh).zip",
+        "format": "zip",
+        "size": 782473,
+        "crc32": "31d08928",
+        "sha1": "639929c6893861391fd6831722196ce09e012ba0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Translator (FR) 7.18 (1993)(John Kortink).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "John Kortink",
+  "tags": [
+    "freeware"
+  ]
+}

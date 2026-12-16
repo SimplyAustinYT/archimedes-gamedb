@@ -1,0 +1,53 @@
+{
+  "id": "inettime",
+  "title": "InetTime",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!InetTime"
+    ],
+    "dumps": [
+      {
+        "name": "InetTime (FR) 0.04 (1996)(Richard Sargeant).zip",
+        "format": "zip",
+        "size": 12238,
+        "crc32": "46488be2",
+        "sha1": "370e13ae100c6e3a39f0005ae7302a43b9336d92",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: InetTime (FR) 0.04 (1996)(Richard Sargeant).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Richard Sargeant",
+  "tags": [
+    "freeware"
+  ]
+}

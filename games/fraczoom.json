@@ -1,0 +1,53 @@
+{
+  "id": "fraczoom",
+  "title": "FracZoom",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FracZoom"
+    ],
+    "dumps": [
+      {
+        "name": "FracZoom (FR) (1992)(Topix).zip",
+        "format": "zip",
+        "size": 16184,
+        "crc32": "e727eb42",
+        "sha1": "74c479bc9470f10cf922ab70adc7fd6bf3ae77f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FracZoom (FR) (1992)(Topix).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1992,
+  "publisher": "Topix",
+  "tags": [
+    "freeware"
+  ]
+}

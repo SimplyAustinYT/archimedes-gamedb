@@ -1,0 +1,65 @@
+{
+  "id": "clocker",
+  "title": "Clocker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Clocker"
+    ],
+    "dumps": [
+      {
+        "name": "Clocker (FR) 1.27 - 1024x768 version ()(Richard Butler).zip",
+        "format": "zip",
+        "size": 50353,
+        "crc32": "6a7b959b",
+        "sha1": "2397cb1ab88ad4490aed6b59ad766bb9878dee07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Clocker (FR) 1.27 - 1289x1024 version ()(Richard Butler).zip",
+        "format": "zip",
+        "size": 50432,
+        "crc32": "6d616d37",
+        "sha1": "3c56a99cdd28cad46a732d7ede05a6b688033840",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Clocker (FR) 1.27 - 1024x768 version ()(Richard Butler).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "websterxl",
+  "title": "WebsterXL",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WebsterXL"
+    ],
+    "dumps": [
+      {
+        "name": "WebsterXL 1.99q (2002)(R-Comp).zip",
+        "format": "zip",
+        "size": 1200952,
+        "crc32": "c598d748",
+        "sha1": "5edaffc40dd53bed6a58cf97e12ce8f9b2dcd7fc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WebsterXL 1.99s (2002)(R-Comp).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "b2ab8a72",
+        "sha1": "f54dd24248df9609001cf3153255996aae23c20c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WebsterXL 1.99s - Plugins Disc (2002)(R-Comp).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "5a09df9c",
+        "sha1": "11f849c249fdd545a05595b273972bc3f4150a1d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WebsterXL 1.99s4 (2002)(R-Comp)(32bit Edition).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "bb725e1a",
+        "sha1": "a7f5a3aecb191ec26a2c2ee1956adc9fd87f7009",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WebsterXL 1.99u7 (2003)(R-Comp).zip",
+        "format": "zip",
+        "size": 1240448,
+        "crc32": "641fedf7",
+        "sha1": "a99432190cb12b97b32c7b63596fd21f16378080",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WebsterXL 1.99q (2002)(R-Comp).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "R-Comp"
+}

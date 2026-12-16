@@ -1,0 +1,51 @@
+{
+  "id": "shell-utils",
+  "title": "shell-utils",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "shell-utils (FR) (1999)(Darren Salt et al).zip",
+        "format": "zip",
+        "size": 49507,
+        "crc32": "5cd24cb0",
+        "sha1": "5318cfdbd406539b075aeceb466c9ac8b0435e06",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: shell-utils (FR) (1999)(Darren Salt et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Darren Salt et al",
+  "tags": [
+    "freeware"
+  ]
+}

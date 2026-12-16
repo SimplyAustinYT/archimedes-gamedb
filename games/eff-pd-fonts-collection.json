@@ -1,0 +1,53 @@
+{
+  "id": "eff-pd-fonts-collection",
+  "title": "EFF PD Fonts Collection",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "EFF PD Fonts Collection 1.2 (1997)(Electronic Font Foundary).iso.zip: EFF PD Fonts Collection 1.2 (1997)(Electronic Font Foundary).iso",
+        "format": "iso",
+        "size": 166903808,
+        "crc32": "0dce7a05",
+        "sha1": "b264f95cbf9627511ab2ce3ee59e0d4c278572d3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EFF PD Fonts Collection 1.2 (1997)(Electronic Font Foundary).iso.zip",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "year": 1997,
+  "publisher": "Electronic Font Foundary",
+  "tags": [
+    "fonts",
+    "compilation",
+    "cd-rom"
+  ]
+}

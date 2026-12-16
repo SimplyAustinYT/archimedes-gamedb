@@ -1,0 +1,51 @@
+{
+  "id": "rm",
+  "title": "rm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "rm (FR) (2001)(Paul F Johnson et al).zip",
+        "format": "zip",
+        "size": 68828,
+        "crc32": "9d1709ee",
+        "sha1": "8e3b8682df76357de2b87366b2c1779960358937",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: rm (FR) (2001)(Paul F Johnson et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Paul F Johnson et al",
+  "tags": [
+    "freeware"
+  ]
+}

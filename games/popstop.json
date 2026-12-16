@@ -1,0 +1,53 @@
+{
+  "id": "popstop",
+  "title": "PopStop",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PopStop"
+    ],
+    "dumps": [
+      {
+        "name": "PopStop (FR) 0.17 (2007)(Adam Richardson).zip",
+        "format": "zip",
+        "size": 296184,
+        "crc32": "8c33060a",
+        "sha1": "b0474041750248fe74be520ecb3b155f362b04ee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PopStop (FR) 0.17 (2007)(Adam Richardson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Adam Richardson",
+  "tags": [
+    "freeware"
+  ]
+}

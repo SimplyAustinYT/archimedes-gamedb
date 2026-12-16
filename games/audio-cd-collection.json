@@ -1,0 +1,53 @@
+{
+  "id": "audio-cd-collection",
+  "title": "Audio CD collection",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AudioCD"
+    ],
+    "dumps": [
+      {
+        "name": "Audio CD collection (FR) (1996)(Jonathan Hunt).zip",
+        "format": "zip",
+        "size": 39014,
+        "crc32": "4ef7cb1b",
+        "sha1": "c6f3c1b28963a67fe5690acc4a25bfa24342a1a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Audio CD collection (FR) (1996)(Jonathan Hunt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Jonathan Hunt",
+  "tags": [
+    "freeware"
+  ]
+}

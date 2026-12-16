@@ -1,0 +1,49 @@
+{
+  "id": "tablemate",
+  "title": "TableMate",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TableMate"
+    ],
+    "dumps": [
+      {
+        "name": "TableMate 1.10g (1993)(George Buchanan).zip",
+        "format": "zip",
+        "size": 89330,
+        "crc32": "da2503df",
+        "sha1": "fe4837d127f904fc492ce3d8060823a632a0a88c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TableMate 1.10g (1993)(George Buchanan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "George Buchanan"
+}

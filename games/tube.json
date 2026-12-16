@@ -1,0 +1,51 @@
+{
+  "id": "tube",
+  "title": "Tube",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Tube (FR) 0.92 (1999)(David Thomas).zip",
+        "format": "zip",
+        "size": 14262,
+        "crc32": "46d3fc86",
+        "sha1": "da21054a9b4946f2f3c4cbc44c2c4bf40283991a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tube (FR) 0.92 (1999)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

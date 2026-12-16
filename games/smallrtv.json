@@ -1,0 +1,53 @@
+{
+  "id": "smallrtv",
+  "title": "SmallRTV",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SmallRTV"
+    ],
+    "dumps": [
+      {
+        "name": "SmallRTV (FR) (1998)(Leo White).zip",
+        "format": "zip",
+        "size": 13335,
+        "crc32": "1b720414",
+        "sha1": "fcf81a59296745011f5efce7f1307f27d1ed4e27",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SmallRTV (FR) (1998)(Leo White).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Leo White",
+  "tags": [
+    "freeware"
+  ]
+}

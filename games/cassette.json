@@ -1,0 +1,49 @@
+{
+  "id": "cassette",
+  "title": "Cassette",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cassette"
+    ],
+    "dumps": [
+      {
+        "name": "Cassette 1.35d (1997)(Malcolm R Knight).zip",
+        "format": "zip",
+        "size": 32906,
+        "crc32": "9b011db9",
+        "sha1": "d26104c499bcf417ff43df63255a3528266f2916",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cassette 1.35d (1997)(Malcolm R Knight).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Malcolm R Knight"
+}

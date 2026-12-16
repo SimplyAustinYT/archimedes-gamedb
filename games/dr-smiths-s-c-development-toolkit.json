@@ -1,0 +1,101 @@
+{
+  "id": "dr-smiths-s-c-development-toolkit",
+  "title": "Dr Smiths's C Development Toolkit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "Dr Smiths's C Development Toolkit 1.17 (1996)(Warm Silence Software).zip",
+        "format": "zip",
+        "size": 738429,
+        "crc32": "c50cfa7e",
+        "sha1": "49e446a87dd9feab2a727c0cef26607e4b85e566",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Dr Smiths's C Development Toolkit 1.50 (1997)(Warm Silence Software).hfe",
+        "format": "hfe",
+        "size": 2068992,
+        "crc32": "a38b3c4e",
+        "sha1": "43db1f6107de58da466c5502cb4bad141e9c6e19",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Dr Smiths's C Development Toolkit 1.50 - Support (1997)(Warm Silence Software).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "37addf8d",
+        "sha1": "a292060aa7602947517a3a0ed57f3894cdf3abf3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Dr Smiths's C Development Toolkit 1.55 (1998)(Warm Silence Software).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "868c59e4",
+        "sha1": "214d2ce0bb477d1cc5da3a0b4c9f3293aefcb3cc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Dr Smiths's C Development Toolkit 1.55 - Support (1998)(Warm Silence Software).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "8b948a99",
+        "sha1": "d720ab7e3b5df9ee03955ceeba50df1b2a692712",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dr Smiths's C Development Toolkit 1.17 (1996)(Warm Silence Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Warm Silence Software"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "messenger-pro",
+  "title": "Messenger Pro",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Messenger"
+    ],
+    "dumps": [
+      {
+        "name": "Messenger Pro 2.10d (2001)(Mark Sawle & Tom Hughes).zip",
+        "format": "zip",
+        "size": 777590,
+        "crc32": "3e3ea158",
+        "sha1": "1399b27def281067f5e5500c520ca085234a02b4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Messenger Pro 2.50a (2001)(Mark Sawle & Tom Hughes).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "3543466a",
+        "sha1": "c18d36f1a32eff8ab6eff5febcf8d8f37b2a5658",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Messenger Pro 2.70a (2002)(Mark Sawle & Tom Hughes)(32 bit edition.adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "fa168d7f",
+        "sha1": "aaeb77251ee40daa03ceb447cb9384271ace7974",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Messenger Pro 5.00 (2007)(Mark Sawle & Tom Hughes).zip",
+        "format": "zip",
+        "size": 3528464,
+        "crc32": "001e2574",
+        "sha1": "0f6a42b58d63d3df9b89fa98d1f80ae68b07a3c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Messenger Pro 5.00 to 5.04 Upgrade (2007)(Mark Sawle & Tom Hughes).zip",
+        "format": "zip",
+        "size": 503411,
+        "crc32": "c24e7665",
+        "sha1": "7b81df5dc0c366f879ba4f96991d35f828e56d98",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Messenger Pro 2.10d (2001)(Mark Sawle & Tom Hughes).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Mark Sawle & Tom Hughes"
+}

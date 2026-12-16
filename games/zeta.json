@@ -1,0 +1,53 @@
+{
+  "id": "zeta",
+  "title": "Zeta+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Zeta+"
+    ],
+    "dumps": [
+      {
+        "name": "Zeta+ (FR) 1.10 (2022)(Richard Swetman).zip",
+        "format": "zip",
+        "size": 9893,
+        "crc32": "1af364b4",
+        "sha1": "d313828384729b872f5db6347a93fba6b5d3d345",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Zeta+ (FR) 1.10 (2022)(Richard Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2022,
+  "publisher": "Richard Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

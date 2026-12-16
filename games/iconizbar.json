@@ -1,0 +1,51 @@
+{
+  "id": "iconizbar",
+  "title": "IconizBar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IconizBar"
+    ],
+    "dumps": [
+      {
+        "name": "IconizBar (FR) 0.16 ()(Kees Grinwis).zip",
+        "format": "zip",
+        "size": 18830,
+        "crc32": "ffae8a98",
+        "sha1": "819bd5bec6217f2f0c86b872089ece80e0a9ac8e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IconizBar (FR) 0.16 ()(Kees Grinwis).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

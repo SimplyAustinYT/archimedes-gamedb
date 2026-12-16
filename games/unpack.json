@@ -1,0 +1,53 @@
+{
+  "id": "unpack",
+  "title": "Unpack",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Unpack"
+    ],
+    "dumps": [
+      {
+        "name": "Unpack (FR) 1.00 (2012)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 10553,
+        "crc32": "87a52360",
+        "sha1": "8ec72b3d1356b2578fdad9b4b81cc1dc89b13bab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Unpack (FR) 1.00 (2012)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

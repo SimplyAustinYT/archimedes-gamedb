@@ -1,0 +1,53 @@
+{
+  "id": "mpdataau",
+  "title": "MPdataAU",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MPdataAU"
+    ],
+    "dumps": [
+      {
+        "name": "MPdataAU (FR) 1.02 (2015)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 62231,
+        "crc32": "566bbbd6",
+        "sha1": "a8669bc74fd3a765794f884c68487254c29c7910",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MPdataAU (FR) 1.02 (2015)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

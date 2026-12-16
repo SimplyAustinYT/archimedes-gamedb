@@ -1,0 +1,51 @@
+{
+  "id": "digidemo",
+  "title": "DigiDemo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DigiDemo"
+    ],
+    "dumps": [
+      {
+        "name": "DigiDemo (FR) ()(Gerbilsoft).zip",
+        "format": "zip",
+        "size": 1345258,
+        "crc32": "766c10bd",
+        "sha1": "bcf325655395a600fbc233d9259a137d5e60680a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DigiDemo (FR) ()(Gerbilsoft).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "tags": [
+    "freeware"
+  ]
+}

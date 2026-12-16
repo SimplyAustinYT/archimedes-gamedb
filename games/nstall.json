@@ -1,0 +1,53 @@
+{
+  "id": "nstall",
+  "title": "nstall",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!nstall"
+    ],
+    "dumps": [
+      {
+        "name": "nstall (FR) 1.00 (2003)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 252415,
+        "crc32": "c63d9d47",
+        "sha1": "4849c8aa178e5c9fd7523caafe194740d2102afc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: nstall (FR) 1.00 (2003)(Tony Houghton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Tony Houghton",
+  "tags": [
+    "freeware"
+  ]
+}

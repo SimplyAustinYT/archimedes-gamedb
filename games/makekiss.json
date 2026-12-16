@@ -1,0 +1,65 @@
+{
+  "id": "makekiss",
+  "title": "MakeKISS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MakeKISS (FR) 3.08 (2013)(N Roberts).zip",
+        "format": "zip",
+        "size": 178471,
+        "crc32": "27e68673",
+        "sha1": "5f1b47f2feb5410a0ebdee3e131106ed408b9cf9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MakeKISS (FR) 3.08 - Help Files (2013)(N Roberts).zip",
+        "format": "zip",
+        "size": 362424,
+        "crc32": "a486950c",
+        "sha1": "8f604c23759cbb5d02e89178010c6c267e914c62",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeKISS (FR) 3.08 (2013)(N Roberts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2013,
+  "publisher": "N Roberts",
+  "tags": [
+    "freeware"
+  ]
+}

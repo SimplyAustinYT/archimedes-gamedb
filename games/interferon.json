@@ -1,0 +1,67 @@
+{
+  "id": "interferon",
+  "title": "Interferon",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!InterFero"
+    ],
+    "dumps": [
+      {
+        "name": "Interferon (FR) 1.05 (1991)(Tor O Houghton).zip",
+        "format": "zip",
+        "size": 6883,
+        "crc32": "7c0d184d",
+        "sha1": "a7445adcc6b4423a978e909fbebcd85f989b0003",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Interferon (FR) 2.12 (1992)(Tor O Houghton).zip",
+        "format": "zip",
+        "size": 8223,
+        "crc32": "0eb1c77d",
+        "sha1": "6155bc89d3f8bc8174693219d7790bed0d2095f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Interferon (FR) 1.05 (1991)(Tor O Houghton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Tor O Houghton",
+  "tags": [
+    "freeware"
+  ]
+}

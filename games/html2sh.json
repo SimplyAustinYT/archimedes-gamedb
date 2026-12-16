@@ -1,0 +1,51 @@
+{
+  "id": "html2sh",
+  "title": "HTML2SH",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "HTML2SH (FR) 1.05 (2005)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 93511,
+        "crc32": "a8d7050f",
+        "sha1": "44834ebd0d0a1e5804feb47c273d86b48c9be94a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HTML2SH (FR) 1.05 (2005)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

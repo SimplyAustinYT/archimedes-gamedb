@@ -1,0 +1,46 @@
+{
+  "id": "vidc-enhancer-utility-disc",
+  "title": "VIDC Enhancer Utility Disc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "VIDC Enhancer Utility Disc (1991) (Watford Electronics).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8b02638e",
+        "sha1": "f7cc5e60cd4cb53d0e2b85480996da97ec498205",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VIDC Enhancer Utility Disc (1991) (Watford Electronics).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991
+}

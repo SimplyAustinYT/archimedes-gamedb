@@ -1,0 +1,109 @@
+{
+  "id": "rafs",
+  "title": "raFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!raFS"
+    ],
+    "dumps": [
+      {
+        "name": "raFS (FR) 1.14 (1998)(Richard Atterer).zip",
+        "format": "zip",
+        "size": 137835,
+        "crc32": "f9da524d",
+        "sha1": "632d40a149e9d363cc6568388cb7e18c075b6e3a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "raFS (FR) 1.15 (1998)(Richard Atterer).zip",
+        "format": "zip",
+        "size": 153461,
+        "crc32": "b3e90102",
+        "sha1": "46b5f75e5fe1c7c5600a28edfca732f671cae3b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "raFS (FR) 1.16 (1999)(Richard Atterer).zip",
+        "format": "zip",
+        "size": 182430,
+        "crc32": "0f74a357",
+        "sha1": "e2d51cc59002f158faed956777fdef318fc693a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "raFS (FR) 1.16 - French Language (1999)(Richard Atterer)(Requires base 1.16 version).zip",
+        "format": "zip",
+        "size": 5088,
+        "crc32": "f9873c3a",
+        "sha1": "2537d53e40ab0fd5371bcd770f4f63e6c0fba14b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "raFS (FR) 1.16 - Source Code (1999)(Richard Atterer).zip",
+        "format": "zip",
+        "size": 288387,
+        "crc32": "18aff4ee",
+        "sha1": "b74047631a2b233156dbf03de56c1d8b2f58dd87",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: raFS (FR) 1.14 (1998)(Richard Atterer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Richard Atterer",
+  "tags": [
+    "freeware"
+  ]
+}

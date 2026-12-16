@@ -1,0 +1,49 @@
+{
+  "id": "notepad-david-spencer",
+  "title": "NotePad (David Spencer)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NotePad"
+    ],
+    "dumps": [
+      {
+        "name": "NotePad 1.0 (1989)(David Spencer).zip",
+        "format": "zip",
+        "size": 7138,
+        "crc32": "e71707dd",
+        "sha1": "d92d521d7fe33be9acac47845c3eb2810f11b9af",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NotePad 1.0 (1989)(David Spencer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "David Spencer"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ladspaman",
+  "title": "LADSPAMan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LADSPAMan"
+    ],
+    "dumps": [
+      {
+        "name": "LADSPAMan (FR) 0.24 (2012)(The Really Small Software Company).zip",
+        "format": "zip",
+        "size": 64340,
+        "crc32": "a6e86755",
+        "sha1": "c86489c77aeb7769339b69adda2af8b5cd833d43",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LADSPAMan (FR) 0.24 (2012)(The Really Small Software Company).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "The Really Small Software Company",
+  "tags": [
+    "freeware"
+  ]
+}

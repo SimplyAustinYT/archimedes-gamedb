@@ -1,0 +1,50 @@
+{
+  "id": "risc-os-documents-1989",
+  "title": "RISC OS Documents 1989",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISC OS Documents (1989)(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f796c43f",
+        "sha1": "26d38a1405ea7edfadf34f71f2a8cbe94b60143e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RISC OS Documents (1989)(Acorn Computers).adf",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1989,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "source-code"
+  ]
+}

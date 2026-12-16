@@ -1,0 +1,51 @@
+{
+  "id": "vdularge",
+  "title": "VDULarge",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "VDULarge (FR) 0.02 (2018)(nemo).zip",
+        "format": "zip",
+        "size": 2253,
+        "crc32": "76735337",
+        "sha1": "02be1b35e261d5c9cd0297da7a5378421eb28e91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VDULarge (FR) 0.02 (2018)(nemo).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2018,
+  "publisher": "nemo",
+  "tags": [
+    "freeware"
+  ]
+}

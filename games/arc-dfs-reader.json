@@ -1,0 +1,62 @@
+{
+  "id": "arc-dfs-reader",
+  "title": "Arc-DFS Reader",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DFSReader"
+    ],
+    "dumps": [
+      {
+        "name": "Arc-DFS Reader 1 (1988)(Richard Averill).zip",
+        "format": "zip",
+        "size": 17200,
+        "crc32": "e22828a3",
+        "sha1": "63ae43cd20b494fac06882f98b1c335d1034b3d7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Arc-DFS Reader 2.01c (1989)(Richard Averill).zip",
+        "format": "zip",
+        "size": 13844,
+        "crc32": "a3526ab9",
+        "sha1": "007a332c0c0b74fab9c3e0b74847214b65197688",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Arc-DFS Reader 1 (1988)(Richard Averill).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Richard Averill"
+}

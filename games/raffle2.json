@@ -1,0 +1,53 @@
+{
+  "id": "raffle2",
+  "title": "Raffle2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Raffle2"
+    ],
+    "dumps": [
+      {
+        "name": "Raffle2 (FR) 2.00 (2009)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 149586,
+        "crc32": "33aabb5b",
+        "sha1": "e1ce31e5a283878ebbff4f814381afec900cf58b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Raffle2 (FR) 2.00 (2009)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2009,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

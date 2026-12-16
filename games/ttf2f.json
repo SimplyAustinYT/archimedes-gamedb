@@ -1,0 +1,53 @@
+{
+  "id": "ttf2f",
+  "title": "TTF2f",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TTF2f"
+    ],
+    "dumps": [
+      {
+        "name": "TTF2f (FR) 0.04 (2011)(J M Bell).zip",
+        "format": "zip",
+        "size": 359850,
+        "crc32": "380cc971",
+        "sha1": "f0a5cc6286ddbd68d38393ef525ac322905f26a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TTF2f (FR) 0.04 (2011)(J M Bell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2011,
+  "publisher": "J M Bell",
+  "tags": [
+    "freeware"
+  ]
+}

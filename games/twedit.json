@@ -1,0 +1,49 @@
+{
+  "id": "twedit",
+  "title": "TwEdit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TwEdit"
+    ],
+    "dumps": [
+      {
+        "name": "TwEdit 1.02 (1991)(Jens H Ovesen).zip",
+        "format": "zip",
+        "size": 18962,
+        "crc32": "5845d6cd",
+        "sha1": "345a59b7d6e239050f50d01262cbfef6cea91f6b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TwEdit 1.02 (1991)(Jens H Ovesen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Jens H Ovesen"
+}

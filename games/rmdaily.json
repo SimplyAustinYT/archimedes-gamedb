@@ -1,0 +1,53 @@
+{
+  "id": "rmdaily",
+  "title": "RMDaily",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RMDaily"
+    ],
+    "dumps": [
+      {
+        "name": "RMDaily (FR) 1.10 (1990)(Joe Abley).zip",
+        "format": "zip",
+        "size": 2226,
+        "crc32": "29534cbf",
+        "sha1": "1e69e56bbd357dabfc6e9ee790f1f4141e58de09",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RMDaily (FR) 1.10 (1990)(Joe Abley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Joe Abley",
+  "tags": [
+    "freeware"
+  ]
+}

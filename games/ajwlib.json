@@ -1,0 +1,65 @@
+{
+  "id": "ajwlib",
+  "title": "AJWLib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AJWLib (FR) 2.10 (2003)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 16693,
+        "crc32": "27a80869",
+        "sha1": "9daf262a980e1bbd47d7d4def80fe2df2d8df218",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AJWLib (FR) 2.10 - Source Code (2003)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 34712,
+        "crc32": "6f1a97bf",
+        "sha1": "63d2767465c1ee20fac47b00e612b9682e5dfc68",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AJWLib (FR) 2.10 (2003)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

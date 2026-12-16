@@ -1,0 +1,121 @@
+{
+  "id": "ghostscript",
+  "title": "GhostScript",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GS"
+    ],
+    "dumps": [
+      {
+        "name": "GhostScript (FR) 2.2 Arc-2 ()().zip",
+        "format": "zip",
+        "size": 354609,
+        "crc32": "17c72a76",
+        "sha1": "687557d3b0b07024ce82175680add643e9c34bbe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GhostScript (FR) 2.2 Arc-2 Extras ()().zip",
+        "format": "zip",
+        "size": 252769,
+        "crc32": "1cb3c2eb",
+        "sha1": "aa75cdc10079b626de3cd0a9877f1459fbf4700c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GhostScript (FR) 2.2 Arc-2 Fonts 1 ()().zip",
+        "format": "zip",
+        "size": 617482,
+        "crc32": "9408be23",
+        "sha1": "a04b22d9e94126cd18cf8cabdc1cfba7b80233ce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GhostScript (FR) 2.2 Arc-2 Fonts 2 ()().zip",
+        "format": "zip",
+        "size": 619336,
+        "crc32": "7a08e0d9",
+        "sha1": "5c96597bd4104b5d242cb890bcd0243e1a050d60",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GhostScript (FR) 8.54-1.04 (2006)(Martin Wurthner et al).zip",
+        "format": "zip",
+        "size": 12424705,
+        "crc32": "3c4df0c2",
+        "sha1": "b8f96fb58778c398048c9057d527e0189beb2e29",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GhostScript (FR) 8.54-1.05 (2010)(Martin Wurthner et al).zip",
+        "format": "zip",
+        "size": 12566784,
+        "crc32": "97029f08",
+        "sha1": "2d7200bd8ccb64ee0d43c00814d21b1451b3d1d2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GhostScript (FR) 2.2 Arc-2 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

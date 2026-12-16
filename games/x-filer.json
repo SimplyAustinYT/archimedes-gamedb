@@ -1,0 +1,67 @@
+{
+  "id": "x-filer",
+  "title": "X-Filer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!X-Filer"
+    ],
+    "dumps": [
+      {
+        "name": "X-Filer (FR) 1.00 (1996)(Spidersoft).zip",
+        "format": "zip",
+        "size": 8547,
+        "crc32": "c53a7221",
+        "sha1": "5cb7c0b3c2b2cdc868293b5e4f4d47a70d8a1520",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "X-Filer (FR) 1.14 (1996)(Spidersoft).zip",
+        "format": "zip",
+        "size": 13311,
+        "crc32": "b8e85389",
+        "sha1": "41cf15fdceee155e678e02da8f0116a1c97aa60c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: X-Filer (FR) 1.00 (1996)(Spidersoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Spidersoft",
+  "tags": [
+    "freeware"
+  ]
+}

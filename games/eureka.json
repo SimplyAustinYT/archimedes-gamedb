@@ -1,0 +1,75 @@
+{
+  "id": "eureka",
+  "title": "Eureka",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Eureka"
+    ],
+    "dumps": [
+      {
+        "name": "Eureka 1.00 (1992)(Longman Logotron).zip",
+        "format": "zip",
+        "size": 378655,
+        "crc32": "b33e7514",
+        "sha1": "339bb56bf7db6fdec3ba6317bc602c709fbccdb6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Eureka 2.00f (1993)(Longman Logotron).zip",
+        "format": "zip",
+        "size": 789912,
+        "crc32": "66c41395",
+        "sha1": "b82ea6b88d504fae24b4a9f49121e10bba0e6c66",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Eureka 3.00 (1994)(Longman Logotron).zip",
+        "format": "zip",
+        "size": 649231,
+        "crc32": "8c9fe558",
+        "sha1": "63a9820837ecd19a59dd60b59e1650373d6b0cfb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Eureka 1.00 (1992)(Longman Logotron).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Longman Logotron"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "float-steve-fryatt",
+  "title": "Float (Steve Fryatt)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Float"
+    ],
+    "dumps": [
+      {
+        "name": "Float (FR) 1.01 (2017)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 71245,
+        "crc32": "e4234a93",
+        "sha1": "de03dd2cda566c66c2ee7cbdb62db89b4fbbfc32",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Float (FR) 1.01 - Source Code (2017)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 64956,
+        "crc32": "268b2539",
+        "sha1": "e5aca4e37f221f526cc69ce2dafe835229742778",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Float (FR) 1.01 (2017)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2017,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

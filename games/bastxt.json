@@ -1,0 +1,62 @@
+{
+  "id": "bastxt",
+  "title": "BasTxt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BasTxt"
+    ],
+    "dumps": [
+      {
+        "name": "BasTxt 0.84 (1989)(Philip Colmer).zip",
+        "format": "zip",
+        "size": 22169,
+        "crc32": "dd1b3cbf",
+        "sha1": "667fa56b7bae8f40b456119fb4d1af9f2bb69513",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BasTxt 1.06 (1990)(Philip Colmer).zip",
+        "format": "zip",
+        "size": 11671,
+        "crc32": "572c1e67",
+        "sha1": "14b32cd5cdbbb101855c34478ad2653b7b1a4f5c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BasTxt 0.84 (1989)(Philip Colmer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Philip Colmer"
+}

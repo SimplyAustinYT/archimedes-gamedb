@@ -1,0 +1,47 @@
+{
+  "id": "tracker-convertor",
+  "title": "Tracker Convertor",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TrackConv"
+    ],
+    "dumps": [
+      {
+        "name": "Tracker Convertor 3.00 ()(Chris Davis).zip",
+        "format": "zip",
+        "size": 101561,
+        "crc32": "4006690a",
+        "sha1": "f5c3d0c5950f7b30c0432770eff7deea688b025f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tracker Convertor 3.00 ()(Chris Davis).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

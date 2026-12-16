@@ -1,0 +1,53 @@
+{
+  "id": "amftable",
+  "title": "AMFTable",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AMFTable"
+    ],
+    "dumps": [
+      {
+        "name": "AMFTable (FR) 1.10 (1991)(AMFsoft).zip",
+        "format": "zip",
+        "size": 16695,
+        "crc32": "cb2d72d7",
+        "sha1": "3be7e1483c683d7eb569593da86856f5b5b586e9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AMFTable (FR) 1.10 (1991)(AMFsoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "AMFsoft",
+  "tags": [
+    "freeware"
+  ]
+}

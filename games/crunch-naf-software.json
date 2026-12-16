@@ -1,0 +1,49 @@
+{
+  "id": "crunch-naf-software",
+  "title": "Crunch (NaF Software)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Crunch"
+    ],
+    "dumps": [
+      {
+        "name": "Crunch 1.01 (1989)(NaF Software).zip",
+        "format": "zip",
+        "size": 17591,
+        "crc32": "0cbeb804",
+        "sha1": "34c4f4d6c063369d5cf236ea49dd36a3b18f45b6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Crunch 1.01 (1989)(NaF Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "NaF Software"
+}

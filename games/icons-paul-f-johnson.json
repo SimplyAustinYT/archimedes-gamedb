@@ -1,0 +1,50 @@
+{
+  "id": "icons-paul-f-johnson",
+  "title": "Icons (Paul F Johnson)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Icons (FR) ()(Paul F Johnson).zip",
+        "format": "zip",
+        "size": 151352,
+        "crc32": "3d7aac3e",
+        "sha1": "0e61f2db02ef88a8e1548db3072d2910a2248a29",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Icons (FR) ()(Paul F Johnson).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme",
+    "freeware"
+  ]
+}

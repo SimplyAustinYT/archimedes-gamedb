@@ -1,0 +1,53 @@
+{
+  "id": "dak",
+  "title": "DAK",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DAK"
+    ],
+    "dumps": [
+      {
+        "name": "DAK (FR) 1.00 (1999)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 5819,
+        "crc32": "9299589c",
+        "sha1": "043d0ec76f02a9c3b430762a1f943828518cdebd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DAK (FR) 1.00 (1999)(Stefan Bellon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Stefan Bellon",
+  "tags": [
+    "freeware"
+  ]
+}

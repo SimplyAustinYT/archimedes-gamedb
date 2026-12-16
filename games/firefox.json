@@ -1,0 +1,77 @@
+{
+  "id": "firefox",
+  "title": "Firefox",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Firefox (FR) 2.0.0.22pre-2 ()(Peter Naulls et al)(Requires UnixHome).zip",
+        "format": "zip",
+        "size": 10503470,
+        "crc32": "20797377",
+        "sha1": "4fd59e02427732cc9dc99d09418fbf867457f79e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Firefox (FR) beta4 (2005)(Peter Naulls et al)(Requires UnixHome).zip",
+        "format": "zip",
+        "size": 9885541,
+        "crc32": "0f543046",
+        "sha1": "880ffd3e0e8655caeedf60f3079ab54490259c04",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Firefox (FR) beta5-WIP (2005)(Peter Naulls et al)(Requires UnixHome).zip",
+        "format": "zip",
+        "size": 9799299,
+        "crc32": "312a328f",
+        "sha1": "8192286bca8bb5a377f5c59631c7abbd3dd631c3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Firefox (FR) 2.0.0.22pre-2 ()(Peter Naulls et al)(Requires UnixHome).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

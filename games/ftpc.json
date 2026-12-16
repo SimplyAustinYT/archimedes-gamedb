@@ -1,0 +1,165 @@
+{
+  "id": "ftpc",
+  "title": "FTPc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FTPc"
+    ],
+    "dumps": [
+      {
+        "name": "FTPc (FR) 1.19 (1999)(Colin Granville).zip",
+        "format": "zip",
+        "size": 104172,
+        "crc32": "cf7484e4",
+        "sha1": "f09ac2bccd0ade2c073b134b1b666f7a4ae2867a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FTPc (FR) 1.23 (2000)(Colin Granville).zip",
+        "format": "zip",
+        "size": 100470,
+        "crc32": "b70094c6",
+        "sha1": "8ff012bb330833781b9c41df4f1dd6255a05f6bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FTPc (FR) 1.24 (2000)(Colin Granville).zip",
+        "format": "zip",
+        "size": 102914,
+        "crc32": "e39da8f5",
+        "sha1": "e93708cae465e20e1a1f9707753d9ed20125014e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FTPc (FR) 1.37 (2001)(Colin Granville).zip",
+        "format": "zip",
+        "size": 137976,
+        "crc32": "1480a3aa",
+        "sha1": "3ab6ae97d138155c2c91958eabf684035b09f613",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FTPc (FR) 1.40 (2003)(Colin Granville).zip",
+        "format": "zip",
+        "size": 165839,
+        "crc32": "0c7f3c28",
+        "sha1": "32c727b4637b611ea46a7fd7cc1845eaa4ce03ed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FTPc (FR) 1.41 (2003)(Colin Granville).zip",
+        "format": "zip",
+        "size": 184632,
+        "crc32": "40328703",
+        "sha1": "80b8e09a579d7d7a7e724aaf0c529bc6300d2469",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FTPc (FR) 1.54 (2017)(Colin Granville).zip",
+        "format": "zip",
+        "size": 231252,
+        "crc32": "94b13256",
+        "sha1": "f4e40413994ca63e5e41e70b6fe3abdb9dc4af7a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FTPc (FR) 1.55 ()(Colin Granville)(Requires acornssl).zip",
+        "format": "zip",
+        "size": 240572,
+        "crc32": "36c85657",
+        "sha1": "43bbca14a374be1d8966a777ebc9d7ceb1688e98",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FTPc (FR) 1.56 ()(Colin Granville)(Requires acornssl).zip",
+        "format": "zip",
+        "size": 231689,
+        "crc32": "6d1e2022",
+        "sha1": "7d03e71fab5eea1ba6de932e737118bfec8dbd30",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FTPc (FR) 1.19 (1999)(Colin Granville).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Colin Granville",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "cashbook",
+  "title": "CashBook",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CashBook"
+    ],
+    "dumps": [
+      {
+        "name": "CashBook (FR) 1.44 (2021)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 339414,
+        "crc32": "fa667f5e",
+        "sha1": "31fe915c05e60cb72ed9c42d08dbb9c5331bef6b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CashBook (FR) 1.44 - Source Code (2021)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 551771,
+        "crc32": "1be87e48",
+        "sha1": "2e240be3b4765f3fe5200a4a1f8e379df9777fb8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CashBook (FR) 1.44 (2021)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

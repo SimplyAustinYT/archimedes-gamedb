@@ -1,0 +1,62 @@
+{
+  "id": "schema",
+  "title": "Schema",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!sch123"
+    ],
+    "dumps": [
+      {
+        "name": "Schema 1.18 (1991)(Colin Ross Malone).zip",
+        "format": "zip",
+        "size": 659221,
+        "crc32": "6078f456",
+        "sha1": "ad644d2df8cee045cec3e5121ccaceba77498474",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Schema 1.20 (1992)(Colin Ross Malone).zip",
+        "format": "zip",
+        "size": 496016,
+        "crc32": "f58fbf9a",
+        "sha1": "774a46cf25245a47b65583f8ee8b3c34f2a87ed3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Schema 1.18 (1991)(Colin Ross Malone).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Colin Ross Malone"
+}

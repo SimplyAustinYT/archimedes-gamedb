@@ -1,0 +1,53 @@
+{
+  "id": "subversion",
+  "title": "Subversion",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SVN"
+    ],
+    "dumps": [
+      {
+        "name": "Subversion (FR) 1.4.4 (2007)(Alex Waugh et al).zip",
+        "format": "zip",
+        "size": 2278897,
+        "crc32": "39d7acef",
+        "sha1": "29cf8cab5f1d813961dae2d91183ce7c612c2f1d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Subversion (FR) 1.4.4 (2007)(Alex Waugh et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Alex Waugh et al",
+  "tags": [
+    "freeware"
+  ]
+}

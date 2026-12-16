@@ -1,0 +1,53 @@
+{
+  "id": "filelog",
+  "title": "FileLog",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Here"
+    ],
+    "dumps": [
+      {
+        "name": "FileLog (FR) (2000)(KiwiSoft).zip",
+        "format": "zip",
+        "size": 23012,
+        "crc32": "714ac050",
+        "sha1": "69f6bf33d8e7d2f7f71269220303cc5b38777396",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileLog (FR) (2000)(KiwiSoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "KiwiSoft",
+  "tags": [
+    "freeware"
+  ]
+}

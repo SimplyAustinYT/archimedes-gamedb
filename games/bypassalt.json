@@ -1,0 +1,51 @@
+{
+  "id": "bypassalt",
+  "title": "BypassAlt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!System"
+    ],
+    "dumps": [
+      {
+        "name": "BypassAlt (FR) ()()(Requres RISC OS 3.5 or later).zip",
+        "format": "zip",
+        "size": 3917,
+        "crc32": "f9d6cbcf",
+        "sha1": "b9b323f9240d4221291eccffa18749f35443d8f9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BypassAlt (FR) ()()(Requres RISC OS 3.5 or later).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

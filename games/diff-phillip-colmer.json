@@ -1,0 +1,49 @@
+{
+  "id": "diff-phillip-colmer",
+  "title": "Diff (Phillip Colmer)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Diff"
+    ],
+    "dumps": [
+      {
+        "name": "Diff 0.03 (1989)(Phillip Colmer).zip",
+        "format": "zip",
+        "size": 31690,
+        "crc32": "9b4fb6a7",
+        "sha1": "3270c441de00aa60e874f060696108a8e6cb3adf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Diff 0.03 (1989)(Phillip Colmer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Phillip Colmer"
+}

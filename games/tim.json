@@ -1,0 +1,53 @@
+{
+  "id": "tim",
+  "title": "Tim",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tim"
+    ],
+    "dumps": [
+      {
+        "name": "Tim (FR) 1.01 (1992)(Tim Browse).zip",
+        "format": "zip",
+        "size": 127795,
+        "crc32": "1df9a75f",
+        "sha1": "2934259d403cfd24d3e62c785b3975f4c8cd6876",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tim (FR) 1.01 (1992)(Tim Browse).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Tim Browse",
+  "tags": [
+    "freeware"
+  ]
+}

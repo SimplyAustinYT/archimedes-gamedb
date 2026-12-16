@@ -1,0 +1,53 @@
+{
+  "id": "tabbit",
+  "title": "Tabbit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tabbit"
+    ],
+    "dumps": [
+      {
+        "name": "Tabbit (FR) 1.21 (1998)(H Bazley).zip",
+        "format": "zip",
+        "size": 29024,
+        "crc32": "7e15cbc9",
+        "sha1": "1edc1acff78ecbb7949009f833c75e6a0e2d68c2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tabbit (FR) 1.21 (1998)(H Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "H Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

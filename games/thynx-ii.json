@@ -1,0 +1,49 @@
+{
+  "id": "thynx-ii",
+  "title": "Thynx II",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Thynx2"
+    ],
+    "dumps": [
+      {
+        "name": "Thynx II 2.02 (1992)(Thinkpix Systems).zip",
+        "format": "zip",
+        "size": 20897,
+        "crc32": "8b3a3472",
+        "sha1": "f89fd5a6feb1fd1a4cf15c4a5d757e50a68f5b38",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Thynx II 2.02 (1992)(Thinkpix Systems).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Thinkpix Systems"
+}

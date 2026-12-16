@@ -1,0 +1,51 @@
+{
+  "id": "tdb",
+  "title": "tdb",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "tdb (FR) 1.0.6 (2003)(Srefan Bellon et al).zip",
+        "format": "zip",
+        "size": 348086,
+        "crc32": "e568abfd",
+        "sha1": "34c4251c336d59d7da600352f968e5d11b54d01b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: tdb (FR) 1.0.6 (2003)(Srefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Srefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

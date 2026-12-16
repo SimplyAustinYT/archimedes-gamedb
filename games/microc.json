@@ -1,0 +1,51 @@
+{
+  "id": "microc",
+  "title": "MicroC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!microC"
+    ],
+    "dumps": [
+      {
+        "name": "MicroC (FR) ()(Henrik Bjerregaard Pederson & Herbert Schildt).zip",
+        "format": "zip",
+        "size": 25417,
+        "crc32": "468337e0",
+        "sha1": "166f1f58cbdd2ff45bab5cdeb56c052bf1e310df",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MicroC (FR) ()(Henrik Bjerregaard Pederson & Herbert Schildt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

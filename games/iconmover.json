@@ -1,0 +1,53 @@
+{
+  "id": "iconmover",
+  "title": "IconMover",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "IconMover (FR) 1.06 (2020)(nemo).zip",
+        "format": "zip",
+        "size": 1936,
+        "crc32": "d82ecf1e",
+        "sha1": "ca0503be8fc9dd0fbc910de5059282943f91bc1b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IconMover (FR) 1.06 (2020)(nemo).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "nemo",
+  "tags": [
+    "freeware"
+  ]
+}

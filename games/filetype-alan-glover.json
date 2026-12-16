@@ -1,0 +1,49 @@
+{
+  "id": "filetype-alan-glover",
+  "title": "FileType (Alan Glover)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileType"
+    ],
+    "dumps": [
+      {
+        "name": "FileType 1.04 (1990)(Alan Glover).zip",
+        "format": "zip",
+        "size": 4204,
+        "crc32": "bf03802b",
+        "sha1": "0951a708bde6af5f9a53702b91f6b2c61c0a9591",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileType 1.04 (1990)(Alan Glover).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Alan Glover"
+}

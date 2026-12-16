@@ -1,0 +1,88 @@
+{
+  "id": "vkiller",
+  "title": "VKiller",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VKiller"
+    ],
+    "dumps": [
+      {
+        "name": "VKiller 1.10 (1990)(Richard K Lloyd).zip",
+        "format": "zip",
+        "size": 15040,
+        "crc32": "c6bbf37b",
+        "sha1": "650a1f216b88efcb6d40e6a86ebf2138f10c6ae3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VKiller 1.20 (1990)(Richard K Lloyd).zip",
+        "format": "zip",
+        "size": 16749,
+        "crc32": "898fde64",
+        "sha1": "f45f6986479c87ce05b59919b2d2923139d13673",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VKiller 2.00 (1991)(Richard K Lloyd).zip",
+        "format": "zip",
+        "size": 71793,
+        "crc32": "d1255c17",
+        "sha1": "6ebd95bd65dbf06caceab68edcadbc293a84bf29",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VKiller 2.30 (1991)(Richard K Lloyd).zip",
+        "format": "zip",
+        "size": 53249,
+        "crc32": "47946620",
+        "sha1": "4f6a1ca379b81e059731a278e173f28afab4e4c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VKiller 1.10 (1990)(Richard K Lloyd).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Richard K Lloyd"
+}

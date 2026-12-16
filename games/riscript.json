@@ -1,0 +1,49 @@
+{
+  "id": "riscript",
+  "title": "RiScript",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RISCript"
+    ],
+    "dumps": [
+      {
+        "name": "RiScript 2.02 (1994)(Roeland van den Bos & Jeroen Medema).zip",
+        "format": "zip",
+        "size": 219455,
+        "crc32": "6b292ee4",
+        "sha1": "c89203e4cd22ef05ca31774dc255d8d23ccaa0f4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiScript 2.02 (1994)(Roeland van den Bos & Jeroen Medema).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Roeland van den Bos & Jeroen Medema"
+}

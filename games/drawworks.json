@@ -1,0 +1,66 @@
+{
+  "id": "drawworks",
+  "title": "DrawWorks",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "DrawWorks Third Millienium 3.06 (2001)(iSV)(Requires Millenium).iso.zip: DrawWorks Third Millienium 3.06 (2001)(iSV)(Requires Millenium.iso",
+        "format": "iso",
+        "size": 24557568,
+        "crc32": "4d16efbe",
+        "sha1": "30558bf4b29d35260d36b98cccfa240477853b26",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      },
+      {
+        "name": "DrawWorks XL (FR) 4.64 (2015)(3QD Developments).zip",
+        "format": "zip",
+        "size": 5545363,
+        "crc32": "a0c96deb",
+        "sha1": "0e0ca7327c0e0187b9d39394e4e11a93f6ff40cb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawWorks Third Millienium 3.06 (2001)(iSV)(Requires Millenium).iso.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "iSV",
+  "tags": [
+    "cd-rom",
+    "freeware"
+  ]
+}

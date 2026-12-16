@@ -1,0 +1,49 @@
+{
+  "id": "timeplan",
+  "title": "TimePlan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TimePlan"
+    ],
+    "dumps": [
+      {
+        "name": "TimePlan 0.5 Beta (1992)(Ben F Jameson).zip",
+        "format": "zip",
+        "size": 51271,
+        "crc32": "6fe1cad8",
+        "sha1": "a824b2007dc9cac235f4bdb91a8a5eabdda5d1db",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TimePlan 0.5 Beta (1992)(Ben F Jameson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Ben F Jameson"
+}

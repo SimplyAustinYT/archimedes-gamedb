@@ -1,0 +1,47 @@
+{
+  "id": "drawstrip",
+  "title": "DrawStrip",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawStrip"
+    ],
+    "dumps": [
+      {
+        "name": "DrawStrip ()(C T Stretch).zip",
+        "format": "zip",
+        "size": 12057,
+        "crc32": "8fe5a6dd",
+        "sha1": "f9ecbe6dd5902a20e0ce9c3b55c5464223bd9e82",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawStrip ()(C T Stretch).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "gnucalc",
+  "title": "GnuCalc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GnuCalc"
+    ],
+    "dumps": [
+      {
+        "name": "GnuCalc (FR) 1.00 (1990)(Sandy the Walrus & Natasha K).zip",
+        "format": "zip",
+        "size": 10000,
+        "crc32": "60469c3a",
+        "sha1": "d941903c124d9b597b790f7376181a03bb96ae60",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GnuCalc (FR) 1.00 (1990)(Sandy the Walrus & Natasha K).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Sandy the Walrus & Natasha K",
+  "tags": [
+    "freeware"
+  ]
+}

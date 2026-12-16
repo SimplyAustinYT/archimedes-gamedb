@@ -1,0 +1,67 @@
+{
+  "id": "analog",
+  "title": "Analog",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Analog"
+    ],
+    "dumps": [
+      {
+        "name": "Analog (FR) 5.31-sb1 (2003)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 955017,
+        "crc32": "0245c931",
+        "sha1": "e1763d8739a2c68d054762deceace90a82a8285a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Analog (FR) 5.31-sb1 - Source Code (2003)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 341263,
+        "crc32": "874ce153",
+        "sha1": "fd234e1247a3b2926fd06365c2f3a10332b4d8e0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Analog (FR) 5.31-sb1 (2003)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

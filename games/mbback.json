@@ -1,0 +1,53 @@
+{
+  "id": "mbback",
+  "title": "MBBack",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MBBack"
+    ],
+    "dumps": [
+      {
+        "name": "MBBack (FR) 2.11 (2013)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 188605,
+        "crc32": "fd3de9a4",
+        "sha1": "4efcb71935d6c114405a1a166a478bc70bca0093",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MBBack (FR) 2.11 (2013)(Martin Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2013,
+  "publisher": "Martin Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

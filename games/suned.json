@@ -1,0 +1,65 @@
+{
+  "id": "suned",
+  "title": "SunEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SunEd (FR) 2.33 (2018)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 24363,
+        "crc32": "6bc99d94",
+        "sha1": "73cfdbb448a7ea377914decc86003e9e97376bb6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SunEd (FR) 2.33 - Source Code (2018)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 37924,
+        "crc32": "ea90a98f",
+        "sha1": "84eb3cdae3ad5685a45df8f00b4cae6436c40963",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SunEd (FR) 2.33 (2018)(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2018,
+  "publisher": "Jeffrey Lee",
+  "tags": [
+    "freeware"
+  ]
+}

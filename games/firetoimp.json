@@ -1,0 +1,53 @@
+{
+  "id": "firetoimp",
+  "title": "FireToImp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FireToImp"
+    ],
+    "dumps": [
+      {
+        "name": "FireToImp (FR) 1.31 (2003)(Harriet Bazley).zip",
+        "format": "zip",
+        "size": 18700,
+        "crc32": "2b9e3760",
+        "sha1": "ae95d60db650970a2bf3935fa0ac23eaecb007d3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FireToImp (FR) 1.31 (2003)(Harriet Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Harriet Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

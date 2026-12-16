@@ -1,0 +1,53 @@
+{
+  "id": "splitmpeg",
+  "title": "SplitMPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe1st"
+    ],
+    "dumps": [
+      {
+        "name": "SplitMPEG (FR) 2.0 1.06 (1995)(Søren Lange & Henrik Bjerregaard Pedersen).zip",
+        "format": "zip",
+        "size": 101927,
+        "crc32": "652d9c40",
+        "sha1": "392e8cac246c5abd689fed7a08554899e3466793",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SplitMPEG (FR) 2.0 1.06 (1995)(Søren Lange & Henrik Bjerregaard Pedersen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Søren Lange & Henrik Bjerregaard Pedersen",
+  "tags": [
+    "freeware"
+  ]
+}

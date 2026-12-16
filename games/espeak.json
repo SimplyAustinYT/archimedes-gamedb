@@ -1,0 +1,53 @@
+{
+  "id": "espeak",
+  "title": "eSpeak",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "eSpeak (FR) 3.50 (2016)(Marrin Avison).zip",
+        "format": "zip",
+        "size": 1081711,
+        "crc32": "aba79a16",
+        "sha1": "7fd715455108030c6722539fa137d8d104148109",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: eSpeak (FR) 3.50 (2016)(Marrin Avison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2016,
+  "publisher": "Marrin Avison",
+  "tags": [
+    "freeware"
+  ]
+}

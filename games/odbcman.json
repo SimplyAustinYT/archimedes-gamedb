@@ -1,0 +1,67 @@
+{
+  "id": "odbcman",
+  "title": "ODBCMan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "ODBCMan (FR) 0.72 - (2008)(The Really Small Software Company).zip",
+        "format": "zip",
+        "size": 83713,
+        "crc32": "be62f34e",
+        "sha1": "5e1080b92d690289db4317bc3cc570491b5022bf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ODBCMan (FR) 0.73 - (2016)(The Really Small Software Company).zip",
+        "format": "zip",
+        "size": 82801,
+        "crc32": "86689729",
+        "sha1": "c589dc2dccacc17a091d86229c47462ca749ea04",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ODBCMan (FR) 0.72 - (2008)(The Really Small Software Company).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "The Really Small Software Company",
+  "tags": [
+    "freeware"
+  ]
+}

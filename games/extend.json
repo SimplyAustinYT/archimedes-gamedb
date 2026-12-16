@@ -1,0 +1,49 @@
+{
+  "id": "extend",
+  "title": "Extend",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Extend"
+    ],
+    "dumps": [
+      {
+        "name": "Extend 0.00 (1997)(Phil Norman).zip",
+        "format": "zip",
+        "size": 6046,
+        "crc32": "1ca8529b",
+        "sha1": "cc6fd453c19d840156f4ce457a37b9a06f9699aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Extend 0.00 (1997)(Phil Norman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Phil Norman"
+}

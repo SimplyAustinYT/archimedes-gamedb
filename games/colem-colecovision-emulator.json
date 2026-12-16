@@ -1,0 +1,81 @@
+{
+  "id": "colem-colecovision-emulator",
+  "title": "ColEm (ColecoVision emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ColEm"
+    ],
+    "dumps": [
+      {
+        "name": "ColEm (FR) 0.1 (1998)(David McEwan et al).zip",
+        "format": "zip",
+        "size": 72567,
+        "crc32": "e69b5e86",
+        "sha1": "2a8caca97512234a1f6120c7f3f4109cf0965a77",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ColEm (FR) 1.02 (1998)(David McEwen).zip",
+        "format": "zip",
+        "size": 90717,
+        "crc32": "3b43673c",
+        "sha1": "10ca5aca30663956486d5a0847cd8afaa2d7cca7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ColEm (FR) 1.15 (2000)(David McEwen).zip",
+        "format": "zip",
+        "size": 88848,
+        "crc32": "ccda9841",
+        "sha1": "d2f1f8e50a9180a662593777963ce4c2c8d78b83",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ColEm (FR) 0.1 (1998)(David McEwan et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David McEwan et al",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "nettle",
+  "title": "Nettle",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArcLib"
+    ],
+    "dumps": [
+      {
+        "name": "Nettle (FR) 0.1302 (2001)(Archifishal Software).zip",
+        "format": "zip",
+        "size": 71107,
+        "crc32": "6ad83633",
+        "sha1": "7072f0dac725628239af1b2163551efece10e133",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Nettle (FR) 0.2000r (2001)(Nettle Developers).zip",
+        "format": "zip",
+        "size": 100598,
+        "crc32": "513f3e1b",
+        "sha1": "3fe97601beaf0839411d4ccf59c575f0ac92ee10",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Nettle (FR) 0.2010r (2001)(Nettle Developers).zip",
+        "format": "zip",
+        "size": 118907,
+        "crc32": "28af03b5",
+        "sha1": "fbcb96364215f792ec4eeb3bf7a9c99b459c67a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Nettle (FR) 0.2020r (2002)(Nettle Developers).zip",
+        "format": "zip",
+        "size": 135647,
+        "crc32": "807b8bb2",
+        "sha1": "3b26c081822c85d4d7bcc005bec426338559276b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Nettle (FR) 0.2032r (2002)(Nettle Developers).zip",
+        "format": "zip",
+        "size": 94521,
+        "crc32": "1754ecb4",
+        "sha1": "0e98ea6cbaa38bc61f7c365cb1a37571e9cf186c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Nettle (FR) 0.2040r (2003)(Nettle Developers).zip",
+        "format": "zip",
+        "size": 100144,
+        "crc32": "e5a93f2d",
+        "sha1": "79463fccb19cafa5e90bdf350d474bc46bd4be84",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Nettle (FR) 0.2042r (2004)(Nettle Developers).zip",
+        "format": "zip",
+        "size": 108099,
+        "crc32": "a42e1ffa",
+        "sha1": "086af21269fe56f3e404ceb662ff82bcd0f3ff1b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Nettle (FR) 0.2042r - Source Code (2004)(Nettle Developers).zip",
+        "format": "zip",
+        "size": 199441,
+        "crc32": "ff10f3bd",
+        "sha1": "3353a4cbc8f0d5da5a193c7570832d88ca4a9cbf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Nettle (FR) 0.2043b (2010)(Nettle Developers).zip",
+        "format": "zip",
+        "size": 122361,
+        "crc32": "9ce7f9f1",
+        "sha1": "f7e73a2038f9731a3275fa9cb6fe52d38ec55fa8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Nettle (FR) 0.2043b - Source Code (2010)(Nettle Developers).zip",
+        "format": "zip",
+        "size": 214500,
+        "crc32": "f2aa8ca0",
+        "sha1": "0e045506acaaf16622e62b3b1cdd61cae5c315b7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Nettle (FR) 0.1302 (2001)(Archifishal Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Archifishal Software",
+  "tags": [
+    "freeware"
+  ]
+}

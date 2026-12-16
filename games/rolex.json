@@ -1,0 +1,50 @@
+{
+  "id": "rolex",
+  "title": "Rolex",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Rolex"
+    ],
+    "dumps": [
+      {
+        "name": "Rolex ()(Seany).zip",
+        "format": "zip",
+        "size": 2074,
+        "crc32": "1cacf850",
+        "sha1": "980949ba305945fc662862644ce4e7db97881d9e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Rolex ()(Seany).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "novelty"
+  ]
+}

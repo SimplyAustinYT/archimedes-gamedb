@@ -1,0 +1,48 @@
+{
+  "id": "rhapsody-2",
+  "title": "Rhapsody 2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Config"
+    ],
+    "dumps": [
+      {
+        "name": "Rhapsody 2 1.23 (1991)().zip",
+        "format": "zip",
+        "size": 319593,
+        "crc32": "c52b09a3",
+        "sha1": "55e3ac95762aa03dc5a2d90e17121ead3d863616",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Rhapsody 2 1.23 (1991)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991
+}

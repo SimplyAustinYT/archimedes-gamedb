@@ -1,0 +1,53 @@
+{
+  "id": "scaler",
+  "title": "Scaler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Scaler"
+    ],
+    "dumps": [
+      {
+        "name": "Scaler (FR) 1.00 (1991)(Nick Jarman).zip",
+        "format": "zip",
+        "size": 5065,
+        "crc32": "7a9cb368",
+        "sha1": "f5225b937c77e975b0f82dc954b27743055a99a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Scaler (FR) 1.00 (1991)(Nick Jarman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Nick Jarman",
+  "tags": [
+    "freeware"
+  ]
+}

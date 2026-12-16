@@ -1,0 +1,49 @@
+{
+  "id": "spyglass",
+  "title": "SpyGlass",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SpyGlass"
+    ],
+    "dumps": [
+      {
+        "name": "SpyGlass 1.0 (1991)(David Spencer).zip",
+        "format": "zip",
+        "size": 5228,
+        "crc32": "b987e3f6",
+        "sha1": "7f391c3be53a34c77a9641442103fa14df92e80c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SpyGlass 1.0 (1991)(David Spencer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "David Spencer"
+}

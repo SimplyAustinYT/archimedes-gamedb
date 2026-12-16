@@ -1,0 +1,81 @@
+{
+  "id": "fmsx-msx-msx2-msx2-emulator",
+  "title": "Fmsx (MSX-MSX2-MSX2+ emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fmsx"
+    ],
+    "dumps": [
+      {
+        "name": "Fmsx (FR) 0.12-1.5 (1998)(Marat Fayzullin & David McEwen).zip",
+        "format": "zip",
+        "size": 275985,
+        "crc32": "052e48fa",
+        "sha1": "8838ad7ddf1dafafcebbab3f23f7b907565cf475",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fmsx (FR) 0.25 (1998)(Marat Fayzullin & David McEwen).zip",
+        "format": "zip",
+        "size": 361846,
+        "crc32": "528ddbba",
+        "sha1": "4697a391bbd4d2422ec06f76da2b411f7d477620",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fmsx (FR) 2.0 beta (1999)(Marat Fayzullin & David McEwen).zip",
+        "format": "zip",
+        "size": 382329,
+        "crc32": "4a32c16b",
+        "sha1": "7a9d364014d3e574edef99dba93d655faa306820",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fmsx (FR) 0.12-1.5 (1998)(Marat Fayzullin & David McEwen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Marat Fayzullin & David McEwen",
+  "tags": [
+    "freeware"
+  ]
+}

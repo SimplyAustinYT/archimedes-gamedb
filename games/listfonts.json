@@ -1,0 +1,67 @@
+{
+  "id": "listfonts",
+  "title": "ListFonts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ListFonts"
+    ],
+    "dumps": [
+      {
+        "name": "ListFonts (FR) 1.02 (2002)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 32827,
+        "crc32": "e124839b",
+        "sha1": "6a1fadbe667e55a5f791c238dea0e9091a125c94",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ListFonts (FR) 1.02 - Source Code (2002)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 15916,
+        "crc32": "f69ad3e3",
+        "sha1": "15c425ed297573d980f5f2c028ce0650cc365ef5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ListFonts (FR) 1.02 (2002)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

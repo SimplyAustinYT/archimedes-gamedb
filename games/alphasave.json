@@ -1,0 +1,51 @@
+{
+  "id": "alphasave",
+  "title": "AlphaSave",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AlphaSave"
+    ],
+    "dumps": [
+      {
+        "name": "AlphaSave (FR) 1.25 ()(Marc Warne)(Unregistered Copy).zip",
+        "format": "zip",
+        "size": 233327,
+        "crc32": "8c780500",
+        "sha1": "2bfccb0b15afcfcb007a85db6121c08a39ac5172",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AlphaSave (FR) 1.25 ()(Marc Warne)(Unregistered Copy).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

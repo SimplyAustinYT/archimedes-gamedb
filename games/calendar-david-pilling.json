@@ -1,0 +1,53 @@
+{
+  "id": "calendar-david-pilling",
+  "title": "Calendar (David Pilling)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Calendar"
+    ],
+    "dumps": [
+      {
+        "name": "Calendar (FR) 1.04 (2002)(David Pilling).zip",
+        "format": "zip",
+        "size": 26023,
+        "crc32": "85480ffd",
+        "sha1": "079c6f54a273c4ca811b9b687b8e3dad9a255533",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Calendar (FR) 1.04 (2002)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

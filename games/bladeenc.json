@@ -1,0 +1,65 @@
+{
+  "id": "bladeenc",
+  "title": "BladeEnc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "BladeEnc (FR) (2001)(Paul F Johnson et al).zip",
+        "format": "zip",
+        "size": 121454,
+        "crc32": "42c11387",
+        "sha1": "0bb94e5e64d598820429a4603170e1ccf5a77813",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BladeEnc (FR) - Source Code (2001)(Paul F Johnson et al).zip",
+        "format": "zip",
+        "size": 228807,
+        "crc32": "09102a12",
+        "sha1": "45565b772e87279a2a1d345c879705d7c6606ee0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BladeEnc (FR) (2001)(Paul F Johnson et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Paul F Johnson et al",
+  "tags": [
+    "freeware"
+  ]
+}

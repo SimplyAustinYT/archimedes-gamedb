@@ -1,0 +1,49 @@
+{
+  "id": "arm3",
+  "title": "Arm3",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Arm3"
+    ],
+    "dumps": [
+      {
+        "name": "Arm3 1.10 (1989)(Aleph One).zip",
+        "format": "zip",
+        "size": 24286,
+        "crc32": "d16a275c",
+        "sha1": "5de61e5f5b995a21063f50f0c761e6e1d3010738",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Arm3 1.10 (1989)(Aleph One).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Aleph One"
+}

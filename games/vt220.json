@@ -1,0 +1,62 @@
+{
+  "id": "vt220",
+  "title": "VT220",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!vt220"
+    ],
+    "dumps": [
+      {
+        "name": "VT220 1.01 (1990)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 100375,
+        "crc32": "346f2973",
+        "sha1": "6a3b2f8e8eeab57bdf9397be321848cee9076043",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VT220 2.08 (1993)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 181870,
+        "crc32": "2c3d1f70",
+        "sha1": "ce27cbc1cb1435937d182c9e7c47744074e59484",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VT220 1.01 (1990)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Acorn Computers"
+}

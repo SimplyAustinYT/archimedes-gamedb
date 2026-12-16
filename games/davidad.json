@@ -1,0 +1,51 @@
+{
+  "id": "davidad",
+  "title": "DavidAd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "DavidAd (FR) 1.02 (1996)(David Spence).zip",
+        "format": "zip",
+        "size": 53379,
+        "crc32": "935b8778",
+        "sha1": "93b93aa62252f5fb908e7ef055171053851cc2a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DavidAd (FR) 1.02 (1996)(David Spence).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "David Spence",
+  "tags": [
+    "freeware"
+  ]
+}

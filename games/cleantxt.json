@@ -1,0 +1,53 @@
+{
+  "id": "cleantxt",
+  "title": "CleanTXT",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CleanTXT"
+    ],
+    "dumps": [
+      {
+        "name": "CleanTXT (FR) 0.02ß (1997)(Alexander Crawford).zip",
+        "format": "zip",
+        "size": 21933,
+        "crc32": "dfb25b6d",
+        "sha1": "df481d562a792d2719bb92e80159e114b860a125",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CleanTXT (FR) 0.02ß (1997)(Alexander Crawford).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Alexander Crawford",
+  "tags": [
+    "freeware"
+  ]
+}

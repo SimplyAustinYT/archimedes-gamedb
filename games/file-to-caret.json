@@ -1,0 +1,51 @@
+{
+  "id": "file-to-caret",
+  "title": "File to Caret",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileCaret"
+    ],
+    "dumps": [
+      {
+        "name": "File to Caret (FR) ()(Tim Hill).zip",
+        "format": "zip",
+        "size": 2135,
+        "crc32": "c24a4184",
+        "sha1": "e0519e73b89bc6bbfea455d05121d59036946b87",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: File to Caret (FR) ()(Tim Hill).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

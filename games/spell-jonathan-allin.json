@@ -1,0 +1,75 @@
+{
+  "id": "spell-jonathan-allin",
+  "title": "Spell (Jonathan Allin)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Spell"
+    ],
+    "dumps": [
+      {
+        "name": "Spell 0.02 (1989)(Jonathan Allin).zip",
+        "format": "zip",
+        "size": 132834,
+        "crc32": "014d3013",
+        "sha1": "8684c577fdd8d412ee1a445ded011535ea8136d9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Spell 0.06 (1990)(Jonathan Allin).zip",
+        "format": "zip",
+        "size": 135843,
+        "crc32": "ce87eb58",
+        "sha1": "74e48e1d5d41c192607ad46512b5a0924009b3f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Spell 1.08 (1993)(Jonathan Allin).zip",
+        "format": "zip",
+        "size": 135024,
+        "crc32": "8e45305d",
+        "sha1": "0788f72084c8105cf72418c0adca562490f2d4a0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spell 0.02 (1989)(Jonathan Allin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Jonathan Allin"
+}

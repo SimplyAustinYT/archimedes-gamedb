@@ -1,0 +1,62 @@
+{
+  "id": "restest",
+  "title": "ResTest",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ResTest"
+    ],
+    "dumps": [
+      {
+        "name": "ResTest 0.72 (1998)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 23748,
+        "crc32": "20826c89",
+        "sha1": "2e33a3018c674dee71eb31efe44d7166015e7ec2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ResTest 0.75 (2002)(Pace Microtechnologies).zip",
+        "format": "zip",
+        "size": 27589,
+        "crc32": "b1cde640",
+        "sha1": "8c1808a0a3fd5bdd11f5a38e8a36927fc476543c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ResTest 0.72 (1998)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Acorn Computers"
+}

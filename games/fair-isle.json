@@ -1,0 +1,53 @@
+{
+  "id": "fair-isle",
+  "title": "Fair Isle",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FairIsle"
+    ],
+    "dumps": [
+      {
+        "name": "Fair Isle (FR) 1.01 (1998)(Graham Jones).zip",
+        "format": "zip",
+        "size": 356445,
+        "crc32": "12c6a805",
+        "sha1": "499798911cf5a41fe4c2b3f02df6ba3b21cb7d73",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fair Isle (FR) 1.01 (1998)(Graham Jones).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Graham Jones",
+  "tags": [
+    "freeware"
+  ]
+}

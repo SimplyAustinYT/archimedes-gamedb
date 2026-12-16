@@ -1,0 +1,53 @@
+{
+  "id": "a-b-c",
+  "title": "A-B-C",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!A>B>C"
+    ],
+    "dumps": [
+      {
+        "name": "A-B-C (FR) 2.00 (2006)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 211608,
+        "crc32": "5c4c2cd4",
+        "sha1": "0dc603b70d8f199e04bba89a167273676180f95f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: A-B-C (FR) 2.00 (2006)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

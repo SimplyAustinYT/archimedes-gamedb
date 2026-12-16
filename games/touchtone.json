@@ -1,0 +1,53 @@
+{
+  "id": "touchtone",
+  "title": "TouchTone",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TouchTone"
+    ],
+    "dumps": [
+      {
+        "name": "TouchTone (FR) 1.01 (1990)(Probug).zip",
+        "format": "zip",
+        "size": 7207,
+        "crc32": "bf768d5e",
+        "sha1": "9730f1b4d57732b79018bae5d4911526759c5e68",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TouchTone (FR) 1.01 (1990)(Probug).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Probug",
+  "tags": [
+    "freeware"
+  ]
+}

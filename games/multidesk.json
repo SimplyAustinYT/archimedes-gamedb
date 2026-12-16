@@ -1,0 +1,53 @@
+{
+  "id": "multidesk",
+  "title": "MultiDesk",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MultiDesk"
+    ],
+    "dumps": [
+      {
+        "name": "MultiDesk (FR) 1.18 (1996)(Julian Smith).zip",
+        "format": "zip",
+        "size": 86807,
+        "crc32": "a5d0f01f",
+        "sha1": "5f283e5d8bf5ff4d0f1328aa7580b36222c2bfa2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MultiDesk (FR) 1.18 (1996)(Julian Smith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Julian Smith",
+  "tags": [
+    "freeware"
+  ]
+}

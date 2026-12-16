@@ -1,0 +1,49 @@
+{
+  "id": "cumana-parallel-port-cd-rom-boot",
+  "title": "Cumana Parallel Port CD-ROM Boot",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BootPSLCD"
+    ],
+    "dumps": [
+      {
+        "name": "Cumana Parallel Port CD-ROM Boot 1.07a (1994)(Cumana).zip",
+        "format": "zip",
+        "size": 61229,
+        "crc32": "fa5ed15b",
+        "sha1": "c1176f697db5799a9455f7da5f0e2450ad14c7e0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cumana Parallel Port CD-ROM Boot 1.07a (1994)(Cumana).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Cumana"
+}

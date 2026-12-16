@@ -1,0 +1,53 @@
+{
+  "id": "gamma-deej-technoology",
+  "title": "Gamma (DEEJ Technoology)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Gamma"
+    ],
+    "dumps": [
+      {
+        "name": "Gamma 2.51 (FR) (1995)(DEEJ Technology)(RiscPC only).zip",
+        "format": "zip",
+        "size": 46302,
+        "crc32": "132f5717",
+        "sha1": "99fd8e3d0cfc48fc933f4617cf297112c00e85d4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Gamma 2.51 (FR) (1995)(DEEJ Technology)(RiscPC only).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

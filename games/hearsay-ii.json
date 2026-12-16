@@ -1,0 +1,67 @@
+{
+  "id": "hearsay-ii",
+  "title": "Hearsay II",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Hearsay"
+    ],
+    "dumps": [
+      {
+        "name": "Hearsay II (FR) 2.24 (2012)(David Pilling).zip",
+        "format": "zip",
+        "size": 512488,
+        "crc32": "baf5917d",
+        "sha1": "7b2b2d680c229bd9d5ae8ce510ab4718ae32fffa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Hearsay II (FR) 2.24 - Source Code (2012)(David Pilling).zip",
+        "format": "zip",
+        "size": 1455808,
+        "crc32": "eda888ec",
+        "sha1": "7aa34cd48dc1464d0fb829e48c23b8f7a5dac760",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Hearsay II (FR) 2.24 (2012)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

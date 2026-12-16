@@ -1,0 +1,49 @@
+{
+  "id": "quickey",
+  "title": "QuicKey",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!QuicKey"
+    ],
+    "dumps": [
+      {
+        "name": "QuicKey 1.01 (1991)(Ian Copestake Software & E J O).zip",
+        "format": "zip",
+        "size": 21246,
+        "crc32": "bd2cf4c4",
+        "sha1": "0b06b538b3d9afec6e35978a5c57aa7f44e31a0d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QuicKey 1.01 (1991)(Ian Copestake Software & E J O).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Ian Copestake Software & E J O"
+}

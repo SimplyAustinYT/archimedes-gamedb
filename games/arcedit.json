@@ -1,0 +1,53 @@
+{
+  "id": "arcedit",
+  "title": "ArcEdit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArcEdit"
+    ],
+    "dumps": [
+      {
+        "name": "ArcEdit (FR) 1.205 (2000)(Archidishal Software).zip",
+        "format": "zip",
+        "size": 65743,
+        "crc32": "9a7e9e02",
+        "sha1": "94d06863bd5846100f0211d7e05fcc174fb76718",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArcEdit (FR) 1.205 (2000)(Archidishal Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Archidishal Software",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "filesystem-example",
+  "title": "Filesystem Example",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Filesystem Example ()(Acorn Computers).zip",
+        "format": "zip",
+        "size": 487226,
+        "crc32": "5475ea3a",
+        "sha1": "ddd2b2cc5bda703e2d72572bc849564159c1bc44",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Filesystem Example ()(Acorn Computers).zip",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "source-code"
+  ]
+}

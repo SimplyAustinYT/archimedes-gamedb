@@ -1,0 +1,67 @@
+{
+  "id": "awksed",
+  "title": "Awksed",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!awksed"
+    ],
+    "dumps": [
+      {
+        "name": "Awksed (FR) 1.35 (2000)(Harriet Bazley).zip",
+        "format": "zip",
+        "size": 65742,
+        "crc32": "7a3d1306",
+        "sha1": "2699d5f206b8ddb5cbf6f6540c558e21e96a12c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Awksed (FR) 1.36a (2005)(Harriet Bazley).zip",
+        "format": "zip",
+        "size": 65957,
+        "crc32": "38dec722",
+        "sha1": "84a646cbbf41370f110eea433e35c8a3b4028aca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Awksed (FR) 1.35 (2000)(Harriet Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Harriet Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

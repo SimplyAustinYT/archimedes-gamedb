@@ -1,0 +1,49 @@
+{
+  "id": "clive",
+  "title": "CLIve",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CLIve"
+    ],
+    "dumps": [
+      {
+        "name": "CLIve 1.20 (1990)(Paul Hodgkinson).zip",
+        "format": "zip",
+        "size": 15118,
+        "crc32": "c4908020",
+        "sha1": "072f0d92bd2ff2f4eb9b2b5691f88d16b337fb08",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CLIve 1.20 (1990)(Paul Hodgkinson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Paul Hodgkinson"
+}

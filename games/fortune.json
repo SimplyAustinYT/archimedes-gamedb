@@ -1,0 +1,65 @@
+{
+  "id": "fortune",
+  "title": "Fortune",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Fortune (FR) 1.20 (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 8739,
+        "crc32": "1bba3c01",
+        "sha1": "72acb0fba075df05bee8e73e2d0cca055fe1b3e8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fortune (FR) 1.20 - Source Code (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 14579,
+        "crc32": "d268f4e4",
+        "sha1": "94efea10c74f4a34ba698b5774866f62ce04d88d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fortune (FR) 1.20 (2014)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

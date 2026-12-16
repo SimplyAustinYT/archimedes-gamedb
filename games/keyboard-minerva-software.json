@@ -1,0 +1,53 @@
+{
+  "id": "keyboard-minerva-software",
+  "title": "KeyBoard (Minerva Software)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!KeyBoard"
+    ],
+    "dumps": [
+      {
+        "name": "KeyBoard (FR) (1989)(Minerva Software).zip",
+        "format": "zip",
+        "size": 5834,
+        "crc32": "02f57b55",
+        "sha1": "bf65c38cd3b9a5500d93765dca23ba340894a29e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KeyBoard (FR) (1989)(Minerva Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Minerva Software",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "discedit-a-p-look",
+  "title": "DiscEdit (A P Look)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DiscEdit"
+    ],
+    "dumps": [
+      {
+        "name": "DiscEdit (1989)(A P Look & T B).zip",
+        "format": "zip",
+        "size": 8297,
+        "crc32": "6c28fbdf",
+        "sha1": "846f616757089da0a02a6e5527a3c843b6970f11",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DiscEdit (1989)(A P Look & T B).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "A P Look & T B"
+}

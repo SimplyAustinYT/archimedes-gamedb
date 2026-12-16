@@ -1,0 +1,53 @@
+{
+  "id": "twin-front-end",
+  "title": "Twin (Front End)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Twin"
+    ],
+    "dumps": [
+      {
+        "name": "Twin - Front End (FR) 1.00 (1990)(Joe Abley)(Requires Twin).zip",
+        "format": "zip",
+        "size": 5909,
+        "crc32": "99daadef",
+        "sha1": "6e0287845c3e40c973523c8084f9383bdc2de8c7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Twin - Front End (FR) 1.00 (1990)(Joe Abley)(Requires Twin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Joe Abley",
+  "tags": [
+    "freeware"
+  ]
+}

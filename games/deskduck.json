@@ -1,0 +1,54 @@
+{
+  "id": "deskduck",
+  "title": "DeskDuck",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DeskDuck"
+    ],
+    "dumps": [
+      {
+        "name": "DeskDuck (FR) 1.03 (1990)(Stuart Payne).zip",
+        "format": "zip",
+        "size": 12006,
+        "crc32": "6e19ffde",
+        "sha1": "24dfead271f5fc4030c9eba1dbe78d1fe03ce83c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DeskDuck (FR) 1.03 (1990)(Stuart Payne).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Stuart Payne",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "slash-suite",
+  "title": "Slash Suite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AddSlash"
+    ],
+    "dumps": [
+      {
+        "name": "Slash Suite (FR) 1.00 (1996)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 18535,
+        "crc32": "c0496fde",
+        "sha1": "ac7a2c31480904e73943eae4d282fa08965e0e2d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Slash Suite (FR) 1.00 (1996)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

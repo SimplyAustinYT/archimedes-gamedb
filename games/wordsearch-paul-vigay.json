@@ -1,0 +1,67 @@
+{
+  "id": "wordsearch-paul-vigay",
+  "title": "WordSearch (Paul Vigay)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WordSear"
+    ],
+    "dumps": [
+      {
+        "name": "WordSearch (FR) 1.02 (1996)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 25483,
+        "crc32": "eb5089ea",
+        "sha1": "50028043063b304f36cc162e4dc420961cd28907",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WordSearch (FR) 1.03 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 40443,
+        "crc32": "2f12f2c1",
+        "sha1": "9933e0c19f99868c4cca8d99d2afbb4dc31e5658",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WordSearch (FR) 1.02 (1996)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "dialup",
+  "title": "DialUp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "DialUp2 2.06 (2002)(R-Comp).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "43cef6d2",
+        "sha1": "68f097419e8794098b942245bf649156f086bc2e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DialUp32 2.33 (2002)(R-Comp)(32bit edition).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "0f03adde",
+        "sha1": "e76ba54d55c51416848fb9814bb12bddfdb4d0d5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DialUp2 2.06 (2002)(R-Comp).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "R-Comp"
+}

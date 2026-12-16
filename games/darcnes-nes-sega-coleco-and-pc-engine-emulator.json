@@ -1,0 +1,53 @@
+{
+  "id": "darcnes-nes-sega-coleco-and-pc-engine-emulator",
+  "title": "DarcNES (NES, Sega, Coleco and PC Engine emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DarcNES"
+    ],
+    "dumps": [
+      {
+        "name": "DarcNES (FR) (2000)(Alastair Bridgewater & David McEwen).zip",
+        "format": "zip",
+        "size": 148479,
+        "crc32": "0f41f671",
+        "sha1": "cc1e59a196953c5b05f1adc42b1bd7abd87ad88f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DarcNES (FR) (2000)(Alastair Bridgewater & David McEwen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Alastair Bridgewater & David McEwen",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "newsroom",
+  "title": "NewsRoom",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NewsRoom"
+    ],
+    "dumps": [
+      {
+        "name": "NewsRoom (FR) 0.01 (1997)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 22274,
+        "crc32": "40a4a300",
+        "sha1": "7bdcf6771a460714f76a6a6339fd7017c315b9d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NewsRoom (FR) 0.02 (1998)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 22849,
+        "crc32": "3e4ed75c",
+        "sha1": "f24c44f34364441447d1b8ffa72ce6cbf0e6171d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NewsRoom (FR) 0.01 (1997)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "view",
+  "title": "View",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!View"
+    ],
+    "dumps": [
+      {
+        "name": "View ()(Acorn Computers).zip",
+        "format": "zip",
+        "size": 31643,
+        "crc32": "2dcacc12",
+        "sha1": "8ea01f28c7a095243c4c81921b1c2b73970e0ff9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "View 0.70 ()(Acorn Computers).zip",
+        "format": "zip",
+        "size": 65906,
+        "crc32": "dc4c6786",
+        "sha1": "ce3702a24c5fe7a706e799b9dee6a03ba4b2bea9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: View ()(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "mame-arcade-emulator",
+  "title": "MAME (Arcade emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MAME (FR) 0.33 FINAL (1998)(Gareth Long et al).zip",
+        "format": "zip",
+        "size": 1208186,
+        "crc32": "19d0f7b3",
+        "sha1": "5337a9a248c20b35321d8de7394adafa5852acbc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MAME (FR) 0.34 beta - 5.2 (1998)(Gareth Long et al).zip",
+        "format": "zip",
+        "size": 1349994,
+        "crc32": "34b29879",
+        "sha1": "95b1452f52fdc63eb4dce1e75e52a4d49c1967e3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MAME (FR) 0.35 beta - 3.1 (1999)(Gareth Long et al).zip",
+        "format": "zip",
+        "size": 1642474,
+        "crc32": "245442aa",
+        "sha1": "9e904a2a2411dc94913247b718e0b4efa9793803",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MAME (FR) 0.33 FINAL (1998)(Gareth Long et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Gareth Long et al",
+  "tags": [
+    "freeware"
+  ]
+}

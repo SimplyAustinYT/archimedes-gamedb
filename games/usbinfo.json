@@ -1,0 +1,52 @@
+{
+  "id": "usbinfo",
+  "title": "USBInfo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!USBinfo"
+    ],
+    "dumps": [
+      {
+        "name": "USBInfo (FR) (2021)()(Requires USB).zip",
+        "format": "zip",
+        "size": 2034107,
+        "crc32": "73d7e990",
+        "sha1": "2b092dc45e2423b26db47010f1c3e9b234250c6a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: USBInfo (FR) (2021)()(Requires USB).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "christmas-allsorts",
+  "title": "Christmas Allsorts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Christmas Allsorts ()(Sherston Software)(Disc 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6cdfcd3c",
+        "sha1": "3a25ba66b096b0a754da3da1620c9f1f0f4bdf83",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Christmas Allsorts ()(Sherston Software)(Disc 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fe551b74",
+        "sha1": "e939f4c81487648bfb738832c154a9892f2f42f4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "Christmas Allsorts ()(Sherston Software)(Tutorial Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4ab030df",
+        "sha1": "f73a12edf9132a1d62e9a5d1222d3a95024e11f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Christmas Allsorts ()(Sherston Software)(Disc 1 of 2).adf",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational"
+}

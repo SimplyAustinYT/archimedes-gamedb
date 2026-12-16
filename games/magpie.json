@@ -33,6 +33,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Magpie 1.00 (1990)(Logotron).zip",
+        "format": "zip",
+        "size": 859464,
+        "crc32": "8f058ab9",
+        "sha1": "5ddcaa4ca6e294561dc8a52cb07fc24acc18e137",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -41,6 +54,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

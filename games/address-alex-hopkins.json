@@ -1,0 +1,102 @@
+{
+  "id": "address-alex-hopkins",
+  "title": "Address (Alex Hopkins)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Address"
+    ],
+    "dumps": [
+      {
+        "name": "Address 4.6 (1989)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 18858,
+        "crc32": "6aa6a2cc",
+        "sha1": "9f50d24df3e35391e1f8cc071e89d1404bdcd1e7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Address 4.7 (1989)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 18916,
+        "crc32": "9c015140",
+        "sha1": "1a51ccd94006374bcab67fd763dea85b0abb757f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Address I 1.02 (1990)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 34123,
+        "crc32": "898aa5e0",
+        "sha1": "13e64a7ee22abff97f09fba687c789bc42f9bc38",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Address I 1.03 (1991)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 28723,
+        "crc32": "4b9768b8",
+        "sha1": "64c076801d899a61f90efe88718fcc45e7d28d84",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Address I 2.01 Demo (1991)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 36207,
+        "crc32": "a2e60a7b",
+        "sha1": "420eadf711e1b1b6c286321b12a77a8260d241fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Address 4.6 (1989)(Alex Hopkins).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Alex Hopkins"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "gif2rpc",
+  "title": "gif2rpc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "gif2rpc (FR) 1.01 (1996)(Cy Booker).zip",
+        "format": "zip",
+        "size": 154709,
+        "crc32": "bc3072ac",
+        "sha1": "5d37263ef7537d1d318122f0e57bf9b38b53c7ea",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gif2rpc (FR) 1.02 (1996)(Cy Booker).zip",
+        "format": "zip",
+        "size": 164015,
+        "crc32": "f7ef915a",
+        "sha1": "f4df6843b3e22f7244f34e631a8d588eb5a65121",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: gif2rpc (FR) 1.01 (1996)(Cy Booker).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Cy Booker",
+  "tags": [
+    "freeware"
+  ]
+}

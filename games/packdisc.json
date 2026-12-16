@@ -1,0 +1,67 @@
+{
+  "id": "packdisc",
+  "title": "PackDisc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PackDisc"
+    ],
+    "dumps": [
+      {
+        "name": "PackDisc (FR) 0.01 (1996)(Steve Lee).zip",
+        "format": "zip",
+        "size": 19829,
+        "crc32": "ca5a549d",
+        "sha1": "90176573ddafe7d3920372154f6598baa5c0b856",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackDisc (FR) 0.10 (1996)(Steve Lee).zip",
+        "format": "zip",
+        "size": 13698,
+        "crc32": "d8cee441",
+        "sha1": "14a450bc4acd1088ce0df56b38739230db6451cc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PackDisc (FR) 0.01 (1996)(Steve Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Steve Lee",
+  "tags": [
+    "freeware"
+  ]
+}

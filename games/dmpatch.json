@@ -1,0 +1,51 @@
+{
+  "id": "dmpatch",
+  "title": "DMPatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DMPatch"
+    ],
+    "dumps": [
+      {
+        "name": "DMPatch (FR) ()(Vincent Lefèvre).zip",
+        "format": "zip",
+        "size": 9082,
+        "crc32": "22bb17f0",
+        "sha1": "03dfda0edbb3b71421366622b2f40d276dd3a3a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DMPatch (FR) ()(Vincent Lefèvre).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

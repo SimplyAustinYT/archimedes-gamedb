@@ -1,0 +1,53 @@
+{
+  "id": "sky-guide",
+  "title": "Sky Guide",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Sky_Guide"
+    ],
+    "dumps": [
+      {
+        "name": "Sky Guide (FR) 0.16B (1996)(Alan Senior).zip",
+        "format": "zip",
+        "size": 193257,
+        "crc32": "54ce0fb9",
+        "sha1": "b870bd8c2de87510a07fc007a3d8c12b61f9e6d5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sky Guide (FR) 0.16B (1996)(Alan Senior).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Alan Senior",
+  "tags": [
+    "freeware"
+  ]
+}

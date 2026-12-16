@@ -1,0 +1,53 @@
+{
+  "id": "badapple",
+  "title": "BadApple",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BadApple"
+    ],
+    "dumps": [
+      {
+        "name": "BadApple (FR) (2021)(Sarah Walker).zip",
+        "format": "zip",
+        "size": 13080886,
+        "crc32": "72897104",
+        "sha1": "b2177053747dd15ea92459b0979327a8202ad195",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BadApple (FR) (2021)(Sarah Walker).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 2021,
+  "publisher": "Sarah Walker",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "glib",
+  "title": "GLib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Glib"
+    ],
+    "dumps": [
+      {
+        "name": "GLib (FR) 1.32 (2001)(Paul F Johnson et al).zip",
+        "format": "zip",
+        "size": 1373143,
+        "crc32": "b83c0ab5",
+        "sha1": "63e18d40937262d64e74f0cda77d7036d2992487",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GLib (FR) 1.32 (2001)(Paul F Johnson et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Paul F Johnson et al",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "backdrop2",
+  "title": "BackDrop2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BackDrop2"
+    ],
+    "dumps": [
+      {
+        "name": "BackDrop2 1.49 (1989)(E Poor).zip",
+        "format": "zip",
+        "size": 15164,
+        "crc32": "b1e91bba",
+        "sha1": "a522687c43c46f83aa286621d48e70bb3a5345dd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BackDrop2 1.49 (1989)(E Poor).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "E Poor"
+}

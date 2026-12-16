@@ -1,0 +1,67 @@
+{
+  "id": "sed",
+  "title": "Sed",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Manuals"
+    ],
+    "dumps": [
+      {
+        "name": "Sed (FR) (2001)(Darren Salt et al).zip",
+        "format": "zip",
+        "size": 34967,
+        "crc32": "23470c4a",
+        "sha1": "43cdcff51999b9124a9d619d16ce896a245f60b6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Sed (FR) 2.05 (2006)(John Kortink et al).zip",
+        "format": "zip",
+        "size": 88786,
+        "crc32": "0243456c",
+        "sha1": "b26a8a7ed2c8ded011f44a8e4221035fa346c519",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sed (FR) (2001)(Darren Salt et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Darren Salt et al",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "shared-unix-lib",
+  "title": "Shared Unix Lib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!System"
+    ],
+    "dumps": [
+      {
+        "name": "Shared Unix Lib (FR) 1.07 (2005)(UnixLib Developers).zip",
+        "format": "zip",
+        "size": 2429,
+        "crc32": "7b9fbc99",
+        "sha1": "93f8b10e4485a6d4899516d2c3be366b15500d0b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Shared Unix Lib (FR) 1.07 (2005)(UnixLib Developers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "UnixLib Developers",
+  "tags": [
+    "freeware"
+  ]
+}

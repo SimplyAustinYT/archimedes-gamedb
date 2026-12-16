@@ -1,0 +1,114 @@
+{
+  "id": "draw-plus",
+  "title": "Draw Plus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawPlus"
+    ],
+    "dumps": [
+      {
+        "name": "Draw Plus 2.00 (1991)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 151596,
+        "crc32": "cfa2d9d9",
+        "sha1": "be96a81e603d54e03da4a6504b1e5c761bfce6d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Draw Plus 2.20 (1992)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 1217215,
+        "crc32": "05aa03f8",
+        "sha1": "ca737e94c734e4932f8d8709f0b4b1f11954aec3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Draw Plus 2.24 (1993)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 146649,
+        "crc32": "46bc729a",
+        "sha1": "47d6792698cdfac5cfef3bb5f4e548a1a08353a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Draw Plus 2.24 - Documentation - Impression Format (1993)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 114397,
+        "crc32": "1488f35f",
+        "sha1": "4ad2bafc854f0a48a59f4ddbf95daad8cdccf95f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Draw Plus 2.24 - Documentation - Text Format (1993)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 25990,
+        "crc32": "1ea67400",
+        "sha1": "826b2f576a1fbb99399bbd9a2482fc9115a104db",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Draw Plus 2.24 - Examples (1993)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 105448,
+        "crc32": "148b3299",
+        "sha1": "a94f11e2a1540fc61508cafb982eaa5559800790",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Draw Plus 2.00 (1991)(Jonathan Marten).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Jonathan Marten"
+}

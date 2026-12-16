@@ -1,0 +1,53 @@
+{
+  "id": "beebitj",
+  "title": "BeebItJ",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BeebItJ"
+    ],
+    "dumps": [
+      {
+        "name": "BeebItJ (FR) 1.03 (2007)(Micheal J Foot & James Lampard).zip",
+        "format": "zip",
+        "size": 88140,
+        "crc32": "49f8a005",
+        "sha1": "0c326ddacb378d41e061e96fd5948d7bb2a8199e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BeebItJ (FR) 1.03 (2007)(Micheal J Foot & James Lampard).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Micheal J Foot & James Lampard",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "getadrlis",
+  "title": "GetAdrLis",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GetAdrLis"
+    ],
+    "dumps": [
+      {
+        "name": "GetAdrLis (FR) (1996)(Soft Rock Software)(Requires Voyager).zip",
+        "format": "zip",
+        "size": 5881,
+        "crc32": "a5687cef",
+        "sha1": "9e803b0f07f883f4fa97ae89f17c4078de285ab9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GetAdrLis (FR) (1996)(Soft Rock Software)(Requires Voyager).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Soft Rock Software",
+  "tags": [
+    "freeware"
+  ]
+}

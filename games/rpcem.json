@@ -1,0 +1,49 @@
+{
+  "id": "rpcem",
+  "title": "RPCEm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RPCEm"
+    ],
+    "dumps": [
+      {
+        "name": "RPCEm 0.03 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 7339631,
+        "crc32": "bd1f6ca9",
+        "sha1": "3bed8bb9755a80ba9c6e0af037d2b3d61181bc7a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RPCEm 0.03 (1995)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Acorn Computers"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "setup",
+  "title": "SetUp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SetUp"
+    ],
+    "dumps": [
+      {
+        "name": "SetUp (FR) 1.02 (1994)(Anthony Brion).zip",
+        "format": "zip",
+        "size": 37336,
+        "crc32": "c0a4a98f",
+        "sha1": "b567beef757d8e8bfc4d5f12f536f016f2981712",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SetUp (FR) 1.02 (1994)(Anthony Brion).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Anthony Brion",
+  "tags": [
+    "freeware"
+  ]
+}

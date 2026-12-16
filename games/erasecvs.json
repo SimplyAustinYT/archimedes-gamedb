@@ -1,0 +1,60 @@
+{
+  "id": "erasecvs",
+  "title": "EraseCVS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!EraseCVS"
+    ],
+    "dumps": [
+      {
+        "name": "EraseCVS 0.06 ()(Rich Buckley & Neil Bingham).zip",
+        "format": "zip",
+        "size": 7700,
+        "crc32": "4aa4a9da",
+        "sha1": "446bebd115c5112337f90fd46225a9dcd7ecc6a6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "EraseCVS 0.08 (2000)(Rich Buckley & Neil Bingham).zip",
+        "format": "zip",
+        "size": 9350,
+        "crc32": "bd489ba1",
+        "sha1": "d8e9f3deccf8fce66fe0f62f7f46e13946815b29",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EraseCVS 0.06 ()(Rich Buckley & Neil Bingham).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

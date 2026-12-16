@@ -1,0 +1,95 @@
+{
+  "id": "confix",
+  "title": "ConfiX",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ConfiX"
+    ],
+    "dumps": [
+      {
+        "name": "ConfiX (FR) 0.20 (2002)(X-Ample)(Last 26-bit OS version).zip",
+        "format": "zip",
+        "size": 86202,
+        "crc32": "02d4ca17",
+        "sha1": "8da43e4eecc2592b701836e8a11056eb47879d79",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ConfiX (FR) 1.43 ()(X-Ample)(32-bit OS only).zip",
+        "format": "zip",
+        "size": 159139,
+        "crc32": "c588ad63",
+        "sha1": "1d4c51909d57ab2d48c43418a18cddf8f8809f07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ConfiX (FR) 1.50 ()(X-Ample)(32-bit OS only).zip",
+        "format": "zip",
+        "size": 224306,
+        "crc32": "2ef15249",
+        "sha1": "182cd901253fee25e7d5ff657eab8dcee7cf6660",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ConfiX (FR) 1.51 (2022)(X-Ample)(32-bit OS only).zip",
+        "format": "zip",
+        "size": 229772,
+        "crc32": "d6f3165e",
+        "sha1": "96d6cb57c2ea645b15c5b90f3aea1756a0a88800",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ConfiX (FR) 0.20 (2002)(X-Ample)(Last 26-bit OS version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "X-Ample",
+  "tags": [
+    "freeware"
+  ]
+}

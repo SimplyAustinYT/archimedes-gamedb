@@ -1,0 +1,65 @@
+{
+  "id": "pixelfont",
+  "title": "PixelFont",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PixelFont (FR) 1 (1998)(Richard Atterer).zip",
+        "format": "zip",
+        "size": 59290,
+        "crc32": "1f9246b7",
+        "sha1": "08f80fedf176969706c73e7cfdeb6e188706595a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PixelFont (FR) 1 - Source Code (1998)(Richard Atterer).zip",
+        "format": "zip",
+        "size": 44314,
+        "crc32": "614cebfa",
+        "sha1": "1c5564ee495eef975412928c9155c48d43b88b79",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PixelFont (FR) 1 (1998)(Richard Atterer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Richard Atterer",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "find-e-spier",
+  "title": "Find (E Spier)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Find"
+    ],
+    "dumps": [
+      {
+        "name": "Find 1.00 (1989)(E Spier).zip",
+        "format": "zip",
+        "size": 8219,
+        "crc32": "4a043133",
+        "sha1": "78750348d2c2a25a7587250c08178d2dcf64b51f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Find 1.00 (1989)(E Spier).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "E Spier"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dfsfiler-pres",
+  "title": "DFSFiler (PRES)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DFSFiler"
+    ],
+    "dumps": [
+      {
+        "name": "DFSFiler 0.01 (1989)(PRES).zip",
+        "format": "zip",
+        "size": 6485,
+        "crc32": "dd2fe260",
+        "sha1": "8df088dcff6f2b09e0606577f494581d339fc9f7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DFSFiler 0.01 (1989)(PRES).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "PRES"
+}

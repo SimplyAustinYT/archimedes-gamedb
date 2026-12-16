@@ -1,0 +1,53 @@
+{
+  "id": "appbar",
+  "title": "AppBar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AppBar"
+    ],
+    "dumps": [
+      {
+        "name": "AppBar (FR) 1.65 (1996)(Bernd Neumann).zip",
+        "format": "zip",
+        "size": 67290,
+        "crc32": "e86759d0",
+        "sha1": "7ee559c9cd9152e346f9a1043334fa28be358be1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AppBar (FR) 1.65 (1996)(Bernd Neumann).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Bernd Neumann",
+  "tags": [
+    "freeware"
+  ]
+}

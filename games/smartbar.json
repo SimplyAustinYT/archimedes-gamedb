@@ -1,0 +1,53 @@
+{
+  "id": "smartbar",
+  "title": "SmartBar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SmartBar"
+    ],
+    "dumps": [
+      {
+        "name": "SmartBar (FR) 0.01 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 20681,
+        "crc32": "bbf018f2",
+        "sha1": "d4b99022bd646580a8217aecce99edf4b90380bf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SmartBar (FR) 0.01 (1999)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

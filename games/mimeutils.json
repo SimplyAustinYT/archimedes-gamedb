@@ -1,0 +1,53 @@
+{
+  "id": "mimeutils",
+  "title": "MimeUtils",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MimeUtils"
+    ],
+    "dumps": [
+      {
+        "name": "MimeUtils (FR) 0.03 (2004)(Mark Hutchinson).zip",
+        "format": "zip",
+        "size": 23443,
+        "crc32": "d34a2961",
+        "sha1": "5d4960fc0f83b1290c56044e5428025cdf4c8e57",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MimeUtils (FR) 0.03 (2004)(Mark Hutchinson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "Mark Hutchinson",
+  "tags": [
+    "freeware"
+  ]
+}

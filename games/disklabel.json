@@ -1,0 +1,49 @@
+{
+  "id": "disklabel",
+  "title": "DiskLabel",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DiskLabel"
+    ],
+    "dumps": [
+      {
+        "name": "DiskLabel 1.53 (1993)(John Reed).zip",
+        "format": "zip",
+        "size": 4874,
+        "crc32": "f83ada4c",
+        "sha1": "6907aa8dcc7b1efbcdc4aa643e20d187df919f5c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DiskLabel 1.53 (1993)(John Reed).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "John Reed"
+}

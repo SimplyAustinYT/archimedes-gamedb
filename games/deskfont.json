@@ -1,0 +1,51 @@
+{
+  "id": "deskfont",
+  "title": "DeskFont",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DeskFont"
+    ],
+    "dumps": [
+      {
+        "name": "DeskFont (FR) ()(R A Swetman).zip",
+        "format": "zip",
+        "size": 4699,
+        "crc32": "9ca8f809",
+        "sha1": "f5176f132f7ecce4aa44aab2b45b598c4c389572",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DeskFont (FR) ()(R A Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

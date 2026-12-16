@@ -1,0 +1,53 @@
+{
+  "id": "float-steve-drain",
+  "title": "Float (Steve Drain)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FloatMod"
+    ],
+    "dumps": [
+      {
+        "name": "Float (FR) 0.65 (2015)(Steve Drain).zip",
+        "format": "zip",
+        "size": 69676,
+        "crc32": "468cba3c",
+        "sha1": "c960f98e65d5d582e6c6495ceb2228cb8fdebe85",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Float (FR) 0.65 (2015)(Steve Drain).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "Steve Drain",
+  "tags": [
+    "freeware"
+  ]
+}

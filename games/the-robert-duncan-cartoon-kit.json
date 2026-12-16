@@ -1,0 +1,52 @@
+{
+  "id": "the-robert-duncan-cartoon-kit",
+  "title": "The Robert Duncan Cartoon Kit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Robert Duncan Cartoon Kit, The (1996)(Management Graphics).iso.zip: Robert Duncan Cartoon Kit, The (1996)(Management Graphics).iso",
+        "format": "iso",
+        "size": 17932288,
+        "crc32": "c32006cd",
+        "sha1": "74c838563033f55310ab771834419391ffb82920",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Robert Duncan Cartoon Kit, The (1996)(Management Graphics).iso.zip",
+      "url": "https://arcarc.nl/clipart.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1996,
+  "publisher": "Management Graphics",
+  "tags": [
+    "clip-art",
+    "cd-rom"
+  ]
+}

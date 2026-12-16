@@ -1,0 +1,51 @@
+{
+  "id": "photo-filer",
+  "title": "Photo Filer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Photo Filer (FR) 2.10 (2020)(David Thomas).zip",
+        "format": "zip",
+        "size": 86002,
+        "crc32": "399c5e84",
+        "sha1": "172f2de7f4b14fd816b6f026d25f084fb5419a7c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Photo Filer (FR) 2.10 (2020)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

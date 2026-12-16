@@ -1,0 +1,52 @@
+{
+  "id": "deskballs",
+  "title": "DeskBalls",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DeskBalls"
+    ],
+    "dumps": [
+      {
+        "name": "DeskBalls (FR) ()().zip",
+        "format": "zip",
+        "size": 33131,
+        "crc32": "36171d90",
+        "sha1": "6bd9260134c9f624abbfe485cc7a458d08cfe6ee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DeskBalls (FR) ()().zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

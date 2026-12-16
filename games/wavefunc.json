@@ -1,0 +1,53 @@
+{
+  "id": "wavefunc",
+  "title": "WaveFunc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WaveFunc"
+    ],
+    "dumps": [
+      {
+        "name": "WaveFunc (FR) 1.11 (2011)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 96875,
+        "crc32": "d30b0647",
+        "sha1": "942bc75afecf6b90834c07e5c7871859651bbc6a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WaveFunc (FR) 1.11 (2011)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2011,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

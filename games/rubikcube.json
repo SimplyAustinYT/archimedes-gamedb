@@ -1,0 +1,53 @@
+{
+  "id": "rubikcube",
+  "title": "RubikCube",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RubikCube"
+    ],
+    "dumps": [
+      {
+        "name": "RubikCube (FR) (1989)(Geoff Gibson).zip",
+        "format": "zip",
+        "size": 5745,
+        "crc32": "c1f3fb10",
+        "sha1": "f14d045c381a3adc2f5e70228da97c28f4c10390",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RubikCube (FR) (1989)(Geoff Gibson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Geoff Gibson",
+  "tags": [
+    "freeware"
+  ]
+}

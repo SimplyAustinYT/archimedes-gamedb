@@ -1,0 +1,49 @@
+{
+  "id": "mathchars",
+  "title": "MathChars",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MathChars"
+    ],
+    "dumps": [
+      {
+        "name": "MathChars 1.03 (1991)(Hugo Mills).zip",
+        "format": "zip",
+        "size": 15421,
+        "crc32": "5a095c99",
+        "sha1": "8ab183b1e19a6b42aa7e44842faa387a90ff0c20",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MathChars 1.03 (1991)(Hugo Mills).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Hugo Mills"
+}

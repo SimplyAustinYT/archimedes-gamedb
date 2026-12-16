@@ -1,0 +1,67 @@
+{
+  "id": "tau",
+  "title": "Tau",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tau"
+    ],
+    "dumps": [
+      {
+        "name": "Tau (FR) 1.60 - Program (2006)(Tim Birks & Peter Killworth).zip",
+        "format": "zip",
+        "size": 180972,
+        "crc32": "e01b61f3",
+        "sha1": "34542f922a81d6439502b3eb01c18f1fb56bdb83",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Tau (FR) 1.60 - Program + Manual (2006)(Tim Birks & Peter Killworth).zip",
+        "format": "zip",
+        "size": 2384661,
+        "crc32": "d50fe570",
+        "sha1": "17b094d5acad0b01e358e31ab7702dc47baf45cb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tau (FR) 1.60 - Program (2006)(Tim Birks & Peter Killworth).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "Tim Birks & Peter Killworth",
+  "tags": [
+    "freeware"
+  ]
+}

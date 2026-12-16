@@ -1,0 +1,65 @@
+{
+  "id": "arclink5",
+  "title": "ArcLink5",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ArcLink5 (FR) 0.13a (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 108581,
+        "crc32": "467a780f",
+        "sha1": "039597e32d254e6098b9088cad8004c14511c85b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcLink5 (FR) 0.17 (2004)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 110659,
+        "crc32": "66c16707",
+        "sha1": "9ed66d7eabe165e41fc7815c7a42bb16f34ebf87",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArcLink5 (FR) 0.13a (1999)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

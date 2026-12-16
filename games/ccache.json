@@ -1,0 +1,67 @@
+{
+  "id": "ccache",
+  "title": "ccache",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ccache"
+    ],
+    "dumps": [
+      {
+        "name": "ccache (FR) 1.01 (2002)(Alex Waugh et al).zip",
+        "format": "zip",
+        "size": 141169,
+        "crc32": "5fe5d4c1",
+        "sha1": "a05a3b806110ec13db5c0b68c32271fb6a611015",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ccache (FR) 1.01 - Source Code (2002)(Alex Waugh et al).zip",
+        "format": "zip",
+        "size": 70309,
+        "crc32": "c28b5a2b",
+        "sha1": "97bf87eee7e28f0e7a1351704901f7c34b51173e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ccache (FR) 1.01 (2002)(Alex Waugh et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Alex Waugh et al",
+  "tags": [
+    "freeware"
+  ]
+}

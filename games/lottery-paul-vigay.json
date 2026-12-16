@@ -1,0 +1,67 @@
+{
+  "id": "lottery-paul-vigay",
+  "title": "Lottery (Paul Vigay)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Lottery"
+    ],
+    "dumps": [
+      {
+        "name": "Lottery (FR) 2.03 (1997)(Paul Vigay)(Unregistered Version).zip",
+        "format": "zip",
+        "size": 93254,
+        "crc32": "0882a582",
+        "sha1": "c8fd396daa7f6e7de4ae89bf36ba8801c3154093",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Lottery (FR) 2.09 (2008)(Paul Vigay)(Unregistered Version).zip",
+        "format": "zip",
+        "size": 121858,
+        "crc32": "9f05486e",
+        "sha1": "301f55f5b6ac5a16787f7a440ba7921df1e1980e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Lottery (FR) 2.03 (1997)(Paul Vigay)(Unregistered Version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

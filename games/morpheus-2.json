@@ -1,0 +1,49 @@
+{
+  "id": "morpheus-2",
+  "title": "Morpheus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Morpheus"
+    ],
+    "dumps": [
+      {
+        "name": "Morpeus 1.10 SA (1996)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 1403462,
+        "crc32": "eb6b3e07",
+        "sha1": "e25da99d8b7e1eecae5561e06de881041201e192",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Morpeus 1.10 SA (1996)(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Oregan Developments"
+}

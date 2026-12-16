@@ -1,0 +1,53 @@
+{
+  "id": "bogofilter",
+  "title": "Bogofilter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Bogofilter"
+    ],
+    "dumps": [
+      {
+        "name": "bogofilter (FR) 1.00 (2005)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 1871112,
+        "crc32": "025d942c",
+        "sha1": "867e03a12053625796a7a5579605fb1a32dddbd1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: bogofilter (FR) 1.00 (2005)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

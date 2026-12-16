@@ -1,0 +1,62 @@
+{
+  "id": "u2",
+  "title": "U2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!U2"
+    ],
+    "dumps": [
+      {
+        "name": "U2 2.10 (1993)(Paddy Spencer & Ian Giblin).zip",
+        "format": "zip",
+        "size": 42195,
+        "crc32": "eb14c758",
+        "sha1": "eb77bc4dd2f9287a8386f62617c5aab0f79db413",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "U2 2.70 (1994)(Paddy Spencer & Ian Giblin).zip",
+        "format": "zip",
+        "size": 44521,
+        "crc32": "2139f734",
+        "sha1": "4f928d53a654b04a574754b8fe2faa5482713c03",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: U2 2.10 (1993)(Paddy Spencer & Ian Giblin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Paddy Spencer & Ian Giblin"
+}

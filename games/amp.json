@@ -1,0 +1,67 @@
+{
+  "id": "amp",
+  "title": "AMP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Amp"
+    ],
+    "dumps": [
+      {
+        "name": "AMP (FR) 1.13 (1999)(David O'Shea).zip",
+        "format": "zip",
+        "size": 743530,
+        "crc32": "b5085587",
+        "sha1": "75ae69b23711ba7e57028ee4d485a1847d80e47a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AMP (FR) 2.00 (2000)(David O'Shea).zip",
+        "format": "zip",
+        "size": 499570,
+        "crc32": "f0814be9",
+        "sha1": "53ba2f1279577d236220324e74697ec808299167",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AMP (FR) 1.13 (1999)(David O'Shea).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "David O'Shea",
+  "tags": [
+    "freeware"
+  ]
+}

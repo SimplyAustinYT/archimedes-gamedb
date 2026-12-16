@@ -1,0 +1,50 @@
+{
+  "id": "edswind3",
+  "title": "EdsWind3",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!EdsWind3"
+    ],
+    "dumps": [
+      {
+        "name": "EdsWind3 ()(Edouard Poor).zip",
+        "format": "zip",
+        "size": 9909,
+        "crc32": "fbfab0b5",
+        "sha1": "aa71bf567ad7edafa47d07936b21cb4d71d3ab3d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EdsWind3 ()(Edouard Poor).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme"
+  ]
+}

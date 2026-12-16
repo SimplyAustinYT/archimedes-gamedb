@@ -1,0 +1,71 @@
+{
+  "id": "laserdirect",
+  "title": "LaserDirect",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Canon & Qume RISC OS 3 LaserDirect for !Printers.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4641e185",
+        "sha1": "5ed6bc2eb948b7d8472372d28553d29752f82ecf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LaserDirect printer drvier !PrinterHR - Canon 300 & 600 dpi (copy 1)()(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ded90a6c",
+        "sha1": "8982271b4d090912ac61be97c69cccc8d31d108b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LaserDirect printer drvier !PrinterHR - Canon 300 & 600 dpi (copy 2)()(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2c993244",
+        "sha1": "f7b574ada975ccbb937148b219edf9b5f8663183",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Canon & Qume RISC OS 3 LaserDirect for !Printers.adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

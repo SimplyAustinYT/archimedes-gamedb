@@ -1,0 +1,60 @@
+{
+  "id": "drawbender",
+  "title": "DrawBender",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "DrawBender 0.10b (1990)(Ian Copestake Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4c6b68e9",
+        "sha1": "c05e255571f0f92d571b077c0e7c2114f2014792",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DrawBender 0.10b (1990)(Ian Copestake Software).zip",
+        "format": "zip",
+        "size": 43204,
+        "crc32": "066f2a01",
+        "sha1": "598fd13c590bbe699ad2bc9b1e9edc5a84de7b3d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawBender 0.10b (1990)(Ian Copestake Software).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Ian Copestake Software"
+}

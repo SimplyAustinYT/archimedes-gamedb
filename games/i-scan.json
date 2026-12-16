@@ -1,0 +1,49 @@
+{
+  "id": "i-scan",
+  "title": "I-Scan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!i-Scan"
+    ],
+    "dumps": [
+      {
+        "name": "I-Scan 2.03 (1989)(Flash Monkey Software).zip",
+        "format": "zip",
+        "size": 27941,
+        "crc32": "e21fafa9",
+        "sha1": "6b8f9cbac5beae9bba2d99b995bb93881ce8d2cc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: I-Scan 2.03 (1989)(Flash Monkey Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Flash Monkey Software"
+}

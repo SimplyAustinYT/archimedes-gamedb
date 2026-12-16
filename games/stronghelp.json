@@ -1,0 +1,1815 @@
+{
+  "id": "stronghelp",
+  "title": "StrongHelp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StrongHlp"
+    ],
+    "dumps": [
+      {
+        "name": "StrongHelp (FR) 2.02 (1995)(Guttorm Vik).zip",
+        "format": "zip",
+        "size": 65633,
+        "crc32": "e9567bba",
+        "sha1": "4bcdf40026508bfea0724b5dad77cc150a2f9ee3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongHelp (FR) 2.03 (1996)(Guttorm Vik).zip",
+        "format": "zip",
+        "size": 54648,
+        "crc32": "0bd419c3",
+        "sha1": "3581692363e23dfef7ced57fcfcea6b260383d91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongHelp (FR) 2.10B (1997)(Guttorm Vik).zip",
+        "format": "zip",
+        "size": 58759,
+        "crc32": "d75f26a9",
+        "sha1": "ff4f83d13a6bf03b4f88084477063931a3352f2b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongHelp (FR) 2.60 (1998)(Guttorm Vik).zip",
+        "format": "zip",
+        "size": 59975,
+        "crc32": "dd85c584",
+        "sha1": "167408d49a2836c25de54099f88a9d53fe82f746",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongHelp (FR) 2.70 (1999)(Guttorm Vik).zip",
+        "format": "zip",
+        "size": 115209,
+        "crc32": "7928ff08",
+        "sha1": "17b3669492d05fdbeb10239da8fe5e7768b5d21d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongHelp (FR) 2.71 (1999)(Guttorm Vik).zip",
+        "format": "zip",
+        "size": 65636,
+        "crc32": "0629f7d7",
+        "sha1": "2f7d2c669d7e3c602b759415dc8b248eb9f1c033",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongHelp (FR) 2.85 ()().zip",
+        "format": "zip",
+        "size": 110296,
+        "crc32": "65679e4c",
+        "sha1": "2439ef75be2a214b3db1cb4fc8ea5a9358aa7f6d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongHelp (FR) 2.85 - manuals ()().zip",
+        "format": "zip",
+        "size": 2011,
+        "crc32": "21842106",
+        "sha1": "5b5e2bc7b6e807b01b7bbe6f9b0702325451d971",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basic 3.60 (2011)(Steve Drain).zip",
+        "format": "zip",
+        "size": 131946,
+        "crc32": "69da835d",
+        "sha1": "ee01587ac0f8d69db993128c53c3d507495e7f9b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ExtBASasm 0.10 (2001)(Steve Drain).zip",
+        "format": "zip",
+        "size": 14184,
+        "crc32": "4bb42cf8",
+        "sha1": "1aca069bc6bf52c670aa6b9c405ab66272ac97cb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NFHeaps 0.02 (2002)(Steve Drain).zip",
+        "format": "zip",
+        "size": 13974,
+        "crc32": "6b257c8e",
+        "sha1": "527591bf67aeab0178b26d6104a82d204a0bbe22",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Numbers 0.10 (2018)(Steve Drain).zip",
+        "format": "zip",
+        "size": 19720,
+        "crc32": "af9d498d",
+        "sha1": "a048c9470360179a60c6e51d944e7bfc43caf87c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RegEx 0.30 (2007)(Steve Drain).zip",
+        "format": "zip",
+        "size": 21729,
+        "crc32": "7d64965f",
+        "sha1": "af08940aad4e8182b21c0647e8bff28360360bba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RegexLib 0.15 (2007)(Steve Drain).zip",
+        "format": "zip",
+        "size": 25913,
+        "crc32": "5c1371f2",
+        "sha1": "588814dd8457e19d99cab7fb0b6864889bbc7087",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SpellMod 0.98 (2003)(Steve Drain).zip",
+        "format": "zip",
+        "size": 12480,
+        "crc32": "3cdde1bc",
+        "sha1": "7bb5353d6ca21443b05733a986c13f70ba72ecba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StringUtils 0.90 (2001)(Steve Drain).zip",
+        "format": "zip",
+        "size": 2750,
+        "crc32": "54a2540a",
+        "sha1": "135249845bcaac34e294096f88e927906da455de",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VFP 0.42 (2022)(Steve Drain).zip",
+        "format": "zip",
+        "size": 46669,
+        "crc32": "e5d25339",
+        "sha1": "79eb41bd200da67eadacd937b781763770012243",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "acronyms2.zip",
+        "format": "zip",
+        "size": 5080,
+        "crc32": "df673054",
+        "sha1": "2802f40af153640cc0816421bacaf3e1467ae3d0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "assembly200.zip",
+        "format": "zip",
+        "size": 14445,
+        "crc32": "a79c72af",
+        "sha1": "b01cf649c1e067541cac12c44c45842f39a6687f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "assembly300.zip",
+        "format": "zip",
+        "size": 17965,
+        "crc32": "ce435071",
+        "sha1": "096a6c5e89776dcb716594ac270f351c0dfec73c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "assembly301.zip",
+        "format": "zip",
+        "size": 18470,
+        "crc32": "92b9d882",
+        "sha1": "67cb211f2d12e26e74b376ee425db73bd5ee8291",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "assembly302.zip",
+        "format": "zip",
+        "size": 21768,
+        "crc32": "756d67c9",
+        "sha1": "3b5d3938788d4078be77afce8d8953738c6507d5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "assembly304.zip",
+        "format": "zip",
+        "size": 19943,
+        "crc32": "da723ec9",
+        "sha1": "0d5195d06d779dfe4f790de8a2351e30dacac7f5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "avr100.zip",
+        "format": "zip",
+        "size": 9356,
+        "crc32": "db15812c",
+        "sha1": "cfdd12fe421321f6f38388c0c47ecad23c7abbf6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "basic200.zip",
+        "format": "zip",
+        "size": 23120,
+        "crc32": "9f2e4cdd",
+        "sha1": "ee7fd2a7fa82972392e9e679e5388609560c35a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "basil123.zip",
+        "format": "zip",
+        "size": 5087,
+        "crc32": "c9840d15",
+        "sha1": "8eb45fd7d0f382a8c9ed9a8880fd91fa99b070e8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "blockdrivers1.zip",
+        "format": "zip",
+        "size": 7434,
+        "crc32": "3fdc43e9",
+        "sha1": "029adca9613dc2ba48aba11ec3127a82df17bc97",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "c-version56.zip",
+        "format": "zip",
+        "size": 41222,
+        "crc32": "867cb092",
+        "sha1": "2cc1410a6b81b4c327a04ed26b66335878325520",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "c-version57.zip",
+        "format": "zip",
+        "size": 41253,
+        "crc32": "b186aa84",
+        "sha1": "e64b5f47290d5432647a69de095ec36150ae087c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "c200.zip",
+        "format": "zip",
+        "size": 229938,
+        "crc32": "e7aef775",
+        "sha1": "1d638de1665c2a4b9f5361c3d2eb31f436b78995",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cdfs100.zip",
+        "format": "zip",
+        "size": 3669,
+        "crc32": "50879127",
+        "sha1": "95deda2886b12b48364244c38757de8240ef371b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "computers100.zip",
+        "format": "zip",
+        "size": 45385,
+        "crc32": "8a3ea550",
+        "sha1": "8ea467cb6f96989f437b90a845aadca277579357",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cpp100.zip",
+        "format": "zip",
+        "size": 9529,
+        "crc32": "8d8d1d32",
+        "sha1": "4ddbe30872899058c939c7179ffb04e9012d7d5f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "css1117.zip",
+        "format": "zip",
+        "size": 53059,
+        "crc32": "a8f15232",
+        "sha1": "7fb9be8b489ef6fd3133d48613e95cefe1a726ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "dbasic110.zip",
+        "format": "zip",
+        "size": 88478,
+        "crc32": "1b1ec5cc",
+        "sha1": "f60a2a316ba7279d4a45213ea5f9b6c827f50308",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "filetypes100.zip",
+        "format": "zip",
+        "size": 17179,
+        "crc32": "ce4b7531",
+        "sha1": "cae083306ba9d08a470b4441a0dbf36246144e1b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "filetypes200.zip",
+        "format": "zip",
+        "size": 32863,
+        "crc32": "d043d1f5",
+        "sha1": "540422cc9704e6dc554b6c612ee8de2842f4daec",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "filetypes203.zip",
+        "format": "zip",
+        "size": 51342,
+        "crc32": "3cc860e6",
+        "sha1": "7e2a62b637e353aec2a6ed652df49e5298382f39",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "floatingpt100.zip",
+        "format": "zip",
+        "size": 5389,
+        "crc32": "779e74c6",
+        "sha1": "e8c395bcef630882c47190db571d3f6289eef02f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ftp100.zip",
+        "format": "zip",
+        "size": 13870,
+        "crc32": "d3264543",
+        "sha1": "ff7c641de04cd71d388ae736a7533492eee917b1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "grammar100.zip",
+        "format": "zip",
+        "size": 4926,
+        "crc32": "d27a3d59",
+        "sha1": "6c9bdbf3c645e1a3f03c8554f98c03a1060de453",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "html100.zip",
+        "format": "zip",
+        "size": 12411,
+        "crc32": "9641ba94",
+        "sha1": "6e827cb8bc729e4b3b2068f676e80e265d90c85f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "inetdrafts3.zip",
+        "format": "zip",
+        "size": 748427,
+        "crc32": "f4894d05",
+        "sha1": "9939bb267539e43a968cb44400e64f3c44333875",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "inetsocket106.zip",
+        "format": "zip",
+        "size": 29182,
+        "crc32": "1c49cc5a",
+        "sha1": "322f534c073fdf7e92693a663bf2c03485432738",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "inetsocket107.zip",
+        "format": "zip",
+        "size": 29817,
+        "crc32": "2e63a0fe",
+        "sha1": "d64b652588d05cfae686f00e4ea673a4640d71c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "inetswis104.zip",
+        "format": "zip",
+        "size": 18934,
+        "crc32": "faa8044a",
+        "sha1": "aa0df65c1f0a0e166f4b82f61ae20fac0a7c42a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "inetswis105.zip",
+        "format": "zip",
+        "size": 20681,
+        "crc32": "10b75fef",
+        "sha1": "19d1561ca1f28f57d2f056e1a3a55fe0e902f5ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "inetswis106.zip",
+        "format": "zip",
+        "size": 21494,
+        "crc32": "e7c7e62d",
+        "sha1": "c75e121112643bb1053564963ae60b5657d3a614",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "inetswis107.zip",
+        "format": "zip",
+        "size": 19918,
+        "crc32": "3870bd2e",
+        "sha1": "653cf410692b3a8c9dad985998d6c9c1c2fcb97d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "jpeg100.zip",
+        "format": "zip",
+        "size": 3494,
+        "crc32": "201cc099",
+        "sha1": "a6414190975b623d50e360379c6681f86df8d183",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "jsapi150.zip",
+        "format": "zip",
+        "size": 51739,
+        "crc32": "b90010d5",
+        "sha1": "491e94bcb63da0a184e126087ef62ec3d6887f45",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua4150.zip",
+        "format": "zip",
+        "size": 21023,
+        "crc32": "45e615b7",
+        "sha1": "185aa63e7e9a69f1cabbb271f182749fd89f9da0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua5100.zip",
+        "format": "zip",
+        "size": 74417,
+        "crc32": "c55b0aa3",
+        "sha1": "6fef59c396e6c07b7115f0964b25253f57a51aa0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua51320.zip",
+        "format": "zip",
+        "size": 25636,
+        "crc32": "babdb305",
+        "sha1": "2c7fc7f60ada1dee9adb2752d5cccf83db2d6f53",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua5230.zip",
+        "format": "zip",
+        "size": 31956,
+        "crc32": "04a4d822",
+        "sha1": "704a311d912025d78bcc03aa5b29943e34b174ab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua5231.zip",
+        "format": "zip",
+        "size": 34222,
+        "crc32": "af1574d5",
+        "sha1": "102eca069c456bcb3ff292943b77b0c2ac146120",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua5310.zip",
+        "format": "zip",
+        "size": 27587,
+        "crc32": "98a4797a",
+        "sha1": "26f576713c155a1760ee4396af8fb41280e7c098",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua5340.zip",
+        "format": "zip",
+        "size": 25533,
+        "crc32": "507fc1eb",
+        "sha1": "ca8b8ddfcee0a71d351ab546c989f565c3ae345e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua5400.zip",
+        "format": "zip",
+        "size": 25813,
+        "crc32": "59368b20",
+        "sha1": "46dcbf16f4d13d20fcf47cbb66effc342837b305",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua5513.zip",
+        "format": "zip",
+        "size": 9953,
+        "crc32": "46d5f078",
+        "sha1": "413c603a03ae200913c54247aed75f326e0d59d5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lua5514.zip",
+        "format": "zip",
+        "size": 7975,
+        "crc32": "821c1b50",
+        "sha1": "1e79ace74c8b2cfe306a582634882347463c7364",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "lzw102.zip",
+        "format": "zip",
+        "size": 1440,
+        "crc32": "91045ee3",
+        "sha1": "76a04968478ef042be90b5e6f62007ac3cb1e3d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "machine100.zip",
+        "format": "zip",
+        "size": 3725,
+        "crc32": "86cc8c41",
+        "sha1": "2f50e6971217c6a8ed56555089bb23eda3e5f189",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "malloc100.zip",
+        "format": "zip",
+        "size": 2837,
+        "crc32": "7315446a",
+        "sha1": "6f2047817f0153833494fb1e4180f1ed69e16375",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "midi1.zip",
+        "format": "zip",
+        "size": 19375,
+        "crc32": "8f794237",
+        "sha1": "448fdb00c9a660f9f316456921755e825b3f2b0a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "mimetypes2.zip",
+        "format": "zip",
+        "size": 251453,
+        "crc32": "8d433438",
+        "sha1": "f1af21fec056feffa6f1f53154f1c557e90acb6d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "miscswis105.zip",
+        "format": "zip",
+        "size": 114169,
+        "crc32": "44688d83",
+        "sha1": "db9e2a9f177ae1ae93c2980fc967fa334ff90e66",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "miscswis108.zip",
+        "format": "zip",
+        "size": 124738,
+        "crc32": "8eccb2a5",
+        "sha1": "3215382af4ba5ebe5e5ec287ee941cfe29cab67f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "miscswis109.zip",
+        "format": "zip",
+        "size": 122071,
+        "crc32": "2e10f330",
+        "sha1": "fa5ba8f7329c5b1541942ddfb7d666613cd46dcf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "modem100.zip",
+        "format": "zip",
+        "size": 5209,
+        "crc32": "79fa5291",
+        "sha1": "98cd3c16b652e14570030c75295e6d36f52713f9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "netlib100.zip",
+        "format": "zip",
+        "size": 52089,
+        "crc32": "db06c191",
+        "sha1": "81c70ff185d2ce889c3e0526f6d708bfc037fcb3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os307.zip",
+        "format": "zip",
+        "size": 278185,
+        "crc32": "6a0e5486",
+        "sha1": "d184dd25d727e07cd6590533d3013d61719f6287",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os308.zip",
+        "format": "zip",
+        "size": 288353,
+        "crc32": "3ef569c8",
+        "sha1": "a57a269c530033c2787ad747ced0f71b8ebbb907",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os320.zip",
+        "format": "zip",
+        "size": 307289,
+        "crc32": "a7947027",
+        "sha1": "6fa1f2c4955096a68a29466bf5f243e8277029cb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os325.zip",
+        "format": "zip",
+        "size": 314149,
+        "crc32": "8b2d748a",
+        "sha1": "36f15df7e9f6e53f70d11a61284027892c2d5481",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os326.zip",
+        "format": "zip",
+        "size": 317160,
+        "crc32": "7ed7c73c",
+        "sha1": "995b76c43ea85ba165c924d89ac184692a445571",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os328.zip",
+        "format": "zip",
+        "size": 318731,
+        "crc32": "03bc0276",
+        "sha1": "581228d6c016f2795d721fcb7c8189c7dbd490ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os329.zip",
+        "format": "zip",
+        "size": 319708,
+        "crc32": "04ef5bc9",
+        "sha1": "21705e5869daccfa07a1b622cbf94ace17712cbf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os330.zip",
+        "format": "zip",
+        "size": 320800,
+        "crc32": "965544cf",
+        "sha1": "64b49584ce4ad2c956d7574e7d33fc811d728640",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os331.zip",
+        "format": "zip",
+        "size": 323200,
+        "crc32": "1d82b4e0",
+        "sha1": "c96208a17c93d6ba7616dfca892c9fa4e51cbace",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os332.zip",
+        "format": "zip",
+        "size": 334281,
+        "crc32": "2ea08ce2",
+        "sha1": "5da9d18a70fb175ae81b20de9b41e1b9e0198cd7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os333.zip",
+        "format": "zip",
+        "size": 329107,
+        "crc32": "6c3c1370",
+        "sha1": "e06754c8f93ecacd73d3bf09c23944bfb40b2fd6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os334.zip",
+        "format": "zip",
+        "size": 328934,
+        "crc32": "e51efbfe",
+        "sha1": "accc5fab36fb380cb58ef6db9682a1932e3dd326",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os335.zip",
+        "format": "zip",
+        "size": 333309,
+        "crc32": "682525d2",
+        "sha1": "99122afa7af715ec85f1c6db2306d9d8c36de106",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os336.zip",
+        "format": "zip",
+        "size": 339663,
+        "crc32": "29f21a4e",
+        "sha1": "739b370128dffc3e92ddd8eb73eef151b7b6af58",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os337.zip",
+        "format": "zip",
+        "size": 354353,
+        "crc32": "e584acc7",
+        "sha1": "e5e5ad40e68effab83b05f3159c35b75166d1b38",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os338.zip",
+        "format": "zip",
+        "size": 358685,
+        "crc32": "3de88741",
+        "sha1": "d621a3390101ff91fc525b8690eb6ae81a3ae73f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "os339.zip",
+        "format": "zip",
+        "size": 360739,
+        "crc32": "30b03ed4",
+        "sha1": "9f52904476f5a51a8c52d8586d996a8e1cccf210",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "perl100.zip",
+        "format": "zip",
+        "size": 203122,
+        "crc32": "1db596b3",
+        "sha1": "3037608c30f065a241bb3384f3ef91a352e84345",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "pic100.zip",
+        "format": "zip",
+        "size": 6895,
+        "crc32": "5a72ab32",
+        "sha1": "c2b9b098f964769b561b9f80649a2d7fa9a910a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "povray3300.zip",
+        "format": "zip",
+        "size": 82303,
+        "crc32": "c707a924",
+        "sha1": "543600d236b402d58ec75ae2af40d9859838f703",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "projectgalactic.zip",
+        "format": "zip",
+        "size": 1215027,
+        "crc32": "7c4f625b",
+        "sha1": "04e181afa2d2be4ad194924e6ea55b2281d6ec38",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "qtm102.zip",
+        "format": "zip",
+        "size": 5770,
+        "crc32": "74f01f10",
+        "sha1": "6f088cce6d8e2618183eda0d639b52b8351adb41",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "rfcs151.zip",
+        "format": "zip",
+        "size": 118656,
+        "crc32": "9f1cf2ed",
+        "sha1": "ba1b8b17900cdf09f060696557ef713edbf3881b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "rfcs200.zip",
+        "format": "zip",
+        "size": 546088,
+        "crc32": "3bcb1856",
+        "sha1": "631ebae20229475a95f36c9930eb226773cd226d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "rfcs202.zip",
+        "format": "zip",
+        "size": 645298,
+        "crc32": "bdcb9a84",
+        "sha1": "afe8db92169d2d995472fa24a3602050a3bb7d9d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "rfsfiles94.zip",
+        "format": "zip",
+        "size": 7204,
+        "crc32": "d2372fc9",
+        "sha1": "b3e1d0f9bbd3f38a699d2ce515450a18b0ce585c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "sh-refman100.zip",
+        "format": "zip",
+        "size": 16391,
+        "crc32": "8f55fc24",
+        "sha1": "e6964125dbd13d843d3bd904da197fe1ec70326b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "sh-refman110.zip",
+        "format": "zip",
+        "size": 16389,
+        "crc32": "b0b40042",
+        "sha1": "c13efb9a0ff8e0dc1baebbb9aee28b3be9bdb90f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "sh-style101.zip",
+        "format": "zip",
+        "size": 7478,
+        "crc32": "1f700acc",
+        "sha1": "a8b2ebf2e24b35d5920bec64232a5350d72b8e63",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "sh-style110.zip",
+        "format": "zip",
+        "size": 6854,
+        "crc32": "d8232fff",
+        "sha1": "0aef7cdc2e661a128815aef854c8df80f1a2062a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "sharedclib100.zip",
+        "format": "zip",
+        "size": 950,
+        "crc32": "24da01b5",
+        "sha1": "d88a0fa53f7ba1d1d895310df304ffd3d4a55428",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "sockets100.zip",
+        "format": "zip",
+        "size": 8801,
+        "crc32": "ac7dd643",
+        "sha1": "73c5adcb5d77849ed183ddd36aeacd7c43873683",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "sparkfs102.zip",
+        "format": "zip",
+        "size": 1838,
+        "crc32": "50dfe429",
+        "sha1": "5b8cb5347a2150064c50aa3f0c9d46bb5be85853",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "spellmod96.zip",
+        "format": "zip",
+        "size": 9525,
+        "crc32": "f4972fef",
+        "sha1": "44434844bf577b22322aeddf5291326894f8585a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "starcmds4.zip",
+        "format": "zip",
+        "size": 38339,
+        "crc32": "29b70b0a",
+        "sha1": "ea4a6302bd5f997482703b3800ab2dfe48af3040",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "starcmds5.zip",
+        "format": "zip",
+        "size": 40052,
+        "crc32": "91f0a8ca",
+        "sha1": "85139a5dc13273b6dac00ecd98a1f103ab89ea54",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "starcomds1100.zip",
+        "format": "zip",
+        "size": 1280,
+        "crc32": "430b54b8",
+        "sha1": "c2110cb9450c381b132fc9be52242295e50e10f1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "stringutil90.zip",
+        "format": "zip",
+        "size": 2519,
+        "crc32": "bb1603b7",
+        "sha1": "78a9f6ca16528cd381a6d0cf86c199cd4fd8aa22",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "stronghtml100.zip",
+        "format": "zip",
+        "size": 15969,
+        "crc32": "264f8336",
+        "sha1": "ec09c9f52b6c97256c190597a5d25a08c2c22648",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "toolbox120.zip",
+        "format": "zip",
+        "size": 127723,
+        "crc32": "21ede8e5",
+        "sha1": "b86f5be56cf8b799e4bd10e4afe2c8cecc861a8a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "toolbox121.zip",
+        "format": "zip",
+        "size": 131233,
+        "crc32": "89f6d95d",
+        "sha1": "f3c79df6e528d1ef25399f9da524b8f61566eec4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "toolbox130.zip",
+        "format": "zip",
+        "size": 145207,
+        "crc32": "91478e3b",
+        "sha1": "aa989d40806e0f161ed5833c182e2659e33b7c57",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "unixlib380.zip",
+        "format": "zip",
+        "size": 76288,
+        "crc32": "d12d1920",
+        "sha1": "b29bc00fb2573ba0b71d1dd07f7c6cbf960a5de0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "vcache108.zip",
+        "format": "zip",
+        "size": 29359,
+        "crc32": "cd6d47c0",
+        "sha1": "84ce213566a071f9162a78aa93b8135db4b6bff0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "vdu202.zip",
+        "format": "zip",
+        "size": 12241,
+        "crc32": "8e6b3c39",
+        "sha1": "5e151a52aa82b53377b47d491f74025a75d23d73",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "vdu203.zip",
+        "format": "zip",
+        "size": 40715,
+        "crc32": "29b8c824",
+        "sha1": "843cc9e8e6265167059aa6ddf1b6e6223cbc8380",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "vdu204.zip",
+        "format": "zip",
+        "size": 13428,
+        "crc32": "517fe485",
+        "sha1": "1a3b283554b9ba74fc02b1f9f6e9ee40cbb26dd0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "weave150.zip",
+        "format": "zip",
+        "size": 16802,
+        "crc32": "2667d829",
+        "sha1": "3ce6f6985df676477e639ef564fbdadc379ccb57",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "weave161.zip",
+        "format": "zip",
+        "size": 13291,
+        "crc32": "217c01dd",
+        "sha1": "c1503f02a641bcf9fb845051b5dce1d3d46ec956",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimp107.zip",
+        "format": "zip",
+        "size": 74488,
+        "crc32": "4836b6b8",
+        "sha1": "3a205abc8c57afce054f7a46b2b1f1dd0e27c734",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimp108.zip",
+        "format": "zip",
+        "size": 77888,
+        "crc32": "551245e4",
+        "sha1": "434f384ff2b4c5747d0444b420846317e7f2a370",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimp120.zip",
+        "format": "zip",
+        "size": 80100,
+        "crc32": "53b31343",
+        "sha1": "8a2c1a785887a1b61ac0972f66de96d57f1a5ad4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimp121.zip",
+        "format": "zip",
+        "size": 79975,
+        "crc32": "f09ae55e",
+        "sha1": "f1b588a11bdf0cd9c5704a30e23026793cb2d569",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimp122.zip",
+        "format": "zip",
+        "size": 78884,
+        "crc32": "f282ae67",
+        "sha1": "f061bd95e8f0c6f98a29f32bace397627dad4130",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimp123.zip",
+        "format": "zip",
+        "size": 80436,
+        "crc32": "0d99e10e",
+        "sha1": "f25ccb201172d0b57dee357024c61d357050b8d0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimp124.zip",
+        "format": "zip",
+        "size": 80589,
+        "crc32": "c9a9230a",
+        "sha1": "fa3fd042f458fc608c11d35599d00859df34e8b1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimp125.zip",
+        "format": "zip",
+        "size": 81515,
+        "crc32": "2bbfdda7",
+        "sha1": "dc8af3e9ac3849abe16cb8b504b126d884e101e7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimp126.zip",
+        "format": "zip",
+        "size": 82176,
+        "crc32": "155f605a",
+        "sha1": "ee2bc2257ca6c3c0eb64ae7ffb2464610b810dc5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimpext103.zip",
+        "format": "zip",
+        "size": 39633,
+        "crc32": "41342e57",
+        "sha1": "0ca04113c40e6e320ca84d1caeda876272e32c13",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimpext1100.zip",
+        "format": "zip",
+        "size": 25597,
+        "crc32": "98bae20a",
+        "sha1": "85a4821cd8845a30edad21892dc3bbc4345da15d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimpkeys100.zip",
+        "format": "zip",
+        "size": 8182,
+        "crc32": "2844ca37",
+        "sha1": "03bf974bba011ded15fc8310ad2fbf33bfd06fb7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wimpkeys110.zip",
+        "format": "zip",
+        "size": 16497,
+        "crc32": "32e06aa5",
+        "sha1": "b88665833752fc9588f1a0e488077f9a6ce0e894",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "zapredraw40.zip",
+        "format": "zip",
+        "size": 17928,
+        "crc32": "b2caa959",
+        "sha1": "c79ce62a8bc684df154f4a866aeb883762c86c63",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "zapredraw42.zip",
+        "format": "zip",
+        "size": 17645,
+        "crc32": "c3aa98b9",
+        "sha1": "ba2813396374b1645345ea1397909a54f3a4abdf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "zapredraw42b.zip",
+        "format": "zip",
+        "size": 17995,
+        "crc32": "9138a97d",
+        "sha1": "b867fb1b0a77e2e25c8a978c570a2e4137684b99",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StrongHelp (FR) 2.02 (1995)(Guttorm Vik).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Guttorm Vik",
+  "tags": [
+    "freeware"
+  ]
+}

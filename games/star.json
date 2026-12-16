@@ -1,0 +1,49 @@
+{
+  "id": "star",
+  "title": "Star",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Star"
+    ],
+    "dumps": [
+      {
+        "name": "Star 0.0 (1990)(C T Stretch).zip",
+        "format": "zip",
+        "size": 38910,
+        "crc32": "203bd9e7",
+        "sha1": "3b5819d3a7a701c14dc79f3af7cbe1ad645bd970",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Star 0.0 (1990)(C T Stretch).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "C T Stretch"
+}

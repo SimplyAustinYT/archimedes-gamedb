@@ -1,0 +1,67 @@
+{
+  "id": "freemap",
+  "title": "FreeMap",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FreeMap"
+    ],
+    "dumps": [
+      {
+        "name": "FreeMap (FR) 3.10 (1998)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 72938,
+        "crc32": "66e8fe4c",
+        "sha1": "383c88dcbdc0548cc5d3b1170b4ff02fa5085658",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FreeMap (FR) 3.20 (2004)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 25339,
+        "crc32": "ab2d30e0",
+        "sha1": "04eb9e9d13ef56335d3350e61db9bcbab4517080",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FreeMap (FR) 3.10 (1998)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

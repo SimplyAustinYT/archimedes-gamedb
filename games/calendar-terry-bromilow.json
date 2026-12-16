@@ -1,0 +1,49 @@
+{
+  "id": "calendar-terry-bromilow",
+  "title": "Calendar (Terry Bromilow)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Calendar"
+    ],
+    "dumps": [
+      {
+        "name": "Calendar 1.00 (1989)(Terry Bomilow).zip",
+        "format": "zip",
+        "size": 5132,
+        "crc32": "315a9590",
+        "sha1": "178bcca06465f1f051d2ae18e61adc5ab0bdf73b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Calendar 1.00 (1989)(Terry Bomilow).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Terry Bomilow"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "bullwinkl",
+  "title": "BullWinkl",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BullWinkl"
+    ],
+    "dumps": [
+      {
+        "name": "BullWnkl (1988)(James Lynn).zip",
+        "format": "zip",
+        "size": 3839,
+        "crc32": "18e478f1",
+        "sha1": "bcea028d8f1bfec323ad1d8092cd170bf7775a26",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BullWnkl (1988)(James Lynn).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "James Lynn",
+  "tags": [
+    "novelty"
+  ]
+}

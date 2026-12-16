@@ -1,0 +1,67 @@
+{
+  "id": "pv-life",
+  "title": "PV Life",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PV_Life"
+    ],
+    "dumps": [
+      {
+        "name": "PV Life (FR) 1.01 (1990)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 21059,
+        "crc32": "85660642",
+        "sha1": "54eb3c2d8127a06255fb843742dca2860c2347a4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PV Life (FR) 1.02 (2003)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 11429,
+        "crc32": "5c21b349",
+        "sha1": "f707594a6bb2504f4ca20e9f243ed75a79bd55ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PV Life (FR) 1.01 (1990)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

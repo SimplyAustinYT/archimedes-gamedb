@@ -1,0 +1,49 @@
+{
+  "id": "deltanet",
+  "title": "DeltaNet",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DeltaNet"
+    ],
+    "dumps": [
+      {
+        "name": "DeltaNet 1.18 (1995)(Chris Poole).zip",
+        "format": "zip",
+        "size": 63711,
+        "crc32": "3ab2869f",
+        "sha1": "834c20c9dcdb223d541883ffe2d816bfc06632c7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DeltaNet 1.18 (1995)(Chris Poole).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Chris Poole"
+}

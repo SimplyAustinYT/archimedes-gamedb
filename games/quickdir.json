@@ -1,0 +1,53 @@
+{
+  "id": "quickdir",
+  "title": "QuickDIr",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!Note!!"
+    ],
+    "dumps": [
+      {
+        "name": "QuickDir (FR) (1992)(Clive Jones).zip",
+        "format": "zip",
+        "size": 16143,
+        "crc32": "82c7c6d9",
+        "sha1": "18bc9bf89fa50737ccc77b4199a1c39e90cf3ac7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QuickDir (FR) (1992)(Clive Jones).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Clive Jones",
+  "tags": [
+    "freeware"
+  ]
+}

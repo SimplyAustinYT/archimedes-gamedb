@@ -1,0 +1,53 @@
+{
+  "id": "which-darren-salt-et-al",
+  "title": "which Darren Salt et al",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Manuals"
+    ],
+    "dumps": [
+      {
+        "name": "which (FR) (2001)(Darren Salt et al).zip",
+        "format": "zip",
+        "size": 8552,
+        "crc32": "bc3091bb",
+        "sha1": "0cf49f93e7a93be1bf67a35ad9f4157848e7cc3f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: which (FR) (2001)(Darren Salt et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Darren Salt et al",
+  "tags": [
+    "freeware"
+  ]
+}

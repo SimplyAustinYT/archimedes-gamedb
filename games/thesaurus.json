@@ -1,0 +1,49 @@
+{
+  "id": "thesaurus",
+  "title": "Thesaurus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Thesaurus"
+    ],
+    "dumps": [
+      {
+        "name": "Thesaurus 1.04 (1992)(RISC Developments).zip",
+        "format": "zip",
+        "size": 703448,
+        "crc32": "d2a09142",
+        "sha1": "f5117b34f0bd8362438c2bc2d291a60dce4103a6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Thesaurus 1.04 (1992)(RISC Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "RISC Developments"
+}

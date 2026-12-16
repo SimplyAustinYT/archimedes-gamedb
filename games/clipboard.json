@@ -1,0 +1,53 @@
+{
+  "id": "clipboard",
+  "title": "Clipboard",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Clipboard"
+    ],
+    "dumps": [
+      {
+        "name": "Clipboard (FR) 0.08 (1998)(Thomas Leonard).zip",
+        "format": "zip",
+        "size": 11596,
+        "crc32": "d3adbad6",
+        "sha1": "69e83f7cdd51b7e8d203bd3ee10a4786e13688e2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Clipboard (FR) 0.08 (1998)(Thomas Leonard).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Thomas Leonard",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "mymenu",
+  "title": "MyMenu",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MyMenu"
+    ],
+    "dumps": [
+      {
+        "name": "MyMenu (FR) ()(Richard Atterer).zip",
+        "format": "zip",
+        "size": 66693,
+        "crc32": "0d297e61",
+        "sha1": "4b0b82c2c9b643ba6a52912aaf96517382ce39d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MyMenu (FR) ()(Richard Atterer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

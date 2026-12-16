@@ -1,0 +1,53 @@
+{
+  "id": "penulator",
+  "title": "Penulator",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!iSVManual"
+    ],
+    "dumps": [
+      {
+        "name": "Penulator (FR) 1.11 (1998)(3QD Developments).zip",
+        "format": "zip",
+        "size": 141731,
+        "crc32": "755d1c56",
+        "sha1": "405af152ec1e4df6ec0a8a31223a0915a32979ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Penulator (FR) 1.11 (1998)(3QD Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "3QD Developments",
+  "tags": [
+    "freeware"
+  ]
+}

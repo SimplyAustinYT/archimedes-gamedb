@@ -1,0 +1,47 @@
+{
+  "id": "spellword",
+  "title": "Spellword",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SpellWord"
+    ],
+    "dumps": [
+      {
+        "name": "Spellword 1.0 ()(Janet Ansell & John Ansell).zip",
+        "format": "zip",
+        "size": 26224,
+        "crc32": "f7dd55df",
+        "sha1": "54c852ba36a074e7929e8afca7a60f24cdb6b9dd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spellword 1.0 ()(Janet Ansell & John Ansell).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational"
+}

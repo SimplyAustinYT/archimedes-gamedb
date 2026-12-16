@@ -1,0 +1,49 @@
+{
+  "id": "1stpaint",
+  "title": "1stPaint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!1stPaint"
+    ],
+    "dumps": [
+      {
+        "name": "1stPaint 0.90 (1992)(KT Software).zip",
+        "format": "zip",
+        "size": 624640,
+        "crc32": "94b62523",
+        "sha1": "af751570cee51b8dc2f73f577534df9a778a2966",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 1stPaint 0.90 (1992)(KT Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "KT Software"
+}

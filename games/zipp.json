@@ -1,0 +1,53 @@
+{
+  "id": "zipp",
+  "title": "Zipp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Zipp"
+    ],
+    "dumps": [
+      {
+        "name": "Zipp (FR) 1.00 (2005)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 153818,
+        "crc32": "f8760f87",
+        "sha1": "a36047a3a61647c1de27c41e39f2c670f9c3ec48",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Zipp (FR) 1.00 (2005)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

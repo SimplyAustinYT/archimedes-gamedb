@@ -1,0 +1,49 @@
+{
+  "id": "diskcopy",
+  "title": "DiskCopy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DiskCopy"
+    ],
+    "dumps": [
+      {
+        "name": "DiskCopy (1988)(Adrian Philip Look).zip",
+        "format": "zip",
+        "size": 4094,
+        "crc32": "0bc98da4",
+        "sha1": "16955b3330b0429a9b14389997c4c1ae0654dbca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DiskCopy (1988)(Adrian Philip Look).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Adrian Philip Look"
+}

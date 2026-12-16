@@ -1,0 +1,49 @@
+{
+  "id": "keys",
+  "title": "Keys",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Keys"
+    ],
+    "dumps": [
+      {
+        "name": "Keys 1.1 (1990)(P R Tuson).zip",
+        "format": "zip",
+        "size": 25680,
+        "crc32": "78e94f38",
+        "sha1": "f5d2b1ff0ab7aab8632915618ca179b84d4887cb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Keys 1.1 (1990)(P R Tuson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "P R Tuson"
+}

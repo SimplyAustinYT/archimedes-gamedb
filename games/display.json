@@ -1,0 +1,53 @@
+{
+  "id": "display",
+  "title": "Display",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Display"
+    ],
+    "dumps": [
+      {
+        "name": "Display (FR) 0.01 (2002)(M Howkins & P Howkins).zip",
+        "format": "zip",
+        "size": 20348,
+        "crc32": "ec9dbb34",
+        "sha1": "e7f3cb7ea9cdd3e0fa0dbd611a46a31ddb78ee4d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Display (FR) 0.01 (2002)(M Howkins & P Howkins).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "M Howkins & P Howkins",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "swistat",
+  "title": "SWIstat",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SWIstat"
+    ],
+    "dumps": [
+      {
+        "name": "SWIstat (FR) 2.10 (1998)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 95750,
+        "crc32": "5de71315",
+        "sha1": "55300eafbc5034e1a6e7ef5727671d7fa7b8df83",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SWIstat (FR) 2.12 (2002)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 30784,
+        "crc32": "f055bcc0",
+        "sha1": "8306305c8a422a89449d8578e1fd956780670b85",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SWIstat (FR) 2.20 (2020)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 31054,
+        "crc32": "56956101",
+        "sha1": "2e0e2424eec5ed9f3a623094ab6bd84af42b85f1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SWIstat (FR) 2.10 (1998)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

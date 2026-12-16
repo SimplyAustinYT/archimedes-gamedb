@@ -1,0 +1,60 @@
+{
+  "id": "alps",
+  "title": "ALPS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ALPS"
+    ],
+    "dumps": [
+      {
+        "name": "ALPS 5.09a ()(Alpine Software).zip",
+        "format": "zip",
+        "size": 182910,
+        "crc32": "4173626c",
+        "sha1": "15085be39c8b584c8a13d8f6e0e9e94c7d9e3d13",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ALPS 5.10 (1991)(Alpine Sfotware).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "ba08b66e",
+        "sha1": "ab675573a3ccb4783154671175812fb759eb070b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ALPS 5.09a ()(Alpine Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

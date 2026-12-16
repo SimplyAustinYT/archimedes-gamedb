@@ -1,0 +1,67 @@
+{
+  "id": "quickfiler",
+  "title": "QuickFiler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Installer"
+    ],
+    "dumps": [
+      {
+        "name": "QuickFiler (FR) 1.28 (1998)(David Thomas).zip",
+        "format": "zip",
+        "size": 13373,
+        "crc32": "23da55aa",
+        "sha1": "8148aa583adf082c52de3e2b1613cdb171fe8fe4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "QuickFiler (FR) 2.28 (2021)(David Thomas & Martin Avison).zip",
+        "format": "zip",
+        "size": 51868,
+        "crc32": "8e3f5171",
+        "sha1": "376d04d6955b0ba932c1da2ca7f0f7d322d2d142",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QuickFiler (FR) 1.28 (1998)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

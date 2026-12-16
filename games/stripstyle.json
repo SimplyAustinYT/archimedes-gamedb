@@ -1,0 +1,67 @@
+{
+  "id": "stripstyle",
+  "title": "StripStyle",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Stripstyl"
+    ],
+    "dumps": [
+      {
+        "name": "StripStyle (FR) 2.35 (1998)(Harriet Bazley & Chris Coe).zip",
+        "format": "zip",
+        "size": 28074,
+        "crc32": "5cfc0c40",
+        "sha1": "3664ca63fe82c6225d0c9222213eae17bfd902d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StripStyle (FR) 2.36 (2005)(Harriet Bazley & Chris Coe).zip",
+        "format": "zip",
+        "size": 26319,
+        "crc32": "8fa25d24",
+        "sha1": "23f0c71dcbc1e056f2e2e34e2a69e673ded36ed7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StripStyle (FR) 2.35 (1998)(Harriet Bazley & Chris Coe).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Harriet Bazley & Chris Coe",
+  "tags": [
+    "freeware"
+  ]
+}

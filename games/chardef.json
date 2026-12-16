@@ -1,0 +1,53 @@
+{
+  "id": "chardef",
+  "title": "CharDef",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CharDef"
+    ],
+    "dumps": [
+      {
+        "name": "CharDef (FR) 1.02 (1990)(Shaun Burnett).zip",
+        "format": "zip",
+        "size": 9679,
+        "crc32": "d68c5371",
+        "sha1": "0013b18dd21ed0203bea20da76f04b8f6ee16c4d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CharDef (FR) 1.02 (1990)(Shaun Burnett).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Shaun Burnett",
+  "tags": [
+    "freeware"
+  ]
+}

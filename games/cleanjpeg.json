@@ -1,0 +1,49 @@
+{
+  "id": "cleanjpeg",
+  "title": "CleanJPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CleanJPEG"
+    ],
+    "dumps": [
+      {
+        "name": "CleanJPEG 1.00 (1999)(Sliced Software).zip",
+        "format": "zip",
+        "size": 46043,
+        "crc32": "ea9b745b",
+        "sha1": "d12bc6510fe92e51b6302c074ea3821ea1b0a0c5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CleanJPEG 1.00 (1999)(Sliced Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Sliced Software"
+}

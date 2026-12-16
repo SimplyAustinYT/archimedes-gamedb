@@ -1,0 +1,53 @@
+{
+  "id": "riscamp",
+  "title": "RiscAMP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RiscAMP"
+    ],
+    "dumps": [
+      {
+        "name": "RiscAMP (FR) 0.02 (1999)(A Boura).zip",
+        "format": "zip",
+        "size": 107713,
+        "crc32": "d321faf2",
+        "sha1": "7dca0631860b1c38c193126d67cf1202612b9196",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiscAMP (FR) 0.02 (1999)(A Boura).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "A Boura",
+  "tags": [
+    "freeware"
+  ]
+}

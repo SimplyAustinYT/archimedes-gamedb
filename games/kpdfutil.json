@@ -1,0 +1,51 @@
+{
+  "id": "kpdfutil",
+  "title": "KPDFutil",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!KPDFutil"
+    ],
+    "dumps": [
+      {
+        "name": "KPDFutil (FR) 1.05 ()(Kevin Wells).zip",
+        "format": "zip",
+        "size": 166313,
+        "crc32": "9ded9886",
+        "sha1": "c477c2344c4809ad0d3635335b1bb2abcacf944d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KPDFutil (FR) 1.05 ()(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

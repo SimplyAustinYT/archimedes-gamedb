@@ -1,0 +1,53 @@
+{
+  "id": "webgallery",
+  "title": "WebGallery",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WbGallery"
+    ],
+    "dumps": [
+      {
+        "name": "WebGallery (FR) 1.17 (2008)(Paul Vigay)(Unregistered Version).zip",
+        "format": "zip",
+        "size": 446587,
+        "crc32": "2ce33e01",
+        "sha1": "2750a90af0433be484e91af58d8f07fa26d75c91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WebGallery (FR) 1.17 (2008)(Paul Vigay)(Unregistered Version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

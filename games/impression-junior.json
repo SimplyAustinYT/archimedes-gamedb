@@ -108,6 +108,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Impression Junior 1.19 (1997)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 989518,
+        "crc32": "aba8db07",
+        "sha1": "6e76a6c814e82bff01cd0aa993059eb99dbb3408",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -124,6 +137,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

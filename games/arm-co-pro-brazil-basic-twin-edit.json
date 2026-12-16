@@ -1,0 +1,50 @@
+{
+  "id": "arm-co-pro-brazil-basic-twin-edit",
+  "title": "ARM Co Pro (Brazil BASIC TWIN EDIT)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ARM Co Pro - Brazil BASIC TWIN HiEdit (1987)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 273383,
+        "crc32": "cb0130de",
+        "sha1": "97be29aa90f674e2efbc5d56432d74dc6aabe13c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ARM Co Pro - Brazil BASIC TWIN HiEdit (1987)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1987,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "source-code"
+  ]
+}

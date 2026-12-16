@@ -1,0 +1,67 @@
+{
+  "id": "audiogalaxy-satellite",
+  "title": "Audiogalaxy Satellite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Satellite"
+    ],
+    "dumps": [
+      {
+        "name": "Audiogalaxy Satellite (FR) 1.13 (2002)(Marc Warne & Justin Fletcher)(Requires AMPlayer).zip",
+        "format": "zip",
+        "size": 81258,
+        "crc32": "a7888b5c",
+        "sha1": "d40ca3620dd0cf2999b4c1091dd2e192a863e7a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Audiogalaxy Satellite (FR) 1.14 (2002)(Marc Warne & Justin Fletcher)(Requires AMPlayer).zip",
+        "format": "zip",
+        "size": 83474,
+        "crc32": "1f46ea25",
+        "sha1": "0822f2d813f60c8ed4287b766443f696b7bddeac",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Audiogalaxy Satellite (FR) 1.13 (2002)(Marc Warne & Justin Fletcher)(Requires AMPlayer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Marc Warne & Justin Fletcher",
+  "tags": [
+    "freeware"
+  ]
+}

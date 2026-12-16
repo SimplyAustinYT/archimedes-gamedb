@@ -1,0 +1,53 @@
+{
+  "id": "sqlpathed",
+  "title": "SqlPathEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SqlPathEd"
+    ],
+    "dumps": [
+      {
+        "name": "SqlPathEd (FR) 1.09 (2002)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 8736,
+        "crc32": "5d5362d7",
+        "sha1": "0f514073d96d59a85b4f61da756fe24ab1a2c53d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SqlPathEd (FR) 1.09 (2002)(Stefan Bellon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Stefan Bellon",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "pascal-compiler",
+  "title": "Pascal Compiler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Balls64"
+    ],
+    "dumps": [
+      {
+        "name": "Pascal Compiler 4.09 (1992)(Acorn Computers).zip.zip",
+        "format": "zip",
+        "size": 304166,
+        "crc32": "226c4a0e",
+        "sha1": "93369a40434c9edf47f15ad911126d39d3761367",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Pascal Compiler 4.09 (1992)(Acorn Computers).zip.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Acorn Computers"
+}

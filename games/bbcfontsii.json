@@ -1,0 +1,50 @@
+{
+  "id": "bbcfontsii",
+  "title": "BBCFontsII",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Designer"
+    ],
+    "dumps": [
+      {
+        "name": "BBCFontsII ()().zip",
+        "format": "zip",
+        "size": 210956,
+        "crc32": "16aeae7b",
+        "sha1": "84a8be8fec9cd8b3851c394c6946e766d9e78725",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BBCFontsII ()().zip",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "fonts"
+  ]
+}

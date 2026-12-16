@@ -1,0 +1,66 @@
+{
+  "id": "frodo-commodore-64-emulator",
+  "title": "Frodo (Commodore 64 emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Frodo"
+    ],
+    "dumps": [
+      {
+        "name": "Frodo (FR) 4.0 (Andreas Dehmel)(1997).zip",
+        "format": "zip",
+        "size": 245830,
+        "crc32": "09e8d1d9",
+        "sha1": "4423e91d41d8fff546f03a02f741c4beb8384f3f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Frodo (FR) 4.1 (Andreas Dehmel)(1997).zip",
+        "format": "zip",
+        "size": 328896,
+        "crc32": "4d11c461",
+        "sha1": "936dbaf31f1f381a0ea740e72e5ddcb0ca611250",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Frodo (FR) 4.0 (Andreas Dehmel)(1997).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "find-icon-bar",
+  "title": "Find Icon Bar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Find Icon Bat (FR) 0.03 (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 7648,
+        "crc32": "7b8c7033",
+        "sha1": "2215a57478cdf7543370f64531e185121d45072d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Find Icon Bat (FR) 0.03 - Source Code (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 12364,
+        "crc32": "935298eb",
+        "sha1": "e30938075fb82e52d77dbf530bd1b0845f4ccb1e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Find Icon Bat (FR) 0.03 (2014)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

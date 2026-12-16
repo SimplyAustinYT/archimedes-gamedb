@@ -1,0 +1,67 @@
+{
+  "id": "pdtracker",
+  "title": "PDTracker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PDTracker"
+    ],
+    "dumps": [
+      {
+        "name": "PDTracker (FR) 4.52 (1996)(Simon Hatliff).zip",
+        "format": "zip",
+        "size": 248917,
+        "crc32": "154b1047",
+        "sha1": "9b9a99593b0c2d8c7b7e3058abbc3f17b4a20e1d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PDTracker (FR) 4.55b (1997)(Simon Hatliff).zip",
+        "format": "zip",
+        "size": 196510,
+        "crc32": "3d741659",
+        "sha1": "d1e53120ac7af2bc5859a824118904cf43aa331f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PDTracker (FR) 4.52 (1996)(Simon Hatliff).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Simon Hatliff",
+  "tags": [
+    "freeware"
+  ]
+}

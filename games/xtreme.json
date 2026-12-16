@@ -1,0 +1,95 @@
+{
+  "id": "xtreme",
+  "title": "Xtreme",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Xtreme"
+    ],
+    "dumps": [
+      {
+        "name": "Xtreme (FR) 1.02beta (1995)(Arm's Tech & BASS & Eddie xxx & Excelsior)(Part 1 of 4).zip",
+        "format": "zip",
+        "size": 1332063,
+        "crc32": "75e188d6",
+        "sha1": "431730cd868e6c801b324c08ff7040e2c5349458",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Xtreme (FR) 1.02beta (1995)(Arm's Tech & BASS & Eddie xxx & Excelsior)(Part 2 of 4).zip",
+        "format": "zip",
+        "size": 1150903,
+        "crc32": "66fd5be1",
+        "sha1": "a6170ced07007a623669bc3212f2cb109908a2b0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Xtreme (FR) 1.02beta (1995)(Arm's Tech & BASS & Eddie xxx & Excelsior)(Part 3 of 4).zip",
+        "format": "zip",
+        "size": 1387192,
+        "crc32": "e4b6bcbe",
+        "sha1": "21ee81a6acf19e51958f5acc2fdeda61c29e2b4c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Xtreme (FR) 1.02beta (1995)(Arm's Tech & BASS & Eddie xxx & Excelsior)(Part 4 of 4).zip",
+        "format": "zip",
+        "size": 504198,
+        "crc32": "61f13efe",
+        "sha1": "090c0593fd23bf60d3c6ce9389b7237e34703819",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Xtreme (FR) 1.02beta (1995)(Arm's Tech & BASS & Eddie xxx & Excelsior)(Part 1 of 4).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1995,
+  "publisher": "Arm's Tech & BASS & Eddie xxx & Excelsior",
+  "tags": [
+    "freeware"
+  ]
+}

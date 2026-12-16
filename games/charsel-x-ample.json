@@ -1,0 +1,53 @@
+{
+  "id": "charsel-x-ample",
+  "title": "CharSel X-Ample",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CharSel"
+    ],
+    "dumps": [
+      {
+        "name": "CharSel (FR) 2.00 (2000)(X-Ample).zip",
+        "format": "zip",
+        "size": 24786,
+        "crc32": "5000fe37",
+        "sha1": "e428d9f5e97a933f263a8168bb71660df1a99158",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CharSel (FR) 2.00 (2000)(X-Ample).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "X-Ample",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "writedisc",
+  "title": "WriteDisc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WriteDisc"
+    ],
+    "dumps": [
+      {
+        "name": "WriteDisc (FR) 1.00 (1997)(Russell King).zip",
+        "format": "zip",
+        "size": 23361,
+        "crc32": "b5a9c159",
+        "sha1": "d8f5f58fee69b0aad55c91bef0304f9ccf123ad5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WriteDisc (FR) 1.00 (1997)(Russell King).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Russell King",
+  "tags": [
+    "freeware"
+  ]
+}

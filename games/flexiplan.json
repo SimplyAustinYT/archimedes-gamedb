@@ -1,0 +1,53 @@
+{
+  "id": "flexiplan",
+  "title": "FlexiPlan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FlexiPlan"
+    ],
+    "dumps": [
+      {
+        "name": "FlexiPlan (FR) 0.03 (1999)(V Markwart & C Egginton).zip",
+        "format": "zip",
+        "size": 36958,
+        "crc32": "c09f7fd0",
+        "sha1": "5275f6ecb32911fc80217bbd8066c167f1e29734",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FlexiPlan (FR) 0.03 (1999)(V Markwart & C Egginton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "V Markwart & C Egginton",
+  "tags": [
+    "freeware"
+  ]
+}

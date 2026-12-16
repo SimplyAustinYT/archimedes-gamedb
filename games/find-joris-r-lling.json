@@ -1,0 +1,49 @@
+{
+  "id": "find-joris-r-lling",
+  "title": "Find (Joris Rölling)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Find"
+    ],
+    "dumps": [
+      {
+        "name": "Find 1.09 (1990)(Joris Rolling).zip",
+        "format": "zip",
+        "size": 13769,
+        "crc32": "7d8c0a86",
+        "sha1": "222471f1b7a8be2e253747af6c72aae5c1000672",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Find 1.09 (1990)(Joris Rolling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Joris Rolling"
+}

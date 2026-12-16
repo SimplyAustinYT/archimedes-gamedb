@@ -1,0 +1,53 @@
+{
+  "id": "id3taged",
+  "title": "ID3TagEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ID3TagEd"
+    ],
+    "dumps": [
+      {
+        "name": "ID3TagEd (FR) 0.52 (2017)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 845863,
+        "crc32": "613045fd",
+        "sha1": "3b854cfa8e9e77dd9f833f2e435407f27fbe7f61",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ID3TagEd (FR) 0.52 (2017)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2017,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

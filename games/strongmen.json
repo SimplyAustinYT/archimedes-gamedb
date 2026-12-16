@@ -1,0 +1,53 @@
+{
+  "id": "strongmen",
+  "title": "StrongMen",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LiesMich"
+    ],
+    "dumps": [
+      {
+        "name": "StrongMen (FR) 1.01 (1997)(Guttorm Vik).zip",
+        "format": "zip",
+        "size": 30363,
+        "crc32": "e44547d7",
+        "sha1": "2fa98b7045fb9f7ba2c46f9eead8b8a22020c021",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StrongMen (FR) 1.01 (1997)(Guttorm Vik).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Guttorm Vik",
+  "tags": [
+    "freeware"
+  ]
+}

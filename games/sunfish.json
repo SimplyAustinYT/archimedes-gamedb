@@ -1,0 +1,67 @@
+{
+  "id": "sunfish",
+  "title": "Sunfish",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Sunfish"
+    ],
+    "dumps": [
+      {
+        "name": "Sunfish (FR) 1.06 (2005)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 148536,
+        "crc32": "e2fa51f0",
+        "sha1": "b1f217fa7d49fffb096ca6370fe514cb9a9a9479",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Sunfish (FR) 2.05 (2010)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 413535,
+        "crc32": "0841f98e",
+        "sha1": "f4121a56de5dd97b76c8254eb2f17359741bdb5a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sunfish (FR) 1.06 (2005)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

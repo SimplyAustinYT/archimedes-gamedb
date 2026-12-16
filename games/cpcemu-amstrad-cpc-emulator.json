@@ -1,0 +1,53 @@
+{
+  "id": "cpcemu-amstrad-cpc-emulator",
+  "title": "CPCemu (Amstrad CPC emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CPCEmu"
+    ],
+    "dumps": [
+      {
+        "name": "CPCemu (FR) 1.10 (1997)(Andreas Stroiczek).zip",
+        "format": "zip",
+        "size": 300910,
+        "crc32": "d53fd642",
+        "sha1": "7a1574ff686687ba49b2677730bdeeba1719976f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CPCemu (FR) 1.10 (1997)(Andreas Stroiczek).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Andreas Stroiczek",
+  "tags": [
+    "freeware"
+  ]
+}

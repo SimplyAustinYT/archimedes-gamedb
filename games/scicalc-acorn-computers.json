@@ -1,0 +1,164 @@
+{
+  "id": "scicalc-acorn-computers",
+  "title": "SciCalc (Acorn Computers)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SciCalc"
+    ],
+    "dumps": [
+      {
+        "name": "SciCalc (Acorn) (FR) 0.29 (1988)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 18178,
+        "crc32": "35e11916",
+        "sha1": "4aa68dfc8db10ed632476feafa8f6f5657bed7ee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (Acorn) (FR) 0.31 (1991)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 18083,
+        "crc32": "fd8520b4",
+        "sha1": "baa890e95217b6a43c25347824e58910a093a561",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (Acorn) (FR) 0.46 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 18135,
+        "crc32": "fd1f5383",
+        "sha1": "f44ed8070e7a30935814dc0cb57eac1ddc247cc4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (Acorn) (FR) 0.53 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 16384,
+        "crc32": "c0479671",
+        "sha1": "803dcc03cf325aba61c804e1c3389064aa656868",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (Acorn) (FR) 0.54 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 17080,
+        "crc32": "ce4af3d9",
+        "sha1": "97d5a25bcbc3f1c3d22d1349a76003c03227dd69",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (Acorn) (FR) 0.55 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 17081,
+        "crc32": "6be35a85",
+        "sha1": "ca725b0aef39c2f1067cb986a94e1fd71f3ddcef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (Acorn) (FR) 0.58 (1999)(RISCOS).zip",
+        "format": "zip",
+        "size": 21321,
+        "crc32": "7b57ed33",
+        "sha1": "7079dfb16eeee370d423dc03b2edf4795b83f938",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (Acorn) (FR) 0.65 (1989)(Acorn Computers)(Out of order version number).zip",
+        "format": "zip",
+        "size": 7006,
+        "crc32": "8bef8ebb",
+        "sha1": "eced686297721c7699ef1500cc0c8aca1d9da1e2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SciCalc (Acorn) unfinished Financial Calculator 0.01 (1991)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 13871,
+        "crc32": "47f5a4af",
+        "sha1": "a5cabe94d97d895f28a48dac89686a17a125ecfa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SciCalc (Acorn) (FR) 0.29 (1988)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

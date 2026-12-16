@@ -1,0 +1,63 @@
+{
+  "id": "ejectors",
+  "title": "Ejectors",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Ejectors (1998)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 4424,
+        "crc32": "cb7521e4",
+        "sha1": "6314c96d1c3f0977df092f4a2700a45f91c80f2e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Ejectors (2002)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 3716,
+        "crc32": "c2b71397",
+        "sha1": "650845ccf00e1fcb429261a7e1e445621120edd2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Ejectors (1998)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

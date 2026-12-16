@@ -1,0 +1,107 @@
+{
+  "id": "labella",
+  "title": "LaBella",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "LaBella (FR)  - Example Cheque Design.zip",
+        "format": "zip",
+        "size": 2913,
+        "crc32": "6d7ba87b",
+        "sha1": "a8fbdd8b44b8276e22a5ec0d7933e6cdb6e74899",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LaBella (FR) 6.43 (2011)(Ray Farve).zip",
+        "format": "zip",
+        "size": 331198,
+        "crc32": "9e8ed4d9",
+        "sha1": "8f1e20b4bc33380260b1ab1a7740a714c6162ffe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LaBella (FR) 6.43 - Manual Impression Format (2011)(Ray Farve).zip",
+        "format": "zip",
+        "size": 819828,
+        "crc32": "3bb95221",
+        "sha1": "173929dba7aa5689fb59a7fce3d18f623ecba7d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LaBella (FR) 6.43 - Manual Ovation Pro Format (2011)(Ray Farve).zip",
+        "format": "zip",
+        "size": 784950,
+        "crc32": "7a555b2b",
+        "sha1": "eca1fa41a55451b9b011666b2dbcf4990f47294e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LaBella (FR) 6.43 - Source Code (2011)(Ray Farve).zip",
+        "format": "zip",
+        "size": 302761,
+        "crc32": "73a1c615",
+        "sha1": "4d4ada6a4c4924d695d5e8b3366eef513afbd12f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LaBella (FR)  - Example Cheque Design.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

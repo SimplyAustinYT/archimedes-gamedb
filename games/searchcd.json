@@ -1,0 +1,53 @@
+{
+  "id": "searchcd",
+  "title": "SearchCD",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SearchCD"
+    ],
+    "dumps": [
+      {
+        "name": "SearchCD (FR) 0.34 (1997)(Jochen Lueg).zip",
+        "format": "zip",
+        "size": 16965,
+        "crc32": "d3ed2c04",
+        "sha1": "13c7e0c6b9712460b624f5251e4c00ce74c0cdc3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SearchCD (FR) 0.34 (1997)(Jochen Lueg).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Jochen Lueg",
+  "tags": [
+    "freeware"
+  ]
+}

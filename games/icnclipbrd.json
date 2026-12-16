@@ -1,0 +1,67 @@
+{
+  "id": "icnclipbrd",
+  "title": "IcnClipBrd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IcnClpBrd"
+    ],
+    "dumps": [
+      {
+        "name": "IcnClipBrd (FR) 0.20 (2020)(Thomas Leonard & Steve Fryatt).zip",
+        "format": "zip",
+        "size": 16181,
+        "crc32": "5b1976a6",
+        "sha1": "3db8b10d1a192b7f80bf76e0d5101160284f9bde",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "IcnClipBrd (FR) 0.20 - Source Code (2020)(Thomas Leonard & Steve Fryatt).zip",
+        "format": "zip",
+        "size": 26667,
+        "crc32": "b730a548",
+        "sha1": "8d2b56fb88c370edb3c6bec6ba2c5e84148db916",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IcnClipBrd (FR) 0.20 (2020)(Thomas Leonard & Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Thomas Leonard & Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

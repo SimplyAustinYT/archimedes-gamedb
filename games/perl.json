@@ -1,0 +1,81 @@
+{
+  "id": "perl",
+  "title": "Perl",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Perl"
+    ],
+    "dumps": [
+      {
+        "name": "Perl (FR) 1.51 5.001 (1996)(Luke Taylor & Steve Ellacott & Larry Wall et al).zip",
+        "format": "zip",
+        "size": 844351,
+        "crc32": "1f2941c2",
+        "sha1": "50bd64c7daa2d9835086307daa13f75bc4edc3f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Perl (FR) 5.8.8-1 (2006)(Alex Waugh et al).zip",
+        "format": "zip",
+        "size": 8773277,
+        "crc32": "56c60c8d",
+        "sha1": "898a4628129bb5c3c6cc17fb19ecc6ca7205507d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Perl (FR) 5.8.8-1 - Source Code (2006)(Alex Waugh et al).zip",
+        "format": "zip",
+        "size": 8984879,
+        "crc32": "9d982712",
+        "sha1": "7e2b6320e98877a30c1e2398bd509503b3781cf6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Perl (FR) 1.51 5.001 (1996)(Luke Taylor & Steve Ellacott & Larry Wall et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Luke Taylor & Steve Ellacott & Larry Wall et al",
+  "tags": [
+    "freeware"
+  ]
+}

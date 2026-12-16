@@ -1,0 +1,49 @@
+{
+  "id": "saver",
+  "title": "Saver",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Saver"
+    ],
+    "dumps": [
+      {
+        "name": "Saver 1.10 (1990)(Jason Williams).zip",
+        "format": "zip",
+        "size": 6764,
+        "crc32": "92cbc1b0",
+        "sha1": "a9e5c83be31ecf8f7a6e83671da59b2a536c0115",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Saver 1.10 (1990)(Jason Williams).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Jason Williams"
+}

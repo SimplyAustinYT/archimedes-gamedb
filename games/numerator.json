@@ -1,0 +1,49 @@
+{
+  "id": "numerator",
+  "title": "Numerator",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Numerator"
+    ],
+    "dumps": [
+      {
+        "name": "Numerator 2.00 (1990)(Logotron).zip",
+        "format": "zip",
+        "size": 436808,
+        "crc32": "149bf24f",
+        "sha1": "0781c89211cdff1bda64cd1ea1b53785fc5c1d31",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Numerator 2.00 (1990)(Logotron).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Logotron"
+}

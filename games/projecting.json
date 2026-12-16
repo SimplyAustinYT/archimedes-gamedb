@@ -1,0 +1,49 @@
+{
+  "id": "projecting",
+  "title": "ProjectING",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Project"
+    ],
+    "dumps": [
+      {
+        "name": "ProjectING 1.01 (1993)(PRES).zip",
+        "format": "zip",
+        "size": 166116,
+        "crc32": "5ed06f15",
+        "sha1": "9edd4189eb563c7ff757a2c12b0d3bf9a7f2e8c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ProjectING 1.01 (1993)(PRES).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "PRES"
+}

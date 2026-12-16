@@ -1,0 +1,49 @@
+{
+  "id": "nibbler",
+  "title": "Nibbler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Nibbler"
+    ],
+    "dumps": [
+      {
+        "name": "Nibbler 1.0 (1990)(Byte Warrior).zip",
+        "format": "zip",
+        "size": 10930,
+        "crc32": "e01e5aa5",
+        "sha1": "a3e09718810ff899adc63b38e5cac6e77e5c8820",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Nibbler 1.0 (1990)(Byte Warrior).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Byte Warrior"
+}

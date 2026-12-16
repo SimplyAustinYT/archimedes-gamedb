@@ -1,0 +1,49 @@
+{
+  "id": "mirror-acorn-computers",
+  "title": "Mirror (Acorn Computers)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Mirror"
+    ],
+    "dumps": [
+      {
+        "name": "Mirror 1.00 (1996)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 62294,
+        "crc32": "f18ddfce",
+        "sha1": "66b60c004e11a34bd435953f573a6a966ee6fa8e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mirror 1.00 (1996)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Acorn Computers"
+}

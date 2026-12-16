@@ -1,0 +1,65 @@
+{
+  "id": "filer-dir-patch",
+  "title": "Filer Dir Patch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Filer Dir Patch (FR) 1.11 (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 7207,
+        "crc32": "db9ea217",
+        "sha1": "10e3831c42c0839d2cf4085c349ccce713fcb7b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Filer Dir Patch (FR) 1.11 - Source Code (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 11225,
+        "crc32": "95cfce8d",
+        "sha1": "c8577f71c862e3111acd9ea6c1e7186eda22894a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Filer Dir Patch (FR) 1.11 (2014)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "fontmsg",
+  "title": "FontMsg",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontMsg"
+    ],
+    "dumps": [
+      {
+        "name": "FontMsg (FR) 1.01 ()(Anthony R J Brion).zip",
+        "format": "zip",
+        "size": 19192,
+        "crc32": "9ec18074",
+        "sha1": "d5c45008679001731f8cae487be9130b5f78a007",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontMsg (FR) 1.01 ()(Anthony R J Brion).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

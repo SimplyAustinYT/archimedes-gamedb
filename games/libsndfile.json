@@ -1,0 +1,50 @@
+{
+  "id": "libsndfile",
+  "title": "libsndfile",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "libsndfile IFR 1.0.17 (2007)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 773663,
+        "crc32": "592ea668",
+        "sha1": "1dfe7ffee1070e7678f37f5acb1d732128bca318",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: libsndfile IFR 1.0.17 (2007)(The Really Small Software Company et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "The Really Small Software Company et al",
+  "tags": [
+    "freeware"
+  ]
+}

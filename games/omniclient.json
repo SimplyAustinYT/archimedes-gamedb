@@ -1,0 +1,75 @@
+{
+  "id": "omniclient",
+  "title": "OmniClient",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Omni"
+    ],
+    "dumps": [
+      {
+        "name": "OmniClient 0.81 beta (1995)(Acorn Computers & ANT).zip",
+        "format": "zip",
+        "size": 893202,
+        "crc32": "88052250",
+        "sha1": "b2d7cee91fc1195e69ee97a9d82b68b970b42472",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OmniClient 1.05 (1995)(ANT).zip",
+        "format": "zip",
+        "size": 154142,
+        "crc32": "36d78a0a",
+        "sha1": "3a1dda9890e7655c3803ff861d736ce7b5196d5b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "OmniClient 1.09 beta (1996)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 185631,
+        "crc32": "865c2e37",
+        "sha1": "af9001546ed753fbb1ff1198af1fbca67d8a6598",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: OmniClient 0.81 beta (1995)(Acorn Computers & ANT).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Acorn Computers & ANT"
+}

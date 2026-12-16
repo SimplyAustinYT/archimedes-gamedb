@@ -1,0 +1,47 @@
+{
+  "id": "spellmaster",
+  "title": "SpellMaster",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SpellMaster 1.08 (1989)(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f63156ec",
+        "sha1": "cd81277659bfc1ec6a2f009b79c6dcc729f67afc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SpellMaster 1.08 (1989)(Computer Concepts).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Computer Concepts"
+}

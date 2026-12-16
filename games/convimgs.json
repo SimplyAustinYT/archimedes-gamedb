@@ -1,0 +1,53 @@
+{
+  "id": "convimgs",
+  "title": "ConvImgs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ConvImgs"
+    ],
+    "dumps": [
+      {
+        "name": "ConvImgs (FR) 1.12 (2020)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 977588,
+        "crc32": "7f6ccb4d",
+        "sha1": "fc379e6670a8e8ec10d60f8feac202bcdae28bb2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ConvImgs (FR) 1.12 (2020)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "gutenberg-reformatter",
+  "title": "Gutenberg Reformatter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Gutenberg"
+    ],
+    "dumps": [
+      {
+        "name": "Gutenberg Reformatter (FR) 0.83 (2003)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 14497,
+        "crc32": "6d914623",
+        "sha1": "1ac14f277ba36fdab9ee6fce0a3e5ae3b02ba5b6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Gutenberg Reformatter (FR) 0.83 (2003)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "freeware"
+  ]
+}

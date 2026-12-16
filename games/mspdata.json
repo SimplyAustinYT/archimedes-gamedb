@@ -1,0 +1,53 @@
+{
+  "id": "mspdata",
+  "title": "MSPdata+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MSPdata+"
+    ],
+    "dumps": [
+      {
+        "name": "MSPdata+ (FR) 1.02 (2018)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 69779,
+        "crc32": "1e712a6a",
+        "sha1": "f7a76f6488f20c2cd6783302996db5b3fec60469",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MSPdata+ (FR) 1.02 (2018)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2018,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

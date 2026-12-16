@@ -1,0 +1,47 @@
+{
+  "id": "nckeyboar",
+  "title": "NCKeyboar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NCKeyboar"
+    ],
+    "dumps": [
+      {
+        "name": "NCKeyboard ()().zip",
+        "format": "zip",
+        "size": 131156,
+        "crc32": "433cdd63",
+        "sha1": "9b2bc1909180354268f0cef53e8f98464c2d6018",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NCKeyboard ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

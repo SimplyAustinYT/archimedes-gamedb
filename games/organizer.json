@@ -1,0 +1,62 @@
+{
+  "id": "organizer",
+  "title": "Organizer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Organizer"
+    ],
+    "dumps": [
+      {
+        "name": "Organizer 1.40 (1999)(Chris Morison).zip",
+        "format": "zip",
+        "size": 265361,
+        "crc32": "622da1d6",
+        "sha1": "846bb91985aa868154740ea83c456b9f5bd3e3ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Organizer 1.57i (2003)(Chris Morison).zip",
+        "format": "zip",
+        "size": 260174,
+        "crc32": "4f6173bc",
+        "sha1": "eb3c8920100dbc8ab8729e6900897f4be7bbb456",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Organizer 1.40 (1999)(Chris Morison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Chris Morison"
+}

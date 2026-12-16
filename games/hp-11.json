@@ -1,0 +1,53 @@
+{
+  "id": "hp-11",
+  "title": "HP-11",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!hp11"
+    ],
+    "dumps": [
+      {
+        "name": "HP11 (FR) 0.5 (1990)(Richard Francis).zip",
+        "format": "zip",
+        "size": 48412,
+        "crc32": "2c1bf07c",
+        "sha1": "2be62aaea7b90409b707684d8c6ebd21957a32b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HP11 (FR) 0.5 (1990)(Richard Francis).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Richard Francis",
+  "tags": [
+    "freeware"
+  ]
+}

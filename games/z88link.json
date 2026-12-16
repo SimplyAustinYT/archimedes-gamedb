@@ -1,0 +1,53 @@
+{
+  "id": "z88link",
+  "title": "Z88Link",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Z88Link"
+    ],
+    "dumps": [
+      {
+        "name": "Z88Link (FR) 1.03 (1995)(John Allen).zip",
+        "format": "zip",
+        "size": 22121,
+        "crc32": "9dfa52c7",
+        "sha1": "e7cbf5eea34c250bdc2289e7b7159a058985945e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Z88Link (FR) 1.03 (1995)(John Allen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "John Allen",
+  "tags": [
+    "freeware"
+  ]
+}

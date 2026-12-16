@@ -1,0 +1,125 @@
+{
+  "id": "s-base",
+  "title": "S-Base",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "S-Base 2.0 (1993)(Logotron).zip",
+        "format": "zip",
+        "size": 10132650,
+        "crc32": "3f5f389f",
+        "sha1": "da2dadb1b6b3e3cf621c3e080b4d79ab5e2bf36c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "S-Base 2.1g Developer+ (1993)(Logtron).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "c97d1978",
+        "sha1": "90cf955382b85f4e5ad7370794d66ea3a150c442",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "S-Base 2.1g Developer+ - Help (1993)(Logtron).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "2da397ff",
+        "sha1": "6767a6abf814503683a156425f97c65186890b90",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "S-Base 2.1g Developer+ - Network (1993)(Logtron).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "b67e8121",
+        "sha1": "c13f4021990b810b48bdbbcd53f8bfbc41f06cc2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "S-Base 2.1g Developer+ - System (1993)(Logtron).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "1fb3da32",
+        "sha1": "6385083a48dc8824f791f64b181185915bbb2000",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "S-Base 2.1g Developer+ - Tutorial (1993)(Logtron).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "f07f7946",
+        "sha1": "5c4754ed4f48724d2c950352b3ef07e24a6130a6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "S-Base 2.3a (1995)(Logotron).zip",
+        "format": "zip",
+        "size": 943865,
+        "crc32": "ac76bb84",
+        "sha1": "cd1bb3f6623bf9d2755f5ed77df5dc17b56d1a7f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: S-Base 2.0 (1993)(Logotron).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Logotron"
+}

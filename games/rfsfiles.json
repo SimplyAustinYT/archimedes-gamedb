@@ -1,0 +1,53 @@
+{
+  "id": "rfsfiles",
+  "title": "RFSFiles",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RFSFiles"
+    ],
+    "dumps": [
+      {
+        "name": "RFSFiles (FR) 0.97 (2020)(Steve Drain).zip",
+        "format": "zip",
+        "size": 31297,
+        "crc32": "0875fc1b",
+        "sha1": "1ea23b6e18489e9a95cd839f184d93c8a19d2e52",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RFSFiles (FR) 0.97 (2020)(Steve Drain).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Steve Drain",
+  "tags": [
+    "freeware"
+  ]
+}

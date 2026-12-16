@@ -1,0 +1,98 @@
+{
+  "id": "flash",
+  "title": "Flash",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Flash - A few examples.zip",
+        "format": "zip",
+        "size": 3070969,
+        "crc32": "f343f018",
+        "sha1": "9f2f49bcf1b2cdb2770cf4b32c1ebdf1594b3419",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Flash 20001213 (2000)(Pace).zip",
+        "format": "zip",
+        "size": 431823,
+        "crc32": "512fe723",
+        "sha1": "257ed3558cd7a4a9d371dc4f47b9a77ec02015e9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Flash 20010118 (2001)(Pace).zip",
+        "format": "zip",
+        "size": 429154,
+        "crc32": "9f9e3d56",
+        "sha1": "07ccaf463599f76bceb97b610b63a23e4764b08c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Flash 20010306 (2001)(Pace).zip",
+        "format": "zip",
+        "size": 201602,
+        "crc32": "01c03511",
+        "sha1": "1a733c6514340a8f7198f50fbf630894d18ab1f0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Flash+ (FR) 1.10 (2022)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 4265,
+        "crc32": "17d6f4c7",
+        "sha1": "b2442a8f9f614d1592043853c60a041aa330e976",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Flash - A few examples.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

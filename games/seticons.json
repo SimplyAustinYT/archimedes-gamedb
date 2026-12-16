@@ -1,0 +1,66 @@
+{
+  "id": "seticons",
+  "title": "SetIcons",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SetIcons"
+    ],
+    "dumps": [
+      {
+        "name": "SetIcons (FR) - Variant with type 24 icons as well ()(Acorn Computers).zip",
+        "format": "zip",
+        "size": 39519,
+        "crc32": "31e34d34",
+        "sha1": "ef175f82468a683ed7aa68479806876ec5a17350",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SetIcons (FR) 0.12 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 25738,
+        "crc32": "98712633",
+        "sha1": "21fdffbb9cdc838ecff5f2c2e689e44bade40622",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SetIcons (FR) - Variant with type 24 icons as well ()(Acorn Computers).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme",
+    "freeware"
+  ]
+}

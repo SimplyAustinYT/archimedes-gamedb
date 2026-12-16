@@ -1,0 +1,49 @@
+{
+  "id": "basicmgr",
+  "title": "BasicMgr",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BasicMgr"
+    ],
+    "dumps": [
+      {
+        "name": "BasicMgr 0.09 (1990)(John P Baker).zip",
+        "format": "zip",
+        "size": 23901,
+        "crc32": "df04184c",
+        "sha1": "dd0e9baf122ff33dc4702e78dbe18f7c06968e12",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BasicMgr 0.09 (1990)(John P Baker).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "John P Baker"
+}

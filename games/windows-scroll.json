@@ -1,0 +1,67 @@
+{
+  "id": "windows-scroll",
+  "title": "Windows Scroll",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WinScroll"
+    ],
+    "dumps": [
+      {
+        "name": "Windows Scroll (FR) 0.52 (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 16564,
+        "crc32": "6d097137",
+        "sha1": "00b9e5f6f3eb50410e896c46fe39cf45fdbe61f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Windows Scroll (FR) 0.52 - Source Code (2014)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 20556,
+        "crc32": "744d3131",
+        "sha1": "69546d4cad4092625928bfa4ccc2adb1a407cf18",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Windows Scroll (FR) 0.52 (2014)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

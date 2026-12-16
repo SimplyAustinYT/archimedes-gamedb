@@ -1,0 +1,53 @@
+{
+  "id": "tiffin",
+  "title": "Tiffin",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tiffin"
+    ],
+    "dumps": [
+      {
+        "name": "Tiffin (FR) 2.03 (1995)(Peter Greenham).zip",
+        "format": "zip",
+        "size": 190312,
+        "crc32": "7c9a0236",
+        "sha1": "7eea1343ce400bccba69fd9ff089cad5ef58e02f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tiffin (FR) 2.03 (1995)(Peter Greenham).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Peter Greenham",
+  "tags": [
+    "freeware"
+  ]
+}

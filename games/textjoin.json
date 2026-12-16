@@ -1,0 +1,53 @@
+{
+  "id": "textjoin",
+  "title": "TextJoin",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TextJoin"
+    ],
+    "dumps": [
+      {
+        "name": "TextJoin (FR) 1.10 (2001)(Richard Butler).zip",
+        "format": "zip",
+        "size": 6677,
+        "crc32": "c5ba67df",
+        "sha1": "37a6b2a6b6bdc19d3dc0213147b69652ee908bfd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TextJoin (FR) 1.10 (2001)(Richard Butler).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Richard Butler",
+  "tags": [
+    "freeware"
+  ]
+}

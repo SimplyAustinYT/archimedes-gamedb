@@ -33,6 +33,32 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "My World - Extra Screens.zip",
+        "format": "zip",
+        "size": 257327,
+        "crc32": "86868539",
+        "sha1": "12321d742d861e0a0dc00b5bb4d7ecb1132dd39d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "My World 1.05 (1992)(Derbyshire County Council).zip",
+        "format": "zip",
+        "size": 643130,
+        "crc32": "915d5f79",
+        "sha1": "6f3858fd2f9faffbb494addf7bbb9c8588ee6845",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -41,6 +67,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

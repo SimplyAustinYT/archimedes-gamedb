@@ -1,0 +1,53 @@
+{
+  "id": "linkcheck",
+  "title": "LinkCheck",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LinkCheck"
+    ],
+    "dumps": [
+      {
+        "name": "LinkCheck (FR) 1.13 (1998)(John Alldred).zip",
+        "format": "zip",
+        "size": 28757,
+        "crc32": "05d5ca26",
+        "sha1": "9d7e6c50fd4052abadc7c86aa41f3adb357b9614",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LinkCheck (FR) 1.13 (1998)(John Alldred).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "John Alldred",
+  "tags": [
+    "freeware"
+  ]
+}

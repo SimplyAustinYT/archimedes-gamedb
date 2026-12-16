@@ -1,0 +1,62 @@
+{
+  "id": "coconizer-2",
+  "title": "Coconizer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Coconizer"
+    ],
+    "dumps": [
+      {
+        "name": "Coconizer 1.2 (1990)(Playfield).zip",
+        "format": "zip",
+        "size": 228166,
+        "crc32": "cec840fd",
+        "sha1": "b3cefc19dbfb1e284f45fced8ec2c416e56c35fc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Coconizer 1.31 (1991)(Playfield).zip",
+        "format": "zip",
+        "size": 963228,
+        "crc32": "98a72d13",
+        "sha1": "55e1a1ec3a2099bb60b34453209bf8f55c800829",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Coconizer 1.2 (1990)(Playfield).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Playfield"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "cumana-ide-cd-rom-utilities",
+  "title": "Cumana IDE CD-ROM Utilities",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BootIDECD"
+    ],
+    "dumps": [
+      {
+        "name": "Cumana IDE CD-ROM Boot 1.06 (1995)(Cumana).zip",
+        "format": "zip",
+        "size": 60146,
+        "crc32": "f2806228",
+        "sha1": "7baa1d4428c9dfdbc28cb06128c18020beeb5d3a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Cumana IDE CD-ROM Utilities 1.06(1995)(Cumana).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "988f3251",
+        "sha1": "743d649ec504fcaee245c265c6cb7a9234659f98",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cumana IDE CD-ROM Boot 1.06 (1995)(Cumana).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Cumana"
+}

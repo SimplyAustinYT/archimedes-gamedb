@@ -1,0 +1,49 @@
+{
+  "id": "stopwatch",
+  "title": "StopWatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StopWatch"
+    ],
+    "dumps": [
+      {
+        "name": "StopWatch 1.00 (1989)(Jonathan Evans & Joseph Evans).zip",
+        "format": "zip",
+        "size": 21180,
+        "crc32": "7b46a9fd",
+        "sha1": "e6ffed1d72d76f8f767bed995cedf1a72637c62a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StopWatch 1.00 (1989)(Jonathan Evans & Joseph Evans).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Jonathan Evans & Joseph Evans"
+}

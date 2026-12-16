@@ -1,0 +1,53 @@
+{
+  "id": "kweather",
+  "title": "Kweather",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Kweather"
+    ],
+    "dumps": [
+      {
+        "name": "Kweather (FR) 1.01 (2019)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 4426188,
+        "crc32": "71f8cadb",
+        "sha1": "4d855895e91cb8ae58d8bd25b413712326d60b61",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Kweather (FR) 1.01 (2019)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2019,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

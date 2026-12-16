@@ -1,0 +1,105 @@
+{
+  "id": "basil",
+  "title": "Basil",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Basil (FR) - Core Library ()().zip",
+        "format": "zip",
+        "size": 2230,
+        "crc32": "0ce6b04c",
+        "sha1": "f3a34554dd05433e9307feb801dd65c0d8d42bf0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basil (FR) - StrongHelp manual (1998)(Steve Drain & Kappa).zip",
+        "format": "zip",
+        "size": 3499,
+        "crc32": "40764aed",
+        "sha1": "cd8ac21ae97d365e15807ac19c6ed262acd77773",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basil (FR) - Utils Library ()().zip",
+        "format": "zip",
+        "size": 3457,
+        "crc32": "3c4e9913",
+        "sha1": "c958a9a9df393bb8fdc6475ea2e9bda9a596720e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basil (FR) 1.12 (1998)().zip",
+        "format": "zip",
+        "size": 28271,
+        "crc32": "88ba6188",
+        "sha1": "bf455209ff6c6ff8f3be9de8c7f2aa518c9057fe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Basil (FR) 1.41 (2004)(Steve Drain).zip",
+        "format": "zip",
+        "size": 17500,
+        "crc32": "e97af32b",
+        "sha1": "cb7630f182760cee9a0679c1edbdfeec847f555a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Basil (FR) - Core Library ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

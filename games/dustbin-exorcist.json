@@ -1,0 +1,49 @@
+{
+  "id": "dustbin-exorcist",
+  "title": "Dustbin (Exorcist)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Dustbin"
+    ],
+    "dumps": [
+      {
+        "name": "Dustbin 1.30 (1989)(Exorcist).zip",
+        "format": "zip",
+        "size": 5195,
+        "crc32": "c7b32b96",
+        "sha1": "62722359f7d39ec3674386b009df9eda4cf136b8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dustbin 1.30 (1989)(Exorcist).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Exorcist"
+}

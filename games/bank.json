@@ -1,0 +1,49 @@
+{
+  "id": "bank",
+  "title": "Bank",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Bank"
+    ],
+    "dumps": [
+      {
+        "name": "Bank 1.05 (1990)(Kenneth Jolley).zip",
+        "format": "zip",
+        "size": 12760,
+        "crc32": "4388fc54",
+        "sha1": "e103e1c5ba991065505011ac6fd1fa1f3bceaf98",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Bank 1.05 (1990)(Kenneth Jolley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Kenneth Jolley"
+}

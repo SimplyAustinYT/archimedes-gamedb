@@ -1,0 +1,49 @@
+{
+  "id": "probase",
+  "title": "ProBase",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Probase"
+    ],
+    "dumps": [
+      {
+        "name": "ProBase 1.04 (1991)(Robert Taylor).zip",
+        "format": "zip",
+        "size": 16317,
+        "crc32": "17ebc5d3",
+        "sha1": "12db8dc31df2c1c9fcdf1e36e111d443c7e9470e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ProBase 1.04 (1991)(Robert Taylor).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Robert Taylor"
+}

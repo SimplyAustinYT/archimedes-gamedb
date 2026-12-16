@@ -1,0 +1,95 @@
+{
+  "id": "wbmodules",
+  "title": "WBModules",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WBModules"
+    ],
+    "dumps": [
+      {
+        "name": "WBModules (FR) 1.12 (1997)(Clares Micro Supplies).zip",
+        "format": "zip",
+        "size": 58493,
+        "crc32": "6929293b",
+        "sha1": "25ec8b3fb56c92ba5cc59612b0ecfeb89376a7d6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WBModules (FR) 2.09 (1999)(Clares Micro Supplies).zip",
+        "format": "zip",
+        "size": 73226,
+        "crc32": "bd0b24c2",
+        "sha1": "3bb1603592fc516ac5879086903223d82c2568ec",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WBModules (FR) 2.15 ()(APDL).zip",
+        "format": "zip",
+        "size": 92648,
+        "crc32": "96ba52dd",
+        "sha1": "29a4635a6d57eb441cc6a74deb989649ae9b53d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WBModules (FR) 2.16 (2017)().zip",
+        "format": "zip",
+        "size": 76705,
+        "crc32": "cfc52d2b",
+        "sha1": "edd197006179319dc59e39575888db37cefa1c6f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WBModules (FR) 1.12 (1997)(Clares Micro Supplies).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Clares Micro Supplies",
+  "tags": [
+    "freeware"
+  ]
+}

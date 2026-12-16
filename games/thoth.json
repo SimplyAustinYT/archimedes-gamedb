@@ -1,0 +1,53 @@
+{
+  "id": "thoth",
+  "title": "Thoth",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Thoth"
+    ],
+    "dumps": [
+      {
+        "name": "Thoth (FR) 0.11 (1998)(Paul Vigay)(unregistered versons).zip",
+        "format": "zip",
+        "size": 180149,
+        "crc32": "af2782e4",
+        "sha1": "81c34a929bcc5b69fd6d6da28000d2439663ca45",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Thoth (FR) 0.11 (1998)(Paul Vigay)(unregistered versons).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

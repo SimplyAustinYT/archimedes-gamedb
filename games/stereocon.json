@@ -1,0 +1,53 @@
+{
+  "id": "stereocon",
+  "title": "StereoCon",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StereoCon"
+    ],
+    "dumps": [
+      {
+        "name": "StereoCon (FR) 0.02 (1998)(Keith Gaughan).zip",
+        "format": "zip",
+        "size": 11766,
+        "crc32": "200cf6e5",
+        "sha1": "ace4eb13d6944f93804e86ef1f034e0ff3508173",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StereoCon (FR) 0.02 (1998)(Keith Gaughan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Keith Gaughan",
+  "tags": [
+    "freeware"
+  ]
+}

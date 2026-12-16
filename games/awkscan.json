@@ -1,0 +1,53 @@
+{
+  "id": "awkscan",
+  "title": "AwkScan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AwkScan"
+    ],
+    "dumps": [
+      {
+        "name": "AwkScan (FR) 1.06 (2004)(Gavin Wraith & Steve Fryatt)(Requires archive magazine discs).zip",
+        "format": "zip",
+        "size": 142026,
+        "crc32": "9fad0d9d",
+        "sha1": "27a13f860e0ed321e72fbbc2118c85ad036e6299",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AwkScan (FR) 1.06 (2004)(Gavin Wraith & Steve Fryatt)(Requires archive magazine discs).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "Gavin Wraith & Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

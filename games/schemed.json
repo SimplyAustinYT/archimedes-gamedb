@@ -1,0 +1,93 @@
+{
+  "id": "schemed",
+  "title": "SchemEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SchemEd (FR) - Examples (2015)(Howard Dawson).zip",
+        "format": "zip",
+        "size": 168844,
+        "crc32": "28ac9726",
+        "sha1": "a8f8596e78fe3defd3bfd37016e19fe486c95d27",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SchemEd (FR) 1.08 (2015)(Howard Dawson).zip",
+        "format": "zip",
+        "size": 642591,
+        "crc32": "23490e8b",
+        "sha1": "89203b075f62ad01def827e7993a40220feb863d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SchemEd (FR) 1.08 - BSpice3f5 1.05 (2015)(Howard Dawson).zip",
+        "format": "zip",
+        "size": 528965,
+        "crc32": "89c68ba6",
+        "sha1": "a74d24fe5c438f4f86f15120034d7ff58038d1fe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SchemEd (FR) 1.08 to 1.08b Patch (2015)(Howard Dawson).zip",
+        "format": "zip",
+        "size": 175420,
+        "crc32": "8fa23bbf",
+        "sha1": "f5ad41261148200e6d4f11a1bcc2e52d1938c3f0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SchemEd (FR) - Examples (2015)(Howard Dawson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "Howard Dawson",
+  "tags": [
+    "freeware"
+  ]
+}

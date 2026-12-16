@@ -1,0 +1,53 @@
+{
+  "id": "adddos",
+  "title": "AddDOS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AddDos"
+    ],
+    "dumps": [
+      {
+        "name": "AddDOS (FR) 1.03 (1998)(Skullsoft).zip",
+        "format": "zip",
+        "size": 10466,
+        "crc32": "a6d3f298",
+        "sha1": "89f359e37a8a5e796303e4bc1abc8dbdc8af759e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AddDOS (FR) 1.03 (1998)(Skullsoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Skullsoft",
+  "tags": [
+    "freeware"
+  ]
+}

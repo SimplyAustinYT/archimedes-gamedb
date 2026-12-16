@@ -1,0 +1,51 @@
+{
+  "id": "a310emu",
+  "title": "A310Emu",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!A310Emu"
+    ],
+    "dumps": [
+      {
+        "name": "A310Emu (FR) 0.59 ()(Jan de Boer).zip",
+        "format": "zip",
+        "size": 3862436,
+        "crc32": "a0f94e1c",
+        "sha1": "ce46e3753ba3710bbabcb4c061f926378c59935b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: A310Emu (FR) 0.59 ()(Jan de Boer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

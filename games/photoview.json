@@ -1,0 +1,67 @@
+{
+  "id": "photoview",
+  "title": "PhotoView",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PhotoView"
+    ],
+    "dumps": [
+      {
+        "name": "PhotoView (FR) 0.09 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 82094,
+        "crc32": "4ff7eef7",
+        "sha1": "96be9b962de9c47b44a69422f034d8e0a2452365",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PhotoView (FR) 0.10 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 69650,
+        "crc32": "11c125c6",
+        "sha1": "91dba08149bd2949993f1bb60ab3d95a7c800482",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PhotoView (FR) 0.09 (1994)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "equasor",
+  "title": "Equasor",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Equasor"
+    ],
+    "dumps": [
+      {
+        "name": "Equasor 1.04 (1994)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 151814,
+        "crc32": "0c34776d",
+        "sha1": "db3b52195f294b462e9caeb91b741b2326859611",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Equasor 1.04 (1994)(Computer Concepts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Computer Concepts"
+}

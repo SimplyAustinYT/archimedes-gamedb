@@ -1,0 +1,67 @@
+{
+  "id": "texttidy",
+  "title": "TextTidy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TextTidy"
+    ],
+    "dumps": [
+      {
+        "name": "TextTidy (FR) 1.00 (2009)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 20123,
+        "crc32": "9baf01f0",
+        "sha1": "1da9639b66af3f60d339eb9587989eeaef22a96f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TextTidy (FR) 1.03 (1991)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 13208,
+        "crc32": "6f0235e7",
+        "sha1": "c82079ae744d3e2ecac7c5ccea9f455ce03a9016",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TextTidy (FR) 1.00 (2009)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2009,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

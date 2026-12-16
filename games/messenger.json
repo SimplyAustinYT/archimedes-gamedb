@@ -1,0 +1,53 @@
+{
+  "id": "messenger",
+  "title": "Messenger",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Messenger"
+    ],
+    "dumps": [
+      {
+        "name": "Messenger (FR) 1.41d (2000)(Mark Sawle).zip",
+        "format": "zip",
+        "size": 398814,
+        "crc32": "c97e4a20",
+        "sha1": "2eb5e7c177bff80168c5915660aacc87f2a8c923",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Messenger (FR) 1.41d (2000)(Mark Sawle).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Mark Sawle",
+  "tags": [
+    "freeware"
+  ]
+}

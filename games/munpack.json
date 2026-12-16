@@ -1,0 +1,49 @@
+{
+  "id": "munpack",
+  "title": "Munpack",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Munpack"
+    ],
+    "dumps": [
+      {
+        "name": "Munpack 1.5.2 (1996)(John G Myers & Olly Betts).zip",
+        "format": "zip",
+        "size": 24271,
+        "crc32": "397e42b3",
+        "sha1": "3a61eb338590ebfeab66bd09a351b7a8260dc249",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Munpack 1.5.2 (1996)(John G Myers & Olly Betts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "John G Myers & Olly Betts"
+}

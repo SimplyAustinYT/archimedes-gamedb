@@ -1,0 +1,121 @@
+{
+  "id": "elc2-electron-emulator",
+  "title": "Elc2 (Electron Emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Elc2"
+    ],
+    "dumps": [
+      {
+        "name": "Elc2 (FR) ()(Jan de Boer).zip: !Elc2/DISKS/SuperiorCollection3-ADFS_E.adf",
+        "format": "adf",
+        "size": 327680,
+        "crc32": "8340abfa",
+        "sha1": "3e572eb5524b4312c07e326cfd2d19aac64958e6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Elc2 (FR) ()(Jan de Boer).zip: !Elc2/DISKS/WelcomeDisc-ADFS_E.adf",
+        "format": "adf",
+        "size": 327680,
+        "crc32": "a6733fa6",
+        "sha1": "70b5d940c9c7da85e82e29b1b4e3ad29a44c51bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Elc2 (FR) ()(Jan de Boer).zip: !Elc2/SSD/Bonecruncher (19xx)(Superior Software).ssd",
+        "format": "ssd",
+        "size": 47104,
+        "crc32": "bb7f2ba4",
+        "sha1": "2a48811f7946e23ddfa833601d08f09b49b3c1a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Elc2 (FR) ()(Jan de Boer).zip: !Elc2/SSD/elite-electron-flicker-free-sth.ssd",
+        "format": "ssd",
+        "size": 26624,
+        "crc32": "11906c91",
+        "sha1": "ed5df9f43885b59ebe6b7e24d3023caf5a969d84",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Elc2 (FR) ()(Jan de Boer).zip: !Elc2/SSD/ManicMiner_E.ssd",
+        "format": "ssd",
+        "size": 41984,
+        "crc32": "61f7715a",
+        "sha1": "f80441864c1d5ff4bbe876a6eacce5031cf1db5e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Elc2 (FR) ()(Jan de Boer).zip: !Elc2/SSD/shuggys_etc.ssd",
+        "format": "ssd",
+        "size": 102400,
+        "crc32": "f3c30e58",
+        "sha1": "62ea2fd0e26c0a99125110108cbf4ed9aa7cfa3e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Elc2 (FR) ()(Jan de Boer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

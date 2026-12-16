@@ -1,0 +1,67 @@
+{
+  "id": "moonfish",
+  "title": "Moonfish",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Moonfish"
+    ],
+    "dumps": [
+      {
+        "name": "Moonfish (FR) 1.09 (2010)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 107416,
+        "crc32": "8d751d70",
+        "sha1": "5471749c3f440c44efc62599cfc53b6847a46317",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Moonfish (FR) 1.09 - Source Code (2010)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 285808,
+        "crc32": "4d073541",
+        "sha1": "3e81ef05cbcac776554c355108373b5b8a03f763",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Moonfish (FR) 1.09 (2010)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2010,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

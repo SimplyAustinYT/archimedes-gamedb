@@ -1,0 +1,53 @@
+{
+  "id": "infocom",
+  "title": "Infocom",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Infocom"
+    ],
+    "dumps": [
+      {
+        "name": "Inforcom (FR) 1.4a (1993)(Bryan Scattergood et al).zip",
+        "format": "zip",
+        "size": 46270,
+        "crc32": "224e64de",
+        "sha1": "9b94c963f29dd7f9a835154080018ea79496637d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Inforcom (FR) 1.4a (1993)(Bryan Scattergood et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Bryan Scattergood et al",
+  "tags": [
+    "freeware"
+  ]
+}

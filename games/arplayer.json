@@ -1,0 +1,88 @@
+{
+  "id": "arplayer",
+  "title": "ARPlayer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ARPlayer"
+    ],
+    "dumps": [
+      {
+        "name": "ARPlayer 1.17 (1994)(Acorn Computers & Uniqueway)(Needs ARMovie).zip",
+        "format": "zip",
+        "size": 69729,
+        "crc32": "01e51726",
+        "sha1": "a38eb5d0a721868c9b3c1434bb5956dcfd0d1851",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ARPlayer 1.29 (1996)(Acorn Computers & Uniqueway)(Needs ARMovie).zip",
+        "format": "zip",
+        "size": 82769,
+        "crc32": "0ac18546",
+        "sha1": "a77761a52a05ae70aa2f01e81f96f5e4fe4ccd07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ARPlayer 1.30 (1994)(Acorn Computers & Uniqueway)(Needs ARMovie).zip",
+        "format": "zip",
+        "size": 73376,
+        "crc32": "55d69a69",
+        "sha1": "5486f9f73c51b45fca43d831b230a3235647cb74",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ARPlayer 1.49 (1996)(Acorn Computers & Uniqueway)(Needs ARMovie).zip",
+        "format": "zip",
+        "size": 144478,
+        "crc32": "a007f463",
+        "sha1": "e5bcdc4eb50387c461dab7d7959954c1660fe259",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ARPlayer 1.17 (1994)(Acorn Computers & Uniqueway)(Needs ARMovie).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Acorn Computers & Uniqueway"
+}

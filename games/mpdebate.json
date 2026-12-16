@@ -1,0 +1,53 @@
+{
+  "id": "mpdebate",
+  "title": "MPdebate",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MPdebate"
+    ],
+    "dumps": [
+      {
+        "name": "MPdebate (FR) 1.00 (2009)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 72989,
+        "crc32": "f0a7c406",
+        "sha1": "016efd2fd3c3384572e2e50f88e976b31eb17c7e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MPdebate (FR) 1.00 (2009)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2009,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

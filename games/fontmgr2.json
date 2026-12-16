@@ -1,0 +1,53 @@
+{
+  "id": "fontmgr2",
+  "title": "FontMgr2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontMgr2"
+    ],
+    "dumps": [
+      {
+        "name": "FontMgr2 (FR) 1.20 (2000)(Tom Tanner).zip",
+        "format": "zip",
+        "size": 156063,
+        "crc32": "2c21a206",
+        "sha1": "eaa2d6afdb8999c52457ff828ae87b4ed112a0f9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontMgr2 (FR) 1.20 (2000)(Tom Tanner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Tom Tanner",
+  "tags": [
+    "freeware"
+  ]
+}

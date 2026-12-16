@@ -1,0 +1,137 @@
+{
+  "id": "longfiles",
+  "title": "LongFiles",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LongFiles"
+    ],
+    "dumps": [
+      {
+        "name": "LongFiles (FR) 0.09 (1994)(Jason Tribbeck).zip",
+        "format": "zip",
+        "size": 9913,
+        "crc32": "517332ab",
+        "sha1": "7e1440f9d139309b0bca8b61f7dee4f6c5b2c3b3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LongFiles (FR) 0.10 (1994)(Jason Tribbeck).zip",
+        "format": "zip",
+        "size": 9385,
+        "crc32": "ddd1083d",
+        "sha1": "5f92a40cf7fc70e950e997220ab0a70fe2276f8e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LongFiles (FR) 2.07 (1998)(Jason Tribbeck).zip",
+        "format": "zip",
+        "size": 28749,
+        "crc32": "ec6448ed",
+        "sha1": "acfb3085a663d8e8de9665d223f0cfaba32ec7b1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LongFiles (FR) 2.09 (1998)(Jason Tribbeck).zip",
+        "format": "zip",
+        "size": 27407,
+        "crc32": "04e42f65",
+        "sha1": "df228a7f902d868a3c2b16e97cb4f67f36d53d1a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LongFiles (FR) 2.10 (1999)(Jason Tribbeck).zip",
+        "format": "zip",
+        "size": 28189,
+        "crc32": "bc1aa80d",
+        "sha1": "cbcc9d006288fb14afd023c2686eac3067bb22b8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LongFiles (FR) 2.50 (1999)(Jason Tribbeck).zip",
+        "format": "zip",
+        "size": 33854,
+        "crc32": "fe921884",
+        "sha1": "06d19a6d66416a0dea2edc6ab85121df2b5d45c2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LongFiles (FR) 3.00 (1999)(Jason Tribbeck).zip",
+        "format": "zip",
+        "size": 31328,
+        "crc32": "39507c51",
+        "sha1": "ab4aee0ca91d8a37b8cc6ec167fecd13a54447cc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LongFiles (FR) 0.09 (1994)(Jason Tribbeck).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Jason Tribbeck",
+  "tags": [
+    "freeware"
+  ]
+}

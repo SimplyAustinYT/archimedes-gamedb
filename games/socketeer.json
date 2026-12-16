@@ -1,0 +1,53 @@
+{
+  "id": "socketeer",
+  "title": "Socketeer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SerialDev"
+    ],
+    "dumps": [
+      {
+        "name": "Socketeer (FR) 0.13 (1998)(Matthew Bloch)(Requires SerialDev).zip",
+        "format": "zip",
+        "size": 95156,
+        "crc32": "0084af21",
+        "sha1": "4509a21a4b517e8414b62b8d103d29007a0c60e4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Socketeer (FR) 0.13 (1998)(Matthew Bloch)(Requires SerialDev).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Matthew Bloch",
+  "tags": [
+    "freeware"
+  ]
+}

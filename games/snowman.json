@@ -1,0 +1,51 @@
+{
+  "id": "snowman",
+  "title": "Snowman",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Snowman (FR) (2012)(Graeme Scott & Stepher Scott).zip",
+        "format": "zip",
+        "size": 1413,
+        "crc32": "451b2f35",
+        "sha1": "e9d979103807b814badb39ca1ed1cbed95ab3e30",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Snowman (FR) (2012)(Graeme Scott & Stepher Scott).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 2012,
+  "publisher": "Graeme Scott & Stepher Scott",
+  "tags": [
+    "freeware"
+  ]
+}

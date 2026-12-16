@@ -1,0 +1,53 @@
+{
+  "id": "july",
+  "title": "July",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!July"
+    ],
+    "dumps": [
+      {
+        "name": "July (FR) (1997)(dfi).zip",
+        "format": "zip",
+        "size": 191799,
+        "crc32": "a4fbf838",
+        "sha1": "b7f07bed17ac70fa1dff13daef2c8cb4ef89c410",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: July (FR) (1997)(dfi).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1997,
+  "publisher": "dfi",
+  "tags": [
+    "freeware"
+  ]
+}

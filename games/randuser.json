@@ -1,0 +1,53 @@
+{
+  "id": "randuser",
+  "title": "RandUser",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RandUser"
+    ],
+    "dumps": [
+      {
+        "name": "RandUser (FR) 1.02 (2019)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 321917,
+        "crc32": "88ecfc3c",
+        "sha1": "422f71d79bb0d9be117a1b9e7fb9aa8a613def05",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RandUser (FR) 1.02 (2019)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2019,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

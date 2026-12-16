@@ -1,0 +1,50 @@
+{
+  "id": "tskwind",
+  "title": "TSKWind",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TSKWind"
+    ],
+    "dumps": [
+      {
+        "name": "TSKWind ()(Tony Krzyzewski).zip",
+        "format": "zip",
+        "size": 9023,
+        "crc32": "6f639361",
+        "sha1": "40421d090d9343c5a3c8f8dbadd7d1d34a653e6f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TSKWind ()(Tony Krzyzewski).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme"
+  ]
+}

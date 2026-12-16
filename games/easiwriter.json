@@ -1,0 +1,76 @@
+{
+  "id": "easiwriter",
+  "title": "EasiWriter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!EasiWrite"
+    ],
+    "dumps": [
+      {
+        "name": "EasiWriter 1.04 (1991)(Icon Technology).zip",
+        "format": "zip",
+        "size": 768451,
+        "crc32": "e9c45958",
+        "sha1": "e5923f97d7752cd21e5d7d5c1ea9fd14ef89bbe9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "EasiWriter 3.00 (1993)(Icon Technology).zip",
+        "format": "zip",
+        "size": 1261554,
+        "crc32": "d0cff0ef",
+        "sha1": "d916b4c73dbc3ad1c3214b19136d2f8b5d774395",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "EasiWriter 7.11 (2002)(Icon Technology)iso..zip: EasiWriter 7.11 (2002)(Icon Technology).iso",
+        "format": "iso",
+        "size": 66691072,
+        "crc32": "3e3d3a23",
+        "sha1": "702e44beb4d5ff9b338290b6d50e2a4710f50962",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EasiWriter 1.04 (1991)(Icon Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Icon Technology"
+}

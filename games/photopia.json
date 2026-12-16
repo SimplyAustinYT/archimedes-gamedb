@@ -1,0 +1,49 @@
+{
+  "id": "photopia",
+  "title": "Photopia",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Photopia"
+    ],
+    "dumps": [
+      {
+        "name": "Photopia 2.23 (1993)(Cambridge International Software).zip",
+        "format": "zip",
+        "size": 46138,
+        "crc32": "3b6d5c8e",
+        "sha1": "10c5bb6b54603d96204da3ad0f910e795143647d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Photopia 2.23 (1993)(Cambridge International Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Cambridge International Software"
+}

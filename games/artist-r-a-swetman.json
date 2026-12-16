@@ -1,0 +1,65 @@
+{
+  "id": "artist-r-a-swetman",
+  "title": "Artist (R A Swetman)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Artist"
+    ],
+    "dumps": [
+      {
+        "name": "Artist (FR) ()(R A Swetman).zip",
+        "format": "zip",
+        "size": 1843494,
+        "crc32": "da98898e",
+        "sha1": "a6d9302ce9500585d8e63bfaf2d68bd1cce26ad6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Artist (FR) (1994)(R A Swetman).zip",
+        "format": "zip",
+        "size": 58685,
+        "crc32": "ba71e059",
+        "sha1": "9ff7c90f7a8b1cd24d5ee7a89ca73da01d9728db",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Artist (FR) ()(R A Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

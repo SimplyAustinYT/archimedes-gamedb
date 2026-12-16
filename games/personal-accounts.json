@@ -1,0 +1,49 @@
+{
+  "id": "personal-accounts",
+  "title": "Personal Accounts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Personal"
+    ],
+    "dumps": [
+      {
+        "name": "Personal 2 (1990)(Apprcot Studios).zip",
+        "format": "zip",
+        "size": 25926,
+        "crc32": "25218096",
+        "sha1": "20dde12314ceea4179fd83e2964449fe8ff465b0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Personal 2 (1990)(Apprcot Studios).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Apprcot Studios"
+}

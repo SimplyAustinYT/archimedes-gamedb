@@ -1,0 +1,53 @@
+{
+  "id": "dos2dtp",
+  "title": "DOS2DTP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Dos2DTP"
+    ],
+    "dumps": [
+      {
+        "name": "DOS2DTP (FR) 1.01 (1994)(Logic Productions).zip",
+        "format": "zip",
+        "size": 6803,
+        "crc32": "26db67c0",
+        "sha1": "d33989f7cbcd593491f36fbf44208f944bd5a800",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DOS2DTP (FR) 1.01 (1994)(Logic Productions).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Logic Productions",
+  "tags": [
+    "freeware"
+  ]
+}

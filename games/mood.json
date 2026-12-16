@@ -1,0 +1,52 @@
+{
+  "id": "mood",
+  "title": "Mood",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Mood"
+    ],
+    "dumps": [
+      {
+        "name": "Mood 1.00 (1990)(Nigel Batten).zip",
+        "format": "zip",
+        "size": 7020,
+        "crc32": "25e32ca7",
+        "sha1": "32d34c5ad47c8da001f2606dc33beeb5bbee8fdb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mood 1.00 (1990)(Nigel Batten).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Nigel Batten",
+  "tags": [
+    "novelty"
+  ]
+}

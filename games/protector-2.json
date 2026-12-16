@@ -1,0 +1,63 @@
+{
+  "id": "protector-2",
+  "title": "Protector",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Protector"
+    ],
+    "dumps": [
+      {
+        "name": "Protector 2.10 (1992)(Ian Palmer).zip",
+        "format": "zip",
+        "size": 16282,
+        "crc32": "ad2d254b",
+        "sha1": "a60db924b570f5a3b606f08d48b5010082262eba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Protector (FR) 2.10 (1992)(Ian Palmer).zip",
+        "format": "zip",
+        "size": 19477,
+        "crc32": "830e50f1",
+        "sha1": "5493e50db47face97371ee0c1c2a2edfad4e63c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Protector 2.10 (1992)(Ian Palmer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Ian Palmer"
+}

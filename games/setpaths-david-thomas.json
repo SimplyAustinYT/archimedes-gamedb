@@ -1,0 +1,53 @@
+{
+  "id": "setpaths-david-thomas",
+  "title": "SetPaths (David Thomas)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SetPaths"
+    ],
+    "dumps": [
+      {
+        "name": "SetPaths (FR) 1.00 (1996)(David Thomas).zip",
+        "format": "zip",
+        "size": 5243,
+        "crc32": "914b7c08",
+        "sha1": "02affa54adeecc23b3ef4c64527bf429ef64f166",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SetPaths (FR) 1.00 (1996)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

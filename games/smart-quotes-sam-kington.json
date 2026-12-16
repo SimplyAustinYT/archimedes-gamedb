@@ -1,0 +1,67 @@
+{
+  "id": "smart-quotes-sam-kington",
+  "title": "Smart Quotes (Sam Kington)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Quotes"
+    ],
+    "dumps": [
+      {
+        "name": "Smart Quotes (FR) 1.20 (1994)(Sam Kington).zip",
+        "format": "zip",
+        "size": 133020,
+        "crc32": "04aa6701",
+        "sha1": "4cef84d09231bdc5630a79f2d3a9b3032a72beb8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Smart Quotes (FR) 1.50 (1995)(Sam Kington)(Unregistered copy).zip",
+        "format": "zip",
+        "size": 63172,
+        "crc32": "41151ac7",
+        "sha1": "c456109cfbf920b09dcc8733f534cabed79fd46e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Smart Quotes (FR) 1.20 (1994)(Sam Kington).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Sam Kington",
+  "tags": [
+    "freeware"
+  ]
+}

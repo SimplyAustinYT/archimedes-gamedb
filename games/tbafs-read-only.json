@@ -1,0 +1,65 @@
+{
+  "id": "tbafs-read-only",
+  "title": "TBAFS read-only",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TBAFS read-only (FR) 1.01 (1996)(TBA Software)(Self extracting, set filetype to BASIC).bas",
+        "format": "bas",
+        "size": 20663,
+        "crc32": "2d384494",
+        "sha1": "efd57ceec09b2006a03efc24d4eba8c471b2ef65",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TBAFS read-only (FR) 1.01 (1996)(TBA Software).zip",
+        "format": "zip",
+        "size": 11911,
+        "crc32": "123afe99",
+        "sha1": "5d6909f0ffb3ecaeedffcf289fd94c5239d4993b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TBAFS read-only (FR) 1.01 (1996)(TBA Software)(Self extracting, set filetype to BASIC).bas",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "TBA Software",
+  "tags": [
+    "freeware"
+  ]
+}

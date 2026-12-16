@@ -1,0 +1,67 @@
+{
+  "id": "rslink",
+  "title": "RSLink",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RSlink"
+    ],
+    "dumps": [
+      {
+        "name": "RSLink (FR) 1.02 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 12934,
+        "crc32": "b93a3f2f",
+        "sha1": "a3c0faf41caf9c145952132f9330b58ff42e95b0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RSLink (FR) 1.03 (2006)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 13139,
+        "crc32": "0d2ef412",
+        "sha1": "00734443c1f2190bd4915c3d4b2450b7e7dfb73e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RSLink (FR) 1.02 (1999)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

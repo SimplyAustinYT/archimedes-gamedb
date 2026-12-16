@@ -1,0 +1,51 @@
+{
+  "id": "variations",
+  "title": "Variations",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Variations (FR) 0.41d (2008)(Rob Davison).zip",
+        "format": "zip",
+        "size": 1414887,
+        "crc32": "cc8093c8",
+        "sha1": "752b4e790993cd50d06c84b06cc56d146910b752",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Variations (FR) 0.41d (2008)(Rob Davison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Rob Davison",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "bootprogs",
+  "title": "BootProgs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BootProgs"
+    ],
+    "dumps": [
+      {
+        "name": "BootProgs (FR) 1.04 (1998)(Jazsoft).zip",
+        "format": "zip",
+        "size": 17414,
+        "crc32": "114bf8ea",
+        "sha1": "da4fd538456f3d25f73bce3d3a00348a860d9314",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BootProgs (FR) 1.04 (1998)(Jazsoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Jazsoft",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "a3000-keyboard-mcu",
+  "title": "A3000 Keyboard MCU",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "A3000 Keyboard MCU ()(Acorn Computers).zip",
+        "format": "zip",
+        "size": 104541,
+        "crc32": "d8f087e4",
+        "sha1": "3be6d6f8e8b47004c48b27beda8935aec54b3d31",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: A3000 Keyboard MCU ()(Acorn Computers).zip",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "source-code"
+  ]
+}

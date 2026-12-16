@@ -1,0 +1,65 @@
+{
+  "id": "mkresapps",
+  "title": "MkResApps",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MkResApps (FR) - Source Code (2002)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 22231,
+        "crc32": "086b7d91",
+        "sha1": "8fdd60ad8e7ddab16d30d125115e2207a7b89104",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MkResApps (FR) 1.10 (2002)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 13714,
+        "crc32": "6a33350e",
+        "sha1": "03e4e737433f3603c998e655c37005f9ff38347d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MkResApps (FR) - Source Code (2002)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

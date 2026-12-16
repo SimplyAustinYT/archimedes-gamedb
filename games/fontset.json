@@ -1,0 +1,53 @@
+{
+  "id": "fontset",
+  "title": "FontSet",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontSet"
+    ],
+    "dumps": [
+      {
+        "name": "FontSet (FR) 1.00 (1997)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 9017,
+        "crc32": "4f7f046e",
+        "sha1": "89b3ee0465d6f9ba68bf938db2d2adc70a311aac",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontSet (FR) 1.00 (1997)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

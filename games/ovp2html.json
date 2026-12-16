@@ -1,0 +1,53 @@
+{
+  "id": "ovp2html",
+  "title": "OvP2HTML",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!OvP2HTML"
+    ],
+    "dumps": [
+      {
+        "name": "OvP2HTML (FR) 0.03 (1997)(Tim Wiser).zip",
+        "format": "zip",
+        "size": 33723,
+        "crc32": "31a8b90f",
+        "sha1": "d4e28108c891f7ce154f7e0e89da7e61b98c5dc3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: OvP2HTML (FR) 0.03 (1997)(Tim Wiser).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Tim Wiser",
+  "tags": [
+    "freeware"
+  ]
+}

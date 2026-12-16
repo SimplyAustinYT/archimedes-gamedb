@@ -1,0 +1,77 @@
+{
+  "id": "rlab",
+  "title": "RLaB",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RLaB (FR) - Documents ()().zip",
+        "format": "zip",
+        "size": 657800,
+        "crc32": "13a4bcf9",
+        "sha1": "345cb563377099c9d4e61c3822f5072d9d2eb33a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RLaB (FR) - Extra Font ()().zip",
+        "format": "zip",
+        "size": 624682,
+        "crc32": "3b37a023",
+        "sha1": "7560de11af2a23a1561350ff21231d2726395498",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RLaB (FR) - Text Matrix ()().zip",
+        "format": "zip",
+        "size": 353554,
+        "crc32": "b65b0d90",
+        "sha1": "a7d735c80cf4cf7eb76dfba677282a9cf02ce2a5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RLaB (FR) - Documents ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

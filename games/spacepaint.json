@@ -1,0 +1,49 @@
+{
+  "id": "spacepaint",
+  "title": "SpacePaint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Mode15"
+    ],
+    "dumps": [
+      {
+        "name": "SpacePaint 1.00 (1993)(Sam Berry - Archimedes World).zip",
+        "format": "zip",
+        "size": 100518,
+        "crc32": "f03fc401",
+        "sha1": "d853fee70ed0724dc1fa214de8c40c5f18b86c6f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SpacePaint 1.00 (1993)(Sam Berry - Archimedes World).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Sam Berry - Archimedes World"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "termite-internet-suite",
+  "title": "Termite Internet Suite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Termite Internet Suite ()(DoggySoft)(Various updates).zip",
+        "format": "zip",
+        "size": 2143534,
+        "crc32": "8c0091ac",
+        "sha1": "f70f2687babd3e76d633b4104f9d9720298ca56b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Termite Internet Suite 1.20 (1995)(DoggySoft)(Disc 1 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "823238f3",
+        "sha1": "8700d5b9730db5e367fc883471f347758f16db38",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Termite Internet Suite 1.20 (1995)(DoggySoft)(Disc 2 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "70fce4d9",
+        "sha1": "ad5412abc3522bea2fd27a58370e474d586fe415",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "Termite Internet Suite 1.20 (1995)(DoggySoft)(Disc 3 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "04043b0f",
+        "sha1": "88d8a0bd9d2ea599ab57ef5c934baede00f76b1e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 3
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Termite Internet Suite ()(DoggySoft)(Various updates).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

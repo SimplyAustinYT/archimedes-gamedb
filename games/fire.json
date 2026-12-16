@@ -1,0 +1,53 @@
+{
+  "id": "fire",
+  "title": "Fire",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fire"
+    ],
+    "dumps": [
+      {
+        "name": "Fire (FR) (1995)(FishNet software)(Risc PC Only).zip",
+        "format": "zip",
+        "size": 26374,
+        "crc32": "e55e6e81",
+        "sha1": "f77e75439dc787533f5fa4a80f02e43bf13bc018",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fire (FR) (1995)(FishNet software)(Risc PC Only).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1995,
+  "publisher": "FishNet software",
+  "tags": [
+    "freeware"
+  ]
+}

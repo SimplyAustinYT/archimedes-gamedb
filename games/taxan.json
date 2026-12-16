@@ -1,0 +1,49 @@
+{
+  "id": "taxan",
+  "title": "Taxan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Taxan"
+    ],
+    "dumps": [
+      {
+        "name": "Taxan 1.30 (1991)(Atomwide).zip",
+        "format": "zip",
+        "size": 10122,
+        "crc32": "faac0627",
+        "sha1": "e97bc97a62ae8d1bb6dd4451a841029558731321",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Taxan 1.30 (1991)(Atomwide).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Atomwide"
+}

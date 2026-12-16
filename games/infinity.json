@@ -1,0 +1,53 @@
+{
+  "id": "infinity",
+  "title": "Infinity",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Infinity"
+    ],
+    "dumps": [
+      {
+        "name": "Infinity (FR) (1997)(qsundel-Reactive).zip",
+        "format": "zip",
+        "size": 492283,
+        "crc32": "d0678161",
+        "sha1": "41758903119934ed99b17015433a949e1562cac7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Infinity (FR) (1997)(qsundel-Reactive).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1997,
+  "publisher": "qsundel-Reactive",
+  "tags": [
+    "freeware"
+  ]
+}

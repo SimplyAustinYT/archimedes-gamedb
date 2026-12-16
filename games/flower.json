@@ -1,0 +1,52 @@
+{
+  "id": "flower",
+  "title": "Flower",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Flower"
+    ],
+    "dumps": [
+      {
+        "name": "Flower 1.70 (1990)(Mark Stoter & Joris RÖling & Ferdinand Oeinck).zip",
+        "format": "zip",
+        "size": 7333,
+        "crc32": "ce53ea05",
+        "sha1": "632e58187a443b9d32cf998910816dc9c134bc99",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Flower 1.70 (1990)(Mark Stoter & Joris RÖling & Ferdinand Oeinck).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Mark Stoter & Joris RÖling & Ferdinand Oeinck",
+  "tags": [
+    "novelty"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "filmfoot",
+  "title": "FilmFoot",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FilmFoot"
+    ],
+    "dumps": [
+      {
+        "name": "FilmFoot (FR) 1.47 (2003)(Rex Palmer).zip",
+        "format": "zip",
+        "size": 17979,
+        "crc32": "49cbca5a",
+        "sha1": "d51bae925b0ae6f886707c80d92d0a0384ddb21f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FilmFoot (FR) 1.47 (2003)(Rex Palmer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Rex Palmer",
+  "tags": [
+    "freeware"
+  ]
+}

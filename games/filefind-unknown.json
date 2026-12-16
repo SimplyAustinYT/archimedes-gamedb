@@ -1,0 +1,47 @@
+{
+  "id": "filefind-unknown",
+  "title": "FIleFind (Unknown)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileFind"
+    ],
+    "dumps": [
+      {
+        "name": "FileFind ()().zip",
+        "format": "zip",
+        "size": 4249,
+        "crc32": "cd3353d8",
+        "sha1": "344429a026d4a4aa765bf3d09ecd4f7a0287110e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileFind ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

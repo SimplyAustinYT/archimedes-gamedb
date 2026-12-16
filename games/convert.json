@@ -1,0 +1,53 @@
+{
+  "id": "convert",
+  "title": "Convert",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Convert"
+    ],
+    "dumps": [
+      {
+        "name": "Convert (FR) 0.32 (1997)(Kiwi Software).zip",
+        "format": "zip",
+        "size": 19529,
+        "crc32": "d8e01347",
+        "sha1": "611e21e30a1ffb8f4d3e83c0e181fc242d8d33c9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Convert (FR) 0.32 (1997)(Kiwi Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Kiwi Software",
+  "tags": [
+    "freeware"
+  ]
+}

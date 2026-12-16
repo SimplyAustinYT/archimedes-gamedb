@@ -1,0 +1,67 @@
+{
+  "id": "procopy",
+  "title": "ProCopy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ProCopy"
+    ],
+    "dumps": [
+      {
+        "name": "ProCopy (FR) 2.16 (1996)(Dave Holden).zip",
+        "format": "zip",
+        "size": 46308,
+        "crc32": "614e5f6a",
+        "sha1": "838f65810737f7046724e6c3fb6b713299bbbbec",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ProCopy (FR) 2.59 (1998)(Dave Holden).zip",
+        "format": "zip",
+        "size": 79976,
+        "crc32": "ced678db",
+        "sha1": "3578cd7235e30a0972f021beb3273b59ddce6896",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ProCopy (FR) 2.16 (1996)(Dave Holden).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Dave Holden",
+  "tags": [
+    "freeware"
+  ]
+}

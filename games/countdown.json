@@ -1,0 +1,54 @@
+{
+  "id": "countdown",
+  "title": "CountDown",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CountDown"
+    ],
+    "dumps": [
+      {
+        "name": "CountDown (FR) (1997)(Phillip Temple).zip",
+        "format": "zip",
+        "size": 4252,
+        "crc32": "a369f1ed",
+        "sha1": "1096f4a58629da02034f355c5bbc765cdbdb4d0b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CountDown (FR) (1997)(Phillip Temple).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Phillip Temple",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

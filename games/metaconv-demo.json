@@ -1,0 +1,49 @@
+{
+  "id": "metaconv-demo",
+  "title": "MetaConv Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Metaconv"
+    ],
+    "dumps": [
+      {
+        "name": "MetaConv 1.00 (1995)(KeySoft).zip",
+        "format": "zip",
+        "size": 48634,
+        "crc32": "5c5a3d9b",
+        "sha1": "a68c113f5bb8c4f43d74313b83292343e43064a2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MetaConv 1.00 (1995)(KeySoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "KeySoft"
+}

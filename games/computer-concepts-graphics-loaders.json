@@ -1,0 +1,49 @@
+{
+  "id": "computer-concepts-graphics-loaders",
+  "title": "Computer Concepts Graphics Loaders",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Installer"
+    ],
+    "dumps": [
+      {
+        "name": "Computer Concepts Graphics Loaders (1994)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 719533,
+        "crc32": "9450cecf",
+        "sha1": "7fa3c4f3468ef4112417e5bf03bf17afd417f184",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Computer Concepts Graphics Loaders (1994)(Computer Concepts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Computer Concepts"
+}

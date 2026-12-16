@@ -1,0 +1,65 @@
+{
+  "id": "resfinder",
+  "title": "ResFinder",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "ResFinde (FR) 0.07 ()(Rick Murray).zip",
+        "format": "zip",
+        "size": 39295,
+        "crc32": "f536e42d",
+        "sha1": "713ecff51f031dcd7a97ebb7fa707fa683c029fd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ResFinde (FR) 0.07 - Source Code] ()(Rick Murray).zip",
+        "format": "zip",
+        "size": 47947,
+        "crc32": "90aec7c5",
+        "sha1": "dacd62727a73e82f6f1bf0a232263a81dbdf5826",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ResFinde (FR) 0.07 ()(Rick Murray).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

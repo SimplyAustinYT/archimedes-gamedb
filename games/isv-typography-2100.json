@@ -1,0 +1,52 @@
+{
+  "id": "isv-typography-2100",
+  "title": "iSV Typography 2100",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "iSV Typography 2100 (1998)(iSV).iso.zip: iSV Typography 2100 (1998)(iSV).iso",
+        "format": "iso",
+        "size": 241907712,
+        "crc32": "fdd8b29e",
+        "sha1": "2e85bb8d06e52c5c7e2f99da014e0b3c9aef0e7b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: iSV Typography 2100 (1998)(iSV).iso.zip",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1998,
+  "publisher": "iSV",
+  "tags": [
+    "fonts",
+    "cd-rom"
+  ]
+}

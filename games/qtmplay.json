@@ -1,0 +1,53 @@
+{
+  "id": "qtmplay",
+  "title": "QTMPlay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!QTMPlay"
+    ],
+    "dumps": [
+      {
+        "name": "QTMPlay (FR) 2.28b (1997)(Chris Rutter).zip",
+        "format": "zip",
+        "size": 284079,
+        "crc32": "21879881",
+        "sha1": "f7b82d4c6179ec01225eb0492281297c16dbbecb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QTMPlay (FR) 2.28b (1997)(Chris Rutter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Chris Rutter",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "textseek",
+  "title": "Textseek",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Textseek"
+    ],
+    "dumps": [
+      {
+        "name": "Textseek (FR) 1.43 (2004)(H Bazley).zip",
+        "format": "zip",
+        "size": 153459,
+        "crc32": "42d12d01",
+        "sha1": "e932f93b699ded90e60444ed424751eda4944d59",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Textseek (FR) 1.46B (2009)(H Bazley).zip",
+        "format": "zip",
+        "size": 169442,
+        "crc32": "fdd47be8",
+        "sha1": "5c89060aa37e097a47c73f0414880ea12cf0e81c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Textseek (FR) 1.43 (2004)(H Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "H Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

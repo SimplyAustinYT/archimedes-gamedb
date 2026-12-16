@@ -1,0 +1,53 @@
+{
+  "id": "mosaic",
+  "title": "Mosaic",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Mosaic"
+    ],
+    "dumps": [
+      {
+        "name": "Mosaic (FR) 2.00 (2021)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 6972,
+        "crc32": "6ff1db84",
+        "sha1": "3dc2ee0d50d86c871b146b4fe238848bcf440db9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mosaic (FR) 2.00 (2021)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

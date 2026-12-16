@@ -1,0 +1,49 @@
+{
+  "id": "freehand",
+  "title": "FreeHand",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FreeHand"
+    ],
+    "dumps": [
+      {
+        "name": "FreeHand 1.00 (1990)(Roger Spooner).zip",
+        "format": "zip",
+        "size": 17119,
+        "crc32": "a8fda264",
+        "sha1": "d6aead7ebd428d1612ee72429f79a2a664611bef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FreeHand 1.00 (1990)(Roger Spooner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Roger Spooner"
+}

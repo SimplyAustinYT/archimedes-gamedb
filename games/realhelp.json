@@ -1,0 +1,53 @@
+{
+  "id": "realhelp",
+  "title": "RealHelp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RealHelp"
+    ],
+    "dumps": [
+      {
+        "name": "RealHelp (FR) 0.06 (1999)(Keith Guaghan).zip",
+        "format": "zip",
+        "size": 18561,
+        "crc32": "ebbc0f93",
+        "sha1": "e473f859cb765c2720b97c966e94837a01e2721b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RealHelp (FR) 0.06 (1999)(Keith Guaghan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Keith Guaghan",
+  "tags": [
+    "freeware"
+  ]
+}

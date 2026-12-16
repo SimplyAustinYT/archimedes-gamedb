@@ -1,0 +1,53 @@
+{
+  "id": "mytils",
+  "title": "Mytils",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Mytils"
+    ],
+    "dumps": [
+      {
+        "name": "Mytils (FR) (1998)(Simon Anthony).zip",
+        "format": "zip",
+        "size": 7831,
+        "crc32": "46533314",
+        "sha1": "20bb8f53f8c7091bfa2514197d33f37c98016a57",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mytils (FR) (1998)(Simon Anthony).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Simon Anthony",
+  "tags": [
+    "freeware"
+  ]
+}

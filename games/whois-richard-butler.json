@@ -1,0 +1,53 @@
+{
+  "id": "whois-richard-butler",
+  "title": "Whois Richard Butler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Whois"
+    ],
+    "dumps": [
+      {
+        "name": "Whois (FR) 1.00 (2001)(Richard Butler).zip",
+        "format": "zip",
+        "size": 7177,
+        "crc32": "604fb4dc",
+        "sha1": "2a182fa923ffe31cb7ac33ab040ce28dc3bf2aa1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Whois (FR) 1.00 (2001)(Richard Butler).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Richard Butler",
+  "tags": [
+    "freeware"
+  ]
+}

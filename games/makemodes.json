@@ -1,0 +1,67 @@
+{
+  "id": "makemodes",
+  "title": "MakeModes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MakeModes"
+    ],
+    "dumps": [
+      {
+        "name": "MakeModes (FR) 0.19 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 133922,
+        "crc32": "f7e39b40",
+        "sha1": "96fde2532d1cf7660fd8b3dd17594e11d5382f91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MakeModes (FR) 0.26 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 133818,
+        "crc32": "8e322af9",
+        "sha1": "4b5209396a4a6149c0cdac42936d19f4f5d9f38a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeModes (FR) 0.19 (1994)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

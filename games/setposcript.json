@@ -1,0 +1,49 @@
+{
+  "id": "setposcript",
+  "title": "SetPoScript",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SetPoSpt"
+    ],
+    "dumps": [
+      {
+        "name": "SetPoScript 1.00 (1990)(P Colmer & P Pedder).zip",
+        "format": "zip",
+        "size": 3023,
+        "crc32": "d9acf925",
+        "sha1": "88ec7ccfdef7d9ea8eb6fc5821f09ea965074b15",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SetPoScript 1.00 (1990)(P Colmer & P Pedder).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "P Colmer & P Pedder"
+}

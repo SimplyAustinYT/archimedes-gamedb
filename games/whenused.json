@@ -1,0 +1,49 @@
+{
+  "id": "whenused",
+  "title": "WhenUsed",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WhenUsed"
+    ],
+    "dumps": [
+      {
+        "name": "WhenUsed 1.00 (1991)(Uli Reutter).zip",
+        "format": "zip",
+        "size": 11426,
+        "crc32": "90e3f0f0",
+        "sha1": "c40eddf6fdcc8ae30fd60512ab3d3d7382b116a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WhenUsed 1.00 (1991)(Uli Reutter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Uli Reutter"
+}

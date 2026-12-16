@@ -1,0 +1,77 @@
+{
+  "id": "enigma-simulator",
+  "title": "Enigma Simulator",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Enigma Simulator (FR) - Examples.zip",
+        "format": "zip",
+        "size": 8348,
+        "crc32": "3b8fe793",
+        "sha1": "ddc0ee910c290b969e4c09cc8cb50f833952870f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Enigma Simulator (FR) 1.70 (2016)(Paul Reuvers).zip",
+        "format": "zip",
+        "size": 1443387,
+        "crc32": "046ee930",
+        "sha1": "fa1b81d1a0dfb5e7205eea77be177eb14757cc46",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Enigma Simulator (FR) 1.70 - Manual (2016)(Paul Reuvers)(Requires base program).zip",
+        "format": "zip",
+        "size": 2265015,
+        "crc32": "6aba553c",
+        "sha1": "b3546c4287fe5cde7d666466d79c1d2256692699",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Enigma Simulator (FR) - Examples.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

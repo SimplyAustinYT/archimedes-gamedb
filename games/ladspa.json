@@ -1,0 +1,79 @@
+{
+  "id": "ladspa",
+  "title": "LADSPA",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "LADSPA (FR) - Plugins - CMT 1.15.2 (2012)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 126390,
+        "crc32": "2ff0b3bb",
+        "sha1": "fe4f977e175ad2015b8153584f714d1810a89e9e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LADSPA (FR) - Plugins - Vocoder 0.5.2 (2012)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 8861,
+        "crc32": "9c8bd2c7",
+        "sha1": "cd17f83113a09438d8f56bedd50834e4bde4a55b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LADSPA (FR) 1.00 (2005)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 29034,
+        "crc32": "a2b68e1c",
+        "sha1": "9ccda5766715d8c9526db280a1febcfc94bd006b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LADSPA (FR) - Plugins - CMT 1.15.2 (2012)(The Really Small Software Company et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "The Really Small Software Company et al",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "messenger-lite",
+  "title": "Messenger Lite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Messenger"
+    ],
+    "dumps": [
+      {
+        "name": "Messenger Lite (FR) 1.00c (2002)(Mark Sawle & Tom Hughes).zip",
+        "format": "zip",
+        "size": 581279,
+        "crc32": "9b4ca178",
+        "sha1": "011b9083f6a8589efe3c0702845811a8cbb5e625",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Messenger Lite (FR) 1.00c (2002)(Mark Sawle & Tom Hughes).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Mark Sawle & Tom Hughes",
+  "tags": [
+    "freeware"
+  ]
+}

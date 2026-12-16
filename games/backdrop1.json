@@ -1,0 +1,47 @@
+{
+  "id": "backdrop1",
+  "title": "BackDrop1",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BackDrop1"
+    ],
+    "dumps": [
+      {
+        "name": "BackDrop1 0.80 ()().zip",
+        "format": "zip",
+        "size": 175267,
+        "crc32": "a700c7d9",
+        "sha1": "09243110f21a936700b63ae42e9acea9501ae360",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BackDrop1 0.80 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

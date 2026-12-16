@@ -1,0 +1,53 @@
+{
+  "id": "changetxt",
+  "title": "ChangeTxt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ChangeTxt"
+    ],
+    "dumps": [
+      {
+        "name": "ChangeTxt (FR) 2.2 (1997)(The Event Horizon).zip",
+        "format": "zip",
+        "size": 67759,
+        "crc32": "fd12d428",
+        "sha1": "ebe914b6210ed1d329839aae67ad50d8e035966f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ChangeTxt (FR) 2.2 (1997)(The Event Horizon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "The Event Horizon",
+  "tags": [
+    "freeware"
+  ]
+}

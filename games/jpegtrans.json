@@ -1,0 +1,49 @@
+{
+  "id": "jpegtrans",
+  "title": "JPEGTrans",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!JPEGTrans"
+    ],
+    "dumps": [
+      {
+        "name": "JPEGTrans 1.16 (1998)(Skullsoft)(Requires WBModules).zip",
+        "format": "zip",
+        "size": 59273,
+        "crc32": "6278c64b",
+        "sha1": "5a708352b039385e7daffea46f2259a3a35af0bc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: JPEGTrans 1.16 (1998)(Skullsoft)(Requires WBModules).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Skullsoft"
+}

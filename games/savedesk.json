@@ -1,0 +1,53 @@
+{
+  "id": "savedesk",
+  "title": "SaveDesk",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SaveDesk"
+    ],
+    "dumps": [
+      {
+        "name": "SaveDesk (FR) 1.00 (1994)(Nick Jarman).zip",
+        "format": "zip",
+        "size": 5198,
+        "crc32": "a28a22ca",
+        "sha1": "cea1799a5ffcf0ee4424d9992de5b9e6cdbb9c3d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SaveDesk (FR) 1.00 (1994)(Nick Jarman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Nick Jarman",
+  "tags": [
+    "freeware"
+  ]
+}

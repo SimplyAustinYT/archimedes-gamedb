@@ -1,0 +1,53 @@
+{
+  "id": "foi",
+  "title": "FOI",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FOI"
+    ],
+    "dumps": [
+      {
+        "name": "FOI (FR) 1.01 (2014)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 81099,
+        "crc32": "68116de8",
+        "sha1": "954124b58f10249eec051929903a68907269881c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FOI (FR) 1.01 (2014)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

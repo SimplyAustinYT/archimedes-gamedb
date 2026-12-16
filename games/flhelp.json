@@ -1,0 +1,53 @@
+{
+  "id": "flhelp",
+  "title": "FlHelp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FlHelp"
+    ],
+    "dumps": [
+      {
+        "name": "FlHelp (FR) 1.21 (1997)(David Rushall).zip",
+        "format": "zip",
+        "size": 20852,
+        "crc32": "30b6892f",
+        "sha1": "4f7bbcfb8c03d99b71e5e0a145a5aedad8520d99",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FlHelp (FR) 1.21 (1997)(David Rushall).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "David Rushall",
+  "tags": [
+    "freeware"
+  ]
+}

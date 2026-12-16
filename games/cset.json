@@ -1,0 +1,53 @@
+{
+  "id": "cset",
+  "title": "Cset",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CSet"
+    ],
+    "dumps": [
+      {
+        "name": "Cset (FR) 1.00 (1990)(Bob Voisey).zip",
+        "format": "zip",
+        "size": 4974,
+        "crc32": "c05aab7b",
+        "sha1": "44521693132ac5841aaf21f93a70508c0b328f30",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cset (FR) 1.00 (1990)(Bob Voisey).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Bob Voisey",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "riscster",
+  "title": "Riscster",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Riscster"
+    ],
+    "dumps": [
+      {
+        "name": "Riscster (FR) 1.15Beta2 (2000)(Robert Dimond).zip",
+        "format": "zip",
+        "size": 62436,
+        "crc32": "d80f6a40",
+        "sha1": "8f8e02af7d375c1225bcba6a624658dcc03934ca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Riscster (FR) 1.16 - StrongHelp Manual (2001)(Robert Dimond).zip",
+        "format": "zip",
+        "size": 15801,
+        "crc32": "36bf933b",
+        "sha1": "d55834a285b8407f8976d252cf60b7dbadcaaa0b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Riscster (FR) 1.16Beta (2001)(Robert Dimond).zip",
+        "format": "zip",
+        "size": 35821,
+        "crc32": "044b2f5c",
+        "sha1": "ab567a74680ca348a7a3a8b23beb7bc3e0839ce0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Riscster (FR) 1.17Beta ()(Robert Dimond).zip",
+        "format": "zip",
+        "size": 21831,
+        "crc32": "b94ce374",
+        "sha1": "232fb9a398d671f68b646de4082342bdc46198ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Riscster (FR) 1.17Beta2 ()(Robert Dimond).zip",
+        "format": "zip",
+        "size": 60109,
+        "crc32": "87196d5d",
+        "sha1": "77ab217ba794b9a3c305c6e592210aff18c3ed5e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Riscster (FR) 1.17Beta3 ()(Robert Dimond).zip",
+        "format": "zip",
+        "size": 21998,
+        "crc32": "0efa812e",
+        "sha1": "d926c71b6aa50ba570ab43f15a3e8e8cfd69adce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Riscster (FR) 1.20dev2N (2001)(Robert Dimond).zip",
+        "format": "zip",
+        "size": 39838,
+        "crc32": "f0f248a7",
+        "sha1": "a67aeb397257cafd6938279d0264dc609c402c1d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Riscster (FR) 1.20dev2N - Source Code (2001)(Robert Dimond).zip",
+        "format": "zip",
+        "size": 199408,
+        "crc32": "e759371a",
+        "sha1": "d05f8e4256903bbc192207296f460dc5e805ff83",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Riscster (FR) 1.15Beta2 (2000)(Robert Dimond).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Robert Dimond",
+  "tags": [
+    "freeware"
+  ]
+}

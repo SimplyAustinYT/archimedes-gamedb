@@ -1,0 +1,49 @@
+{
+  "id": "dxen",
+  "title": "DXen",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DXEN"
+    ],
+    "dumps": [
+      {
+        "name": "DXen 1.01 (1995)(MNW JFC GAW CAR).zip",
+        "format": "zip",
+        "size": 27504,
+        "crc32": "91117ce7",
+        "sha1": "57d6a9394b484be4df03241f6aed59ee56b19fda",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DXen 1.01 (1995)(MNW JFC GAW CAR).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "MNW JFC GAW CAR"
+}

@@ -1,0 +1,90 @@
+{
+  "id": "grannies-garden",
+  "title": "Grannies Garden",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Granny's Garden 1.00 (1993)(4Mation)(Disc 1 of 4).hfe",
+        "format": "hfe",
+        "size": 2069504,
+        "crc32": "7d775ddb",
+        "sha1": "ce30c20f2f094eba6c02bcfceacaeb826b163be2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Granny's Garden 1.00 (1993)(4Mation)(Disc 2 of 4).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "7e1d0763",
+        "sha1": "b7137cb6f2c7e52a5bb20ff73e3d33c6647b4fc1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "Granny's Garden 1.00 (1993)(4Mation)(Disc 3 of 4).hfe",
+        "format": "hfe",
+        "size": 2068992,
+        "crc32": "bde8340f",
+        "sha1": "74dd2289b37cc74b2685077e5f3aca656f540031",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 3
+      },
+      {
+        "name": "Granny's Garden 1.00 (1993)(4Mation)(Disc 4 of 4).hfe",
+        "format": "hfe",
+        "size": 2068992,
+        "crc32": "0adb4930",
+        "sha1": "9ce15b1850f503c9846a4b05b8dbc9e31c7cb261",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 4
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Granny's Garden 1.00 (1993)(4Mation)(Disc 1 of 4).hfe",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "4Mation"
+}

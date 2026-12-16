@@ -1,0 +1,53 @@
+{
+  "id": "16palmake",
+  "title": "16PalMake",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!16PalMake"
+    ],
+    "dumps": [
+      {
+        "name": "16PalMake (FR) 1.02 (2003)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 90830,
+        "crc32": "ce7d2c55",
+        "sha1": "7dad3eed8dd1c3119220d99979ee8c007f989cc7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 16PalMake (FR) 1.02 (2003)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

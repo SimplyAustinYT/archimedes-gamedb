@@ -1,0 +1,53 @@
+{
+  "id": "copyfit",
+  "title": "CopyFit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CopyFit"
+    ],
+    "dumps": [
+      {
+        "name": "CopyFit (FR) 1.03 (1996)(Stephen Scott).zip",
+        "format": "zip",
+        "size": 13962,
+        "crc32": "cfb7b7bf",
+        "sha1": "96935a8bdbb8c4b4c3d01a4b38189fd82dc0a430",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CopyFit (FR) 1.03 (1996)(Stephen Scott).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Stephen Scott",
+  "tags": [
+    "freeware"
+  ]
+}

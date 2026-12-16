@@ -1,0 +1,48 @@
+{
+  "id": "dde-toolbox-functional-specifications",
+  "title": "DDE & Toolbox Functional Specifications",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "DDE & Toolbox Functional Specifications ()(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "739c08a9",
+        "sha1": "84ca79496551cf3e127bce344e81048170dfa172",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DDE & Toolbox Functional Specifications ()(Acorn Computers).adf",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "source-code"
+  ]
+}

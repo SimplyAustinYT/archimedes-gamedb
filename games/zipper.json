@@ -1,0 +1,67 @@
+{
+  "id": "zipper",
+  "title": "Zipper",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Zipper"
+    ],
+    "dumps": [
+      {
+        "name": "Zipper (FR) 0.07 (2007)(Howard Dawson).zip",
+        "format": "zip",
+        "size": 183169,
+        "crc32": "1976dcfc",
+        "sha1": "ae4a8585a0d7c6ed271247d4c6547b32ce3f711c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zipper (FR) 0.07 - Self Extracting Version (2007)(Howard Dawson)(Set filetype to absolute).abs",
+        "format": "abs",
+        "size": 208960,
+        "crc32": "11b677ef",
+        "sha1": "753e2fe39a494c59fb285a9d28563fb1f9c88c4c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Zipper (FR) 0.07 (2007)(Howard Dawson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Howard Dawson",
+  "tags": [
+    "freeware"
+  ]
+}

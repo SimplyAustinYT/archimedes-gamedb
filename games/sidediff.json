@@ -1,0 +1,81 @@
+{
+  "id": "sidediff",
+  "title": "SideDiff",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SideDiff"
+    ],
+    "dumps": [
+      {
+        "name": "SideDiff (FR) 2.01 (2003)(H Bazley).zip",
+        "format": "zip",
+        "size": 227858,
+        "crc32": "92ebe28f",
+        "sha1": "897e003bb822693b2ea3580cfc8da4620833a209",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SideDiff (FR) 2.30 (2004)(H Bazley).zip",
+        "format": "zip",
+        "size": 251904,
+        "crc32": "db9d064c",
+        "sha1": "b47c0e8be6f2ed3ada1f21bcf62d0ace5a932bbf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SideDiff (FR) 2.44 (2005)(H Bazley).zip",
+        "format": "zip",
+        "size": 271208,
+        "crc32": "f87777fe",
+        "sha1": "5957f4ca93ce5e5a312b206fc5f5a463526ce39b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SideDiff (FR) 2.01 (2003)(H Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "H Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

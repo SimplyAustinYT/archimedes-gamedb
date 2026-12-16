@@ -1,0 +1,95 @@
+{
+  "id": "rasmol",
+  "title": "RasMol",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RasMol"
+    ],
+    "dumps": [
+      {
+        "name": "RasMol (FR) 2.6beta2 - 1.20 (1999)(Roger Sayle & Martin Würthner).zip",
+        "format": "zip",
+        "size": 293051,
+        "crc32": "846c7bfa",
+        "sha1": "3b34a069b03654251aa50978ca974b597463a98e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RasMol (FR) 2.7.1 - 1.31 (1999)(Roger Sayle & Martin Würthner).zip",
+        "format": "zip",
+        "size": 362935,
+        "crc32": "190e86ca",
+        "sha1": "acc1913497faaba4ff9cf92c33c16dcda667cafd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RasMol (FR) 2.7.1 - 1.31b (1999)(Roger Sayle & Martin Würthner).zip",
+        "format": "zip",
+        "size": 600661,
+        "crc32": "b6ee2915",
+        "sha1": "52eb78d2f7c0778281d142ea3b5ff8b21e6f0334",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "RasMol (FR) 2.7.1 - 1.40b (2002)(Roger Sayle & Martin Würthner).zip",
+        "format": "zip",
+        "size": 450293,
+        "crc32": "2db85ded",
+        "sha1": "d4fd8813934091f67726369ee0d3af5e855aa3a3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RasMol (FR) 2.6beta2 - 1.20 (1999)(Roger Sayle & Martin Würthner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Roger Sayle & Martin Würthner",
+  "tags": [
+    "freeware"
+  ]
+}

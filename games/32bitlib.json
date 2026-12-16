@@ -1,0 +1,65 @@
+{
+  "id": "32bitlib",
+  "title": "32BitLib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "32BitLib (FR) 1.04 (2003)(Martin Wuerthner).zip",
+        "format": "zip",
+        "size": 11804,
+        "crc32": "566b8d76",
+        "sha1": "53511d96498a14985450ee372f6906294a743d1d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "armc (FR) 1.06 (2003)(Martin Wuerthner).zip",
+        "format": "zip",
+        "size": 8778,
+        "crc32": "f1e34ab5",
+        "sha1": "5360b1e1f53a5dd5d748c8a309a7810a07ab2ceb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 32BitLib (FR) 1.04 (2003)(Martin Wuerthner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Martin Wuerthner",
+  "tags": [
+    "freeware"
+  ]
+}

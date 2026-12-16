@@ -1,0 +1,58 @@
+{
+  "id": "virtualise",
+  "title": "Virtualise",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Virtualise () - Source Code (A Thoukydides).zip",
+        "format": "zip",
+        "size": 210562,
+        "crc32": "fefcae59",
+        "sha1": "fc75223b5df667bcf9110b4e660581fefdbe3596",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Virtualise (1995) (Clares Micro Supplies).zip",
+        "format": "zip",
+        "size": 315298,
+        "crc32": "75065bc4",
+        "sha1": "0ddd1b9895cd383462faf95a5d854a91d1ae80bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Virtualise () - Source Code (A Thoukydides).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

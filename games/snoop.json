@@ -1,0 +1,67 @@
+{
+  "id": "snoop",
+  "title": "Snoop",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Snoop"
+    ],
+    "dumps": [
+      {
+        "name": "Snoop (FR) 1.01 (1996)([aul Vigay).zip",
+        "format": "zip",
+        "size": 7960,
+        "crc32": "3c26be2f",
+        "sha1": "781e697fae95cb62e36336d1cff5c5ae16d8f40d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Snoop (FR) 1.04 (2008)([aul Vigay).zip",
+        "format": "zip",
+        "size": 8550,
+        "crc32": "b1ee41bf",
+        "sha1": "f068b51e53a0c15f7666331c018cd06f4e4bb01b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Snoop (FR) 1.01 (1996)([aul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "[aul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

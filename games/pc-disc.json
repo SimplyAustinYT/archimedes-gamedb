@@ -1,0 +1,49 @@
+{
+  "id": "pc-disc",
+  "title": "PC Disc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PC_Disc"
+    ],
+    "dumps": [
+      {
+        "name": "PC Disc A1.0 (1990)(Glynn Clements & BEEBUG).zip",
+        "format": "zip",
+        "size": 14153,
+        "crc32": "52942c05",
+        "sha1": "4734de6a17bd760c56339d355fcf3bba602b2949",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PC Disc A1.0 (1990)(Glynn Clements & BEEBUG).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Glynn Clements & BEEBUG"
+}

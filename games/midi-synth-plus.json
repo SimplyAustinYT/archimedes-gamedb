@@ -1,0 +1,90 @@
+{
+  "id": "midi-synth-plus",
+  "title": "MIDI Synth Plus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MIDI Synth Plus 2.00 (1997)(Expressive Software Products)(Disk 1 of 4).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "5382f9b6",
+        "sha1": "4189a666bf2dd5667e29950566f6796956fd532e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "MIDI Synth Plus 2.00 (1997)(Expressive Software Products)(Disk 2 of 4).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "6028997a",
+        "sha1": "8add40fefd89c4b19d3549ac052bc17c22eff8e9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "MIDI Synth Plus 2.00 (1997)(Expressive Software Products)(Disk 3 of 4).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "5fa1a644",
+        "sha1": "f1a701e7198145777eec1cdc8b76a2eee5edf02b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 3
+      },
+      {
+        "name": "MIDI Synth Plus 2.00 (1997)(Expressive Software Products)(Disk 4 of 4).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "a3f2dd9e",
+        "sha1": "f8d6567e5a15e263b8f4760747c34e96d62a3856",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 4
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MIDI Synth Plus 2.00 (1997)(Expressive Software Products)(Disk 1 of 4).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Expressive Software Products"
+}

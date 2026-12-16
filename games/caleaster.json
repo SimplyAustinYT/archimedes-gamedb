@@ -1,0 +1,51 @@
+{
+  "id": "caleaster",
+  "title": "CalEaster",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "CalEaster (FR) (1997)(Omer Roucoux).zip",
+        "format": "zip",
+        "size": 15138,
+        "crc32": "6ba5a772",
+        "sha1": "4c1094ecee25c0c2ce0767bef7d106b2427e6a54",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CalEaster (FR) (1997)(Omer Roucoux).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Omer Roucoux",
+  "tags": [
+    "freeware"
+  ]
+}

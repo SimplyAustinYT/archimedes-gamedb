@@ -1,0 +1,62 @@
+{
+  "id": "maestro-to-symphony-converter",
+  "title": "Maestro to Symphony Converter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Maes_Sym"
+    ],
+    "dumps": [
+      {
+        "name": "Maestro to Symphony Converter 1.00 (1993)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 34996,
+        "crc32": "cdc180ff",
+        "sha1": "31fd234ac13cebadadcc9309b1dbad077718e10d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Maestro to Symphony Converter 1.02 (1994)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 44439,
+        "crc32": "10c183f0",
+        "sha1": "21b7d82408e16aa31df05be054ec2197899cb8a4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Maestro to Symphony Converter 1.00 (1993)(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Oregan Developments"
+}

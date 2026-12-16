@@ -1,0 +1,53 @@
+{
+  "id": "directory",
+  "title": "Directory",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Directory"
+    ],
+    "dumps": [
+      {
+        "name": "Directory (FR) 1.01 (1995)(Matt Browne).zip",
+        "format": "zip",
+        "size": 60158,
+        "crc32": "781923bc",
+        "sha1": "7601ac1287284b13ed1d7f506897821d45a3544f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Directory (FR) 1.01 (1995)(Matt Browne).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Matt Browne",
+  "tags": [
+    "freeware"
+  ]
+}

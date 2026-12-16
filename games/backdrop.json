@@ -1,0 +1,63 @@
+{
+  "id": "backdrop",
+  "title": "BackDrop",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!backdrop"
+    ],
+    "dumps": [
+      {
+        "name": "BackDrop 1.02 (1990)(David Pilling).zip",
+        "format": "zip",
+        "size": 11308,
+        "crc32": "9e882130",
+        "sha1": "ac7e4663713735068d2aa82035fcad20c58023f5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Backdrop+ (FR) 1.01 (2001)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 30790,
+        "crc32": "28790276",
+        "sha1": "91b587fd6153faef3017d1779c8cfe2db547be82",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BackDrop 1.02 (1990)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "David Pilling"
+}

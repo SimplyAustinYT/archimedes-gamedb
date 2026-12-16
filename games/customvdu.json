@@ -1,0 +1,67 @@
+{
+  "id": "customvdu",
+  "title": "CustomVDU",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CustomVDU"
+    ],
+    "dumps": [
+      {
+        "name": "CustomVDU (FR) 1.70 (1993)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 28515,
+        "crc32": "0cd1f6d9",
+        "sha1": "cdc105bf5044ee93caf7f187edab39bc7905f84a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CustomVDU (FR) 1.71 (2013)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 28453,
+        "crc32": "ae39d817",
+        "sha1": "0c8e104d40a6a2de5bba8f748d8fc15f461a1a7d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CustomVDU (FR) 1.70 (1993)(Thomas Olsson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Thomas Olsson",
+  "tags": [
+    "freeware"
+  ]
+}

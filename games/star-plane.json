@@ -1,0 +1,49 @@
+{
+  "id": "star-plane",
+  "title": "Star Plane",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Star Plane (FR) 1.01 ()(A Thoukydides)(Requires Dark House).zip",
+        "format": "zip",
+        "size": 44004,
+        "crc32": "4b7f2401",
+        "sha1": "dc650f26ad1573923967dc6acde7f85c60fce239",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Star Plane (FR) 1.01 ()(A Thoukydides)(Requires Dark House).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

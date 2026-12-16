@@ -1,0 +1,53 @@
+{
+  "id": "calc-mike-ironmonger",
+  "title": "Calc (Mike Ironmonger)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Calc"
+    ],
+    "dumps": [
+      {
+        "name": "Calc (FR) 2.00 (1989)(Mike Ironmonger).zip",
+        "format": "zip",
+        "size": 3938,
+        "crc32": "65249895",
+        "sha1": "662c31d4c8d18056351b90e13b0c7a5131d2842f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Calc (FR) 2.00 (1989)(Mike Ironmonger).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Mike Ironmonger",
+  "tags": [
+    "freeware"
+  ]
+}

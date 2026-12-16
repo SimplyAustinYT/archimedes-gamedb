@@ -1,0 +1,51 @@
+{
+  "id": "doslib",
+  "title": "DOSLib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "DOSLib (FR) 1.10 (1997)(Topix).zip",
+        "format": "zip",
+        "size": 11310,
+        "crc32": "a2ba312c",
+        "sha1": "87763b0dc972b7d1e3c4a837933e89b1336fab23",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DOSLib (FR) 1.10 (1997)(Topix).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Topix",
+  "tags": [
+    "freeware"
+  ]
+}

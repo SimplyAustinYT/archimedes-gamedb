@@ -1,0 +1,49 @@
+{
+  "id": "apollonius",
+  "title": "Apollonius",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ApolloHTC"
+    ],
+    "dumps": [
+      {
+        "name": "Apollonius 0.93 (1994)(Oak Solutions).zip",
+        "format": "zip",
+        "size": 334555,
+        "crc32": "53555039",
+        "sha1": "5a9a720d4da6ea313502ab819f20daf56d3a2a6b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Apollonius 0.93 (1994)(Oak Solutions).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Oak Solutions"
+}

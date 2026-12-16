@@ -1,0 +1,53 @@
+{
+  "id": "psiorg",
+  "title": "PsiOrg",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PsiOrg"
+    ],
+    "dumps": [
+      {
+        "name": "PsiOrg (FR) 0.1b (1998)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 14155,
+        "crc32": "4d95c757",
+        "sha1": "6e545ab7ff6a3fd368dd4f1250d94bb7a1b64c0c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PsiOrg (FR) 0.1b (1998)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "acorn-iso-9660-cd-rom-formatter",
+  "title": "Acorn ISO 9660 CD-ROM Formatter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn ISO 9660 CD-ROM Formatter 0.10 beta (19xx)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 159179,
+        "crc32": "c25cd357",
+        "sha1": "6add817fe67a232ab9ed5802cef3af31625e2ac8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acorn ISO 9660 CD-ROM Formatter 0.20 beta (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 161671,
+        "crc32": "bd70347a",
+        "sha1": "103b8ee9b396e8f6c4f30ee811da98a6feb83978",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acorn ISO 9660 CD-ROM Formatter 0.30 beta (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 171708,
+        "crc32": "7369a186",
+        "sha1": "1287d032b63fc5e5a0083524d03fc071335ae906",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acorn ISO 9660 CD-ROM Formatter 1.00 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 206024,
+        "crc32": "332fa6f5",
+        "sha1": "9261ca924be245d26750c9bfdff36a9b321a6428",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acorn ISO 9660 CD-ROM Formatter 1.00 - Source (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 112981,
+        "crc32": "54f9d20d",
+        "sha1": "88f63c99fe5add7ee96f504d4c4040a27827e7da",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acorn ISO 9660 CD-ROM Formatter 1.10 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 213561,
+        "crc32": "2e021936",
+        "sha1": "e473ba4ac043e2ea6118f176daed640616cdaba6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Acorn ISO 9660 CD-ROM Formatter 1.10 - Source (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 123538,
+        "crc32": "2b8ed713",
+        "sha1": "49a65d2c0d7c629fef115501fd4ed856e535cc4c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Acorn ISO 9660 CD-ROM Formatter 0.10 beta (19xx)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

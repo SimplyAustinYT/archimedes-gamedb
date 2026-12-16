@@ -1,0 +1,86 @@
+{
+  "id": "logistix",
+  "title": "Logistix",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Logistix"
+    ],
+    "dumps": [
+      {
+        "name": "Logistix ()().zip",
+        "format": "zip",
+        "size": 764926,
+        "crc32": "af7b1902",
+        "sha1": "98a3e6bf04ad20941b5d90b56b5b9e9d6537e239",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Logistix 1 ()(Acornsoft).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "416b38f4",
+        "sha1": "f948b0ab4505dbea22444e7bbe80272a21c52608",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Logistix 2 ()(Acornsoft).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "78ec3850",
+        "sha1": "d969140d35b3ab479b6f4cde05ceb1ca8572875b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LogistixW Prog 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5dc8d33f",
+        "sha1": "35b011e891ccfd9af93f3f400f8b53ed8c932102",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Logistix ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

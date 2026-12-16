@@ -1,0 +1,53 @@
+{
+  "id": "fontfix-e-poor",
+  "title": "FontFix (E Poor)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontFix"
+    ],
+    "dumps": [
+      {
+        "name": "FontFix (FR) 2.06 (1989)(E Poor).zip",
+        "format": "zip",
+        "size": 3449,
+        "crc32": "524d6d37",
+        "sha1": "90a81865580b97910c7d74d205dc562d7924ab6f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontFix (FR) 2.06 (1989)(E Poor).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "E Poor",
+  "tags": [
+    "freeware"
+  ]
+}

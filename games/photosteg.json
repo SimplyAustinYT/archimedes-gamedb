@@ -1,0 +1,53 @@
+{
+  "id": "photosteg",
+  "title": "PhotoSteg",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PhotoSteg"
+    ],
+    "dumps": [
+      {
+        "name": "PhotoSteg (FR) 1.10.0 (2001)(David Thomson).zip",
+        "format": "zip",
+        "size": 92171,
+        "crc32": "e52fd06e",
+        "sha1": "38d97457ad17a20f7cea82d3f2b9007df755f8b1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PhotoSteg (FR) 1.10.0 (2001)(David Thomson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "David Thomson",
+  "tags": [
+    "freeware"
+  ]
+}

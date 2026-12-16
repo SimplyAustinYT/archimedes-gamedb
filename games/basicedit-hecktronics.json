@@ -1,0 +1,53 @@
+{
+  "id": "basicedit-hecktronics",
+  "title": "BASICEdit (Hecktronics)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BASICEdit"
+    ],
+    "dumps": [
+      {
+        "name": "BASICEdit (FR) 0.01 (1989)(Hecktronics).zip",
+        "format": "zip",
+        "size": 38852,
+        "crc32": "769b557e",
+        "sha1": "c3809e8bf32f107c5c2019ccc4e6d10f0d947f1e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BASICEdit (FR) 0.01 (1989)(Hecktronics).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Hecktronics",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "breadbox-c64-emulator",
+  "title": "BreadBox (C64 Emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BBox64"
+    ],
+    "dumps": [
+      {
+        "name": "BreadBox (FR) (1998)(Denys Bogatz).zip",
+        "format": "zip",
+        "size": 90993,
+        "crc32": "9c1e2a33",
+        "sha1": "a2a91674be5abb5fcc7f0ac7da9ce5d8e366dcff",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BreadBox (FR) - Unofficial patch to v0.44 ()()(Requires previous verison).zip",
+        "format": "zip",
+        "size": 13689,
+        "crc32": "d303d043",
+        "sha1": "ce82c9f8c536d18ecdbecec762347d770326c7f7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BreadBox (FR) (1998)(Denys Bogatz).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Denys Bogatz",
+  "tags": [
+    "freeware"
+  ]
+}

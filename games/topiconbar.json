@@ -1,0 +1,53 @@
+{
+  "id": "topiconbar",
+  "title": "TopIconBar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TopIB"
+    ],
+    "dumps": [
+      {
+        "name": "TopIconBar (FR) 2.03 (1997)(Vincent Lefèvre).zip",
+        "format": "zip",
+        "size": 12566,
+        "crc32": "08080d14",
+        "sha1": "55a2fe7de3edadb8c2e65f85c9eb5c93630904d7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TopIconBar (FR) 2.03 (1997)(Vincent Lefèvre).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Vincent Lefèvre",
+  "tags": [
+    "freeware"
+  ]
+}

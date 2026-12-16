@@ -1,0 +1,63 @@
+{
+  "id": "shapesort",
+  "title": "ShapeSort",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ShapeSort (FR) - Source Code ()(Alex Waugh).zip",
+        "format": "zip",
+        "size": 27798,
+        "crc32": "23e4e491",
+        "sha1": "2c205180dc302f6d2af283515c8f3865b8c250fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ShapeSort (FR) 1.02 (2002)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 63068,
+        "crc32": "5d977b34",
+        "sha1": "1af8bf21c6726e70309c5f7552abe1df44213361",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ShapeSort (FR) - Source Code ()(Alex Waugh).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "tags": [
+    "freeware"
+  ]
+}

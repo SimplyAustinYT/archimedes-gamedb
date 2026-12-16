@@ -1,0 +1,53 @@
+{
+  "id": "tablecalc",
+  "title": "TableCalc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!QuickRefs"
+    ],
+    "dumps": [
+      {
+        "name": "TableCalc (FR) 1.06e (2015)(3QD Developments).zip",
+        "format": "zip",
+        "size": 306662,
+        "crc32": "78f01f34",
+        "sha1": "a2107e45f6263809f272236a7253fcb25de2575b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TableCalc (FR) 1.06e (2015)(3QD Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "3QD Developments",
+  "tags": [
+    "freeware"
+  ]
+}

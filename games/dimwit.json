@@ -1,0 +1,49 @@
+{
+  "id": "dimwit",
+  "title": "DimWit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DimWit"
+    ],
+    "dumps": [
+      {
+        "name": "DimWit 1.00 (1991)(Gordon Henderson).zip",
+        "format": "zip",
+        "size": 12762,
+        "crc32": "4cd65b69",
+        "sha1": "6ad3074cd5a55e137d90b1df536b3f69f73cc7fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DimWit 1.00 (1991)(Gordon Henderson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Gordon Henderson"
+}

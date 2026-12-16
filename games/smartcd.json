@@ -1,0 +1,53 @@
+{
+  "id": "smartcd",
+  "title": "SmartCD",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SmartCD"
+    ],
+    "dumps": [
+      {
+        "name": "SmartCD (FR) 1.13 (1993)(ALT-itude).zip",
+        "format": "zip",
+        "size": 124955,
+        "crc32": "a91d116c",
+        "sha1": "76e925734b64163585c192cb363ee4d0f9cb53ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SmartCD (FR) 1.13 (1993)(ALT-itude).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "ALT-itude",
+  "tags": [
+    "freeware"
+  ]
+}

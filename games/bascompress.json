@@ -1,0 +1,49 @@
+{
+  "id": "bascompress",
+  "title": "BasCompress",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BC"
+    ],
+    "dumps": [
+      {
+        "name": "BasCompress 1.40 (1994)(Cy Booker).zip",
+        "format": "zip",
+        "size": 241401,
+        "crc32": "3e58c3db",
+        "sha1": "97b56d14ba343116ecfe69e1b29fb032d0077892",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BasCompress 1.40 (1994)(Cy Booker).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Cy Booker"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "c-invaders-launcher",
+  "title": "C Invaders Launcher",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Invaders"
+    ],
+    "dumps": [
+      {
+        "name": "C Invaders Launcher 1.01 ()(Richard Butler)(Requires RISC OS 4).zip",
+        "format": "zip",
+        "size": 1764,
+        "crc32": "d88288c2",
+        "sha1": "ce30d117fed41de005f94773adf6360c5aba63ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "C Invaders Launcher 1.01 - Source Code ()(Richard Butler)(Requires RISC OS 4).zip",
+        "format": "zip",
+        "size": 2426,
+        "crc32": "99c2a446",
+        "sha1": "c4d14882082488f0dde8d7b1c11e4f7f97e8f755",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: C Invaders Launcher 1.01 ()(Richard Butler)(Requires RISC OS 4).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

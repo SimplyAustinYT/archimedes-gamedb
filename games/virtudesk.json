@@ -1,0 +1,67 @@
+{
+  "id": "virtudesk",
+  "title": "VirtuDesk",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "VirtuDesk (FR) 1.06 (2002)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 45039,
+        "crc32": "16c9b0fa",
+        "sha1": "3ba05e14f76454ee3a8c7e3ff20f533c8abf9e12",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VirtuDesk (FR) 1.12 (2004)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 69426,
+        "crc32": "a29fdea2",
+        "sha1": "daf31bd56ee9dc5a1fcf6b11774ba1c93affed7d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VirtuDesk (FR) 1.06 (2002)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "freeware"
+  ]
+}

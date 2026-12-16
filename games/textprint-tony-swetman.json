@@ -1,0 +1,53 @@
+{
+  "id": "textprint-tony-swetman",
+  "title": "TextPrint (Tony Swetman)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TextPrint"
+    ],
+    "dumps": [
+      {
+        "name": "TextPrint (FR) 2.00 (2001)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 16041,
+        "crc32": "0e3d5086",
+        "sha1": "406079036e26ae7f154ac2927efc7b170ef7a5a2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TextPrint (FR) 2.00 (2001)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "blockdrivers",
+  "title": "BlockDrivers",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "BlockDrivers (FR) 1.10 ()().zip",
+        "format": "zip",
+        "size": 14272,
+        "crc32": "08fa97d9",
+        "sha1": "113c814caafabd1d17e0a397a1361eb62d5f8196",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BlockDrivers (FR) 1.20 ()().zip",
+        "format": "zip",
+        "size": 22774,
+        "crc32": "aec01a47",
+        "sha1": "946f54bc5b02941045e60cf618389f23141b2067",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BlockDrivers (FR) 11a (1995)(Hugo Fiennes).adf",
+        "format": "adf",
+        "size": 133120,
+        "crc32": "406eac9b",
+        "sha1": "6d56af0644af26eb22b51004c3a6ec2e3cc12248",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BlockDrivers (FR) 2.32 (2020)().zip",
+        "format": "zip",
+        "size": 309773,
+        "crc32": "d8094b49",
+        "sha1": "b46a936ea90c0a53ec7f21f1c841726336caacca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BlockDrivers (FR) 1.10 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

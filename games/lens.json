@@ -1,0 +1,52 @@
+{
+  "id": "lens",
+  "title": "Lens",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Lens"
+    ],
+    "dumps": [
+      {
+        "name": "Lens 0.50 (1989)(Nicko van Someren).zip",
+        "format": "zip",
+        "size": 8268,
+        "crc32": "2d19d3a7",
+        "sha1": "037f4344693fff1b92a916d4c27f1965f68e36bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Lens 0.50 (1989)(Nicko van Someren).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Nicko van Someren",
+  "tags": [
+    "novelty"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "wordsearch-andrew-ellam",
+  "title": "WordSearch (Andrew Ellam)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Word"
+    ],
+    "dumps": [
+      {
+        "name": "WordSearch (FR) 2.52 (1992)(Andrew Ellam).zip",
+        "format": "zip",
+        "size": 51604,
+        "crc32": "ec40fa17",
+        "sha1": "e55a61bd918c9d5d4feab049cb33ced2a2753241",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WordSearch (FR) 2.52 (1992)(Andrew Ellam).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Andrew Ellam",
+  "tags": [
+    "freeware"
+  ]
+}

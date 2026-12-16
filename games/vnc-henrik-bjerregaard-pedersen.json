@@ -1,0 +1,53 @@
+{
+  "id": "vnc-henrik-bjerregaard-pedersen",
+  "title": "VNC (Henrik Bjerregaard Pedersen)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VNC"
+    ],
+    "dumps": [
+      {
+        "name": "VNC (FR) 0.03 (2002)(Henrik Bjerregaard Pedersen).zip",
+        "format": "zip",
+        "size": 88380,
+        "crc32": "7aad0cbc",
+        "sha1": "150c5e06789129d8dce298fe7be95aab23bf956c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VNC (FR) 0.03 (2002)(Henrik Bjerregaard Pedersen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Henrik Bjerregaard Pedersen",
+  "tags": [
+    "freeware"
+  ]
+}

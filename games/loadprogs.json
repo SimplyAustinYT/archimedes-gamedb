@@ -1,0 +1,47 @@
+{
+  "id": "loadprogs",
+  "title": "LoadProgs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LoadProgs"
+    ],
+    "dumps": [
+      {
+        "name": "LoadProgs ()().zip",
+        "format": "zip",
+        "size": 1300,
+        "crc32": "0228e15e",
+        "sha1": "9533c5b91e94b77830cff5a776f1eda14290e9e3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LoadProgs ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

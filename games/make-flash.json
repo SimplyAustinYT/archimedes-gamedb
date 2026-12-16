@@ -1,0 +1,65 @@
+{
+  "id": "make-flash",
+  "title": "Make Flash",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Make Flash (FR) - Additional Flash Fonts (2000)(Henrik Bjerregaard Pedersen).zip",
+        "format": "zip",
+        "size": 181538,
+        "crc32": "42e72357",
+        "sha1": "8425fc98fceb1992e00eed97c446ef95f798522d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Make Flash (FR) 0.19 (2000)(Henrik Bjerregaard Pedersen).zip",
+        "format": "zip",
+        "size": 175946,
+        "crc32": "322b0241",
+        "sha1": "b779ac70aef82df9c6ee8dbd2e179b37d6588f82",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Make Flash (FR) - Additional Flash Fonts (2000)(Henrik Bjerregaard Pedersen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Henrik Bjerregaard Pedersen",
+  "tags": [
+    "freeware"
+  ]
+}

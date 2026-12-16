@@ -1,0 +1,49 @@
+{
+  "id": "graphs",
+  "title": "Graphs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!graphs"
+    ],
+    "dumps": [
+      {
+        "name": "Graphs 1.00 (1990)(Adrian Lane).zip",
+        "format": "zip",
+        "size": 79074,
+        "crc32": "f9c0c6d9",
+        "sha1": "211613339c2cbc6e90547b557df0b5ae13aa8927",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Graphs 1.00 (1990)(Adrian Lane).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Adrian Lane"
+}

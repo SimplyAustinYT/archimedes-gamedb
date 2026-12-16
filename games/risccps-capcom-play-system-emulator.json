@@ -1,0 +1,53 @@
+{
+  "id": "risccps-capcom-play-system-emulator",
+  "title": "RiscCPS (Capcom Play System emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RiscCPSFE"
+    ],
+    "dumps": [
+      {
+        "name": "RiscCPS (FR) 1.25a (2001)(David McEwen).zip",
+        "format": "zip",
+        "size": 263590,
+        "crc32": "8964aa2b",
+        "sha1": "c913a3b07a74b3e958869e4d80059d9e9f2dc586",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiscCPS (FR) 1.25a (2001)(David McEwen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "David McEwen",
+  "tags": [
+    "freeware"
+  ]
+}

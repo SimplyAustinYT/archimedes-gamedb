@@ -1,0 +1,49 @@
+{
+  "id": "drwcgm",
+  "title": "DrwCgm",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrwCgm"
+    ],
+    "dumps": [
+      {
+        "name": "DrwCgm 0.5 (1989)(Keith Sloan).zip",
+        "format": "zip",
+        "size": 17849,
+        "crc32": "61f7760c",
+        "sha1": "bbc67ca396c4e5842398e6ce3d26c941b76ea191",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrwCgm 0.5 (1989)(Keith Sloan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Keith Sloan"
+}

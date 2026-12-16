@@ -1,0 +1,137 @@
+{
+  "id": "templed",
+  "title": "TemplEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TemplEd"
+    ],
+    "dumps": [
+      {
+        "name": "TemplEd (FR) 1.27 (1994)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 87396,
+        "crc32": "7eb96d9a",
+        "sha1": "8f8f9c7d22eeca4828205c04d22dd421a6f3da7e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TemplEd (FR) 1.29 (1994)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 95798,
+        "crc32": "ae275120",
+        "sha1": "8149db679a6839dc8741c5cde26fef15d4b4ed78",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TemplEd (FR) 1.30 (1994)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 95997,
+        "crc32": "3775e0fe",
+        "sha1": "4c8b76b2afcfbd9bdcb28b512d236cbc238da7a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TemplEd (FR) 1.30 - Source Code (1994)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 58506,
+        "crc32": "f904f19b",
+        "sha1": "921d024c24c86235b20308252028986595640fc7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TemplEd (FR) 1.32 (1996)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 99824,
+        "crc32": "2ff5426e",
+        "sha1": "8bf11addae3d941217ad143e118110bc4f5b2227",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TemplEd (FR) 1.32 - Source Code (1996)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 86315,
+        "crc32": "14660922",
+        "sha1": "bbc5dff1717ecb0feb9535cb72078b7888d18f1e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TemplEd (FR) 1.34 (1997)(Dick Alstein).zip",
+        "format": "zip",
+        "size": 169126,
+        "crc32": "583c8aa7",
+        "sha1": "636dd342555a56d1e97210b50231a67aae0411fe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TemplEd (FR) 1.27 (1994)(Dick Alstein).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Dick Alstein",
+  "tags": [
+    "freeware"
+  ]
+}

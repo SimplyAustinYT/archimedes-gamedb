@@ -1,0 +1,49 @@
+{
+  "id": "columns-2",
+  "title": "Columns",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Columns"
+    ],
+    "dumps": [
+      {
+        "name": "Columns 1.00 (1993)(Julyan Bristow).zip",
+        "format": "zip",
+        "size": 49760,
+        "crc32": "214b5986",
+        "sha1": "1e2550363fcb2308170d405e84ef96fa2bf4493e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Columns 1.00 (1993)(Julyan Bristow).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Julyan Bristow"
+}

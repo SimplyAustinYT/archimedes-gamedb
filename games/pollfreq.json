@@ -1,0 +1,53 @@
+{
+  "id": "pollfreq",
+  "title": "PollFreq",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "PollFreq (FR) 2.00 (1999)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 10036,
+        "crc32": "aa34dce3",
+        "sha1": "e6b77f4743726dae1ed3ea9c949da8ddbdf9480f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PollFreq (FR) 2.00 (1999)(Musus Umbra).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Musus Umbra",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "tbafs",
+  "title": "TBAFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TBAFS"
+    ],
+    "dumps": [
+      {
+        "name": "TBAFS 1.01 (1996)(TBA Software).zip",
+        "format": "zip",
+        "size": 22901,
+        "crc32": "febfb2aa",
+        "sha1": "d1f3f86750f8753154f6389b777a7f2211968090",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TBAFS 1.01 (1996)(TBA Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "TBA Software"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "typestudio",
+  "title": "TypeStudio",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TypeStudio 1.07 ()(RISC Developments).zip",
+        "format": "zip",
+        "size": 1092635,
+        "crc32": "f4466da9",
+        "sha1": "02de2bc061584292b2720a8a095f6f29085f1185",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TypeStudio 1.56 (2001)(APDL & ProAction).sio.zip: TypeStudio 1.56 (2001)(APDL & ProAction).iso",
+        "format": "iso",
+        "size": 1515520,
+        "crc32": "66ce7d14",
+        "sha1": "acca19f525972e0bc077cd0663b60267cfb64e6f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TypeStudio 1.07 ()(RISC Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

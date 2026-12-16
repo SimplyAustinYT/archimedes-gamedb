@@ -1,0 +1,64 @@
+{
+  "id": "oregano3-demo",
+  "title": "Oregano3 Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Oregano3"
+    ],
+    "dumps": [
+      {
+        "name": "Oregan3 Demo 3.2.0r23 (2005)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 2742346,
+        "crc32": "374fa559",
+        "sha1": "0ff3330200214765f0360bb645ace1b6fda08a2f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Oregan3 Demo 3.2.0r31 (2005)(Oregan Networks).zip",
+        "format": "zip",
+        "size": 2952091,
+        "crc32": "152258a0",
+        "sha1": "d559e3dba3d7bd16826954d09ce6236658f5505c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Oregan3 Demo 3.2.0r23 (2005)(Oregan Networks).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Oregan Networks"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "rest",
+  "title": "ReSt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReSt"
+    ],
+    "dumps": [
+      {
+        "name": "ReSt (FR) (1998)(Graham Allen & Rob Kendrick).zip",
+        "format": "zip",
+        "size": 6158,
+        "crc32": "a2083e34",
+        "sha1": "ae8980153f3be548bced06f4131a016d50c0768c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ReSt (FR) (1998)(Graham Allen & Rob Kendrick).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Graham Allen & Rob Kendrick",
+  "tags": [
+    "freeware"
+  ]
+}

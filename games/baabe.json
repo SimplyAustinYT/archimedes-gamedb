@@ -1,0 +1,53 @@
+{
+  "id": "baabe",
+  "title": "BAABE",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Example"
+    ],
+    "dumps": [
+      {
+        "name": "BAABE (FR) (2009)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 131556,
+        "crc32": "23083c76",
+        "sha1": "b844df0280071b19c158b166b5997e0e33e35923",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BAABE (FR) (2009)(Martin Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2009,
+  "publisher": "Martin Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

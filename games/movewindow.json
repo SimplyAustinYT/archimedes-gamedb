@@ -1,0 +1,53 @@
+{
+  "id": "movewindow",
+  "title": "MoveWindow",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MoveWindo"
+    ],
+    "dumps": [
+      {
+        "name": "MoveWindow (FR) 0.03 (1992)(Andrew Brooks).zip",
+        "format": "zip",
+        "size": 8478,
+        "crc32": "afa0c489",
+        "sha1": "178121898629464a11a4484284c5a1a6a0cd3e7e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MoveWindow (FR) 0.03 (1992)(Andrew Brooks).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Andrew Brooks",
+  "tags": [
+    "freeware"
+  ]
+}

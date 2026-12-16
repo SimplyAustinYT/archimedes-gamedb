@@ -1,0 +1,59 @@
+{
+  "id": "hard-disc-companion",
+  "title": "Hard Disc Companion",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Hard Disc Companion 2.06 (1992) (RISC Developments).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8566de68",
+        "sha1": "33ec1a820011605f328dad6cb405e62dc5ea8ee3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Hard Disc Companion 2.55 (1995) (RISC Developments).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "22bd7c34",
+        "sha1": "97bb985cea2463b61d100a17f83e55eff88bdaef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Hard Disc Companion 2.06 (1992) (RISC Developments).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992
+}

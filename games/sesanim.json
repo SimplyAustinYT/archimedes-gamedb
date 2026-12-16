@@ -1,0 +1,53 @@
+{
+  "id": "sesanim",
+  "title": "SESanim",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SESanim"
+    ],
+    "dumps": [
+      {
+        "name": "SESanim (FR) 0.00 (1997)(Peter Hillman).zip",
+        "format": "zip",
+        "size": 67046,
+        "crc32": "ba2e2e6d",
+        "sha1": "50e211e6d8affbf0058a0028e2ad5e5441083b94",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SESanim (FR) 0.00 (1997)(Peter Hillman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Peter Hillman",
+  "tags": [
+    "freeware"
+  ]
+}

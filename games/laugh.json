@@ -1,0 +1,52 @@
+{
+  "id": "laugh",
+  "title": "Laugh",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Laugh"
+    ],
+    "dumps": [
+      {
+        "name": "Laugh 2.00 (1991)(BASS).zip",
+        "format": "zip",
+        "size": 18857,
+        "crc32": "34784daf",
+        "sha1": "061364cf138af4d1fad1592937e452179493724a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Laugh 2.00 (1991)(BASS).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "BASS",
+  "tags": [
+    "novelty"
+  ]
+}

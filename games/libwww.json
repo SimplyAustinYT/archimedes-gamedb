@@ -1,0 +1,66 @@
+{
+  "id": "libwww",
+  "title": "Libwww",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!libwww"
+    ],
+    "dumps": [
+      {
+        "name": "Libwww (FR) 5.40 (2004)().zip",
+        "format": "zip",
+        "size": 1501417,
+        "crc32": "173710eb",
+        "sha1": "127144de98c0f347e9df1787b9c8c41d210a27d3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Libwww (FR) 5.40 - Source Code (2004)().zip",
+        "format": "zip",
+        "size": 920334,
+        "crc32": "908b8884",
+        "sha1": "e602fba80582dbbfa4fabdd9cf34875833e0d8f6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Libwww (FR) 5.40 (2004)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "tags": [
+    "freeware"
+  ]
+}

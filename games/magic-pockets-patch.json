@@ -1,0 +1,53 @@
+{
+  "id": "magic-pockets-patch",
+  "title": "Magic Pockets patch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PockPatch"
+    ],
+    "dumps": [
+      {
+        "name": "Magic Pocket patch (FR) (2013)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 6029,
+        "crc32": "92be7406",
+        "sha1": "cc9d597262f7bdbd1b8c8b00f053bf65a861a744",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Magic Pocket patch (FR) (2013)(Martin Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2013,
+  "publisher": "Martin Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

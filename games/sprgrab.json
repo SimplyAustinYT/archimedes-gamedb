@@ -1,0 +1,53 @@
+{
+  "id": "sprgrab",
+  "title": "SprGrab",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SprGrab"
+    ],
+    "dumps": [
+      {
+        "name": "SprGrab (FR) 2.15 (1996)(Digital Interactive).zip",
+        "format": "zip",
+        "size": 89581,
+        "crc32": "511cc581",
+        "sha1": "3ddb87d7193d0deeadc214d46b3ecc2a4a8d5e3e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SprGrab (FR) 2.15 (1996)(Digital Interactive).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Digital Interactive",
+  "tags": [
+    "freeware"
+  ]
+}

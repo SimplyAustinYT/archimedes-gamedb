@@ -1,0 +1,47 @@
+{
+  "id": "basiclib",
+  "title": "BasicLib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BasicLib"
+    ],
+    "dumps": [
+      {
+        "name": "BasicLib ()(Stephen Burke).zip",
+        "format": "zip",
+        "size": 10323,
+        "crc32": "3fd78abf",
+        "sha1": "b4eaa1d5737f0263d3ea74bc815f34b88733dbfb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BasicLib ()(Stephen Burke).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "flouro",
+  "title": "Flouro",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fluoro"
+    ],
+    "dumps": [
+      {
+        "name": "Flouro (FR) (1997)(Nutters & Reverse Nation).zip",
+        "format": "zip",
+        "size": 1215730,
+        "crc32": "99b9ede5",
+        "sha1": "d807b5f3a9cbfef530d38c1d78ce3e07e96ea845",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Flouro (FR) (1997)(Nutters & Reverse Nation).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1997,
+  "publisher": "Nutters & Reverse Nation",
+  "tags": [
+    "freeware"
+  ]
+}

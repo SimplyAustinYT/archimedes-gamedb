@@ -1,0 +1,61 @@
+{
+  "id": "powerbase",
+  "title": "Powerbase",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Powerbase"
+    ],
+    "dumps": [
+      {
+        "name": "Powerbase 5.07 (1994)().zip",
+        "format": "zip",
+        "size": 495858,
+        "crc32": "a117e3ec",
+        "sha1": "8483ccb70acf48fd2e24ed888a63fba5dd809146",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Powerbase 7.70 (1999)(D.L. & S. R. Haslam).zip",
+        "format": "zip",
+        "size": 637580,
+        "crc32": "0703ed60",
+        "sha1": "a94fdd42a00efaf1f9bfac622d57d1be3bb7a65a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Powerbase 5.07 (1994)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994
+}

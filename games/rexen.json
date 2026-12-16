@@ -1,0 +1,63 @@
+{
+  "id": "rexen",
+  "title": "REXEN",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "REXEN (FR) 1.00 ()(Alex Waugh).zip",
+        "format": "zip",
+        "size": 11057,
+        "crc32": "c7d407ff",
+        "sha1": "7d0f5bc107b4894ca6e4d5b5bd850c222b516977",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "REXEN (FR) 1.00 - Source Code ()(Alex Waugh).zip",
+        "format": "zip",
+        "size": 11116,
+        "crc32": "4eb4aa86",
+        "sha1": "837cc8f69f912718ceabe2bcf8b0f17ebb59dc7a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: REXEN (FR) 1.00 ()(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

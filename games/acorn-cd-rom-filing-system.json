@@ -1,0 +1,47 @@
+{
+  "id": "acorn-cd-rom-filing-system",
+  "title": "Acorn CD-ROM Filing System",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn CD-ROM Filing System 2.20 (1993)(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "08b2932f",
+        "sha1": "7c9c56d3ef5e94f0ff6736d3ff00cbb04856a1ac",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Acorn CD-ROM Filing System 2.20 (1993)(Acorn Computers).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Acorn Computers"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "ignotum",
+  "title": "Ignotum",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Ignotum"
+    ],
+    "dumps": [
+      {
+        "name": "Ignotum (FR) 1.00 (1995)(Chris Allen).zip",
+        "format": "zip",
+        "size": 30415,
+        "crc32": "9cda8bc1",
+        "sha1": "291ee554704d9b35adf51a4cc20760ac54263f6d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Ignotum (FR) 1.00 (1995)(Chris Allen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Chris Allen",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "1st-word-plus",
+  "title": "1st Word Plus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "1st Word Plus (1989)(Acorn)(Program Disc)(Release 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "32b07ccb",
+        "sha1": "e38fe901269a0d5fc12840364cf99feaae4fef1b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "1st Word Plus (1989)(Acorn)(Utilities Disc)(Release 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "04f87eb0",
+        "sha1": "ca73251c0e6fa16b2876a057825d5fa370beb10c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "1st Word Plus 2.01 (1989)(GST Holdings).zip",
+        "format": "zip",
+        "size": 720029,
+        "crc32": "1a7cf2bc",
+        "sha1": "4b982ff1eb2ba48abb4cdba0206249b659dbe8ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 1st Word Plus (1989)(Acorn)(Program Disc)(Release 2).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Acorn"
+}

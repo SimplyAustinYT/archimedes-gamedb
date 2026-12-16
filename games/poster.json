@@ -15,13 +15,31 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Poster 1.04 (1990)(4Mation).zip",
+        "format": "zip",
+        "size": 1097275,
+        "crc32": "1d4bb5aa",
+        "sha1": "5be37f15cf7d8e96161fe3e2ca0f7ed3d8a232b8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
   },
   "notes": "Educational software. Uses the standard layout until its own controls are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Poster",
       "url": "https://gamesdb.launchbox-app.com/games/details/80097"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

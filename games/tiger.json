@@ -1,0 +1,53 @@
+{
+  "id": "tiger",
+  "title": "Tiger",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tiger"
+    ],
+    "dumps": [
+      {
+        "name": "Tiger (FR) 5.06 (1998)(Graham Crow).zip",
+        "format": "zip",
+        "size": 139803,
+        "crc32": "b80807f4",
+        "sha1": "1ec3fd47e98a0d9ec8d179c55c15157253506ed9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tiger (FR) 5.06 (1998)(Graham Crow).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Graham Crow",
+  "tags": [
+    "freeware"
+  ]
+}

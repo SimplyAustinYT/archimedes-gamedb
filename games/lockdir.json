@@ -1,0 +1,81 @@
+{
+  "id": "lockdir",
+  "title": "LockDir",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LockDir"
+    ],
+    "dumps": [
+      {
+        "name": "LockDir (FR) 1.03 (1997)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 29228,
+        "crc32": "15e49ef6",
+        "sha1": "cecd81d4a32bc9654e364647c76874f03d72cf26",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LockDir (FR) 1.05 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 23160,
+        "crc32": "fbda9bea",
+        "sha1": "40790e430272ce192a2c358ea5026fc5049738bc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LockDir (FR) 1.06 (2002)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 23408,
+        "crc32": "98a1806d",
+        "sha1": "c73662886b0e942308367c01dc1a797415c6d93a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LockDir (FR) 1.03 (1997)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

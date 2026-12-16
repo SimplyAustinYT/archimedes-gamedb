@@ -1,0 +1,67 @@
+{
+  "id": "fishtank",
+  "title": "FishTank",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FishTank"
+    ],
+    "dumps": [
+      {
+        "name": "FishTank 1 (FR) (1996)(DFI).zip",
+        "format": "zip",
+        "size": 21208,
+        "crc32": "a327ada2",
+        "sha1": "dc2a08d550f27930da8055c8ce6557017622f53f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FishTank 2 (FR) (1996)(DFI).zip",
+        "format": "zip",
+        "size": 25117,
+        "crc32": "9c39607b",
+        "sha1": "d1cb26f140d943e39b4de740d0392229380b9ae5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FishTank 1 (FR) (1996)(DFI).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1996,
+  "publisher": "DFI",
+  "tags": [
+    "freeware"
+  ]
+}

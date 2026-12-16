@@ -1,0 +1,53 @@
+{
+  "id": "charter",
+  "title": "Charter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Charter"
+    ],
+    "dumps": [
+      {
+        "name": "Charter (FR) 1.65 (1997)(Will Everitt).zip",
+        "format": "zip",
+        "size": 116580,
+        "crc32": "74740699",
+        "sha1": "f53d33bc641864293211437a0497285ae415e946",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Charter (FR) 1.65 (1997)(Will Everitt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Will Everitt",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "sprite-utilities",
+  "title": "Sprite Utilities",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PalChange"
+    ],
+    "dumps": [
+      {
+        "name": "Sprite Utilities (FR) 1.00 (2005)(Mike Sandells).zip",
+        "format": "zip",
+        "size": 106878,
+        "crc32": "d2f53576",
+        "sha1": "2584c146c5aacf6268ed2206e618511b63a7bae7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sprite Utilities (FR) 1.00 (2005)(Mike Sandells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Mike Sandells",
+  "tags": [
+    "freeware"
+  ]
+}

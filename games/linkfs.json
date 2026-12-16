@@ -1,0 +1,67 @@
+{
+  "id": "linkfs",
+  "title": "LinkFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LinkFS"
+    ],
+    "dumps": [
+      {
+        "name": "LinkFS (FR) 1.13 (1998)(Tom Hughes).zip",
+        "format": "zip",
+        "size": 13662,
+        "crc32": "699161c8",
+        "sha1": "ece639caf8447609d3101d517c78963bc7dba4bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LinkFS (FR) 1.14 (1998)(Tom Hughes).zip",
+        "format": "zip",
+        "size": 14790,
+        "crc32": "aed32675",
+        "sha1": "c53e3a29ba5f042143948bdd07788069efbc86a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LinkFS (FR) 1.13 (1998)(Tom Hughes).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Tom Hughes",
+  "tags": [
+    "freeware"
+  ]
+}

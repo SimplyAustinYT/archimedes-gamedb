@@ -1,0 +1,62 @@
+{
+  "id": "builder",
+  "title": "Builder",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Builder"
+    ],
+    "dumps": [
+      {
+        "name": "Builder 0.10 (1999)(Rich Buckley & Neil Bingham).zip",
+        "format": "zip",
+        "size": 16931,
+        "crc32": "621604ed",
+        "sha1": "1f8471bdbf8575437c4553cf909895f2b2be38c1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Builder 0.11 (1999)(Rich Buckley & Neil Bingham).zip",
+        "format": "zip",
+        "size": 43025,
+        "crc32": "bd76e0eb",
+        "sha1": "3d48d5de50257f93e77e61509bc33c7b4bf8820b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Builder 0.10 (1999)(Rich Buckley & Neil Bingham).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Rich Buckley & Neil Bingham"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ramplify-demo",
+  "title": "RAMplify Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RMP_demo"
+    ],
+    "dumps": [
+      {
+        "name": "RAMplify Demo (FR) 1.00d (1997)(Werewolf Software).zip",
+        "format": "zip",
+        "size": 32793,
+        "crc32": "69f512df",
+        "sha1": "89b2b0ce437d650c5753cecaab841a3836d26e0f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RAMplify Demo (FR) 1.00d (1997)(Werewolf Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Werewolf Software",
+  "tags": [
+    "freeware"
+  ]
+}

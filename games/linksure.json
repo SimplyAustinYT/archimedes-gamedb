@@ -1,0 +1,53 @@
+{
+  "id": "linksure",
+  "title": "LinkSure",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "LinkSure (FR) 0.91 (2005)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 170923,
+        "crc32": "13e49fbf",
+        "sha1": "b923ab2846888a5619a629aaf1916d6483d01278",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LinkSure (FR) 0.91 (2005)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

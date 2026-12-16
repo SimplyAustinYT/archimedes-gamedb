@@ -1,0 +1,53 @@
+{
+  "id": "cat",
+  "title": "Cat",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cat"
+    ],
+    "dumps": [
+      {
+        "name": "Cat (FR) 0.30 (2021)(Chris Hall).zip",
+        "format": "zip",
+        "size": 1166853,
+        "crc32": "04959f8d",
+        "sha1": "d810703f41d9178c250e141698b3ebef2672f331",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cat (FR) 0.30 (2021)(Chris Hall).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Chris Hall",
+  "tags": [
+    "freeware"
+  ]
+}

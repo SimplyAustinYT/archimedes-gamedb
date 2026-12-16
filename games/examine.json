@@ -1,0 +1,49 @@
+{
+  "id": "examine",
+  "title": "Examine",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Examine"
+    ],
+    "dumps": [
+      {
+        "name": "Examine 0.25B (1993)(Erik de Kort).zip",
+        "format": "zip",
+        "size": 40780,
+        "crc32": "f4c57499",
+        "sha1": "16a7a98994eeb561d4444bdb85cc67a52216563c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Examine 0.25B (1993)(Erik de Kort).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Erik de Kort"
+}

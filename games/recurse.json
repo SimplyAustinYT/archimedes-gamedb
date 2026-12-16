@@ -1,0 +1,81 @@
+{
+  "id": "recurse",
+  "title": "Recurse",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "Recurse (FR) 0.04 (1998)(Mike Sandells)(Requires WBModules).zip",
+        "format": "zip",
+        "size": 26022,
+        "crc32": "1d20001f",
+        "sha1": "e9e5349b36c362174a41db22a8db4518e617568b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Recurse (FR) 0.07 (2001)(Mike Sandells)(Requires WBModules).zip",
+        "format": "zip",
+        "size": 64054,
+        "crc32": "605479bb",
+        "sha1": "db9dbc482994de97968a97f4727f99a1980e3de6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Recurse (FR) 0.07 - Source Code (2001)(Mike Sandells).zip",
+        "format": "zip",
+        "size": 22091,
+        "crc32": "a704f975",
+        "sha1": "c2b9a9e114d5d06e343805272a9cb8421e23882b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Recurse (FR) 0.04 (1998)(Mike Sandells)(Requires WBModules).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Mike Sandells",
+  "tags": [
+    "freeware"
+  ]
+}

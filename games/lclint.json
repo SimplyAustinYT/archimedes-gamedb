@@ -1,0 +1,65 @@
+{
+  "id": "lclint",
+  "title": "LCLint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "LCLint (FR) - Documentation (1996)(Lee Noar & David Evans).zip",
+        "format": "zip",
+        "size": 256042,
+        "crc32": "9ae1c016",
+        "sha1": "8d076ae73e38e1e2b4fcb875b5905470028d5fdd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LCLint (FR) 0.01-2.2a+ (1996)(Lee Noar & David Evans).zip",
+        "format": "zip",
+        "size": 947677,
+        "crc32": "803cd289",
+        "sha1": "77ccbc8eb8217bc792629cc36fbd89854b258e4e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LCLint (FR) - Documentation (1996)(Lee Noar & David Evans).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Lee Noar & David Evans",
+  "tags": [
+    "freeware"
+  ]
+}

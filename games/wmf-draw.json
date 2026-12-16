@@ -1,0 +1,53 @@
+{
+  "id": "wmf-draw",
+  "title": "WMF-Draw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WMF->Draw"
+    ],
+    "dumps": [
+      {
+        "name": "WMF-Draw (FR) 1.9 (1997)(Keith Sloan).zip",
+        "format": "zip",
+        "size": 46102,
+        "crc32": "c558600a",
+        "sha1": "d450a22c58af32fd64c6f07c06a7a4219d7426fd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WMF-Draw (FR) 1.9 (1997)(Keith Sloan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Keith Sloan",
+  "tags": [
+    "freeware"
+  ]
+}

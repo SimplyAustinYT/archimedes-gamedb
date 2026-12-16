@@ -1,0 +1,49 @@
+{
+  "id": "maskit",
+  "title": "MaskIt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MaskIt"
+    ],
+    "dumps": [
+      {
+        "name": "MaskIt 1.00 (1995)(Martin Wheatley).zip",
+        "format": "zip",
+        "size": 8762,
+        "crc32": "c0365421",
+        "sha1": "9a0c9b35cd626e54e39ee7485d381016007b5803",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MaskIt 1.00 (1995)(Martin Wheatley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Martin Wheatley"
+}

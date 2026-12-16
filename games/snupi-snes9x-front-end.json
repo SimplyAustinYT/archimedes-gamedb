@@ -1,0 +1,49 @@
+{
+  "id": "snupi-snes9x-front-end",
+  "title": "SNUPI (SNES9x front end)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SNUPI (FR) 0.02b ()(The X-Man).zip",
+        "format": "zip",
+        "size": 69609,
+        "crc32": "a9c4357f",
+        "sha1": "2e2f2fd2dc9acc5b9b38620e9f28da51aac60ac9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SNUPI (FR) 0.02b ()(The X-Man).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

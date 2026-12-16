@@ -1,0 +1,51 @@
+{
+  "id": "autoshrinkrma",
+  "title": "AutoShrinkRMA",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AutoShrinkRMA (FR) 0.07 (1997)(Topix).zip",
+        "format": "zip",
+        "size": 945,
+        "crc32": "fde8c7ae",
+        "sha1": "8f58e568341e936fa499aec6e8a215d95ac85476",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AutoShrinkRMA (FR) 0.07 (1997)(Topix).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Topix",
+  "tags": [
+    "freeware"
+  ]
+}

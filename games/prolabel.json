@@ -1,0 +1,49 @@
+{
+  "id": "prolabel",
+  "title": "Prolabel",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Prolabel"
+    ],
+    "dumps": [
+      {
+        "name": "Prolabel 1.27 (1994)(E P Eastwood).zip",
+        "format": "zip",
+        "size": 65410,
+        "crc32": "591b8cdd",
+        "sha1": "7a5014ec015676198d3b33758cdbf82c7a6c9a16",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Prolabel 1.27 (1994)(E P Eastwood).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "E P Eastwood"
+}

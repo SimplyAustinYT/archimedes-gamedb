@@ -1,0 +1,53 @@
+{
+  "id": "player",
+  "title": "Player",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Player"
+    ],
+    "dumps": [
+      {
+        "name": "Player (FR) 1.23 (1994)(Expressive Software Products).zip",
+        "format": "zip",
+        "size": 27443,
+        "crc32": "8eecd9d7",
+        "sha1": "042bb06da68299016aee7f4a7f0a701f4449dc88",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Player (FR) 1.23 (1994)(Expressive Software Products).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Expressive Software Products",
+  "tags": [
+    "freeware"
+  ]
+}

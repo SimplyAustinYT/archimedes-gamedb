@@ -1,0 +1,114 @@
+{
+  "id": "asm",
+  "title": "ASM",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ASM"
+    ],
+    "dumps": [
+      {
+        "name": "ASM 3.00B (1996)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 6723,
+        "crc32": "5267fad9",
+        "sha1": "f52756b704a372f649d474020082bb6de3f8b7ee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ASM 4.04 (1999)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 22136,
+        "crc32": "6fe7fb05",
+        "sha1": "8816aa9cb79c28ad7d3546e916e4c8471bf7cf0f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ASM 5.08 (2011)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 85655,
+        "crc32": "83d2a917",
+        "sha1": "5d9b8977f7aa5260119c31792b9aa8ae0d43bdf4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ASM 5.08 - Manual Impression format (2011)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 86159,
+        "crc32": "8e7154d3",
+        "sha1": "7850012c0cb142e3447f7174b4205b5338cfac69",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ASM 5.08 - Manual Ovation Pro format (2011)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 64432,
+        "crc32": "b57826f1",
+        "sha1": "fc0ae05c7176e197e77fab9c086fff79af223899",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ASM 5.08 - Manual Text format (2011)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 31604,
+        "crc32": "79674d0e",
+        "sha1": "5349ea7eaf0e25f1a0b5b3d18d9b4c8f142364c9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ASM 3.00B (1996)(Nick Roberts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Nick Roberts"
+}

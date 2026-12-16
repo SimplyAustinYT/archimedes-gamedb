@@ -1,0 +1,53 @@
+{
+  "id": "mpeg-paul-lebeau",
+  "title": "MPEG (Paul LeBeau)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MPEG"
+    ],
+    "dumps": [
+      {
+        "name": "MPEG (FR) 2.0.6 (1993)(Paul LeBeau et al).zip",
+        "format": "zip",
+        "size": 242447,
+        "crc32": "4e5a1bc3",
+        "sha1": "51fc67b7231af65fccff652bea01ebdd9d20cabc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MPEG (FR) 2.0.6 (1993)(Paul LeBeau et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Paul LeBeau et al",
+  "tags": [
+    "freeware"
+  ]
+}

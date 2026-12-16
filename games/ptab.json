@@ -1,0 +1,53 @@
+{
+  "id": "ptab",
+  "title": "PTab",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PTab"
+    ],
+    "dumps": [
+      {
+        "name": "PTab (FR) 2.06 (1994)(Robery Seago).zip",
+        "format": "zip",
+        "size": 39258,
+        "crc32": "611e1c40",
+        "sha1": "1cdd5bf3673ce1bedf4e0692a1a68c4ccbbc2be9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PTab (FR) 2.06 (1994)(Robery Seago).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Robery Seago",
+  "tags": [
+    "freeware"
+  ]
+}

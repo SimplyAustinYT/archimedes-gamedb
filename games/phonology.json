@@ -1,0 +1,53 @@
+{
+  "id": "phonology",
+  "title": "Phonology",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Phonology"
+    ],
+    "dumps": [
+      {
+        "name": "Phonology (FR) (1996)(The Xperience).zip",
+        "format": "zip",
+        "size": 2327941,
+        "crc32": "9ca4c6c0",
+        "sha1": "8a879e94ef7267bad9ae67e790d219e9f79ba5a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Phonology (FR) (1996)(The Xperience).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1996,
+  "publisher": "The Xperience",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "indexer",
+  "title": "Indexer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Indexer"
+    ],
+    "dumps": [
+      {
+        "name": "Indexer 0.45 (1992)(Stephen Mansfield).zip",
+        "format": "zip",
+        "size": 26746,
+        "crc32": "64bd1891",
+        "sha1": "356dbbfee3f428105b457096a07aa1f64a176e67",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Indexer 0.45 (1992)(Stephen Mansfield).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Stephen Mansfield"
+}

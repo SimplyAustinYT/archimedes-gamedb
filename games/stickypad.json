@@ -1,0 +1,53 @@
+{
+  "id": "stickypad",
+  "title": "StickyPad",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StickyPad"
+    ],
+    "dumps": [
+      {
+        "name": "StickyPad (FR) 1.08 (2007)(Paul Vigay)(Unregistered Version).zip",
+        "format": "zip",
+        "size": 39579,
+        "crc32": "56b63925",
+        "sha1": "78fd3a601f8334278b595c7e9501faa5da37676c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StickyPad (FR) 1.08 (2007)(Paul Vigay)(Unregistered Version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

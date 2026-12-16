@@ -1,0 +1,51 @@
+{
+  "id": "oxford-reading-tree-stage-2",
+  "title": "Oxford Reading Tree (Stage 2)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Oxford Reading Tree - Stage 2 1.26h (1996)(Sherston Software).iso.zip: Oxford Reading Tree - Stage 2 1.26h (1996)(Sherston Software).iso",
+        "format": "iso",
+        "size": 121974784,
+        "crc32": "9d9804a5",
+        "sha1": "bcf461b6e86530773a17512c0fc74191ce35b1e4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Oxford Reading Tree - Stage 2 1.26h (1996)(Sherston Software).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1996,
+  "publisher": "Sherston Software",
+  "tags": [
+    "cd-rom"
+  ]
+}

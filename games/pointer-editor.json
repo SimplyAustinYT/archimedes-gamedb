@@ -1,0 +1,47 @@
+{
+  "id": "pointer-editor",
+  "title": "Pointer Editor",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PointEd"
+    ],
+    "dumps": [
+      {
+        "name": "Pointer Editor 1.1 ()(Stephen Annetts).zip",
+        "format": "zip",
+        "size": 7149,
+        "crc32": "32b46275",
+        "sha1": "8164345f5cdef2cda5f5df01f4776108ede7ffca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Pointer Editor 1.1 ()(Stephen Annetts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

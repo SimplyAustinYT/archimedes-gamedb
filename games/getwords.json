@@ -1,0 +1,53 @@
+{
+  "id": "getwords",
+  "title": "GetWords",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GetWords"
+    ],
+    "dumps": [
+      {
+        "name": "GetWords (FR) (1993)(Pervect).zip",
+        "format": "zip",
+        "size": 3511,
+        "crc32": "7daa8b7f",
+        "sha1": "07a71d753f90339317ed99fc98f3f98f012a4058",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GetWords (FR) (1993)(Pervect).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Pervect",
+  "tags": [
+    "freeware"
+  ]
+}

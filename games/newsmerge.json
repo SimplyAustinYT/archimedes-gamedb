@@ -1,0 +1,53 @@
+{
+  "id": "newsmerge",
+  "title": "NewsMerge",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NewsMerge"
+    ],
+    "dumps": [
+      {
+        "name": "NewsMerge (FR) (1997)(Soft Rock Software).zip",
+        "format": "zip",
+        "size": 7332,
+        "crc32": "528dced7",
+        "sha1": "eea2e0b033f43fe171a6eab6cd3eea86f26634d0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NewsMerge (FR) (1997)(Soft Rock Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Soft Rock Software",
+  "tags": [
+    "freeware"
+  ]
+}

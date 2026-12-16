@@ -1,0 +1,49 @@
+{
+  "id": "wastebin-looksystems",
+  "title": "WasteBin (LOOKsystems)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WasteBin"
+    ],
+    "dumps": [
+      {
+        "name": "WasteBin 1.00 (1990)(LOOKsystems).zip",
+        "format": "zip",
+        "size": 15774,
+        "crc32": "bd2b2ccc",
+        "sha1": "36e2b2d7e9cf2e82b199e970344b2f42d18c2521",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WasteBin 1.00 (1990)(LOOKsystems).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "LOOKsystems"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "appengine-module",
+  "title": "AppEngine Module",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AppEngine Module (FR) 0.10 (1998)(David Thomas).zip.zip",
+        "format": "zip",
+        "size": 13185,
+        "crc32": "c32ec32f",
+        "sha1": "90dbc3e214d63d3936bd267a652c3c0a0e0ed220",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AppEngine Module (FR) 0.10 (1998)(David Thomas).zip.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

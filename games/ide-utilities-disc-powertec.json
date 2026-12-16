@@ -1,0 +1,58 @@
+{
+  "id": "ide-utilities-disc-powertec",
+  "title": "IDE Utilities Disc (Powertec)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "IDE Utilities Disc (Aug 1995) (Power-tec).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "603fea18",
+        "sha1": "22c2b065500984c1c1dfa20584d736496f5de137",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "IDE Utilities Disc (May 1995) (Power-tec).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b8306aff",
+        "sha1": "6ccd8cecbb0e6be0b5891b13cf287733d572726c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IDE Utilities Disc (Aug 1995) (Power-tec).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "1st-file",
+  "title": "1st File",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!1stFile"
+    ],
+    "dumps": [
+      {
+        "name": "1st File 2.00 (1989)(Anon).zip",
+        "format": "zip",
+        "size": 6643,
+        "crc32": "6114921f",
+        "sha1": "5fa53ce085cd6c1cb14c23a89a240859d6c48c1b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 1st File 2.00 (1989)(Anon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Anon"
+}

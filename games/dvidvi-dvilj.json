@@ -1,0 +1,51 @@
+{
+  "id": "dvidvi-dvilj",
+  "title": "DVIDVI & DVILJ",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "DVIDVI & DVILJ (FR) 2.2-3.0 (1996)(Andreas Dehmel).zip",
+        "format": "zip",
+        "size": 202238,
+        "crc32": "9c938714",
+        "sha1": "9dded4e6b524ee49059f34a910b84f95ff2477e0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DVIDVI & DVILJ (FR) 2.2-3.0 (1996)(Andreas Dehmel).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Andreas Dehmel",
+  "tags": [
+    "freeware"
+  ]
+}

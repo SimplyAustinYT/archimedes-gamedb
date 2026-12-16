@@ -1,0 +1,49 @@
+{
+  "id": "extractmod",
+  "title": "ExtractMod",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!boot"
+    ],
+    "dumps": [
+      {
+        "name": "ExtractMod 0.20 (1989)(Martyn S Lovell).zip",
+        "format": "zip",
+        "size": 4985,
+        "crc32": "1d34c26c",
+        "sha1": "3cc491d27d03d3854c8bfa2634cc187677842422",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ExtractMod 0.20 (1989)(Martyn S Lovell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Martyn S Lovell"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "webjames",
+  "title": "WebJames",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WebJames"
+    ],
+    "dumps": [
+      {
+        "name": "WebJames (FR) 0.48 (2007)(Henrik Bjerregaard Pedersen & Alex Waugh)(Including PHP).zip",
+        "format": "zip",
+        "size": 3185625,
+        "crc32": "311d5da5",
+        "sha1": "84b3de8b742fad628e4559fca4754bc12b5dd1b0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WebJames (FR) 0.48 (2007)(Henrik Bjerregaard Pedersen & Alex Waugh).zip",
+        "format": "zip",
+        "size": 132992,
+        "crc32": "2fd25f83",
+        "sha1": "d565d0c02604a0f5fc289fb20ce6ef7e3d80ad3f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WebJames (FR) 0.48 - Source Code (2007)(Henrik Bjerregaard Pedersen & Alex Waugh).zip",
+        "format": "zip",
+        "size": 208938,
+        "crc32": "0eb34075",
+        "sha1": "59a1488690e56cacdee066a71439981c6880f47a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WebJames (FR) 0.48 (2007)(Henrik Bjerregaard Pedersen & Alex Waugh)(Including PHP).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Henrik Bjerregaard Pedersen & Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

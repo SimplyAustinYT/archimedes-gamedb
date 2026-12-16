@@ -1,0 +1,95 @@
+{
+  "id": "grep",
+  "title": "Grep",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Manuals"
+    ],
+    "dumps": [
+      {
+        "name": "Grep (FR) (2001)(Darren Salt et al).zip",
+        "format": "zip",
+        "size": 52185,
+        "crc32": "200636c9",
+        "sha1": "5dc7571dc779a4b7f09a17f8dc83fc5c2700cb6a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Grep (FR) 1.00 (1991)(Micheal Foot).zip",
+        "format": "zip",
+        "size": 6234,
+        "crc32": "a261ea0c",
+        "sha1": "95c4b53c9ceabb8d4b1b387ae07d20084c4b217a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Grep (FR) 1.3 ()(Justin Fletcher et al).zip",
+        "format": "zip",
+        "size": 100990,
+        "crc32": "7887959d",
+        "sha1": "47e899b3f478ce030e93e8c5ac35a6d906b3d6fa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Grep (FR) 2.2 (2006)(John Kortink et al).zip",
+        "format": "zip",
+        "size": 92810,
+        "crc32": "8ede0a20",
+        "sha1": "c16c9e710324caa7ab93235a5281d8f73aee0f77",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Grep (FR) (2001)(Darren Salt et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Darren Salt et al",
+  "tags": [
+    "freeware"
+  ]
+}

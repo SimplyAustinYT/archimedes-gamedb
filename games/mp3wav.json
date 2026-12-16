@@ -1,0 +1,53 @@
+{
+  "id": "mp3wav",
+  "title": "MP3Wav",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MP3WAV"
+    ],
+    "dumps": [
+      {
+        "name": "MP3Wav (FR) 1.00 (2009)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 71605,
+        "crc32": "af2896bd",
+        "sha1": "7e934d221f44b0b54c1940416a2f9dfe2f615c42",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MP3Wav (FR) 1.00 (2009)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2009,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

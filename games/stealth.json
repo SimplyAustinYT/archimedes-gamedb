@@ -1,0 +1,65 @@
+{
+  "id": "stealth",
+  "title": "Stealth",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Stealth (FR) 1.2.1 (2014)(Nat Queen).zip",
+        "format": "zip",
+        "size": 217516,
+        "crc32": "4f3f67ed",
+        "sha1": "e313ea29c89bc0dfc11af17bd47439b6e4c16685",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Stealth (FR) 1.2.1 - Virtual Acorn version  (2014)(Nat Queen).zip",
+        "format": "zip",
+        "size": 208547,
+        "crc32": "97a8c20a",
+        "sha1": "352a0864b18c9a889add8bcc035b9ef0287efcd4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Stealth (FR) 1.2.1 (2014)(Nat Queen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Nat Queen",
+  "tags": [
+    "freeware"
+  ]
+}

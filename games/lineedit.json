@@ -1,0 +1,53 @@
+{
+  "id": "lineedit",
+  "title": "LineEdit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LineEdit"
+    ],
+    "dumps": [
+      {
+        "name": "LineEdit (FR) 2.30 (1991)(Richard K Lloyd).zip",
+        "format": "zip",
+        "size": 60738,
+        "crc32": "5eb57f0b",
+        "sha1": "d127dfc764c2c568427fcc309b45b1adf1e21ac7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LineEdit (FR) 2.30 (1991)(Richard K Lloyd).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Richard K Lloyd",
+  "tags": [
+    "freeware"
+  ]
+}

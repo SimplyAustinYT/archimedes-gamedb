@@ -1,0 +1,51 @@
+{
+  "id": "drlink",
+  "title": "DrLink",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!ReadMe1s"
+    ],
+    "dumps": [
+      {
+        "name": "Drlink (FR) 0.28 ()().zip",
+        "format": "zip",
+        "size": 52092,
+        "crc32": "77e9925a",
+        "sha1": "0eacf77eab536bc8d8a08d6c302304ba28893bb5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Drlink (FR) 0.28 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

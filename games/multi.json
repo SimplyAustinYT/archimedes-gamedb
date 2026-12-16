@@ -1,0 +1,53 @@
+{
+  "id": "multi",
+  "title": "Multi",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Multi"
+    ],
+    "dumps": [
+      {
+        "name": "Multi (FR) 1.22 (1991)(Alun Jones & Bryan Hogan).zip",
+        "format": "zip",
+        "size": 14824,
+        "crc32": "81e387ed",
+        "sha1": "4701d573c1f2782aa8a7f2b094d9712e4da205b8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Multi (FR) 1.22 (1991)(Alun Jones & Bryan Hogan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Alun Jones & Bryan Hogan",
+  "tags": [
+    "freeware"
+  ]
+}

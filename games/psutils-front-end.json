@@ -1,0 +1,53 @@
+{
+  "id": "psutils-front-end",
+  "title": "PsUtils (Front End)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PSUtils"
+    ],
+    "dumps": [
+      {
+        "name": "PsUtils - Front End (FR) 1.16 (1997)(Graham Jones).zip",
+        "format": "zip",
+        "size": 362349,
+        "crc32": "5c2802c9",
+        "sha1": "2d29a41728d10068476d04a2f0fbd3b60550eace",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PsUtils - Front End (FR) 1.16 (1997)(Graham Jones).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Graham Jones",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cdvdburn",
+  "title": "CDVDBurn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CDVDBurn"
+    ],
+    "dumps": [
+      {
+        "name": "CDVDBurn 2.00 (2005)(Stefen Huber for hubersn Software).zip",
+        "format": "zip",
+        "size": 732583,
+        "crc32": "d0072240",
+        "sha1": "00b67b6aec07669cd413a2f9b3df429cb2ae488f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CDVDBurn 2.00 (2005)(Stefen Huber for hubersn Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Stefen Huber for hubersn Software"
+}

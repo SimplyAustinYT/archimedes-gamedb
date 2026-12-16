@@ -146,6 +146,32 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Euclid 2.08 (1990)(Ace Computing).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0a55d10f",
+        "sha1": "ee0ea9dfc0c1352cdd565159f23b50e31ddde85f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Euclid 2.09 (1991)(Ace Computing).zip",
+        "format": "zip",
+        "size": 407142,
+        "crc32": "4fd25737",
+        "sha1": "73a1f65e6ec4ad276a6a79e179c23350e4f5afc7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -154,6 +180,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

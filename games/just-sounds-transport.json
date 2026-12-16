@@ -1,0 +1,47 @@
+{
+  "id": "just-sounds-transport",
+  "title": "Just Sounds (Transport)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Just Sounds Transport (1994)(Semerc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6b06110c",
+        "sha1": "717c42f362bcbb648bd8039fb89684ed44664280",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Just Sounds Transport (1994)(Semerc).adf",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "Semerc"
+}

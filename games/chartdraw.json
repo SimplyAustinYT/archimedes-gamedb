@@ -1,0 +1,67 @@
+{
+  "id": "chartdraw",
+  "title": "ChartDraw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ChartDraw"
+    ],
+    "dumps": [
+      {
+        "name": "ChartDraw (FR) 1.00 (1989)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 19325,
+        "crc32": "2f3a73ac",
+        "sha1": "0b29d8cf08389152d7a62162755bda20c57d6492",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ChartDraw (FR) 3.54 (2021)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 462103,
+        "crc32": "bafc4b53",
+        "sha1": "48e389d69be58db2876106f0f538353165e1c573",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ChartDraw (FR) 1.00 (1989)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

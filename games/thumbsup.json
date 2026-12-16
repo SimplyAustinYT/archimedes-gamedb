@@ -1,0 +1,51 @@
+{
+  "id": "thumbsup",
+  "title": "ThumbsUp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ThumbsUp"
+    ],
+    "dumps": [
+      {
+        "name": "ThumbsUp(FR) 0.03beta (R Cassidy)(The X-Man).zip",
+        "format": "zip",
+        "size": 21732,
+        "crc32": "d6a9faef",
+        "sha1": "a57d9b477ffc89afa1e9214154c67967df8722f1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ThumbsUp(FR) 0.03beta (R Cassidy)(The X-Man).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

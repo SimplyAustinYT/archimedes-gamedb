@@ -1,0 +1,53 @@
+{
+  "id": "mp3encode",
+  "title": "MP3Encode",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Mp3encode"
+    ],
+    "dumps": [
+      {
+        "name": "MP3Encode (FR) 1.03 (1999)(Justin Fletcher).zip",
+        "format": "zip",
+        "size": 29799,
+        "crc32": "2a2b39ad",
+        "sha1": "a5efce9c1269c74d30d668530abc2e98bfaa900f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MP3Encode (FR) 1.03 (1999)(Justin Fletcher).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Justin Fletcher",
+  "tags": [
+    "freeware"
+  ]
+}

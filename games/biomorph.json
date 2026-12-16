@@ -1,0 +1,51 @@
+{
+  "id": "biomorph",
+  "title": "BioMorph",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BioMorph"
+    ],
+    "dumps": [
+      {
+        "name": "BioMorph (FR) 0.01 ()(Victor Markwart).zip",
+        "format": "zip",
+        "size": 39339,
+        "crc32": "76b19acf",
+        "sha1": "62a84effb8c7a43d7df1577f15cd2e64fa48998c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BioMorph (FR) 0.01 ()(Victor Markwart).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

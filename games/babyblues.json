@@ -1,0 +1,52 @@
+{
+  "id": "babyblues",
+  "title": "BabyBlues",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BabyBlues"
+    ],
+    "dumps": [
+      {
+        "name": "BabyBlues (1990)(Jon Pinapples & Tony Cheal & Gazzer Schmidt & Sean & Mulrine & Natasha K).zip",
+        "format": "zip",
+        "size": 6048,
+        "crc32": "02ec8b22",
+        "sha1": "16840f7b9b52672f9340115379191316b09ccee9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BabyBlues (1990)(Jon Pinapples & Tony Cheal & Gazzer Schmidt & Sean & Mulrine & Natasha K).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Jon Pinapples & Tony Cheal & Gazzer Schmidt & Sean & Mulrine & Natasha K",
+  "tags": [
+    "novelty"
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "pinpoint",
+  "title": "PinPoint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PinImport"
+    ],
+    "dumps": [
+      {
+        "name": "PinPoint 1.16 (1992)(Logotron).zip",
+        "format": "zip",
+        "size": 316879,
+        "crc32": "df1c9f71",
+        "sha1": "2785b5acbf5510d40709c50f3f910dddcee0330a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PinPoint 2.02e - Examples (1993)(Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b6075e6b",
+        "sha1": "c27c1cf08b8feb15c810cdafb7763c0297deff67",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PinPoint 2.02e - Program (1993)(Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5baa3724",
+        "sha1": "6a9fd25ac0ef0ce026a5439cd24c8beafc52c29b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PinPoint Junior 2.00 (1994)(Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "189c223d",
+        "sha1": "359b32b8d247b6ac35695df8447cd407a5098d2f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PinPoint Junior 2.02e (1994)(Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "150dce15",
+        "sha1": "a70ad26b0a7184ce26b978b5aeeeb469cb353531",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PinPoint 1.16 (1992)(Logotron).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Logotron"
+}

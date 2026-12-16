@@ -1,0 +1,49 @@
+{
+  "id": "teleprompt",
+  "title": "TelePrompt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tprompt"
+    ],
+    "dumps": [
+      {
+        "name": "TelePrompt 0.94 (1991)(Rob Davison & Clares).zip",
+        "format": "zip",
+        "size": 20616,
+        "crc32": "17b2331e",
+        "sha1": "1c25068bad1ce56024fd878f424fca3d001c0700",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TelePrompt 0.94 (1991)(Rob Davison & Clares).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Rob Davison & Clares"
+}

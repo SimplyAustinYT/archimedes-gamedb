@@ -1,0 +1,64 @@
+{
+  "id": "socketwatch",
+  "title": "SocketWatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SocketWatch (FR) 0.02e (1998)().zip",
+        "format": "zip",
+        "size": 1545,
+        "crc32": "c25c4d2a",
+        "sha1": "cc9555c542d87365161e0310f69faf8393b7b7cb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SocketWatch (FR) 0.04 (2002)().zip",
+        "format": "zip",
+        "size": 12012,
+        "crc32": "0d650cd6",
+        "sha1": "abc5cadc3e447d591d60464c3143b83257c5c758",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SocketWatch (FR) 0.02e (1998)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "tags": [
+    "freeware"
+  ]
+}

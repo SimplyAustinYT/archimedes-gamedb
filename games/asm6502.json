@@ -1,0 +1,53 @@
+{
+  "id": "asm6502",
+  "title": "asm6502",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!help"
+    ],
+    "dumps": [
+      {
+        "name": "asm6502 (FR) 0.06 (1998)(Alain Brobecker).zip",
+        "format": "zip",
+        "size": 17321,
+        "crc32": "2d045016",
+        "sha1": "a300a21c407b8c2f87440d42024fd86ce1b3c697",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: asm6502 (FR) 0.06 (1998)(Alain Brobecker).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Alain Brobecker",
+  "tags": [
+    "freeware"
+  ]
+}

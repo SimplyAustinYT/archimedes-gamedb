@@ -51,6 +51,34 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "!Draw_Help ()(Sherston Software)(Disc 1).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6cdd32a4",
+        "sha1": "26b8cc3748701c2be437cb305b655059c5c8b4e9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "!Draw_Help ()(Sherston Software)(Disc 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "71d957f5",
+        "sha1": "8c7d412683351039328e2c1577798e7ccb748cfa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
       }
     ]
   },
@@ -59,6 +87,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

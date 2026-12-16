@@ -1,0 +1,60 @@
+{
+  "id": "showpage",
+  "title": "ShowPage",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ShowPage 3.30 (1991)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 476072,
+        "crc32": "752fdfab",
+        "sha1": "7719f226470f68d036076fc1402e6dfc0ec4b637",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ShowPage 3.33 (1992)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 415443,
+        "crc32": "61813dc3",
+        "sha1": "bcc8494ada23b771417ffe5019618ae1b67dd008",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ShowPage 3.30 (1991)(Computer Concepts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Computer Concepts"
+}

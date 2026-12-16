@@ -1,0 +1,53 @@
+{
+  "id": "wimp2",
+  "title": "Wimp2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Wimp2Ctrl"
+    ],
+    "dumps": [
+      {
+        "name": "Wimp2 (FR) 0.36 (1999)(Niall Douglas).zip",
+        "format": "zip",
+        "size": 108325,
+        "crc32": "2c52ef0b",
+        "sha1": "e72e4e3ffe7ae624ed135aa0c7f4a8ba651c6c30",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Wimp2 (FR) 0.36 (1999)(Niall Douglas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Niall Douglas",
+  "tags": [
+    "freeware"
+  ]
+}

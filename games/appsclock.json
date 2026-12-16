@@ -1,0 +1,67 @@
+{
+  "id": "appsclock",
+  "title": "AppsClock",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AppsClock"
+    ],
+    "dumps": [
+      {
+        "name": "AppsClock (FR) 1.45 (1997)(Andrew Booker).zip",
+        "format": "zip",
+        "size": 29071,
+        "crc32": "751efbba",
+        "sha1": "fb27f91cc73c0a88b9cac2ea5a9b73af14aacf49",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AppsClock (FR) 1.51 (2001)(Andrew Booker).zip",
+        "format": "zip",
+        "size": 27441,
+        "crc32": "0510780d",
+        "sha1": "de760aa303fe92fe2e454e5d6998107faa1d0d37",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AppsClock (FR) 1.45 (1997)(Andrew Booker).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Andrew Booker",
+  "tags": [
+    "freeware"
+  ]
+}

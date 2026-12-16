@@ -1,0 +1,46 @@
+{
+  "id": "pcats-graphics-enhancer",
+  "title": "PCATS Graphics Enhancer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PCATS Graphics Enhancer support disk (1991) (PCATS).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1ee1e4f5",
+        "sha1": "2dec43fbd2dde9876a869cfff287ef88661f61f2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PCATS Graphics Enhancer support disk (1991) (PCATS).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991
+}

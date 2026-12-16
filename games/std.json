@@ -1,0 +1,49 @@
+{
+  "id": "std",
+  "title": "STD",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!STD"
+    ],
+    "dumps": [
+      {
+        "name": "STD 1.22 (1990)(Graham Kemp).zip",
+        "format": "zip",
+        "size": 57921,
+        "crc32": "25d93a64",
+        "sha1": "7b7f88a6be90e2277617afca49f10740d07c1df4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: STD 1.22 (1990)(Graham Kemp).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Graham Kemp"
+}

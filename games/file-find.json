@@ -1,0 +1,51 @@
+{
+  "id": "file-find",
+  "title": "File Find",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FFind"
+    ],
+    "dumps": [
+      {
+        "name": "File Find (FR) ()(Stuart Tyrrell).zip",
+        "format": "zip",
+        "size": 4427,
+        "crc32": "5bc45fad",
+        "sha1": "42f1842da9d064e2c237008d9df370ff6ae2da9f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: File Find (FR) ()(Stuart Tyrrell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

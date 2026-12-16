@@ -1,0 +1,53 @@
+{
+  "id": "babylon",
+  "title": "Babylon",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Babylon"
+    ],
+    "dumps": [
+      {
+        "name": "Babylon (FR) 1.00 (1995)(Logic & Pervect).zip",
+        "format": "zip",
+        "size": 26711,
+        "crc32": "5ac42319",
+        "sha1": "1e6bf39c501d27f754c7776786764339ca138d77",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Babylon (FR) 1.00 (1995)(Logic & Pervect).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Logic & Pervect",
+  "tags": [
+    "freeware"
+  ]
+}

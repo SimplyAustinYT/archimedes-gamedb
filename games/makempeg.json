@@ -1,0 +1,53 @@
+{
+  "id": "makempeg",
+  "title": "MakeMPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MakeMPEG"
+    ],
+    "dumps": [
+      {
+        "name": "MakeMPEG (FR) 1.04 (1996)(Henrik Bjerregaard Pedersen & Søren Lange).zip",
+        "format": "zip",
+        "size": 102963,
+        "crc32": "62738ff0",
+        "sha1": "97cb1d04b4eefa01812c4eaef01ff2cc5d7de081",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeMPEG (FR) 1.04 (1996)(Henrik Bjerregaard Pedersen & Søren Lange).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Henrik Bjerregaard Pedersen & Søren Lange",
+  "tags": [
+    "freeware"
+  ]
+}

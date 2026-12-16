@@ -1,0 +1,67 @@
+{
+  "id": "gview",
+  "title": "GView",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GView"
+    ],
+    "dumps": [
+      {
+        "name": "GView (FR) 1.01 (1998)(Martin Wurthner).zip",
+        "format": "zip",
+        "size": 67647,
+        "crc32": "7b260d84",
+        "sha1": "4b7f64374e18e6d7cadbe5afe96bc005e8aaf25c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GView (FR) 1.52 (2006)(Martin Wurthner).zip",
+        "format": "zip",
+        "size": 70255,
+        "crc32": "3842bff6",
+        "sha1": "0dabf790d6e1425c86937e065f76120833482f71",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GView (FR) 1.01 (1998)(Martin Wurthner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Martin Wurthner",
+  "tags": [
+    "freeware"
+  ]
+}

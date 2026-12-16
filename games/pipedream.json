@@ -1,0 +1,123 @@
+{
+  "id": "pipedream",
+  "title": "Pipedream",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PipeDream 3 ()(Colton Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ac47cd92",
+        "sha1": "6ad0dc0c6ebce567484dd7f193c451c78c71d76d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PipeDream 3.05R (1989)(Colton Software).zip",
+        "format": "zip",
+        "size": 388980,
+        "crc32": "559b71e9",
+        "sha1": "85d079cd72a08bba4cf860ddb88fb2fb1bd1d0e5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PipeDream 3.07R (1990)(Colton Software).zip",
+        "format": "zip",
+        "size": 686266,
+        "crc32": "0d4f093a",
+        "sha1": "4c72bcd7b184639440d8ca9c74b84ef07c4291ef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PipeDream 4 (1991) (Colton Software) (Examples Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "73abdbfa",
+        "sha1": "540871d6df091be8933d875d0c65020e8088532a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PipeDream 4 (1991) (Colton Software) (Program Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ff82cf99",
+        "sha1": "4c11a895beec1afe4b88c07e635871babc6570ec",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PipeDream 4.11 (1991)(Colton Software).zip",
+        "format": "zip",
+        "size": 875771,
+        "crc32": "e852609a",
+        "sha1": "d8d5893a01bd310ab9fb01056f506cfe9df62a3d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PipeDream 4.12 (1992)(Colton Software).zip",
+        "format": "zip",
+        "size": 869939,
+        "crc32": "cdad9755",
+        "sha1": "c6862ceb1e9db5be9f420eb507c937fa1f106599",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PipeDream 3 ()(Colton Software).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

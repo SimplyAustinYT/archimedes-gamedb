@@ -1,0 +1,53 @@
+{
+  "id": "time-s-up",
+  "title": "Time's Up",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Time`s Up"
+    ],
+    "dumps": [
+      {
+        "name": "Time's Up (FR) (1994)(XYMOX Project).zip",
+        "format": "zip",
+        "size": 667622,
+        "crc32": "450e7329",
+        "sha1": "5dcafc8e471cb13f5d799fd4f25c3689f3411627",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Time's Up (FR) (1994)(XYMOX Project).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1994,
+  "publisher": "XYMOX Project",
+  "tags": [
+    "freeware"
+  ]
+}

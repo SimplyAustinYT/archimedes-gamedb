@@ -1,0 +1,53 @@
+{
+  "id": "htmltidy",
+  "title": "HTMLTidy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!HTMLTidy"
+    ],
+    "dumps": [
+      {
+        "name": "HTMLTidy (FR) (1999)(David Raggett).zip",
+        "format": "zip",
+        "size": 55589,
+        "crc32": "abbe8820",
+        "sha1": "8abb2a7ca6a99c1a22af50fc3a3c422bd0e3b964",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HTMLTidy (FR) (1999)(David Raggett).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "David Raggett",
+  "tags": [
+    "freeware"
+  ]
+}

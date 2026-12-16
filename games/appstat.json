@@ -1,0 +1,81 @@
+{
+  "id": "appstat",
+  "title": "APPstat",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!APPstat"
+    ],
+    "dumps": [
+      {
+        "name": "APPstat (FR) 1.10 (1998)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 94684,
+        "crc32": "4066ffe7",
+        "sha1": "0a4e56259ae86f775203d969e2a9d990c74bad4c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "APPstat (FR) 1.22 (2001)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 33836,
+        "crc32": "62f11a9f",
+        "sha1": "458cbd7ab69e5bc7780a1a71bcb2ea4993279fe1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "APPstat (FR) 1.30 (2010)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 33888,
+        "crc32": "b664555a",
+        "sha1": "17b19f4fa5d34932748787a03482873f9cf0dd2f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: APPstat (FR) 1.10 (1998)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

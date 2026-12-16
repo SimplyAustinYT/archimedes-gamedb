@@ -1,0 +1,53 @@
+{
+  "id": "everybody",
+  "title": "Everybody",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Everybody"
+    ],
+    "dumps": [
+      {
+        "name": "Everybody (FR) (1994)(Armie and Bert).zip",
+        "format": "zip",
+        "size": 990966,
+        "crc32": "5519100d",
+        "sha1": "cbd43bb7ecaa6974dcfed7150341900ecc174f63",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Everybody (FR) (1994)(Armie and Bert).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1994,
+  "publisher": "Armie and Bert",
+  "tags": [
+    "freeware"
+  ]
+}

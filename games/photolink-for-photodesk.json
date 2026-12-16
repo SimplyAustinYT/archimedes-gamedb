@@ -1,0 +1,47 @@
+{
+  "id": "photolink-for-photodesk",
+  "title": "PhotoLink for PhotoDesk",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PhotoLink for PhotoDesk 1.06 (1999)(Spacetech).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "15156e5a",
+        "sha1": "60348aa339114477bc2fdcbdd6063d1135f82214",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PhotoLink for PhotoDesk 1.06 (1999)(Spacetech).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Spacetech"
+}

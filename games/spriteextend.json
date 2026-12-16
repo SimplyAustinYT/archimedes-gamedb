@@ -1,0 +1,53 @@
+{
+  "id": "spriteextend",
+  "title": "SpriteExtend",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "SpriteExtend (FR) 0.99 (1996)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 53152,
+        "crc32": "b46a83ce",
+        "sha1": "7f2d0eff2dee4718ce0a21aa338cd76ad8bb1bef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SpriteExtend (FR) 0.99 (1996)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

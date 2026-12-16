@@ -1,0 +1,53 @@
+{
+  "id": "bdrand",
+  "title": "BDRand",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!ReadMe1st"
+    ],
+    "dumps": [
+      {
+        "name": "BDRand (FR) 3.32 (2014)(Nick Roberts).zip",
+        "format": "zip",
+        "size": 229376,
+        "crc32": "50ca8f6e",
+        "sha1": "437df9ce1bb4bca48805ae4224319a5ed5d89baa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BDRand (FR) 3.32 (2014)(Nick Roberts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Nick Roberts",
+  "tags": [
+    "freeware"
+  ]
+}

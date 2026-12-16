@@ -1,0 +1,51 @@
+{
+  "id": "sarien",
+  "title": "Sarien",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Sarien (FR) 0.03 - 0.5.0 (2000)(David McEwen).zip",
+        "format": "zip",
+        "size": 142780,
+        "crc32": "f187051f",
+        "sha1": "0a06383eba9499da8d6360b8e2ab9f63d8580da0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sarien (FR) 0.03 - 0.5.0 (2000)(David McEwen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "David McEwen",
+  "tags": [
+    "freeware"
+  ]
+}

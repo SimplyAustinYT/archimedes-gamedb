@@ -1,0 +1,53 @@
+{
+  "id": "nuke-front-end",
+  "title": "Nuke (Front End)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Nuke"
+    ],
+    "dumps": [
+      {
+        "name": "Nuke - Front End (FR) 0.91b (2008)(Tony Hopstaken & Nat Queen).zip",
+        "format": "zip",
+        "size": 37702,
+        "crc32": "282781aa",
+        "sha1": "be399624e6c3f5bf5317440f3d14ce737051e50f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Nuke - Front End (FR) 0.91b (2008)(Tony Hopstaken & Nat Queen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Tony Hopstaken & Nat Queen",
+  "tags": [
+    "freeware"
+  ]
+}

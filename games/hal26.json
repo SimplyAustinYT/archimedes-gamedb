@@ -1,0 +1,67 @@
+{
+  "id": "hal26",
+  "title": "HAL26",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!System"
+    ],
+    "dumps": [
+      {
+        "name": "HAL26 (FR) 0.04 (2003)(Theo Markettos).zip",
+        "format": "zip",
+        "size": 21821,
+        "crc32": "4c97a246",
+        "sha1": "7ffdf2d723b7814fe266dd327f2ab11db2f6f1a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "HAL26 (FR) 0.06 (2003)(Theo Markettos).zip",
+        "format": "zip",
+        "size": 22773,
+        "crc32": "c92da0a3",
+        "sha1": "a58df73552c0eceefdbfe17e7d93d62cb022e3a6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HAL26 (FR) 0.04 (2003)(Theo Markettos).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Theo Markettos",
+  "tags": [
+    "freeware"
+  ]
+}

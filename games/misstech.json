@@ -1,0 +1,51 @@
+{
+  "id": "misstech",
+  "title": "MissTech",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MissTech"
+    ],
+    "dumps": [
+      {
+        "name": "MissTech (FR) 0.91 ()(ARM'S Tech).zip",
+        "format": "zip",
+        "size": 1412989,
+        "crc32": "f831b923",
+        "sha1": "a15e6478558f1f9c977547b95bfd4442ce350919",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MissTech (FR) 0.91 ()(ARM'S Tech).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "tags": [
+    "freeware"
+  ]
+}

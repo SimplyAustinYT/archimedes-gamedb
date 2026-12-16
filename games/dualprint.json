@@ -1,0 +1,49 @@
+{
+  "id": "dualprint",
+  "title": "DualPrint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DualPrint"
+    ],
+    "dumps": [
+      {
+        "name": "DualPrint 1.28 (1990)(Mark J Collier).zip",
+        "format": "zip",
+        "size": 10962,
+        "crc32": "73cd2a73",
+        "sha1": "55300121a27e3540bbc020bf8f3cbed594f412fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DualPrint 1.28 (1990)(Mark J Collier).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Mark J Collier"
+}

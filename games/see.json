@@ -1,0 +1,49 @@
+{
+  "id": "see",
+  "title": "See",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!See"
+    ],
+    "dumps": [
+      {
+        "name": "See (1996)(G C Wraith).zip",
+        "format": "zip",
+        "size": 22385,
+        "crc32": "11dd48e3",
+        "sha1": "0a44346af0213ac6b8bc513b50f08a60cf5401b8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: See (1996)(G C Wraith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "G C Wraith"
+}

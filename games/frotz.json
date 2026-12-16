@@ -1,0 +1,51 @@
+{
+  "id": "frotz",
+  "title": "Frotz",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Frotz"
+    ],
+    "dumps": [
+      {
+        "name": "Frotz (FR) 1.36-2.32 ()(Stefan Jokisch & Musus Umbra).zip",
+        "format": "zip",
+        "size": 282848,
+        "crc32": "553d49dd",
+        "sha1": "abaa4d05d0382fa4b0fb18f07f476cfee41277d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Frotz (FR) 1.36-2.32 ()(Stefan Jokisch & Musus Umbra).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

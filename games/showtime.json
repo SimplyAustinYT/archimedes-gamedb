@@ -1,0 +1,53 @@
+{
+  "id": "showtime",
+  "title": "ShowTime+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ShowTime+"
+    ],
+    "dumps": [
+      {
+        "name": "ShowTime+ (FR) 1.00 (2004)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 241814,
+        "crc32": "43703c8c",
+        "sha1": "a7aeb27999892caedab783650211532b9903d4e8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ShowTime+ (FR) 1.00 (2004)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

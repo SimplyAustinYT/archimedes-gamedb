@@ -1,0 +1,53 @@
+{
+  "id": "mimetype",
+  "title": "MimeType",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MimeType"
+    ],
+    "dumps": [
+      {
+        "name": "MimeType (FR) (2004)(Mark Hurchinson).zip",
+        "format": "zip",
+        "size": 2414,
+        "crc32": "17a380b7",
+        "sha1": "ed527dcd40b2295fe5c30a9871eacab05de42beb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MimeType (FR) (2004)(Mark Hurchinson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "Mark Hurchinson",
+  "tags": [
+    "freeware"
+  ]
+}

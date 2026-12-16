@@ -1,0 +1,49 @@
+{
+  "id": "dustbin-anon-datastore",
+  "title": "DustBin (Anon & Datastore)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DustBin"
+    ],
+    "dumps": [
+      {
+        "name": "DustBin 1.99 (1990)(Anon & Datastore).zip",
+        "format": "zip",
+        "size": 10592,
+        "crc32": "eef361c2",
+        "sha1": "8e4ce5cdbbb20662fb1ec0a1a63fc105fe2cfca6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DustBin 1.99 (1990)(Anon & Datastore).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Anon & Datastore"
+}

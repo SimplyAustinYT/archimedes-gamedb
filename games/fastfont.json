@@ -1,0 +1,49 @@
+{
+  "id": "fastfont",
+  "title": "FastFont",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FastFont"
+    ],
+    "dumps": [
+      {
+        "name": "FastFont 1.00 (1991)(Pop Mobility Freak).zip",
+        "format": "zip",
+        "size": 31596,
+        "crc32": "3b3305d5",
+        "sha1": "f5ddeb9453fa8604a6d11d8ab501199e95545abf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FastFont 1.00 (1991)(Pop Mobility Freak).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Pop Mobility Freak"
+}

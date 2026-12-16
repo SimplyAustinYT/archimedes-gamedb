@@ -1,0 +1,49 @@
+{
+  "id": "eval",
+  "title": "Eval",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Eval"
+    ],
+    "dumps": [
+      {
+        "name": "Eval 0.18 (1990)(Carl Declerck).zip",
+        "format": "zip",
+        "size": 8902,
+        "crc32": "7a9b7639",
+        "sha1": "36ffbb7f50875b37467fd43642a378cde1b31eb3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Eval 0.18 (1990)(Carl Declerck).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Carl Declerck"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "desktop-publisher",
+  "title": "Desktop Publisher",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Desktop Publisher 1.02 (1989)(Acorn Computers)(Example Disc).hfe",
+        "format": "hfe",
+        "size": 2063360,
+        "crc32": "4f4a1fab",
+        "sha1": "b1a9876c45486c2305bf27c3013605200dddf26c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Publisher 1.02 (1989)(Acorn Computers)(Program Disc).hfe",
+        "format": "hfe",
+        "size": 2063360,
+        "crc32": "68e34cca",
+        "sha1": "d5d2bc8779f8507c7dde0ae6b5f91be43284c8c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Publisher 1.02 (1989)(Acorn Computers)(Work Disc).hfe",
+        "format": "hfe",
+        "size": 2063360,
+        "crc32": "93556233",
+        "sha1": "7815313a49b485e8271995bd1438487615daa8c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Publisher 1.02 (1989)(GST Holdings).zip",
+        "format": "zip",
+        "size": 1091288,
+        "crc32": "777e9964",
+        "sha1": "38a71aea22f7a0db71d612555ff22e5b514ab4ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Desktop Publisher 1.02 (1989)(Acorn Computers)(Example Disc).hfe",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Acorn Computers"
+}

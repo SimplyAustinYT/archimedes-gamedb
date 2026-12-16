@@ -1,0 +1,53 @@
+{
+  "id": "currency",
+  "title": "Currency",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Currency"
+    ],
+    "dumps": [
+      {
+        "name": "Currency (FR) 1.11 (2021)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 147171,
+        "crc32": "05d94ab3",
+        "sha1": "6f095dcbb4beeae5adc8ce8030e43b8dfdba4fcc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Currency (FR) 1.11 (2021)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "wrfp",
+  "title": "WRFP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WFRP"
+    ],
+    "dumps": [
+      {
+        "name": "WRFP (FR) (1997)(Skullsoft).zip",
+        "format": "zip",
+        "size": 61911,
+        "crc32": "9e133e37",
+        "sha1": "46893a26a38bd0585c63441bab5bf32e6edcd5eb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WRFP (FR) (1997)(Skullsoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Skullsoft",
+  "tags": [
+    "freeware"
+  ]
+}

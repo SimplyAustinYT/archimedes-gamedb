@@ -1,0 +1,75 @@
+{
+  "id": "nfsclient",
+  "title": "NFSClient",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NFSClient"
+    ],
+    "dumps": [
+      {
+        "name": "NFSClient 1.17 (2.33k) (1998)(Ashdown Developments).zip",
+        "format": "zip",
+        "size": 49916,
+        "crc32": "ed07b58f",
+        "sha1": "a4671f947134158736fcf59027c4ff3365460fdb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NFSClient 1.17 (2.34t) (1998)(Ashdown Developments).zip",
+        "format": "zip",
+        "size": 47174,
+        "crc32": "a140ad89",
+        "sha1": "15ef82b7efb6682aecf5389af1da5b7fea8b452f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NFSClient 1.18 (2.44b) (1999)(Ashdown Developments).zip",
+        "format": "zip",
+        "size": 119921,
+        "crc32": "8a253efd",
+        "sha1": "80c28d2ef00132d0798471929b3b357fe9f238ef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NFSClient 1.17 (2.33k) (1998)(Ashdown Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Ashdown Developments"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "risc-os-3-80-sprites",
+  "title": "RISC OS 3.80 Sprites",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISC OS 3.80 Sprites (1998)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 91104,
+        "crc32": "4f89666a",
+        "sha1": "3dd80b64fae49cc6933751088830d9d3841e35c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RISC OS 3.80 Sprites (1998)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 1998,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "desktop-theme"
+  ]
+}

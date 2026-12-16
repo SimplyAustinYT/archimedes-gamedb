@@ -1,0 +1,67 @@
+{
+  "id": "yabu",
+  "title": "YABU",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!YABU"
+    ],
+    "dumps": [
+      {
+        "name": "YABU (FR) 1.05 (2002)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 44092,
+        "crc32": "3ffbb5d8",
+        "sha1": "6b631739b29483bc20d143bbcea45e49037093d4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "YABU (FR) 1.05 - Source Code (2002)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 22781,
+        "crc32": "7b58c9e0",
+        "sha1": "4596a1923c3b4531e1ec6ab1974b8802d4252f09",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: YABU (FR) 1.05 (2002)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

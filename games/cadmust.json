@@ -1,0 +1,49 @@
+{
+  "id": "cadmust",
+  "title": "CadMust",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CadMust"
+    ],
+    "dumps": [
+      {
+        "name": "CadMust 0.96 (1990)(Usarc Software Development).zip",
+        "format": "zip",
+        "size": 491028,
+        "crc32": "b0df9c15",
+        "sha1": "e335becc9767a8d72be55b40320899501467c019",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CadMust 0.96 (1990)(Usarc Software Development).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Usarc Software Development"
+}

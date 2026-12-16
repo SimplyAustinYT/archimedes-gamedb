@@ -1,0 +1,67 @@
+{
+  "id": "pale",
+  "title": "Pale",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Pale"
+    ],
+    "dumps": [
+      {
+        "name": "Pale (FR) Build 105 (2008)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 251714,
+        "crc32": "b960ad18",
+        "sha1": "d7b0e6befb9510658327219ef6d0d86bb85317b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Pale (FR) Build 105 - Source Code (2008)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 51085,
+        "crc32": "5e53eb1a",
+        "sha1": "bac244951eaa9a1f785c1a15e9405f7e05e37ee7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Pale (FR) Build 105 (2008)(Jeffrey Lee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Jeffrey Lee",
+  "tags": [
+    "freeware"
+  ]
+}

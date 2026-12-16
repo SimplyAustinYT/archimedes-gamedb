@@ -1,0 +1,193 @@
+{
+  "id": "wined",
+  "title": "WinEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WinEd"
+    ],
+    "dumps": [
+      {
+        "name": "WinEd (FR) 2.82 (1998)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 140265,
+        "crc32": "edcba840",
+        "sha1": "84cd2e567b19312334cd50084e6f14f60b02993f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 2.83 (1999)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 197694,
+        "crc32": "e60adb94",
+        "sha1": "fde6516722e2885475a4479dd5f67483d219b5d5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 2.84 (2000)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 105841,
+        "crc32": "91e30b43",
+        "sha1": "a125d3a6c0bff71e10a676bfcfb88d8eadc72158",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 2.87 (2003)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 144067,
+        "crc32": "4ecc2ad0",
+        "sha1": "46b3ce37176a3cd4b8a609ae7189211977ac327d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 2.87 - Source Code (2003)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 140503,
+        "crc32": "5864600b",
+        "sha1": "16acdc32be648e2958d2d4b4f02b2f5a1a74749e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 3.03 ()(Tony Houghton et al)(Requires RISC OS 4 or later).zip",
+        "format": "zip",
+        "size": 171897,
+        "crc32": "366a6994",
+        "sha1": "2db169ceb168d6a7258b206339367dfefdb2147c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 3.04 ()(Tony Houghton et al)(Requires RISC OS 4 or later).zip",
+        "format": "zip",
+        "size": 172106,
+        "crc32": "97492501",
+        "sha1": "d2e672a54a41d728392c6083f9a616436f3b85d6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 3.07 ()(Tony Houghton et al)(Requires RISC OS 4 or later).zip.zip",
+        "format": "zip",
+        "size": 174544,
+        "crc32": "5b3238ce",
+        "sha1": "33d9b4221e39c531216b7012f3d8bd83257373c6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 3.10 ()(Tony Houghton et al)(Requires RISC OS 4 or later).zip.zip",
+        "format": "zip",
+        "size": 182160,
+        "crc32": "dd5874a6",
+        "sha1": "a3b52b303dacffecb1116fd143b7e45645c79d60",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 3.20 ()(Tony Houghton et al)(Requires RISC OS 4 or later).zip.zip",
+        "format": "zip",
+        "size": 346757,
+        "crc32": "fff899a0",
+        "sha1": "3cdca2929dbec562a95f254da4dce95db2592137",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEd (FR) 3.26 (2000)(Tony Houghton & Adam Richardson & Steve Fryatt)(Requires RISC OS 4 or later).zip",
+        "format": "zip",
+        "size": 193628,
+        "crc32": "11179f0e",
+        "sha1": "738fec383e78ca5fc0a2d136ae2e457cc3f9ac0c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WinEd (FR) 2.82 (1998)(Tony Houghton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Tony Houghton",
+  "tags": [
+    "freeware"
+  ]
+}

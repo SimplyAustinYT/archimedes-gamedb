@@ -1,0 +1,53 @@
+{
+  "id": "aptracker",
+  "title": "APTracker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!APTracker"
+    ],
+    "dumps": [
+      {
+        "name": "AP Tracker (FR) 2.0 (1993)(Andrew Pepperell).zip",
+        "format": "zip",
+        "size": 251554,
+        "crc32": "7294eb78",
+        "sha1": "64314a1be9d4c5b748e818887eb72871bfc83e04",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AP Tracker (FR) 2.0 (1993)(Andrew Pepperell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Andrew Pepperell",
+  "tags": [
+    "freeware"
+  ]
+}

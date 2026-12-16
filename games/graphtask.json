@@ -1,0 +1,81 @@
+{
+  "id": "graphtask",
+  "title": "GraphTask",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GraphTask"
+    ],
+    "dumps": [
+      {
+        "name": "GraphTask (FR) 3.53 (1998)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 94351,
+        "crc32": "66d56ea5",
+        "sha1": "21ef6256503c9ac297ab722451a63496655e5978",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GraphTask (FR) 4.01 (2001)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 43797,
+        "crc32": "d5e81c31",
+        "sha1": "95fb8683a6bda5db64928b4756e4528df42f2b4e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GraphTask (FR) 4.04 (2021)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 101798,
+        "crc32": "18185e59",
+        "sha1": "783eb2b2628e41c94130d7b7bf8abe6eba092335",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GraphTask (FR) 3.53 (1998)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

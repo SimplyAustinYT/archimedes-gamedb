@@ -1,0 +1,53 @@
+{
+  "id": "countdown-chris-hall",
+  "title": "CountDown (Chris Hall)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CountDn"
+    ],
+    "dumps": [
+      {
+        "name": "CountDown (FR) 0.24  (2020)(Chris Hall).zip",
+        "format": "zip",
+        "size": 342702,
+        "crc32": "10c86b8b",
+        "sha1": "4aeb432884efd8284d582d601577f12b16c6d504",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CountDown (FR) 0.24  (2020)(Chris Hall).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Chris Hall",
+  "tags": [
+    "freeware"
+  ]
+}

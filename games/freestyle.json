@@ -1,0 +1,53 @@
+{
+  "id": "freestyle",
+  "title": "Freestyle",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Freestyle"
+    ],
+    "dumps": [
+      {
+        "name": "Freestyle (FR) (1997)(Kulture).zip",
+        "format": "zip",
+        "size": 1822799,
+        "crc32": "0153ae33",
+        "sha1": "3f48c822fc1bec6a37afc07463eb06fe9793ac00",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Freestyle (FR) (1997)(Kulture).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1997,
+  "publisher": "Kulture",
+  "tags": [
+    "freeware"
+  ]
+}

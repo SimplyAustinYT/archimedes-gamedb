@@ -1,0 +1,53 @@
+{
+  "id": "unhtml",
+  "title": "UnHTML",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!UnHTML"
+    ],
+    "dumps": [
+      {
+        "name": "UnHTML (FR) 1.19 (1997)(Mike Williams).zip",
+        "format": "zip",
+        "size": 20975,
+        "crc32": "211fc0b8",
+        "sha1": "f8c68a133e7f29414026e3646e704db4c5f5444c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: UnHTML (FR) 1.19 (1997)(Mike Williams).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Mike Williams",
+  "tags": [
+    "freeware"
+  ]
+}

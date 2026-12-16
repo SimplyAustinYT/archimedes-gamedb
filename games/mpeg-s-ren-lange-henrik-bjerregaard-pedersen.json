@@ -1,0 +1,53 @@
+{
+  "id": "mpeg-s-ren-lange-henrik-bjerregaard-pedersen",
+  "title": "MPEG (Søren Lange & Henrik Bjerregaard Pedersen)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MPEG"
+    ],
+    "dumps": [
+      {
+        "name": "MPEG (FR) 1.06 (1995)(Søren Lange & Henrik Bjerregaard Pedersen).zip",
+        "format": "zip",
+        "size": 103843,
+        "crc32": "48c2916a",
+        "sha1": "623eb9233c20a36275d9abbda35239c1fb5d0b79",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MPEG (FR) 1.06 (1995)(Søren Lange & Henrik Bjerregaard Pedersen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Søren Lange & Henrik Bjerregaard Pedersen",
+  "tags": [
+    "freeware"
+  ]
+}

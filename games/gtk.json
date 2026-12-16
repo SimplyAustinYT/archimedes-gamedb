@@ -1,0 +1,53 @@
+{
+  "id": "gtk",
+  "title": "GTK+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GTK"
+    ],
+    "dumps": [
+      {
+        "name": "GTK+ (FR) 1.32 (2001)(Paul F Johnson).zip",
+        "format": "zip",
+        "size": 1235583,
+        "crc32": "3baa2c0c",
+        "sha1": "d427bfc6841cda9c2ad93913826c9486dfa057fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GTK+ (FR) 1.32 (2001)(Paul F Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Paul F Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

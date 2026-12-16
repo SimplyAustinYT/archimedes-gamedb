@@ -1,0 +1,51 @@
+{
+  "id": "inform",
+  "title": "Inform",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Inform (FR) (1993)(Graham Nelson).zip",
+        "format": "zip",
+        "size": 126358,
+        "crc32": "3de67749",
+        "sha1": "4364f8d36df625c47dd5e94a652c32fd32a9d3ea",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Inform (FR) (1993)(Graham Nelson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Graham Nelson",
+  "tags": [
+    "freeware"
+  ]
+}

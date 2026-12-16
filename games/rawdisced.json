@@ -1,0 +1,53 @@
+{
+  "id": "rawdisced",
+  "title": "RawDiscEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RawDiscEd"
+    ],
+    "dumps": [
+      {
+        "name": "RawDiscEd (FR) 1.40 (1992)(Mike Gasbers).zip",
+        "format": "zip",
+        "size": 19974,
+        "crc32": "1870fa30",
+        "sha1": "c30a21c6299c2bef18d389fde850dab212d756a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RawDiscEd (FR) 1.40 (1992)(Mike Gasbers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Mike Gasbers",
+  "tags": [
+    "freeware"
+  ]
+}

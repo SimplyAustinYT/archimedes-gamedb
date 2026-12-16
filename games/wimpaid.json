@@ -1,0 +1,49 @@
+{
+  "id": "wimpaid",
+  "title": "WimpAid",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WimpAid"
+    ],
+    "dumps": [
+      {
+        "name": "WimpAid A1.1 (1990)(RISC User).zip",
+        "format": "zip",
+        "size": 8957,
+        "crc32": "bb62c829",
+        "sha1": "30358eeee796a3f5109e2739fef157c6d4f0aaae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WimpAid A1.1 (1990)(RISC User).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "RISC User"
+}

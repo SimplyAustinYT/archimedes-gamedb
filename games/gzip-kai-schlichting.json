@@ -1,0 +1,67 @@
+{
+  "id": "gzip-kai-schlichting",
+  "title": "gzip (Kai Schlichting)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Convert"
+    ],
+    "dumps": [
+      {
+        "name": "gzip (FR) 0.40 (1993)(Kai Schlicting).zip",
+        "format": "zip",
+        "size": 146625,
+        "crc32": "165e8a16",
+        "sha1": "960fa0df6b06d15481496dcfd831a0ca5d1b12ce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gzip (FR) 0.41p (1998)(Kai Schlicting & Jérôme Mathevet).zip",
+        "format": "zip",
+        "size": 137917,
+        "crc32": "9751f622",
+        "sha1": "529fd6a8891b330c20574dcdf606d617312641fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: gzip (FR) 0.40 (1993)(Kai Schlicting).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Kai Schlicting",
+  "tags": [
+    "freeware"
+  ]
+}

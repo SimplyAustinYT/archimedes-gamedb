@@ -1,0 +1,53 @@
+{
+  "id": "dlmlib",
+  "title": "DLMlib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DLMlib"
+    ],
+    "dumps": [
+      {
+        "name": "DLMlib (FR) (1999)(Keith Gaughan).zip",
+        "format": "zip",
+        "size": 63624,
+        "crc32": "95ecb68c",
+        "sha1": "9824068dd423394e48174db747bd700f5a7d7ebd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DLMlib (FR) (1999)(Keith Gaughan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Keith Gaughan",
+  "tags": [
+    "freeware"
+  ]
+}

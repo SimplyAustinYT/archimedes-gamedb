@@ -1,0 +1,79 @@
+{
+  "id": "povray",
+  "title": "Povray",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SetPaths"
+    ],
+    "dumps": [
+      {
+        "name": "Povray (FR) 3.00 ()().zip",
+        "format": "zip",
+        "size": 1080485,
+        "crc32": "34d54427",
+        "sha1": "6e9613d02e7c6df514adf849e5c33d43507c6ca2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Povray (FR) 3.00e ()(Andreas Schubert et al).zip",
+        "format": "zip",
+        "size": 605934,
+        "crc32": "c6345daa",
+        "sha1": "230d60c2efa3633dce209aca3646bb3c7b9b1926",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Povray (FR) 3.02 ()(Frank Wenmohs et al).zip",
+        "format": "zip",
+        "size": 1537167,
+        "crc32": "013cfa7e",
+        "sha1": "b7e4b5e4c2c998693f9a255f53e861fa8f482644",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Povray (FR) 3.00 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

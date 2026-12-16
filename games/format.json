@@ -1,0 +1,61 @@
+{
+  "id": "format",
+  "title": "Format",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Format"
+    ],
+    "dumps": [
+      {
+        "name": "Format 0.05 ()().zip",
+        "format": "zip",
+        "size": 7079,
+        "crc32": "6f80b1bb",
+        "sha1": "089f6a880a91e2ecfa7889a672ed2878cbfdd06c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Format+ (FR) 1.00 (2008)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 11522,
+        "crc32": "4f758cd5",
+        "sha1": "76be261f88711ae40eee5bb1d625283279811255",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Format 0.05 ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

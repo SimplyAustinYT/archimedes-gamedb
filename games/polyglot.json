@@ -1,0 +1,49 @@
+{
+  "id": "polyglot",
+  "title": "PolyGlot",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "PolyGlot 1.00 (1991)(Alan Wrigley).zip",
+        "format": "zip",
+        "size": 17516,
+        "crc32": "62f2de58",
+        "sha1": "b437c17fc9f9ef229ae28dff475c1dfc61a7fc96",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PolyGlot 1.00 (1991)(Alan Wrigley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Alan Wrigley"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "multistore",
+  "title": "MultiStore",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MSImport"
+    ],
+    "dumps": [
+      {
+        "name": "MultiStore 1.00 ()(Minerva).zip",
+        "format": "zip",
+        "size": 424638,
+        "crc32": "470f4ca1",
+        "sha1": "4d989f78864ca2db85325bda0021520d1d7a07ec",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MultiStore 1.00 ()(Minerva).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

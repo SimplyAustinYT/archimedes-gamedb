@@ -1,0 +1,81 @@
+{
+  "id": "cpuclock",
+  "title": "CPUClock",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "CPUClock (FR) 1.00 - Configure version (2012)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 14333,
+        "crc32": "173ac0c1",
+        "sha1": "e25c1359aab20fc82b94938ca957ffce09e9b575",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CPUClock (FR) 1.10 (2016)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 385957,
+        "crc32": "50143d69",
+        "sha1": "2e8e7fdf3cab3da965f0f53c8b132ae43a7d7df2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CPUClock (FR) 2.09 (2021)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 401334,
+        "crc32": "69534d2a",
+        "sha1": "d3f37bcb8da9bdb974ee1b0f1675f785146fc735",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CPUClock (FR) 1.00 - Configure version (2012)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

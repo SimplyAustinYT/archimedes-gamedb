@@ -1,0 +1,81 @@
+{
+  "id": "memphis",
+  "title": "Memphis",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Memphis"
+    ],
+    "dumps": [
+      {
+        "name": "Memphis (FR) 2.11 (1997)(BDB & NAS).zip",
+        "format": "zip",
+        "size": 40129,
+        "crc32": "07f60687",
+        "sha1": "572b8f648ff58ca8bde0bf4d390472d98a37fc33",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Memphis (FR) 2.12 (2001)(BDB & NAS).zip",
+        "format": "zip",
+        "size": 39917,
+        "crc32": "82c02d63",
+        "sha1": "489a3861b1acaf3bf45ec2de52e38ebc6b9fc0a4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Memphis (FR) 2.12 - Source Code (2001)(BDB & NAS).zip",
+        "format": "zip",
+        "size": 131691,
+        "crc32": "71af54bc",
+        "sha1": "57475f9f51ed10982debb2f205c2da290b523cce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Memphis (FR) 2.11 (1997)(BDB & NAS).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "BDB & NAS",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "calender-paul-f-johnson",
+  "title": "Calender (Paul F Johnson)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Calendar"
+    ],
+    "dumps": [
+      {
+        "name": "Calendar (FR) 1.20 (1997)(Paul F Johnson)(Requires WBModules).zip",
+        "format": "zip",
+        "size": 22398,
+        "crc32": "842a3ca9",
+        "sha1": "6b7fdee7f008fc975610ad5054dd6cd7565ef9d2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Calendar (FR) 1.20 (1997)(Paul F Johnson)(Requires WBModules).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Paul F Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

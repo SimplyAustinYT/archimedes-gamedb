@@ -1,0 +1,53 @@
+{
+  "id": "idefree",
+  "title": "IDEFree",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IDEFree"
+    ],
+    "dumps": [
+      {
+        "name": "IDEFree (FR) (1994)(Eli-Jean Leyssens).zip",
+        "format": "zip",
+        "size": 3346,
+        "crc32": "f8b843b2",
+        "sha1": "2d4f023446ea6bf8f246536006690a7bd103ea67",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IDEFree (FR) (1994)(Eli-Jean Leyssens).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Eli-Jean Leyssens",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": "impression-publisher",
+  "title": "Impression Publisher",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Impression Publisher (1995) (Computer Concepts) (Disk 2 of 7).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fee15cfe",
+        "sha1": "c973d1dd336a855babc1b7cf11409e338d2893d3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "Impression Publisher (1995) (Computer Concepts) (Disk 3 of 7).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "29191446",
+        "sha1": "da161aa8389ec207a7382cd29e3eaa487395c6ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 3
+      },
+      {
+        "name": "Impression Publisher (1995) (Computer Concepts) (Disk 4 of 7).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cd11897f",
+        "sha1": "f242d868254960440bc1ffb556efec04ab919d2e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 4
+      },
+      {
+        "name": "Impression Publisher (1995) (Computer Concepts) (Disk 5 of 7).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "14654503",
+        "sha1": "d771ef91148481030b30dfaa6df8c12e79b64719",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 5
+      },
+      {
+        "name": "Impression Publisher (1995) (Computer Concepts) (Disk 6 of 7).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "24e8b78a",
+        "sha1": "4a8f53f412b6b9438bd6e81ec667e417f87b4fde",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 6
+      },
+      {
+        "name": "Impression Publisher (1995) (Computer Concepts) (Disk 7 of 7).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fc53f057",
+        "sha1": "73c6079d0578622a9c018b7cba74133b2555e488",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 7
+      },
+      {
+        "name": "Impression Publisher (v4.01) (1995) (Computer Concepts) (Disk 1 of 7).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7818326c",
+        "sha1": "13ca60cbe4ce254e5a8c1d1b4915734643fc9534",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Impression Publisher (v4.09) (1996) (Computer Concepts) (Disk 1 of 7).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "39d7eabf",
+        "sha1": "a035db204b9b1aa7d8edbba3af63b44c701c061d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Impression Publisher 3.422Dev (1996) (Computer Concepts).zip",
+        "format": "zip",
+        "size": 785537,
+        "crc32": "8a60d0d0",
+        "sha1": "53a99357e2aa5bdef60ad9a76287dae2c3bf5050",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Impression Publisher 4.09 (1996) (Computer Concepts).zip",
+        "format": "zip",
+        "size": 3650320,
+        "crc32": "8da838e5",
+        "sha1": "28451c8d11e89e6f1e4b241473f380436b0b222d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Impression Publisher 4.13 (1996) (Computer Concepts).zip",
+        "format": "zip",
+        "size": 684855,
+        "crc32": "704543be",
+        "sha1": "d360e0b0652993db45b23c451b689de49ca6516a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Impression Publisher (1995) (Computer Concepts) (Disk 2 of 7).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995
+}

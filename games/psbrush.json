@@ -1,0 +1,53 @@
+{
+  "id": "psbrush",
+  "title": "PSBrush",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PSbrush"
+    ],
+    "dumps": [
+      {
+        "name": "PSBrush (FR) 0.30 (2002)(Chris at Vermillion Sands).zip",
+        "format": "zip",
+        "size": 157016,
+        "crc32": "3beb9bce",
+        "sha1": "ca7dca1a02b7787332808ae51db8c663cb76f62f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PSBrush (FR) 0.30 (2002)(Chris at Vermillion Sands).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Chris at Vermillion Sands",
+  "tags": [
+    "freeware"
+  ]
+}

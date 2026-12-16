@@ -1,0 +1,53 @@
+{
+  "id": "gbdk",
+  "title": "GBDK",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GBDK"
+    ],
+    "dumps": [
+      {
+        "name": "GBDK (FR) 1.1 (1997)(Paul Clifford et al).zip",
+        "format": "zip",
+        "size": 509489,
+        "crc32": "9f6186be",
+        "sha1": "1dfd8d628e4dc7388d2061b4c28ec039d1d1a847",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GBDK (FR) 1.1 (1997)(Paul Clifford et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Paul Clifford et al",
+  "tags": [
+    "freeware"
+  ]
+}

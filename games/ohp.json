@@ -1,0 +1,51 @@
+{
+  "id": "ohp",
+  "title": "OHP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "OHP 1.00 (1998)(Spacetech).iso.zip: OHP 1.00 (1998)(Spacetech).iso",
+        "format": "iso",
+        "size": 54585344,
+        "crc32": "d4a3c395",
+        "sha1": "8d79af2daea372a00c019ccc54301c8e68f03f61",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: OHP 1.00 (1998)(Spacetech).iso.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Spacetech",
+  "tags": [
+    "cd-rom"
+  ]
+}

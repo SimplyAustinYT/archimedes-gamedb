@@ -1,0 +1,81 @@
+{
+  "id": "ticker",
+  "title": "Ticker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Ticker"
+    ],
+    "dumps": [
+      {
+        "name": "Ticker (FR) 0.60 (2001)(Darren Salt).zip",
+        "format": "zip",
+        "size": 53980,
+        "crc32": "fe646087",
+        "sha1": "3f135c4683258ec634f232977fd8d3e4dc1fe2c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Ticker (FR) 0.86 (2007)(Darren Salt).zip",
+        "format": "zip",
+        "size": 93141,
+        "crc32": "a1c8ddfe",
+        "sha1": "428368c0e3765a0d02b04f750ef7aaf8fd268f42",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Ticker (FR) 0.86 - Source Code (2007)(Darren Salt).zip",
+        "format": "zip",
+        "size": 92312,
+        "crc32": "86280fa9",
+        "sha1": "06799c09d2f6ce3c804e70dab064ff84980e750c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Ticker (FR) 0.60 (2001)(Darren Salt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Darren Salt",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "autosketch",
+  "title": "AutoSketch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ASketch"
+    ],
+    "dumps": [
+      {
+        "name": "AutoSketch 1.0C (1988)(AutoDesk).zip",
+        "format": "zip",
+        "size": 805564,
+        "crc32": "1e2998ed",
+        "sha1": "6e8cefd3a373720fd5e3ae0d648431101284e0a3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AutoSketch 1.0C (1988)(AutoDesk).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1988,
+  "publisher": "AutoDesk"
+}

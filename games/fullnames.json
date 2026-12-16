@@ -1,0 +1,51 @@
+{
+  "id": "fullnames",
+  "title": "FullNames",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FNsetup"
+    ],
+    "dumps": [
+      {
+        "name": "FullNames (FR) 1.18 ()(Andrew Booker).zip",
+        "format": "zip",
+        "size": 80203,
+        "crc32": "c6fd15e4",
+        "sha1": "37fa80219180bda96581324e08caeedb1f9329f7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FullNames (FR) 1.18 ()(Andrew Booker).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

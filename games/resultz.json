@@ -1,0 +1,62 @@
+{
+  "id": "resultz",
+  "title": "Resultz",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Resultz"
+    ],
+    "dumps": [
+      {
+        "name": "Resultz 1.04 (1993)(Colton Software).zip",
+        "format": "zip",
+        "size": 480626,
+        "crc32": "91ed1bef",
+        "sha1": "0b5b99f58a29c5ede27447da144d0eb9eab30131",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Resultz 1.31-02 (1999)(Colton Software).zip",
+        "format": "zip",
+        "size": 1717516,
+        "crc32": "86c49a8f",
+        "sha1": "5ef20d15208c478fef1c465aac4595217de0774f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Resultz 1.04 (1993)(Colton Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Colton Software"
+}

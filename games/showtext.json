@@ -1,0 +1,53 @@
+{
+  "id": "showtext",
+  "title": "ShowText",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "ShowText (FR) 4.00 (1997)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 20742,
+        "crc32": "1a7c756e",
+        "sha1": "d76664d3b2c7d15fbe4e4a36010efbd7e5db4e1c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ShowText (FR) 4.00 (1997)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "freeware"
+  ]
+}

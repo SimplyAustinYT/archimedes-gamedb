@@ -1,0 +1,67 @@
+{
+  "id": "clicback",
+  "title": "Clicback",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ClicBack²"
+    ],
+    "dumps": [
+      {
+        "name": "Clicback (FR) 2.99 (1996)(Steve Spry).zip",
+        "format": "zip",
+        "size": 333601,
+        "crc32": "e5bffc42",
+        "sha1": "7f0d0e9f0448cceb52c859aadc309a0ffcb12171",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Clicback (FR) 2.997 (1997)(Steve Spry).zip",
+        "format": "zip",
+        "size": 283043,
+        "crc32": "c4703df5",
+        "sha1": "2e2e87e1ce475d880d5a1e9b91e9cc674b411ec4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Clicback (FR) 2.99 (1996)(Steve Spry).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Steve Spry",
+  "tags": [
+    "freeware"
+  ]
+}

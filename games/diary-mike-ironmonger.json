@@ -1,0 +1,60 @@
+{
+  "id": "diary-mike-ironmonger",
+  "title": "Diary (Mike Ironmonger)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Diary"
+    ],
+    "dumps": [
+      {
+        "name": "Diary 2.50 ()(Mike Ironmonger).zip",
+        "format": "zip",
+        "size": 7599,
+        "crc32": "2c9fca3f",
+        "sha1": "b945283d50f3ff29d6c3ee7bfff5e6a97551e9ce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Diary 2.51 ()().zip",
+        "format": "zip",
+        "size": 13785,
+        "crc32": "8aa96de7",
+        "sha1": "d13296a067d2ef7b492af41024131bcdc7fe9b13",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Diary 2.50 ()(Mike Ironmonger).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

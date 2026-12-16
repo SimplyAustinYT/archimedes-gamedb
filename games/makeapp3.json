@@ -1,0 +1,53 @@
+{
+  "id": "makeapp3",
+  "title": "MakeApp3",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MakeApp3"
+    ],
+    "dumps": [
+      {
+        "name": "MakeApp3 (FR) 1.20 (1998)(Dick Alstein & Rob Kendrick).zip",
+        "format": "zip",
+        "size": 11689,
+        "crc32": "b8e8b456",
+        "sha1": "276c1cd7675c4e0d26edd03556077dc54a2b1f77",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeApp3 (FR) 1.20 (1998)(Dick Alstein & Rob Kendrick).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Dick Alstein & Rob Kendrick",
+  "tags": [
+    "freeware"
+  ]
+}

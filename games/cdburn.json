@@ -1,0 +1,62 @@
+{
+  "id": "cdburn",
+  "title": "CDBurn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CDBurn"
+    ],
+    "dumps": [
+      {
+        "name": "CDBurn 1.58B4 (2001)(Steffen Huber for Warm Silence Software).zip",
+        "format": "zip",
+        "size": 554953,
+        "crc32": "78f17810",
+        "sha1": "d5cdf10793a4c54560eac3a703aa4f816fb6c824",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CDBurn 1.59B9 (2004)(Steffen Huber for Warm Silence Software).zip",
+        "format": "zip",
+        "size": 644355,
+        "crc32": "f7710ee0",
+        "sha1": "a5ea24330f9b732021521f27a40e2cbf94cf976d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CDBurn 1.58B4 (2001)(Steffen Huber for Warm Silence Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Steffen Huber for Warm Silence Software"
+}

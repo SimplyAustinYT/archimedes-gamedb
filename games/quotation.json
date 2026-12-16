@@ -1,0 +1,52 @@
+{
+  "id": "quotation",
+  "title": "Quotation",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Quotation"
+    ],
+    "dumps": [
+      {
+        "name": "Quotation 1.00 (1991)(Roger Spooner).zip",
+        "format": "zip",
+        "size": 27797,
+        "crc32": "8888f216",
+        "sha1": "49e2b723ff09ff44bee9f0d54df01c0a218ea043",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Quotation 1.00 (1991)(Roger Spooner).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Roger Spooner",
+  "tags": [
+    "novelty"
+  ]
+}

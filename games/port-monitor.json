@@ -1,0 +1,49 @@
+{
+  "id": "port-monitor",
+  "title": "Port Monitor",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PortMon"
+    ],
+    "dumps": [
+      {
+        "name": "Port Monitor 1.1 (1995)(Musbury Consultants).zip",
+        "format": "zip",
+        "size": 8301,
+        "crc32": "5929f879",
+        "sha1": "87365737ee8d5ac1ea3daac43ae95a7fd370a784",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Port Monitor 1.1 (1995)(Musbury Consultants).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Musbury Consultants"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "palmaker",
+  "title": "PalMaker",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PalMaker"
+    ],
+    "dumps": [
+      {
+        "name": "PalMaker (FR) 1.02 (2003)(Richar Goodwin).zip",
+        "format": "zip",
+        "size": 225348,
+        "crc32": "4f728fd4",
+        "sha1": "0beaddef8f7cf8dda6004e27a490977f8dbdaa1a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PalMaker (FR) 1.02 (2003)(Richar Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Richar Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

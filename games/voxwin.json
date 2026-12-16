@@ -1,0 +1,53 @@
+{
+  "id": "voxwin",
+  "title": "VoxWin",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!voxwin"
+    ],
+    "dumps": [
+      {
+        "name": "VoxWin (FR) 1.05 (1997)(J R Peterzon).zip",
+        "format": "zip",
+        "size": 255837,
+        "crc32": "ef850918",
+        "sha1": "9e0bedbdf7e058cff08e21f9f2dd41b3367d12ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VoxWin (FR) 1.05 (1997)(J R Peterzon).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1997,
+  "publisher": "J R Peterzon",
+  "tags": [
+    "freeware"
+  ]
+}

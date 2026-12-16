@@ -1,0 +1,53 @@
+{
+  "id": "ircmacro",
+  "title": "IRCMacro",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IRCMacro"
+    ],
+    "dumps": [
+      {
+        "name": "IRCMacro (FR) 1.00β (1996)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 13717,
+        "crc32": "b1463e88",
+        "sha1": "37810287d812a3a57004c6fa2b15bd1e26497b17",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IRCMacro (FR) 1.00β (1996)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

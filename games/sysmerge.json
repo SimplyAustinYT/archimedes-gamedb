@@ -1,0 +1,53 @@
+{
+  "id": "sysmerge",
+  "title": "SysMerge+",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SysMerge+"
+    ],
+    "dumps": [
+      {
+        "name": "SysMerge+ (FR) 1.00 (1997)(David Thomas).zip",
+        "format": "zip",
+        "size": 11113,
+        "crc32": "f654b073",
+        "sha1": "864bc564a90081a008254b4225cda5aed3aff86d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SysMerge+ (FR) 1.00 (1997)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

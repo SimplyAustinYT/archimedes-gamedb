@@ -1,0 +1,53 @@
+{
+  "id": "bbcfiles",
+  "title": "BBCFiles",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BBCFiles"
+    ],
+    "dumps": [
+      {
+        "name": "BBCFiles (FR) 0.44 (2004)(James Lampard).zip",
+        "format": "zip",
+        "size": 212439,
+        "crc32": "3b0e903f",
+        "sha1": "d01a105a37118ae4656dd723347880699feecf5a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BBCFiles (FR) 0.44 (2004)(James Lampard).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "James Lampard",
+  "tags": [
+    "freeware"
+  ]
+}

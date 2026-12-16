@@ -1,0 +1,49 @@
+{
+  "id": "power-tec-generic-fs-manager",
+  "title": "Power-Tec Generic FS Manager",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Powermgr"
+    ],
+    "dumps": [
+      {
+        "name": "Power-Tec Generic FS Manager 1.92 (1999)(Allsystems).zip",
+        "format": "zip",
+        "size": 98785,
+        "crc32": "3822ca3b",
+        "sha1": "255d9335599ec6422701a46dbfae37be64462c41",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Power-Tec Generic FS Manager 1.92 (1999)(Allsystems).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Allsystems"
+}

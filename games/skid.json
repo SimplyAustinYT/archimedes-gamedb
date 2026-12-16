@@ -1,0 +1,54 @@
+{
+  "id": "skid",
+  "title": "Skid",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Skid"
+    ],
+    "dumps": [
+      {
+        "name": "Skid (FR) 1.00 (1995)(Jonathan Hunt).zip",
+        "format": "zip",
+        "size": 1876,
+        "crc32": "41c48c46",
+        "sha1": "885f4617ea9e0e8f3627ce309da8d71b42d5723e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Skid (FR) 1.00 (1995)(Jonathan Hunt).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Jonathan Hunt",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

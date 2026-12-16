@@ -1,0 +1,53 @@
+{
+  "id": "rename-f",
+  "title": "Rename F",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Rename F"
+    ],
+    "dumps": [
+      {
+        "name": "Rename F (FR) 1.20 (1996)(Stuart Marshall).zip",
+        "format": "zip",
+        "size": 14355,
+        "crc32": "7e6c1c0f",
+        "sha1": "8664601b34405f19943fafaa1f749bac7e5833d3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Rename F (FR) 1.20 (1996)(Stuart Marshall).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Stuart Marshall",
+  "tags": [
+    "freeware"
+  ]
+}

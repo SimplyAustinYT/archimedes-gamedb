@@ -1,0 +1,49 @@
+{
+  "id": "showtemp3",
+  "title": "ShowTemp3",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ShowTemp3"
+    ],
+    "dumps": [
+      {
+        "name": "ShowTemp3 1.00 (1993)(A R Miskin).zip",
+        "format": "zip",
+        "size": 5406,
+        "crc32": "900310ca",
+        "sha1": "335ee3240f7ae7541f712d06300182d5e3498939",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ShowTemp3 1.00 (1993)(A R Miskin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "A R Miskin"
+}

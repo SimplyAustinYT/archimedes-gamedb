@@ -1,0 +1,67 @@
+{
+  "id": "drawlots",
+  "title": "DrawLots",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawLots"
+    ],
+    "dumps": [
+      {
+        "name": "DrawLots (FR) 2.00 (1992)(Rosemary Miskin).zip",
+        "format": "zip",
+        "size": 20386,
+        "crc32": "c960ba7b",
+        "sha1": "1685fcbbb8627c75cc5a2b1efd2d193ea1f9ddda",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DrawLots (FR) 2.13 (1995)(A R Miskin).zip",
+        "format": "zip",
+        "size": 17512,
+        "crc32": "6cf7496a",
+        "sha1": "b5a702dd14b22fd32df1589570c6eb2cceb0bd27",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawLots (FR) 2.00 (1992)(Rosemary Miskin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Rosemary Miskin",
+  "tags": [
+    "freeware"
+  ]
+}

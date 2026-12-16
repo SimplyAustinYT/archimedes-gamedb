@@ -1,0 +1,60 @@
+{
+  "id": "blitz-ide",
+  "title": "Blitz IDE",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IDEFormat"
+    ],
+    "dumps": [
+      {
+        "name": "Blitz IDE - IDE Formatter ()().zip",
+        "format": "zip",
+        "size": 29544,
+        "crc32": "997f9abb",
+        "sha1": "5426b80c9dca0d4c810f43d3e428678cddf1a88e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Blitz IDE - User Guide ()().zip",
+        "format": "zip",
+        "size": 39278,
+        "crc32": "f710b6f5",
+        "sha1": "25c5afb3e2b562b345cea0b7406eecf50adb2f39",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Blitz IDE - IDE Formatter ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

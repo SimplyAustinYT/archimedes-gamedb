@@ -1,0 +1,51 @@
+{
+  "id": "mouse-david-spence",
+  "title": "Mouse (David Spence)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Mouse"
+    ],
+    "dumps": [
+      {
+        "name": "Mouse (FR) 2.56 ()(David Spence).zip",
+        "format": "zip",
+        "size": 3639,
+        "crc32": "742a9e4b",
+        "sha1": "732be34932122a569c706c9cb566e3dc55c3b8f0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mouse (FR) 2.56 ()(David Spence).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "fontfix-david-pilling",
+  "title": "FontFix (David Pilling)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "FontFix (FR) 0.07 (2004)(David Pilling).zip",
+        "format": "zip",
+        "size": 2047,
+        "crc32": "0ca3f987",
+        "sha1": "0077206ce805ab7bdb0ef350301feb57bc46e6cc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontFix (FR) 0.07 (2004)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

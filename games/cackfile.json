@@ -1,0 +1,67 @@
+{
+  "id": "cackfile",
+  "title": "Cackfile",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CackFile"
+    ],
+    "dumps": [
+      {
+        "name": "Cackfile (FR) 0.02 (2001)(Jon Ribbens & Richard Butler).zip",
+        "format": "zip",
+        "size": 5054,
+        "crc32": "34618766",
+        "sha1": "e90596a9439969985bfafab26d0992a4208e3dc5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Cackfile (FR) 0.02 - Source Code (2001)(Jon Ribbens & Richard Butler).zip",
+        "format": "zip",
+        "size": 6220,
+        "crc32": "571c8018",
+        "sha1": "a493389edd716f60e00b22f67457d39fc4492082",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cackfile (FR) 0.02 (2001)(Jon Ribbens & Richard Butler).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Jon Ribbens & Richard Butler",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "minidisc",
+  "title": "MiniDisc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MiniDisc"
+    ],
+    "dumps": [
+      {
+        "name": "MiniDisc (FR) 0.60b3 (2003)(Jamie Temple).zip",
+        "format": "zip",
+        "size": 522962,
+        "crc32": "a547d211",
+        "sha1": "976394146f1c62b95a047b69b18c732bb0629185",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MiniDisc (FR) 0.61b (2003)(Jamie Temple).zip",
+        "format": "zip",
+        "size": 530995,
+        "crc32": "f601f55a",
+        "sha1": "74693f2ec0a1ad880eb3f0ec50936204fd3fe9c1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MiniDisc (FR) 0.60b3 (2003)(Jamie Temple).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Jamie Temple",
+  "tags": [
+    "freeware"
+  ]
+}

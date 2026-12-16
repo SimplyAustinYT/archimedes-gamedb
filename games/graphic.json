@@ -1,0 +1,53 @@
+{
+  "id": "graphic",
+  "title": "Graphic",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Graphic"
+    ],
+    "dumps": [
+      {
+        "name": "Graphic (FR) 1.02 (1996)(Alexander T Smith et al).zip",
+        "format": "zip",
+        "size": 87012,
+        "crc32": "c35e74ef",
+        "sha1": "ad75b13c7f70ed195ada14fdb7b582c1a633ea97",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Graphic (FR) 1.02 (1996)(Alexander T Smith et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Alexander T Smith et al",
+  "tags": [
+    "freeware"
+  ]
+}

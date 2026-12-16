@@ -1,0 +1,53 @@
+{
+  "id": "strongcache",
+  "title": "StrongCache",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StrngCche"
+    ],
+    "dumps": [
+      {
+        "name": "StrongCache (FR) 1.00 (1996)(Spidersoft).zip",
+        "format": "zip",
+        "size": 3483,
+        "crc32": "c1b92d98",
+        "sha1": "80ac20b638674ef1ca26f2eb8017dca8adb1c9d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StrongCache (FR) 1.00 (1996)(Spidersoft).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Spidersoft",
+  "tags": [
+    "freeware"
+  ]
+}

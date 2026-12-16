@@ -1,0 +1,49 @@
+{
+  "id": "cron",
+  "title": "Cron",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cron"
+    ],
+    "dumps": [
+      {
+        "name": "Cron 1.15 (1994)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 9441,
+        "crc32": "dd20b5c2",
+        "sha1": "0a64a3b8c2e9b3fd484cd3b2decbe6dff9b002b1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cron 1.15 (1994)(Thomas Olsson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Thomas Olsson"
+}

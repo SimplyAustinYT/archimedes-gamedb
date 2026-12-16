@@ -1,0 +1,53 @@
+{
+  "id": "configure-plugins",
+  "title": "Configure Plugins",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "Configure Plugins (FR) 1.02 (2007)(Alex Waugh)(Requires RISC OS 4 or 5).zip",
+        "format": "zip",
+        "size": 9892,
+        "crc32": "5ad217d8",
+        "sha1": "45cd47e33c4f52c9d1686bff3ef835e0c81dbdc5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Configure Plugins (FR) 1.02 (2007)(Alex Waugh)(Requires RISC OS 4 or 5).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

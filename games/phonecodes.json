@@ -1,0 +1,49 @@
+{
+  "id": "phonecodes",
+  "title": "PhoneCodes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PhoneCode"
+    ],
+    "dumps": [
+      {
+        "name": "PhoneCodes 1.00 (1990)(Data Store).zip",
+        "format": "zip",
+        "size": 86829,
+        "crc32": "26b5af8e",
+        "sha1": "20036926d4e915d07d5c26cbc72a1069eed59e93",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PhoneCodes 1.00 (1990)(Data Store).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Data Store"
+}

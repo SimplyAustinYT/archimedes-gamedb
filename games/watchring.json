@@ -1,0 +1,53 @@
+{
+  "id": "watchring",
+  "title": "WatchRing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WatchRing"
+    ],
+    "dumps": [
+      {
+        "name": "WatchRing (FR) 2.10 (1997)(Rick Hudson).zip",
+        "format": "zip",
+        "size": 11917,
+        "crc32": "5616ea25",
+        "sha1": "878f0246b352b528cd874c7acddc163c94ed59ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WatchRing (FR) 2.10 (1997)(Rick Hudson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Rick Hudson",
+  "tags": [
+    "freeware"
+  ]
+}

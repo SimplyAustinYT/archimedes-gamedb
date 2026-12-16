@@ -1,0 +1,53 @@
+{
+  "id": "phoebe-non-official",
+  "title": "Phoebe (non-official)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Install"
+    ],
+    "dumps": [
+      {
+        "name": "Phoebe (non-official) (FR) (1998)().zip",
+        "format": "zip",
+        "size": 2571,
+        "crc32": "395f66dc",
+        "sha1": "5cc033fc7c81ef39d96dacccd1ca4c3e0bd20b9b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Phoebe (non-official) (FR) (1998)().zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 1998,
+  "tags": [
+    "desktop-theme",
+    "freeware"
+  ]
+}

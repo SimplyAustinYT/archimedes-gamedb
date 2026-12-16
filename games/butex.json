@@ -1,0 +1,53 @@
+{
+  "id": "butex",
+  "title": "BuTeX",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "BuTeX (FR) 0.52 (2004)(The Flying Pig)(Requires ButtonBar).zip",
+        "format": "zip",
+        "size": 35243,
+        "crc32": "decb0e1b",
+        "sha1": "0282e516ea0c040c2f6641b4bd5ef0ade9124129",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BuTeX (FR) 0.52 (2004)(The Flying Pig)(Requires ButtonBar).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "awviewer",
+  "title": "AWViewer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AWViewer"
+    ],
+    "dumps": [
+      {
+        "name": "AWViewer (FR) 1.110 (1993)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 105981,
+        "crc32": "e7da8255",
+        "sha1": "ca6c38af239155cf50571d34892a98557c5b8088",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AWViewer (FR) 1.21 (1994)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 105996,
+        "crc32": "1b4ca8e2",
+        "sha1": "dfe8d751b18fba2a5de84187ca3f79c6e932631a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AWViewer (FR) 1.51b (2002)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 147972,
+        "crc32": "db8ce903",
+        "sha1": "7c7012ad3e5be374edeed4ade882c5bee72f5f52",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AWViewer (FR) 2.18 (2018)(Computer Concepts & Martin Wuerthner).zip",
+        "format": "zip",
+        "size": 282881,
+        "crc32": "76c59492",
+        "sha1": "a8ae67bad50dcc2718d65632a494164e64d5f0f9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AWViewer (FR) 1.110 (1993)(Computer Concepts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Computer Concepts",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -52,6 +52,59 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Ovation (FR) 1.50 (2015) (Rick Murray).zip",
+        "format": "zip",
+        "size": 348655,
+        "crc32": "770e78b2",
+        "sha1": "c3f7a616062ce3be920a8fbd06e94c042c5371a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Ovation 1.22D (1990) (Beebug).zip",
+        "format": "zip",
+        "size": 414442,
+        "crc32": "aacfa32f",
+        "sha1": "36efa534769f8cce6c2ee5d942b15b761178566a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Ovation 1.42S (1994) (RISC Developments).zip",
+        "format": "zip",
+        "size": 465807,
+        "crc32": "43256442",
+        "sha1": "4f51cc531d250450b552e7440da2200d2f9189af",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Ovation 1.48S (2000) (APDL & ProAction).zip",
+        "format": "zip",
+        "size": 498258,
+        "crc32": "5a84119a",
+        "sha1": "12fef163db629eb25a912f332972d07a60520136",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -60,6 +113,10 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

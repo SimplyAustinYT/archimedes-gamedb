@@ -1,0 +1,45 @@
+{
+  "id": "through-the-dragon-s-eye",
+  "title": "Through the Dragon's Eye",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Through the Dragon's Eye ()(Longman Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cf76e3f0",
+        "sha1": "2f993c897e37d590c908c9c897a971dabc4eae7b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Through the Dragon's Eye ()(Longman Logotron).adf",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational"
+}

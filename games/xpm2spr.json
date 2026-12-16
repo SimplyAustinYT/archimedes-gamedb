@@ -1,0 +1,51 @@
+{
+  "id": "xpm2spr",
+  "title": "xpm2spr",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "xpm2spr (FR) 1.03 (2002)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 3549,
+        "crc32": "5b66f165",
+        "sha1": "52859fcf693678407d4857df8b45b08b68fd068d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: xpm2spr (FR) 1.03 (2002)(Stefan Bellon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Stefan Bellon",
+  "tags": [
+    "freeware"
+  ]
+}

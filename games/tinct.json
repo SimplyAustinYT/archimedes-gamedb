@@ -1,0 +1,66 @@
+{
+  "id": "tinct",
+  "title": "Tinct",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SysMerge"
+    ],
+    "dumps": [
+      {
+        "name": "Tinct (FR) 0.13 (2005)().zip",
+        "format": "zip",
+        "size": 13852,
+        "crc32": "1ea7b57b",
+        "sha1": "1bc1b6db2dbdaa2d267cbcc4a36ef0eadde00196",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Tinct (FR) 0.14 (2009)().zip",
+        "format": "zip",
+        "size": 13061,
+        "crc32": "e38a5c28",
+        "sha1": "05d6d014df999e4c8972115d4c6f32e25a4f652a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tinct (FR) 0.13 (2005)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "tags": [
+    "freeware"
+  ]
+}

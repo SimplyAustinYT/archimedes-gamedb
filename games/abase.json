@@ -1,0 +1,53 @@
+{
+  "id": "abase",
+  "title": "Abase",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ABase"
+    ],
+    "dumps": [
+      {
+        "name": "Abase (FR) 2.40 (1995)(David Spence).zip",
+        "format": "zip",
+        "size": 6143,
+        "crc32": "68326e8c",
+        "sha1": "13f7a8b23e8457f510cb77ed577a2b0ad2e9af16",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Abase (FR) 2.40 (1995)(David Spence).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "David Spence",
+  "tags": [
+    "freeware"
+  ]
+}

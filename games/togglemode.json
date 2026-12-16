@@ -1,0 +1,67 @@
+{
+  "id": "togglemode",
+  "title": "ToggleMode",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "ToggleMode (FR) 1.11 (2000)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 2761,
+        "crc32": "03f9e613",
+        "sha1": "85603f82d3bdea03aab6af32129de2160b5bee39",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ToggleMode (FR) 2.00 (2000)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 3703,
+        "crc32": "8f0143c6",
+        "sha1": "0c760476dcd3acecf588450b0d7a06f1100bb567",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ToggleMode (FR) 1.11 (2000)(Tony Houghton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Tony Houghton",
+  "tags": [
+    "freeware"
+  ]
+}

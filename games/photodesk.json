@@ -52,6 +52,33 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Photodesk 1.20 (1994)(Spacetech).zip",
+        "format": "zip",
+        "size": 1085848,
+        "crc32": "5d8577f5",
+        "sha1": "3bf96daac5450446c3c9bcb1cd9821670bd680ef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Photodesk 3.04 (2000)(Photodesk Ltd).iso.zip: Photodesk 3.04 (2000)(Photodesk Ltd).iso",
+        "format": "iso",
+        "size": 8939520,
+        "crc32": "ed6d00a0",
+        "sha1": "52b81bd5ea3713a7b9562100dcbdb740dcbf7025",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
       }
     ]
   },
@@ -60,6 +87,10 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

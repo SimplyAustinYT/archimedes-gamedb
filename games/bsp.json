@@ -1,0 +1,53 @@
+{
+  "id": "bsp",
+  "title": "BSP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BSP"
+    ],
+    "dumps": [
+      {
+        "name": "BSP (FR) 5.3 (2010)(Colin Reed & Lee Killough & Christopher Bazley).zip",
+        "format": "zip",
+        "size": 68619,
+        "crc32": "7d06ddae",
+        "sha1": "82074e96b56c342b3b54f9cb1fccf301a3c65058",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BSP (FR) 5.3 (2010)(Colin Reed & Lee Killough & Christopher Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2010,
+  "publisher": "Colin Reed & Lee Killough & Christopher Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "clockcalc",
+  "title": "ClockCalc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ClockCalc"
+    ],
+    "dumps": [
+      {
+        "name": "ClockCalc ()(Daniel Wagenaar).zip",
+        "format": "zip",
+        "size": 3854,
+        "crc32": "e805d43c",
+        "sha1": "c6fcef9e49f46f373cdcb8fab961dffab35a9b26",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ClockCalc ()(Daniel Wagenaar).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

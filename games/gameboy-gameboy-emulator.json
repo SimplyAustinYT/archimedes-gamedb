@@ -1,0 +1,93 @@
+{
+  "id": "gameboy-gameboy-emulator",
+  "title": "Gameboy (Gameboy emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Gameboy"
+    ],
+    "dumps": [
+      {
+        "name": "Gameboy (FR) - Unknown SA patch ()().zip",
+        "format": "zip",
+        "size": 6470,
+        "crc32": "e258b223",
+        "sha1": "99917256d6ea0e92e674d91cbc2f91ae9bbaa4ae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Gameboy (FR) 0.47 (1996)(Purple Monchichi).zip",
+        "format": "zip",
+        "size": 44422,
+        "crc32": "83b593d5",
+        "sha1": "830ae391ead8478fbdcdfd31423e7ad048ea1ca5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Gameboy (FR) 0.56 (1996)(Purple Monchichi).zip",
+        "format": "zip",
+        "size": 43913,
+        "crc32": "a41355d4",
+        "sha1": "7d8bd8f25493e59c8b7c57be557369c1bb163abd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Gameboy (FR) 0.57 (1997)(Purple Monchichi).zip",
+        "format": "zip",
+        "size": 44068,
+        "crc32": "7200e4a8",
+        "sha1": "73f16055fe9df15507d1f6cfb6d1784a229eadaa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Gameboy (FR) - Unknown SA patch ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

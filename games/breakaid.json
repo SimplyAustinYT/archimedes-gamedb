@@ -1,0 +1,81 @@
+{
+  "id": "breakaid",
+  "title": "BreakAid",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "BreakAid (FR) 0.01 (2016)(Rick Murray)(32bit only).zip",
+        "format": "zip",
+        "size": 10674,
+        "crc32": "6b154d80",
+        "sha1": "cfa10777996270bb748c2ed805b680845633ff4c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BreakAid (FR) 0.01 - User Guide (2016)(Rick Murray).epub",
+        "format": "epub",
+        "size": 217060,
+        "crc32": "f71bed9e",
+        "sha1": "726027f37ff83184164ec99d2107eeda66bea655",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BreakAid (FR) 0.01 - User Guide (2016)(Rick Murray).mobi",
+        "format": "mobi",
+        "size": 279011,
+        "crc32": "d39e90b8",
+        "sha1": "fb90666f8a36766cac39af70970cace14c29220b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BreakAid (FR) 0.01 (2016)(Rick Murray)(32bit only).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2016,
+  "publisher": "Rick Murray",
+  "tags": [
+    "freeware"
+  ]
+}

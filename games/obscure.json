@@ -1,0 +1,53 @@
+{
+  "id": "obscure",
+  "title": "Obscure",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!obscure"
+    ],
+    "dumps": [
+      {
+        "name": "Obscure (FR) 2 (1992)(MUFTI).zip",
+        "format": "zip",
+        "size": 8765,
+        "crc32": "a17fad92",
+        "sha1": "ffbff792ed5413246a5e9cae684ab09011fe6793",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Obscure (FR) 2 (1992)(MUFTI).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "MUFTI",
+  "tags": [
+    "freeware"
+  ]
+}

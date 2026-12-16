@@ -1,0 +1,50 @@
+{
+  "id": "drawflag",
+  "title": "DrawFlag",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "DrawFlag (FR) ()().zip",
+        "format": "zip",
+        "size": 51129,
+        "crc32": "59180b29",
+        "sha1": "fbbec48c91adb727d9e5e59fdc3fda087fee8b62",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawFlag (FR) ()().zip",
+      "url": "https://arcarc.nl/clipart.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "clip-art",
+    "freeware"
+  ]
+}

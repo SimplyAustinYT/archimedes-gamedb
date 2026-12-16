@@ -1,0 +1,62 @@
+{
+  "id": "cabriolet",
+  "title": "Cabriolet",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cabriolet"
+    ],
+    "dumps": [
+      {
+        "name": "Cabriolet 2.00B (1997)(Michael Borchereds & Anne Borcherds).zip",
+        "format": "zip",
+        "size": 83564,
+        "crc32": "8d41d65b",
+        "sha1": "ade5747d92447cb5f39a6135db47f13876c435e1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Cabriolet 2.51 (2001)(Icon Technology).zip",
+        "format": "zip",
+        "size": 192593,
+        "crc32": "11cbcc72",
+        "sha1": "0efe0854be3d2497dd8ab97c992a32e81aefeb39",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cabriolet 2.00B (1997)(Michael Borchereds & Anne Borcherds).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Michael Borchereds & Anne Borcherds"
+}

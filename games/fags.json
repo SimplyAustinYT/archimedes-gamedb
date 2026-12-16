@@ -1,0 +1,52 @@
+{
+  "id": "fags",
+  "title": "Fags",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fags"
+    ],
+    "dumps": [
+      {
+        "name": "Fags (FR) ()().zip",
+        "format": "zip",
+        "size": 4001,
+        "crc32": "02e22938",
+        "sha1": "fe09cf8dba318ad0123e2664bdcb02052cfbf6f6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fags (FR) ()().zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

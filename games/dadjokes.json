@@ -1,0 +1,54 @@
+{
+  "id": "dadjokes",
+  "title": "DadJokes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DadJokes"
+    ],
+    "dumps": [
+      {
+        "name": "DadJokes (FR) 1.01 (2019)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 100413,
+        "crc32": "901ca226",
+        "sha1": "7eaca3b47a6ddaf6f4803874865c01da8ec96aea",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DadJokes (FR) 1.01 (2019)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2019,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

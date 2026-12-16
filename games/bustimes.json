@@ -1,0 +1,53 @@
+{
+  "id": "bustimes",
+  "title": "BusTimes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BusTimes"
+    ],
+    "dumps": [
+      {
+        "name": "BusTimes (FR) 1.18 (2021)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 379427,
+        "crc32": "ed0cff2b",
+        "sha1": "8d938574eee318ef66ae7bfdabf96518d7e23210",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BusTimes (FR) 1.18 (2021)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

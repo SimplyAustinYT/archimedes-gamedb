@@ -1,0 +1,53 @@
+{
+  "id": "freshen",
+  "title": "Freshen",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Freshen"
+    ],
+    "dumps": [
+      {
+        "name": "Freshen (FR) 1.07 (2002)(David Pilling).zip",
+        "format": "zip",
+        "size": 65960,
+        "crc32": "78a56cab",
+        "sha1": "259d2389644497015f02c81593e953124de4ff5f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Freshen (FR) 1.07 (2002)(David Pilling).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "David Pilling",
+  "tags": [
+    "freeware"
+  ]
+}

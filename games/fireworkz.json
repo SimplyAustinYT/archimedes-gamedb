@@ -14,13 +14,44 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Fireworkz 1.06 (1993)(Colton Software).zip",
+        "format": "zip",
+        "size": 986296,
+        "crc32": "8afcd6dc",
+        "sha1": "3d958aa77176b6d4a28d191e8cab252ff4f24098",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fireworkz 1.07 (1993)(Colton Software).zip",
+        "format": "zip",
+        "size": 553065,
+        "crc32": "b0c56aeb",
+        "sha1": "11fa7a208eef1eaba339801b980468dbc9923168",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
   },
   "notes": "An integrated word processor and spreadsheet. Uses the standard layout until its own controls are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Fireworkz",
       "url": "https://gamesdb.launchbox-app.com/games/details/79805"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

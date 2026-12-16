@@ -1,0 +1,67 @@
+{
+  "id": "diary-mike-sandells",
+  "title": "Diary (Mike Sandells)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!diary"
+    ],
+    "dumps": [
+      {
+        "name": "Diary (FR) 0.06 (2000)(Mike Sandell)(Requires WBModules).zip",
+        "format": "zip",
+        "size": 107717,
+        "crc32": "6d6a3aff",
+        "sha1": "d57b329a71eac81096992cd1ea20cd9924d371e4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Diary (FR) 0.06 - Source Code (2000)(Mike Sandell).zip",
+        "format": "zip",
+        "size": 21305,
+        "crc32": "787e982c",
+        "sha1": "de2e1bae14f99ececef3403ec4b22c9f5cad23c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Diary (FR) 0.06 (2000)(Mike Sandell)(Requires WBModules).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Mike Sandell",
+  "tags": [
+    "freeware"
+  ]
+}

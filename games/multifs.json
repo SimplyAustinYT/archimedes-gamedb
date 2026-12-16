@@ -1,0 +1,74 @@
+{
+  "id": "multifs",
+  "title": "MultiFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MultiFS"
+    ],
+    "dumps": [
+      {
+        "name": "MultiFS 0.03 (1989)().zip",
+        "format": "zip",
+        "size": 24636,
+        "crc32": "208646a3",
+        "sha1": "ff05fa6b58252f4ae0693b89b21bba8a06a1959d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MultiFS 0.50 (1989)(Arxe Systems).zip",
+        "format": "zip",
+        "size": 28628,
+        "crc32": "0aa5e31c",
+        "sha1": "aa9c73a7adb8026332f4f2b213dfaba9bd822e47",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MultiFS 1.23 (1991)(Arxe Systems).zip",
+        "format": "zip",
+        "size": 41485,
+        "crc32": "28b435b3",
+        "sha1": "b8ddf0bf7e0cef906982ade208c9fbab867642fc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MultiFS 0.03 (1989)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989
+}

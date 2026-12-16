@@ -1,0 +1,53 @@
+{
+  "id": "filetree",
+  "title": "FileTree",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileTree"
+    ],
+    "dumps": [
+      {
+        "name": "FileTree (FR) 1.01 (1991)(John Tytgat).zip",
+        "format": "zip",
+        "size": 33912,
+        "crc32": "7063ff7d",
+        "sha1": "ea5ab03653a8aecb0c81affe46a160c0bbc312b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileTree (FR) 1.01 (1991)(John Tytgat).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "John Tytgat",
+  "tags": [
+    "freeware"
+  ]
+}

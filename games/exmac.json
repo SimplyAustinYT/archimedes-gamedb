@@ -1,0 +1,67 @@
+{
+  "id": "exmac",
+  "title": "ExMac",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ExMac"
+    ],
+    "dumps": [
+      {
+        "name": "ExMac (FR) 1.5 (1998)(The Event Horizon)(unregistered version).zip",
+        "format": "zip",
+        "size": 207997,
+        "crc32": "213c68de",
+        "sha1": "f46c570ff2550646f94150e3705859a02b4a87cb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ExMac (FR) 1.6 (1998)(The Event Horizon)(unregistered version).zip",
+        "format": "zip",
+        "size": 74505,
+        "crc32": "103d47a9",
+        "sha1": "9a3adb47853e4f809c95ef203b732410a3eddf73",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ExMac (FR) 1.5 (1998)(The Event Horizon)(unregistered version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "The Event Horizon",
+  "tags": [
+    "freeware"
+  ]
+}

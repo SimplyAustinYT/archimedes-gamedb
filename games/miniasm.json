@@ -1,0 +1,53 @@
+{
+  "id": "miniasm",
+  "title": "MiniASM",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MiniASM"
+    ],
+    "dumps": [
+      {
+        "name": "MiniASM (FR) 1.66 (1998)(Kiwi Software Systems).zip",
+        "format": "zip",
+        "size": 30614,
+        "crc32": "2d33b2cd",
+        "sha1": "3c0c5d4701813edb097fb974a0c7ee8fdf01e6f0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MiniASM (FR) 1.66 (1998)(Kiwi Software Systems).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Kiwi Software Systems",
+  "tags": [
+    "freeware"
+  ]
+}

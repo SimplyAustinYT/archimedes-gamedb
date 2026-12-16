@@ -1,0 +1,54 @@
+{
+  "id": "man",
+  "title": "Man",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Man"
+    ],
+    "dumps": [
+      {
+        "name": "Man (FR) 1.1e (1990)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 16020,
+        "crc32": "76ae9f5f",
+        "sha1": "fa29480960dc732257b1daf9c82c78d4a5912db3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Man (FR) 1.1e (1990)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

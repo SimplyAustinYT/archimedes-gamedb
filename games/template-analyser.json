@@ -1,0 +1,47 @@
+{
+  "id": "template-analyser",
+  "title": "Template Analyser",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TempAnal"
+    ],
+    "dumps": [
+      {
+        "name": "Template Analyser ()().zip",
+        "format": "zip",
+        "size": 3537,
+        "crc32": "964ff9da",
+        "sha1": "c687fc0bf53098dc46465e8bbcbb7a4cc4f536fc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Template Analyser ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

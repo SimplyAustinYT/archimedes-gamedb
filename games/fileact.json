@@ -1,0 +1,81 @@
+{
+  "id": "fileact",
+  "title": "FileAct",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileAct"
+    ],
+    "dumps": [
+      {
+        "name": "FileAct (FR) 2.05 (1992)(Zeridajh).zip",
+        "format": "zip",
+        "size": 18856,
+        "crc32": "6cb3be48",
+        "sha1": "7e96751266f07b9835a5e4b735c2cbb4b8384807",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FileAct (FR) 2.12 (1993)(Zeridajh).zip",
+        "format": "zip",
+        "size": 27336,
+        "crc32": "f602f3f2",
+        "sha1": "3220b462bf5cd1aa5ff462aaeaaeb28cc6a49c93",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FileAct (FR) 2.40 (2006)(Zeridajh).zip",
+        "format": "zip",
+        "size": 20665,
+        "crc32": "e26a45ea",
+        "sha1": "c8d709625c52edd260ff066047bde1f77687e230",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileAct (FR) 2.05 (1992)(Zeridajh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Zeridajh",
+  "tags": [
+    "freeware"
+  ]
+}

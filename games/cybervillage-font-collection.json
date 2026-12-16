@@ -1,0 +1,140 @@
+{
+  "id": "cybervillage-font-collection",
+  "title": "Cybervillage Font Collection",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "FONTS_A.zip",
+        "format": "zip",
+        "size": 27666,
+        "crc32": "d33bdda8",
+        "sha1": "731ad59ce71a3499190faa0c6b14d54683bc7dac",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTS_C1.zip",
+        "format": "zip",
+        "size": 284608,
+        "crc32": "e8103e39",
+        "sha1": "3d539188fe94a9f0914f16048b61d3121ef8390b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTS_C2.zip",
+        "format": "zip",
+        "size": 234077,
+        "crc32": "79c5d0dc",
+        "sha1": "5c3b72e3e5c8c7a03673528d3f988f409f4950aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTS_D.zip",
+        "format": "zip",
+        "size": 32051,
+        "crc32": "5bfcc7aa",
+        "sha1": "27c8b5ba2b83f1781934bdf12c6eb497a9316f0e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTS_E.zip",
+        "format": "zip",
+        "size": 158458,
+        "crc32": "0b2e75fe",
+        "sha1": "0829dd2a98cff936d9c7e02b67067b7da7c8d47f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTS_F.zip",
+        "format": "zip",
+        "size": 144093,
+        "crc32": "f4da38ab",
+        "sha1": "d386b1cdc2d8b08e33582a08fe7a87632e0cbcbb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTS_O.zip",
+        "format": "zip",
+        "size": 29931,
+        "crc32": "a6d0ba13",
+        "sha1": "1cae72a9f28bf8b8c207c2e4247ebdad799eb225",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FONTS_S.zip",
+        "format": "zip",
+        "size": 27305,
+        "crc32": "43189c99",
+        "sha1": "c088ba3cedc4e08cdce0d5774123e4c967db0f66",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FONTS_A.zip",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "tags": [
+    "fonts",
+    "compilation"
+  ]
+}

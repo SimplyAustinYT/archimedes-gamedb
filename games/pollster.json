@@ -1,0 +1,53 @@
+{
+  "id": "pollster",
+  "title": "Pollster",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Pollster"
+    ],
+    "dumps": [
+      {
+        "name": "Pollster (FR) 0.20 (1998)(Keith Gaughan).zip",
+        "format": "zip",
+        "size": 13419,
+        "crc32": "b396f660",
+        "sha1": "f7c718bb1a38b15b6c812bae5e5c5595e3506482",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Pollster (FR) 0.20 (1998)(Keith Gaughan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Keith Gaughan",
+  "tags": [
+    "freeware"
+  ]
+}

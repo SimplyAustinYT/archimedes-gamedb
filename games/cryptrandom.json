@@ -1,0 +1,79 @@
+{
+  "id": "cryptrandom",
+  "title": "CryptRandom",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "CryptRandom (FR) 0.12 (2003)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 14881,
+        "crc32": "14ce7004",
+        "sha1": "0b6d138c4bf38bc60e3d96128433bd25cda7024b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CryptRandom (FR) 0.12 - Source Code (2003)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 31572,
+        "crc32": "81344ebc",
+        "sha1": "e1fbce91125e70bf8780b3c1f953f3c3b09b70a4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CryptRandom (FR) 0.13 (2012)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 9834,
+        "crc32": "dfd66d3c",
+        "sha1": "b2f0b854841e028d72bff4f630c5cd46076cc51c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CryptRandom (FR) 0.12 (2003)(Theo Markettos et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Theo Markettos et al",
+  "tags": [
+    "freeware"
+  ]
+}

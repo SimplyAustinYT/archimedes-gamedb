@@ -1,0 +1,49 @@
+{
+  "id": "navaho",
+  "title": "Navaho",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Navaho"
+    ],
+    "dumps": [
+      {
+        "name": "Navaho 2.10 (1998)(Navaho).zip",
+        "format": "zip",
+        "size": 2258654,
+        "crc32": "71b186d2",
+        "sha1": "5515b4da064d55e362bed0a789cdaa8f0bf84581",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Navaho 2.10 (1998)(Navaho).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Navaho"
+}

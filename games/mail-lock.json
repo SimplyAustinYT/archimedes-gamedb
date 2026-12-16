@@ -1,0 +1,65 @@
+{
+  "id": "mail-lock",
+  "title": "Mail-Lock",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Mail-Lock (FR) 1.5.1a (2014)(Nat Queen).zip",
+        "format": "zip",
+        "size": 59173,
+        "crc32": "76dd3694",
+        "sha1": "c7c5f59bda9e17dcd65f7fac5aa6e2ddb13156ee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Mail-Lock (FR) 1.5.1a - Virtual Acorn version (2014)(Nat Queen).zip",
+        "format": "zip",
+        "size": 50951,
+        "crc32": "2fdbc736",
+        "sha1": "60f298848aee70cc40df09d6b67db57955c2176f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mail-Lock (FR) 1.5.1a (2014)(Nat Queen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Nat Queen",
+  "tags": [
+    "freeware"
+  ]
+}

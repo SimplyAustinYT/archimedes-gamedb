@@ -1,0 +1,53 @@
+{
+  "id": "progutils",
+  "title": "ProgUtils",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ProgUtils"
+    ],
+    "dumps": [
+      {
+        "name": "ProgUtils (FR) 1.02 (1996)(David Thomas).zip",
+        "format": "zip",
+        "size": 5640,
+        "crc32": "cda97ce9",
+        "sha1": "4883701ae03a7b4d00dfa8d27f6bcc4a44a60851",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ProgUtils (FR) 1.02 (1996)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

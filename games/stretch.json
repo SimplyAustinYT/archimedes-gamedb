@@ -1,0 +1,53 @@
+{
+  "id": "stretch",
+  "title": "Stretch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Stretch"
+    ],
+    "dumps": [
+      {
+        "name": "Stretch (FR) 0.50 (1990)(Chris Ruseman & BAU).zip",
+        "format": "zip",
+        "size": 16020,
+        "crc32": "caff77cf",
+        "sha1": "9b01d701f3f6815c6f19163b2e5026590dbf4b91",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Stretch (FR) 0.50 (1990)(Chris Ruseman & BAU).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Chris Ruseman & BAU",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "bascrunch-ragnar-hafstao-dick-alstein",
+  "title": "BasCrunch (Ragnar Hafstao & Dick Alstein)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BasCrunch"
+    ],
+    "dumps": [
+      {
+        "name": "BasCrunch (FR) 1.00 (1990)(Ragnar Hafstao).zip",
+        "format": "zip",
+        "size": 17944,
+        "crc32": "588e2d3c",
+        "sha1": "3912093828340ed4354c73a6349e111201dacaaf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BasCrunch (FR) 1.02 (1993)(Ragnar Hafstao & Dick Alstein).zip",
+        "format": "zip",
+        "size": 21585,
+        "crc32": "ab2d033e",
+        "sha1": "c4e2dac8964778b25ed20ddf9e4d5346f88093d7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BasCrunch (FR) 1.04 (1994)(Ragnar Hafstao & Dick Alstein).zip",
+        "format": "zip",
+        "size": 24623,
+        "crc32": "e42a65d1",
+        "sha1": "75eb94745a452177faab1e94b09ddb7f93cfceb7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BasCrunch (FR) 1.00 (1990)(Ragnar Hafstao).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Ragnar Hafstao",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "software-protection-scheme",
+  "title": "Software Protection Scheme",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Software Protection Scheme 0.10 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 157292,
+        "crc32": "ea52e2c7",
+        "sha1": "4657662dfd3a29bcb6e6a6f077f3b31c9efc2822",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Software Protection Scheme 0.10 (1992)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Acorn Computers"
+}

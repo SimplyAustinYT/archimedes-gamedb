@@ -1,0 +1,64 @@
+{
+  "id": "icons-mike-sandells",
+  "title": "Icons (Mike Sandells)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "HourGlass (FR) ()(Mike Sandells).zip",
+        "format": "zip",
+        "size": 2464,
+        "crc32": "f9962d23",
+        "sha1": "612d855a306f1c90aa02d089d7d830beb10dc5c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Icons (FR) (2000)(Mike Sandells).zip",
+        "format": "zip",
+        "size": 189730,
+        "crc32": "4fae054d",
+        "sha1": "0077cd0cdecd5276c8bb0882ca1147c9f59bb794",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HourGlass (FR) ()(Mike Sandells).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme",
+    "freeware"
+  ]
+}

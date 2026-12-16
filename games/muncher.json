@@ -1,0 +1,54 @@
+{
+  "id": "muncher",
+  "title": "Muncher",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Muncher"
+    ],
+    "dumps": [
+      {
+        "name": "Muncher (FR) 1.1d (1990)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 13856,
+        "crc32": "78ea3e3d",
+        "sha1": "c04366df0723d018b853f8dd9f758960cb353d76",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Muncher (FR) 1.1d (1990)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

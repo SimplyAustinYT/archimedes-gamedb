@@ -1,0 +1,85 @@
+{
+  "id": "prosound",
+  "title": "ProSound",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ProSounce - Documents ()().zip",
+        "format": "zip",
+        "size": 25443,
+        "crc32": "6db4f839",
+        "sha1": "51da39f1e1550be6f6384cea2ad1b8d3c1f0c61b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ProSound 1.04c (1996)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 427010,
+        "crc32": "3b1e5c8d",
+        "sha1": "dbf419cb6ddaf404630c647baa2a016abd11680e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ProSound 1.05v (1997)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 502522,
+        "crc32": "5cd31d6b",
+        "sha1": "87b87a4fe8f6d855ea1f448bafcaf8b505beac10",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ProSound 1.11b (FR) (2001)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 367969,
+        "crc32": "042dc5ca",
+        "sha1": "bf01b958f0455413b8a67aeeee915cfac6869022",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ProSounce - Documents ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

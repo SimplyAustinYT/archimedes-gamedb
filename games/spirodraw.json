@@ -1,0 +1,53 @@
+{
+  "id": "spirodraw",
+  "title": "SpiroDraw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SpiroDraw"
+    ],
+    "dumps": [
+      {
+        "name": "SpiroDraw (FR) 1.01 (1996)(A R Miskin).zip",
+        "format": "zip",
+        "size": 17452,
+        "crc32": "0f2a1438",
+        "sha1": "a7d4527b1d3b01601bc5eddd1ae065e1bb252114",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SpiroDraw (FR) 1.01 (1996)(A R Miskin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "A R Miskin",
+  "tags": [
+    "freeware"
+  ]
+}

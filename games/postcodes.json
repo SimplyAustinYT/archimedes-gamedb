@@ -1,0 +1,49 @@
+{
+  "id": "postcodes",
+  "title": "Postcodes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Postcodes"
+    ],
+    "dumps": [
+      {
+        "name": "Postcodes 1.00 (1993)(Clawed Invader).zip",
+        "format": "zip",
+        "size": 6675271,
+        "crc32": "86912335",
+        "sha1": "1b6b9284f9be1c47dc4a5a03ee7627644b1f0a82",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Postcodes 1.00 (1993)(Clawed Invader).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Clawed Invader"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "unplugrm",
+  "title": "UnplugRM",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!UnplugRM"
+    ],
+    "dumps": [
+      {
+        "name": "UnplugRM (FR) (1996)(Richard Atterer).zip",
+        "format": "zip",
+        "size": 25627,
+        "crc32": "30d13854",
+        "sha1": "f2358b110b573edd418ae8e1495d7d528258874c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: UnplugRM (FR) (1996)(Richard Atterer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Richard Atterer",
+  "tags": [
+    "freeware"
+  ]
+}

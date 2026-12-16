@@ -1,0 +1,53 @@
+{
+  "id": "supercalc",
+  "title": "SuperCalc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SuperCalc"
+    ],
+    "dumps": [
+      {
+        "name": "SuperCalc (FR) 2.1e (1989)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 11131,
+        "crc32": "f7adb2ca",
+        "sha1": "b67eefe10e50800f6645819689dd8c7181d74705",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SuperCalc (FR) 2.1e (1989)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "xp",
+  "title": "XP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WimpFont"
+    ],
+    "dumps": [
+      {
+        "name": "XP 1.00.0 (2002)(David S Watson).zip",
+        "format": "zip",
+        "size": 415408,
+        "crc32": "a0f2772a",
+        "sha1": "383754eda4517e7bb1a0063c87e3fe04906f8447",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: XP 1.00.0 (2002)(David S Watson).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 2002,
+  "publisher": "David S Watson",
+  "tags": [
+    "desktop-theme"
+  ]
+}

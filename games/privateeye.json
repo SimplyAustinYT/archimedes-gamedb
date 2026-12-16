@@ -1,0 +1,67 @@
+{
+  "id": "privateeye",
+  "title": "PrivateEye",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PrivatEye"
+    ],
+    "dumps": [
+      {
+        "name": "PrivateEye (FR) 1.60 (2000)(Sliced Software).zip",
+        "format": "zip",
+        "size": 35185,
+        "crc32": "58b080c1",
+        "sha1": "95f279370a4eafd4d8eb6090221fff6a081322f2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PrivateEye (FR) 3.01 - Manual (2018)(David Thomas).zip",
+        "format": "zip",
+        "size": 250868,
+        "crc32": "e70e60a4",
+        "sha1": "7c3de2fcb1b0db60976631a1872f7d506763eca0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PrivateEye (FR) 1.60 (2000)(Sliced Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Sliced Software",
+  "tags": [
+    "freeware"
+  ]
+}

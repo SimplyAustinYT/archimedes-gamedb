@@ -1,0 +1,53 @@
+{
+  "id": "formedext",
+  "title": "FormEdExt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FormEdExt"
+    ],
+    "dumps": [
+      {
+        "name": "FormEdExt (FR) 1.58 (1996)(Acorn Computers & Justin Fletcher).zip",
+        "format": "zip",
+        "size": 65510,
+        "crc32": "65e56dc7",
+        "sha1": "d9352a875f7f00c382e7004b67608ef97d60b38b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FormEdExt (FR) 1.58 (1996)(Acorn Computers & Justin Fletcher).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Acorn Computers & Justin Fletcher",
+  "tags": [
+    "freeware"
+  ]
+}

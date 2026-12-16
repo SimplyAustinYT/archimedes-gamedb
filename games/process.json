@@ -1,0 +1,53 @@
+{
+  "id": "process",
+  "title": "Process",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Process"
+    ],
+    "dumps": [
+      {
+        "name": "Process (FR) 1.15 (1993)(Henrik Bjerregaard Pedersen).zip",
+        "format": "zip",
+        "size": 132555,
+        "crc32": "3157903a",
+        "sha1": "85c3f73bdc66eb697be9da2a439dea08f656561d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Process (FR) 1.15 (1993)(Henrik Bjerregaard Pedersen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Henrik Bjerregaard Pedersen",
+  "tags": [
+    "freeware"
+  ]
+}

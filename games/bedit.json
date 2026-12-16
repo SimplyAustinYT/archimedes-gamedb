@@ -1,0 +1,53 @@
+{
+  "id": "bedit",
+  "title": "BEdit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BEdIt"
+    ],
+    "dumps": [
+      {
+        "name": "BEdit (FR) 1.1 (1989)(Brian Smith).zip",
+        "format": "zip",
+        "size": 27039,
+        "crc32": "30b95ece",
+        "sha1": "5cc3b9e298f54762f3619133292023115dd5d494",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BEdit (FR) 1.1 (1989)(Brian Smith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Brian Smith",
+  "tags": [
+    "freeware"
+  ]
+}

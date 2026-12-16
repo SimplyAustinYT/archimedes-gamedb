@@ -1,0 +1,53 @@
+{
+  "id": "jcut-j-david-barrow",
+  "title": "Jcut (J David Barrow)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Jcut"
+    ],
+    "dumps": [
+      {
+        "name": "Jcut (FR) 3.01 (2002)(J David Barrow).zip",
+        "format": "zip",
+        "size": 112830,
+        "crc32": "dbf9a184",
+        "sha1": "626bb5f3fd31af3958f6cecc242388a82551129a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Jcut (FR) 3.01 (2002)(J David Barrow).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "J David Barrow",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "smart-publishart-3",
+  "title": "Smart PublishArt 3",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Smart PublishArt 3 ()().iso.zip: Smart PublishArt 3 ()().iso",
+        "format": "iso",
+        "size": 112199680,
+        "crc32": "fc3ac902",
+        "sha1": "43b61f9d57fd4d7c2a76c4f195a90e8393a10650",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Smart PublishArt 3 ()().iso.zip",
+      "url": "https://arcarc.nl/clipart.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "clip-art",
+    "cd-rom"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ddf2html",
+  "title": "DDF2Html",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DDF2Html"
+    ],
+    "dumps": [
+      {
+        "name": "DDF2Html (FR) 1.52 (2003)(John Alldred & Harriet Bazley).zip",
+        "format": "zip",
+        "size": 107272,
+        "crc32": "45a3de5c",
+        "sha1": "a2aeb57f93577e71c3669e41d6ec417a1e4dbeb2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DDF2Html (FR) 1.59 (2020)(John Alldred & Harriet Bazley).zip",
+        "format": "zip",
+        "size": 92896,
+        "crc32": "ff5df825",
+        "sha1": "ce08a5732a32653ab860f3137cd2c6afb0f255a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DDF2Html (FR) 1.52 (2003)(John Alldred & Harriet Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "John Alldred & Harriet Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

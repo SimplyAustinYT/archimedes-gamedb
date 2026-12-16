@@ -1,0 +1,62 @@
+{
+  "id": "nfsfiler",
+  "title": "NFSFiler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!nfsfiler"
+    ],
+    "dumps": [
+      {
+        "name": "NFSFiler 1.01 (1990)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 79649,
+        "crc32": "1af31cf4",
+        "sha1": "5ab88c446652944aa2a214eade989e71b44b69f7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NFSFiler 2.06 (1993)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 127885,
+        "crc32": "930cc6b0",
+        "sha1": "a67e29bb1cd163ea7f7a754a535fe6b86108de95",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NFSFiler 1.01 (1990)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Acorn Computers"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "plotsprite",
+  "title": "PlotSprite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PlotSpNoP"
+    ],
+    "dumps": [
+      {
+        "name": "PlotSprite (FR) (1999)(Daniel Moyne).zip",
+        "format": "zip",
+        "size": 51000,
+        "crc32": "44a082bc",
+        "sha1": "d2eda630d7145571628b690bd3faba988dfc0a24",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PlotSprite (FR) (1999)(Daniel Moyne).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Daniel Moyne",
+  "tags": [
+    "freeware"
+  ]
+}

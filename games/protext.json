@@ -1,0 +1,60 @@
+{
+  "id": "protext",
+  "title": "PROTEXT",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PROTEXT 5.08 (1990)(Arnor).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "30604048",
+        "sha1": "9dcf54af65ae38f9d5ce5aaf353c8a7f9a094dc3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PROTEXT 5.08 - Printer Driver (1990)(Arnor).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "063f25e8",
+        "sha1": "5b12c7104c320608d92641a949594d50b459c825",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PROTEXT 5.08 (1990)(Arnor).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Arnor"
+}

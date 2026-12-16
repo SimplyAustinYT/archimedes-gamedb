@@ -33,6 +33,19 @@
           "demo",
           "good"
         ]
+      },
+      {
+        "name": "Prime Solver 1.01 (1993) (Minerva Software).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "c92d4b6d",
+        "sha1": "7a2aa9526f6e0c0f941772bf4c13adcec9564498",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -41,6 +54,10 @@
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
       "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

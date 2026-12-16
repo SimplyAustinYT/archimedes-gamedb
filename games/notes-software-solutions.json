@@ -1,0 +1,49 @@
+{
+  "id": "notes-software-solutions",
+  "title": "Notes (Software Solutions)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Notes"
+    ],
+    "dumps": [
+      {
+        "name": "Notes 1.00 (1989)(Software Solutions).zip",
+        "format": "zip",
+        "size": 6560,
+        "crc32": "1c202240",
+        "sha1": "1344e1261acc7ea67823306845dcd3ab2c627036",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Notes 1.00 (1989)(Software Solutions).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Software Solutions"
+}

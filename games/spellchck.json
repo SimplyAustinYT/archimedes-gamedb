@@ -1,0 +1,53 @@
+{
+  "id": "spellchck",
+  "title": "SpellChck",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SpellChck"
+    ],
+    "dumps": [
+      {
+        "name": "Spellchck (FR) 1.07 (2002)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 17476,
+        "crc32": "9237d6d1",
+        "sha1": "ba18babfc92062e281a01b3004511c3ef82a78dd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spellchck (FR) 1.07 (2002)(Stefan Bellon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Stefan Bellon",
+  "tags": [
+    "freeware"
+  ]
+}

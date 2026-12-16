@@ -1,0 +1,52 @@
+{
+  "id": "sserc-graphics-cdrom",
+  "title": "SSERC Graphics CDROM",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SSERC Graphics CDROM (1993)(SSERC).iso.zip: SSERC Graphics CDROM (1993)(SSERC).iso",
+        "format": "iso",
+        "size": 312842240,
+        "crc32": "493c3afb",
+        "sha1": "a904076f5d23ff1a294edbe2da70297ce0753715",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SSERC Graphics CDROM (1993)(SSERC).iso.zip",
+      "url": "https://arcarc.nl/clipart.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1993,
+  "publisher": "SSERC",
+  "tags": [
+    "clip-art",
+    "cd-rom"
+  ]
+}

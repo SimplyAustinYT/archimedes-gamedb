@@ -1,0 +1,53 @@
+{
+  "id": "drawcross",
+  "title": "DrawCross",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawCross"
+    ],
+    "dumps": [
+      {
+        "name": "DrawCross (FR) 1.00 (1991)(Liam Corner & Robbie Steele).zip",
+        "format": "zip",
+        "size": 14132,
+        "crc32": "f7c48fa6",
+        "sha1": "1d8947a83c7cf46b2ca4de27ca6b9fb6fca74c9a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawCross (FR) 1.00 (1991)(Liam Corner & Robbie Steele).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Liam Corner & Robbie Steele",
+  "tags": [
+    "freeware"
+  ]
+}

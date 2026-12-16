@@ -1,0 +1,53 @@
+{
+  "id": "drawshape",
+  "title": "DrawShape",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawShape"
+    ],
+    "dumps": [
+      {
+        "name": "DrawShape (FR) 1.06 (1995)(Darren Salt).zip",
+        "format": "zip",
+        "size": 9806,
+        "crc32": "fb55db78",
+        "sha1": "c169144012f765e5808452acccc1b9d8340a9b56",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawShape (FR) 1.06 (1995)(Darren Salt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Darren Salt",
+  "tags": [
+    "freeware"
+  ]
+}

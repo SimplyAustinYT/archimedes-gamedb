@@ -1,0 +1,53 @@
+{
+  "id": "multidraw",
+  "title": "MultiDraw",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MultiPlot"
+    ],
+    "dumps": [
+      {
+        "name": "MultiPlot (FR) 3.02 (2019)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 758228,
+        "crc32": "4e68c41e",
+        "sha1": "e20d1e331943608b5a9e1753b5ba81ba06828d07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MultiPlot (FR) 3.02 (2019)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2019,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "linkword-french-german-italian-spanish",
+  "title": "Linkword French, German, Italian, Spanish",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!65Host"
+    ],
+    "dumps": [
+      {
+        "name": "Linkword French, German, Italian, Spanish ()(Acornsoft).zip",
+        "format": "zip",
+        "size": 664406,
+        "crc32": "dd8bcc67",
+        "sha1": "7c460d8ea995134ffae3b30c02d885edc0c3f396",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Linkword French, German, Italian, Spanish ()(Acornsoft).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational"
+}

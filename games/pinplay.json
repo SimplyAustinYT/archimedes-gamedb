@@ -1,0 +1,53 @@
+{
+  "id": "pinplay",
+  "title": "PinPlay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PinPlay"
+    ],
+    "dumps": [
+      {
+        "name": "Pinplay (FR) 0.42 (2002)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 18154,
+        "crc32": "abf70b86",
+        "sha1": "75f0e5d6ea36c9ffd797dcc115b5d154653c6350",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Pinplay (FR) 0.42 (2002)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

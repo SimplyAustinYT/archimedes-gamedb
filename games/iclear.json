@@ -1,0 +1,51 @@
+{
+  "id": "iclear",
+  "title": "IClear",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "IClear (FR) 1.20 (1996)(Martyn Fox).zip",
+        "format": "zip",
+        "size": 5273,
+        "crc32": "e53070cb",
+        "sha1": "ae23edf0b7046f0f4ac759d343f304bf1a7ef38d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IClear (FR) 1.20 (1996)(Martyn Fox).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Martyn Fox",
+  "tags": [
+    "freeware"
+  ]
+}

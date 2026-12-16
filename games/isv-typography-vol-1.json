@@ -1,0 +1,52 @@
+{
+  "id": "isv-typography-vol-1",
+  "title": "iSV Typography Vol 1",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "iSV Typography Vol 1 (1996)(iSV Products).iso.zip: iSV Typography Vol 1 (1996)(iSV Products).iso",
+        "format": "iso",
+        "size": 164620288,
+        "crc32": "9ffc9a6e",
+        "sha1": "774a7fdc02b19e392b5001f5d992bf30ea7c9ef6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: iSV Typography Vol 1 (1996)(iSV Products).iso.zip",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1996,
+  "publisher": "iSV Products",
+  "tags": [
+    "fonts",
+    "cd-rom"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "stickybd",
+  "title": "StickyBD",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StickyBD"
+    ],
+    "dumps": [
+      {
+        "name": "StickyBD (FR) 1.60 (1990)(Sandie the Walrus).zip",
+        "format": "zip",
+        "size": 13696,
+        "crc32": "6c187c7b",
+        "sha1": "37a248c79a8e0d61e844c8d53c49e77455867e2c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StickyBD (FR) 1.60 (1990)(Sandie the Walrus).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Sandie the Walrus",
+  "tags": [
+    "freeware"
+  ]
+}

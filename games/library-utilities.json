@@ -1,0 +1,52 @@
+{
+  "id": "library-utilities",
+  "title": "Library Utilities",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Library"
+    ],
+    "dumps": [
+      {
+        "name": "Library Urilities 1.00 (1994)(Topix).zip",
+        "format": "zip",
+        "size": 6762,
+        "crc32": "b59e4578",
+        "sha1": "c88eaf4784f01ebdee420adb98360a52b02c4a2a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Library Urilities 1.00 (1994)(Topix).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Topix",
+  "tags": [
+    "freeware"
+  ]
+}

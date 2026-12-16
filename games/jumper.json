@@ -1,0 +1,52 @@
+{
+  "id": "jumper",
+  "title": "Jumper",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Jumper"
+    ],
+    "dumps": [
+      {
+        "name": "Jumper 1.00 (1990)(Richard Hallas).zip",
+        "format": "zip",
+        "size": 6765,
+        "crc32": "03b5e6fe",
+        "sha1": "f733a9211dccca45c3b781f66b4d8b0bcbc92029",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Jumper 1.00 (1990)(Richard Hallas).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Richard Hallas",
+  "tags": [
+    "novelty"
+  ]
+}

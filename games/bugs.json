@@ -1,0 +1,67 @@
+{
+  "id": "bugs",
+  "title": "Bugs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Bugs"
+    ],
+    "dumps": [
+      {
+        "name": "Bugs (FR) 0.01 (1990)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 10043,
+        "crc32": "41802536",
+        "sha1": "686616f48eebf431d956c974d42f9d0f3ae7f1e8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Bugs (FR) 0.01 (2006)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 10122,
+        "crc32": "1b0377f1",
+        "sha1": "e9114bb98344bf99666b0fa578d904a467b8aee7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Bugs (FR) 0.01 (1990)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

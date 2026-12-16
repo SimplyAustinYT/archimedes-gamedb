@@ -1,0 +1,49 @@
+{
+  "id": "opener",
+  "title": "Opener",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Opener"
+    ],
+    "dumps": [
+      {
+        "name": "Opener 0.02 (1993)(Richard Millican).zip",
+        "format": "zip",
+        "size": 18934,
+        "crc32": "6604a5b1",
+        "sha1": "2c6663616ffcb68226aea26fa378491fd10098c1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Opener 0.02 (1993)(Richard Millican).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Richard Millican"
+}

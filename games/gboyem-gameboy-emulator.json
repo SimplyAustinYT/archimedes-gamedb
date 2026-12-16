@@ -1,0 +1,53 @@
+{
+  "id": "gboyem-gameboy-emulator",
+  "title": "GBoyEm (Gameboy emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!GBoyEm"
+    ],
+    "dumps": [
+      {
+        "name": "GBoyEm (FR) 0.06 (1997)(Paul Clifford & Purple Monchichi).zip",
+        "format": "zip",
+        "size": 60707,
+        "crc32": "6a6b3e2f",
+        "sha1": "ad77b9d1e0dc31083e1a97dc17dfa5a339c1c0c7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GBoyEm (FR) 0.06 (1997)(Paul Clifford & Purple Monchichi).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Paul Clifford & Purple Monchichi",
+  "tags": [
+    "freeware"
+  ]
+}

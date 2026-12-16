@@ -1,0 +1,53 @@
+{
+  "id": "tydirium",
+  "title": "Tydirium",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TydiData"
+    ],
+    "dumps": [
+      {
+        "name": "Tydirium (FR) 0.05 (1996)(FishNet Software).zip",
+        "format": "zip",
+        "size": 23814,
+        "crc32": "472ef464",
+        "sha1": "ca0ea0da75e0c03a09fca25698b06ecd9eff0614",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Tydirium (FR) 0.05 (1996)(FishNet Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "FishNet Software",
+  "tags": [
+    "freeware"
+  ]
+}

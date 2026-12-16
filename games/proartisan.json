@@ -52,6 +52,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "ProArtisan (1988)(Clares Micro Supplies).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1fd5d0c8",
+        "sha1": "48b5603c108602eddc07873f136111c424928eeb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -60,6 +73,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

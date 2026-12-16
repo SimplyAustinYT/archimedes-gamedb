@@ -1,0 +1,53 @@
+{
+  "id": "softlinks",
+  "title": "SoftLinks",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SoftLinks"
+    ],
+    "dumps": [
+      {
+        "name": "SoftLinks (FR) 1.31 (1996)(Martin Würthner).zip",
+        "format": "zip",
+        "size": 27544,
+        "crc32": "4f40f61e",
+        "sha1": "f05821a0d8fb3ad3ecc23bd3647ef6a880005994",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SoftLinks (FR) 1.31 (1996)(Martin Würthner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Martin Würthner",
+  "tags": [
+    "freeware"
+  ]
+}

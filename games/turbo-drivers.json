@@ -1,0 +1,99 @@
+{
+  "id": "turbo-drivers",
+  "title": "Turbo Drivers",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Turbo Drivers - Canon 1 ()(Computer Concepts)(RISC OS 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c1a3ce62",
+        "sha1": "9ac984b14bb9ed7e4eb5f4dd4c9c82bc7fd168ab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Turbo Drivers - Canon 2 ()(Computer Concepts)(RISC OS 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d89c56b7",
+        "sha1": "7b6cac9a9458bfa1637bb674f40dbcd6f62a2806",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Turbo Drivers - Canon 2.33 (1993)()(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b5d0572d",
+        "sha1": "865b4973ca49438af0ac76e5fb77080837140ad0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Turbo Drivers - Canon 2.33 (1993)()(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "88649f64",
+        "sha1": "52736adb678e1da96e0f2a667533c1c2bfc8c8aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "Turbo Drivers - Canon 3 ()(Computer Concepts)(RISC OS 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1601f8d4",
+        "sha1": "c32cf04732977bac17530bd3b09bc88ecb7d8981",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Turbo Drivers - Canon 1 ()(Computer Concepts)(RISC OS 3).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

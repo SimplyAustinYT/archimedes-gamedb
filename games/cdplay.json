@@ -1,0 +1,67 @@
+{
+  "id": "cdplay",
+  "title": "CDPlay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CDPlay"
+    ],
+    "dumps": [
+      {
+        "name": "CDPlay (FR) 1.13 (1997)(Leo White).zip",
+        "format": "zip",
+        "size": 28766,
+        "crc32": "93fd3fbb",
+        "sha1": "469794e8034cf48383664d674a5e4831ab70e074",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CDPlay (FR) 1.17 (1997)(Leo White).zip",
+        "format": "zip",
+        "size": 34537,
+        "crc32": "8693fcfd",
+        "sha1": "fee16c5c4feb4e449db569757727fd08701508f2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CDPlay (FR) 1.13 (1997)(Leo White).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Leo White",
+  "tags": [
+    "freeware"
+  ]
+}

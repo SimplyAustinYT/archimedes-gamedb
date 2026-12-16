@@ -1,0 +1,49 @@
+{
+  "id": "impact-2",
+  "title": "Impact",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Impact"
+    ],
+    "dumps": [
+      {
+        "name": "Impact 1.07 (1992)(Circle Software).zip",
+        "format": "zip",
+        "size": 139221,
+        "crc32": "9a4e1016",
+        "sha1": "345133b6f2ce52d7c147ef9dabd3f350808eddef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Impact 1.07 (1992)(Circle Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Circle Software"
+}

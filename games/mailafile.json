@@ -1,0 +1,53 @@
+{
+  "id": "mailafile",
+  "title": "MailAFile",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MailAFile"
+    ],
+    "dumps": [
+      {
+        "name": "MailAFile (FR) 0.20 (2002)(Darren Salt).zip",
+        "format": "zip",
+        "size": 24802,
+        "crc32": "2b92e0c5",
+        "sha1": "fd73a88e424af30281ccc39462cd79c613fea53f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MailAFile (FR) 0.20 (2002)(Darren Salt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Darren Salt",
+  "tags": [
+    "freeware"
+  ]
+}

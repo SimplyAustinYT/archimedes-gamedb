@@ -1,0 +1,53 @@
+{
+  "id": "buttonbar",
+  "title": "ButtonBar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BBarEdit"
+    ],
+    "dumps": [
+      {
+        "name": "ButtonBar (FR) 1.62 (2005)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 207485,
+        "crc32": "6067a65a",
+        "sha1": "713a910d7bafcd175726eeccffd1eaea1161dc3f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ButtonBar (FR) 1.62 (2005)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "rndpass",
+  "title": "RNDPass",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!RNDpass"
+    ],
+    "dumps": [
+      {
+        "name": "RNDPass (FR) 0.91 (2008)(Tony Hopstaken & Nat Queen & Paul Vigay).zip",
+        "format": "zip",
+        "size": 275790,
+        "crc32": "6b224f53",
+        "sha1": "a45a5e5a38a03b72d862dcf1ecd9e84b3f24cb00",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RNDPass (FR) 0.91 (2008)(Tony Hopstaken & Nat Queen & Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Tony Hopstaken & Nat Queen & Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

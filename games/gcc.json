@@ -1,0 +1,1597 @@
+{
+  "id": "gcc",
+  "title": "GCC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "g++lib.spk",
+        "format": "spk",
+        "size": 137855,
+        "crc32": "426bfc40",
+        "sha1": "fe6b1e92ff3d4e087e47de9e5db09723af2fa022",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g++libsrc.spk",
+        "format": "spk",
+        "size": 116623,
+        "crc32": "69012402",
+        "sha1": "86e1967b07f73cfef861b6d9a5fa0de18534cf40",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc1.spk",
+        "format": "spk",
+        "size": 719910,
+        "crc32": "6546efab",
+        "sha1": "fe430b56e5afdea6ab8b6db89ab2f3e731fecac7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc2.spk",
+        "format": "spk",
+        "size": 614255,
+        "crc32": "9b0abe3f",
+        "sha1": "dffadb8ae79e137f48c3ec785ddfcd35d91eb267",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc3.spk",
+        "format": "spk",
+        "size": 777272,
+        "crc32": "cbc7af6b",
+        "sha1": "ef1e4605fc9112a5d0649ab577c803e7389fa1ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccext.zip",
+        "format": "zip",
+        "size": 259165,
+        "crc32": "945df79b",
+        "sha1": "f57f7fab9d209e6609af6fdc48a0f24de9a7cb39",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccextsrc.zip",
+        "format": "zip",
+        "size": 205340,
+        "crc32": "3f03d383",
+        "sha1": "6af24b0edf3ea567e1d0913fdf9698258486c761",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "as.zip",
+        "format": "zip",
+        "size": 50629,
+        "crc32": "d0dcd4fd",
+        "sha1": "2169007506a65ddf597fac5e1b37b60ff2da4d5a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1.zip",
+        "format": "zip",
+        "size": 599879,
+        "crc32": "213789f7",
+        "sha1": "8dfe0c5d1c139054c08af799a147e0ed94d5287a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1obj.zip",
+        "format": "zip",
+        "size": 672033,
+        "crc32": "a23a7d7d",
+        "sha1": "a8a9f89601470ab2bfcc8eaf1208e3136ef5554d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1plus.zip",
+        "format": "zip",
+        "size": 872160,
+        "crc32": "5c5fac9f",
+        "sha1": "f2b11b45a0db3e2e6df19079e21fe8c169203087",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g77.zip",
+        "format": "zip",
+        "size": 989463,
+        "crc32": "40be30f7",
+        "sha1": "77791dd0d3681d2eb1713eb84be0e8308371b22d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccmain.zip",
+        "format": "zip",
+        "size": 461778,
+        "crc32": "bae6e933",
+        "sha1": "e22d77560d96edc22d900f3eb3f98279d0679eed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gnat.zip",
+        "format": "zip",
+        "size": 3418173,
+        "crc32": "68b9d772",
+        "sha1": "8d8a61680d75b1f8a17079ecf7e3af128ba2bf1f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gpc.zip",
+        "format": "zip",
+        "size": 935674,
+        "crc32": "54579ea2",
+        "sha1": "b747ef2b5d9e07e9fe851edf456de54615f2c797",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "libgpp.zip",
+        "format": "zip",
+        "size": 414965,
+        "crc32": "7a67549b",
+        "sha1": "b701e0d27fb50bdd5d4c09e001b2fad8fe54672d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "libio.zip",
+        "format": "zip",
+        "size": 133050,
+        "crc32": "bd38c119",
+        "sha1": "fc0b652fc6360ff5b745962ce1d2f0b5bc68aca3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "librx.zip",
+        "format": "zip",
+        "size": 58503,
+        "crc32": "7ae38fe0",
+        "sha1": "b5766173675d511c118c590aae1e6606fd70ec09",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "libstdc.zip",
+        "format": "zip",
+        "size": 135671,
+        "crc32": "eec00569",
+        "sha1": "c2fb82043b6ff2297fc4a0e76429a8d65d83560f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "patch1.zip",
+        "format": "zip",
+        "size": 65568,
+        "crc32": "6903f0e8",
+        "sha1": "e1340b7ca1aa54f784522ea61b635fbb69331709",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1.zip",
+        "format": "zip",
+        "size": 944405,
+        "crc32": "18a9782b",
+        "sha1": "b9edc9c124d67697071687d32e3923d1459afbd1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1plus.zip",
+        "format": "zip",
+        "size": 1555297,
+        "crc32": "8d233b51",
+        "sha1": "daffa71f5c6cb1a0a81098994615fcbfa6630a69",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g77.zip",
+        "format": "zip",
+        "size": 1461235,
+        "crc32": "92a3dafb",
+        "sha1": "92faa30ee73fcf66e2e98e1b26a92aff8f6b62a0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc.zip",
+        "format": "zip",
+        "size": 1577288,
+        "crc32": "692cd569",
+        "sha1": "864942ca47ed803ffa93cbeae905d861eff05494",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccdoc.zip",
+        "format": "zip",
+        "size": 277692,
+        "crc32": "a3d7cff0",
+        "sha1": "acb862d2bd1729f939a0e1ce4628245e7d53a54d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gpc.zip",
+        "format": "zip",
+        "size": 1564769,
+        "crc32": "dd579277",
+        "sha1": "98d020aa8638b61570db84d2aab4979c678baba7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "java.zip",
+        "format": "zip",
+        "size": 1176625,
+        "crc32": "398ff73d",
+        "sha1": "da71a8b41ee31093c3731d9c087b49b3e32f93a5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "libscl.zip",
+        "format": "zip",
+        "size": 51209,
+        "crc32": "1fb914d6",
+        "sha1": "dc201709ebb9fc4cb9f2fa3307b747f21aec93e1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 1276,
+        "crc32": "0f394ab2",
+        "sha1": "d429d887a148884d6a6f4fc26f8d38c5345e7f32",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "unixlibbin.zip",
+        "format": "zip",
+        "size": 631168,
+        "crc32": "09461958",
+        "sha1": "3c8e4063a3c7927327c7af06fd7bbe4b2d43d6e0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "unixlibsrc.zip",
+        "format": "zip",
+        "size": 1638585,
+        "crc32": "b3ede009",
+        "sha1": "52d4f49d07680974f81af4adc1ae8f0d7c15b6f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "utils.zip",
+        "format": "zip",
+        "size": 1618622,
+        "crc32": "1e22da9e",
+        "sha1": "b50631e940376a7cd6bcf3e3ddb5bb07981ce045",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc-2.95.4-elf.zip",
+        "format": "zip",
+        "size": 7285739,
+        "crc32": "5d0e2169",
+        "sha1": "92fb18c295ab4c02f01697d1003d69045791453d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "README.first",
+        "format": "first",
+        "size": 946,
+        "crc32": "4a0a5525",
+        "sha1": "2202ddc91905655152e49fa6583a57fa198aa925",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1.zip",
+        "format": "zip",
+        "size": 930488,
+        "crc32": "1404829c",
+        "sha1": "499dd5c0749596bc137f05b32d818e09f8f19f9e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1plus.zip",
+        "format": "zip",
+        "size": 1549181,
+        "crc32": "1c0efe0f",
+        "sha1": "50077d5f44ab677192953c021b6bfd0a62be5fdc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g77.zip",
+        "format": "zip",
+        "size": 1448167,
+        "crc32": "0a9c5f8d",
+        "sha1": "af2952c2c718f5f2ea5294aeefc225841f7d69b3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc.zip",
+        "format": "zip",
+        "size": 1275305,
+        "crc32": "ef5a9664",
+        "sha1": "bae9a629903e52e8c4a0892c6e01e0bc75745823",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccdoc.zip",
+        "format": "zip",
+        "size": 277725,
+        "crc32": "7b6f702d",
+        "sha1": "7c308013e19502090bdac6a7a657f1af932163af",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gpc.zip",
+        "format": "zip",
+        "size": 1541186,
+        "crc32": "8a0fc521",
+        "sha1": "050a991544fbbd771ec1cf55d4cdebfa3561b856",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "java.zip",
+        "format": "zip",
+        "size": 1132402,
+        "crc32": "c5d00c6a",
+        "sha1": "9b146ea4aeae1fd2fe6dcdd29f31eed11eefe256",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "libscl.zip",
+        "format": "zip",
+        "size": 45270,
+        "crc32": "dc90d972",
+        "sha1": "f00fc7702171a6cb1c1ea372facaaf2b98fe54af",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 1178,
+        "crc32": "b99a7c11",
+        "sha1": "81d44e5517ad753dd3e3d2d8774921754b9a17a7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "utils.zip",
+        "format": "zip",
+        "size": 1356084,
+        "crc32": "8d45d2cc",
+        "sha1": "3f6ac72c416ab0b4be7fbaff47860f10f3efc5e2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1.zip",
+        "format": "zip",
+        "size": 1451521,
+        "crc32": "caff3499",
+        "sha1": "5eba1cd96985107a6e0c9072a20282e7479a92e7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1plus.zip",
+        "format": "zip",
+        "size": 2629992,
+        "crc32": "bd054040",
+        "sha1": "4bd3dca5baf30a973bfe2266f4b2fa62aac41232",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g77.zip",
+        "format": "zip",
+        "size": 1986589,
+        "crc32": "d8962824",
+        "sha1": "1354f5893b518a7558d218a40b9e26914f0d0625",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc.zip",
+        "format": "zip",
+        "size": 1741529,
+        "crc32": "8873311c",
+        "sha1": "ddb5e3566c17a50eb780eb33402a871ad481ad68",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccdoc.zip",
+        "format": "zip",
+        "size": 454177,
+        "crc32": "aaa3ef43",
+        "sha1": "41a3a4458bce98e6b2349d5909d3ca28614617aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "libscl.zip",
+        "format": "zip",
+        "size": 51249,
+        "crc32": "5cc5ffa6",
+        "sha1": "5b21cd223a97fc6dd1a81086dde78ff5abf7ea72",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 1276,
+        "crc32": "d6f605b4",
+        "sha1": "11d96d65a936587476d1eba6d05da06964c8e835",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "utils.zip",
+        "format": "zip",
+        "size": 2066253,
+        "crc32": "d550a468",
+        "sha1": "e52baa12a1f183464e91dc09fa95fcd82cc31365",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1.zip",
+        "format": "zip",
+        "size": 1664477,
+        "crc32": "b7491d0d",
+        "sha1": "6e51a6a4224f7c1cea9f273da8ff7cb6ffd7f7c5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1plus.zip",
+        "format": "zip",
+        "size": 3208511,
+        "crc32": "0eb01c0f",
+        "sha1": "35cd0e390cd9d27d4676149d35856337bc553bd1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g77.zip",
+        "format": "zip",
+        "size": 2167746,
+        "crc32": "05ca56bc",
+        "sha1": "2fda358d79df4c8c1451b4cd55735c418b48990e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc.zip",
+        "format": "zip",
+        "size": 1957448,
+        "crc32": "1b08e4fe",
+        "sha1": "1eeb479e332ce09630728cb9bf136f3cb0896b57",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccdoc.zip",
+        "format": "zip",
+        "size": 482446,
+        "crc32": "4519f4bf",
+        "sha1": "b8175f0bc0c8457df17d2e90fe0e9854e467d7c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "libscl.zip",
+        "format": "zip",
+        "size": 51231,
+        "crc32": "d322316b",
+        "sha1": "6ee3bb1d96b6eca4adade9ca91ee4da09c09ea96",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 1276,
+        "crc32": "d0cb9fad",
+        "sha1": "76891e8e4e9af3657fca432903be04590e3baee6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "unixlibbin.zip",
+        "format": "zip",
+        "size": 666559,
+        "crc32": "5473ecc3",
+        "sha1": "923ff75819f3b88b85644dd2a54c969deb35acb5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "unixlibsrc.zip",
+        "format": "zip",
+        "size": 1639698,
+        "crc32": "72c2bf2c",
+        "sha1": "742bdcc8833ab35d5d207194ec2183869e1c6025",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "utils.zip",
+        "format": "zip",
+        "size": 2116953,
+        "crc32": "16237173",
+        "sha1": "70779f91128939d77a3ba05898edb903fb4f2cd1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1.zip",
+        "format": "zip",
+        "size": 1699089,
+        "crc32": "b9abb9d1",
+        "sha1": "ffff49927238a52d9639eeaf2a51d9c39a155384",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1plus.zip",
+        "format": "zip",
+        "size": 3220307,
+        "crc32": "dfc363f0",
+        "sha1": "e90e21d2409c76bf217e566df8c01f9fd59a4936",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cmunge.zip",
+        "format": "zip",
+        "size": 169759,
+        "crc32": "fc58c8ce",
+        "sha1": "458450c2768e5124f3c915755f3897c0741d81c3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g77.zip",
+        "format": "zip",
+        "size": 2204845,
+        "crc32": "aca5998c",
+        "sha1": "00570af745f986b98216daff04567d3a27219b03",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc.zip",
+        "format": "zip",
+        "size": 2566504,
+        "crc32": "a1a43cb7",
+        "sha1": "8f9eee1a4f39208caaa6665652e276e558fa7236",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccdoc.zip",
+        "format": "zip",
+        "size": 581472,
+        "crc32": "cab54dc5",
+        "sha1": "bb58b031862c2f568881276d970cc581fd275c34",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 2429,
+        "crc32": "8c075d93",
+        "sha1": "d629dca2d1367a128ee4ec65393d16a7fcafb84a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "unixlibsrc.zip",
+        "format": "zip",
+        "size": 2333323,
+        "crc32": "19d8b53f",
+        "sha1": "377e74070c4f40212f9e79ebf471ffc82dd47f4e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "utils.zip",
+        "format": "zip",
+        "size": 2391976,
+        "crc32": "1507f26e",
+        "sha1": "3217affb196c57c48440a42c00dc14286834e976",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1.zip",
+        "format": "zip",
+        "size": 1698913,
+        "crc32": "5354ff54",
+        "sha1": "74a614511094f5aeb99258fdcb2827ddd0955085",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1plus.zip",
+        "format": "zip",
+        "size": 3443000,
+        "crc32": "3b400777",
+        "sha1": "5835d67a7eb9708b16c34042a33a87e0e8536430",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cmunge.zip",
+        "format": "zip",
+        "size": 80295,
+        "crc32": "84480a58",
+        "sha1": "180cc20ebb31f6bee1b34ed0c09181b42ca1ff9b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g77.zip",
+        "format": "zip",
+        "size": 2196679,
+        "crc32": "a3db34c2",
+        "sha1": "64b5281533fe8756acc3b7f6c15960c516db02de",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc.zip",
+        "format": "zip",
+        "size": 2442086,
+        "crc32": "051596a7",
+        "sha1": "2740df653ee313e933d85c0200a3dd958bca8029",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccdoc.zip",
+        "format": "zip",
+        "size": 550492,
+        "crc32": "c4b4f4d1",
+        "sha1": "1aad44b2dc30347d6650ed4cef4937b57b08fe5a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 8856,
+        "crc32": "b9266e7e",
+        "sha1": "3b26e0a277a0eb5a6d5967032ba9f0b5f3c7d238",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "unixlibsrc.zip",
+        "format": "zip",
+        "size": 2324462,
+        "crc32": "060094c7",
+        "sha1": "f9d04e0a6a89cd658212bf4b142c8ea71d2d3e47",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "utils.zip",
+        "format": "zip",
+        "size": 2434314,
+        "crc32": "8650e997",
+        "sha1": "71edf6f2035e839d0e95ac18f76851890f39b7c3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1.zip",
+        "format": "zip",
+        "size": 1699320,
+        "crc32": "9348e12f",
+        "sha1": "64ded8e1713ca0cc3282bd3ac0cb91a9769bb9e0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1plus.zip",
+        "format": "zip",
+        "size": 3441458,
+        "crc32": "938b9895",
+        "sha1": "4a722a3c1342c8fb2e3acccf44a83429cc54215c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cmunge.zip",
+        "format": "zip",
+        "size": 83509,
+        "crc32": "ce4c2460",
+        "sha1": "13abc2b774176610036c6d391663fe2c00bf8d6d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g77.zip",
+        "format": "zip",
+        "size": 2195498,
+        "crc32": "ce652d96",
+        "sha1": "455b0b6499ee210cfba5e26644a7ceafd3e6e27b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc.zip",
+        "format": "zip",
+        "size": 2560578,
+        "crc32": "8f1faf78",
+        "sha1": "24ce489849ae44f4aa244efaca1b756ffd41a5bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccdoc.zip",
+        "format": "zip",
+        "size": 559560,
+        "crc32": "61777202",
+        "sha1": "c9e6fd6ec8a94182672f435581285bb7f223301a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 8886,
+        "crc32": "2c2c1ee7",
+        "sha1": "848cdf51140e36c2ce295b951373ba8071dfecbf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "utils.zip",
+        "format": "zip",
+        "size": 2438971,
+        "crc32": "2900c2d2",
+        "sha1": "d841f432e3cea442274ff044d5536d1913ea5aff",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1.zip",
+        "format": "zip",
+        "size": 1700073,
+        "crc32": "80b193a5",
+        "sha1": "97a144448fd1eb819f8cafe5e094ebf56eed091a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cc1plus.zip",
+        "format": "zip",
+        "size": 3441294,
+        "crc32": "a9d0c6ae",
+        "sha1": "c40a7fafb8474b841487b4589cad52498f2066f1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cmunge.zip",
+        "format": "zip",
+        "size": 83509,
+        "crc32": "e093ce13",
+        "sha1": "0981c76b6986e182cdab36750b027f1f35eda9cc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "g77.zip",
+        "format": "zip",
+        "size": 2195931,
+        "crc32": "234af031",
+        "sha1": "bdcf3896525a13af94efcf2a6af30349f34a8632",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gcc.zip",
+        "format": "zip",
+        "size": 2563801,
+        "crc32": "b42a7723",
+        "sha1": "a98edaf8f6f8095dd9aad2184a9ad82a0f579889",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccdoc.zip",
+        "format": "zip",
+        "size": 560452,
+        "crc32": "602fa088",
+        "sha1": "ecde63987cdef52e2370e787518368b8bb50ab70",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "syslogd_v004.zip",
+        "format": "zip",
+        "size": 6511,
+        "crc32": "7329127a",
+        "sha1": "bfe4841d26bb82676569d0492a3094daa92dc20b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 8886,
+        "crc32": "32fbe912",
+        "sha1": "0450c0ec91815f7de6e9c7ffa706277b60d6fa77",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "utils.zip",
+        "format": "zip",
+        "size": 2441575,
+        "crc32": "f856a84a",
+        "sha1": "05a14e7d4907c589e0e0fa834f98fedf9ebcb0e7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cmunge-src-0.76-gccsdk4-support.zip",
+        "format": "zip",
+        "size": 162225,
+        "crc32": "3d5181a5",
+        "sha1": "5d4ae3f910605ec41836cc8d9d0c0b447ab6a793",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-gcc-core-bin-4.1.1-Rel2.zip",
+        "format": "zip",
+        "size": 18786829,
+        "crc32": "c9963e97",
+        "sha1": "449b7020545a2b7e612ba88a68561d0c3858a572",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-gcc-g++-bin-4.1.1-Rel2.zip",
+        "format": "zip",
+        "size": 5491311,
+        "crc32": "bea81ca6",
+        "sha1": "1aec8dde2c3d88b80e479cd9e4a52cc540ae1215",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-riscos-tools-src-4.1.1-Rel2.zip",
+        "format": "zip",
+        "size": 651161,
+        "crc32": "8e22dbe3",
+        "sha1": "86696b25dd6bc48e91d57c0e1c3234b887a0bc48",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-sharedlibs-core.zip",
+        "format": "zip",
+        "size": 1500186,
+        "crc32": "939a3b0b",
+        "sha1": "1705e8a4244d71a9fed60c8d4a4b7d9f70e24bf1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-sharedlibs-g++.zip",
+        "format": "zip",
+        "size": 993980,
+        "crc32": "1130ccc9",
+        "sha1": "3a900808a70c7a3001ba5c34d662f061a832a003",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 46902,
+        "crc32": "0e0ea840",
+        "sha1": "92dbcbb74abc5382e73806bcb26649b075b3700f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cmunge-src-0.76-gccsdk4-support.zip",
+        "format": "zip",
+        "size": 165036,
+        "crc32": "ecb6da74",
+        "sha1": "f7a5b079fadbf1d60653128cf86300e42f6e005e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-gcc-core-bin-4.1.2-Rel1.zip",
+        "format": "zip",
+        "size": 24540831,
+        "crc32": "ba66a5ea",
+        "sha1": "f6942d4fdfc90b6a2510766447aaf931707a4d08",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-gcc-g++-bin-4.1.2-Rel1.zip",
+        "format": "zip",
+        "size": 2950338,
+        "crc32": "5785d632",
+        "sha1": "5a814ea6cf7c3a0b0e5b9b643a6f2bf685c98a3e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-riscos-tools-src-4.1.2-Rel1.zip",
+        "format": "zip",
+        "size": 803271,
+        "crc32": "e4576698",
+        "sha1": "a21610ec125f576e4f864d00e1cf897644d31e20",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-sharedlibs-core.zip",
+        "format": "zip",
+        "size": 2628841,
+        "crc32": "e7bbd06a",
+        "sha1": "38f40e6b0fa574aa541c2f97a78feed793d2cc34",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 25816,
+        "crc32": "91022ae0",
+        "sha1": "cccc7c06962783a919072c73f62a16a63b63c650",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cmunge-src-0.76-gccsdk4-support.zip",
+        "format": "zip",
+        "size": 165150,
+        "crc32": "89ae525c",
+        "sha1": "3ab07816b5f1f278c1a3d4ecbd60b1ce07b66634",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-riscos-tools-src-4.1.2-Rel2.zip",
+        "format": "zip",
+        "size": 803548,
+        "crc32": "c3fa77fd",
+        "sha1": "15a08028bce6e00e630b69eca5316ed03f3d76a2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-sharedlibs-core.zip",
+        "format": "zip",
+        "size": 2630322,
+        "crc32": "e6b516bf",
+        "sha1": "761d861e4ff8965b5f40252b2dcaed7865da4000",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 25816,
+        "crc32": "d9f574ff",
+        "sha1": "5c7d9ab1b8b1cab164c9f689b69611a55ca6237e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cmunge-src-0.76-gccsdk4-support.zip",
+        "format": "zip",
+        "size": 166632,
+        "crc32": "065abeb4",
+        "sha1": "2ff940d1a479afcfee0f2fdd61998bf4ae4200de",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-gcc-bin-4.7.4-Rel5.zip",
+        "format": "zip",
+        "size": 69050076,
+        "crc32": "c363fb78",
+        "sha1": "c4acf51fdeb4fec7f5f81ec19b5c68c229d9f05c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-riscos-tools-src-4.7.4-Rel5.zip",
+        "format": "zip",
+        "size": 9124312,
+        "crc32": "cc6f6f89",
+        "sha1": "21ae9d4288ebebc5f42ca0afca262b5152a5f1ef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "gccsdk-sharedlibs.zip",
+        "format": "zip",
+        "size": 6172587,
+        "crc32": "fc01168c",
+        "sha1": "d9bab63a20134bbcd35c0bc08ce14aa2f58274b0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "system.zip",
+        "format": "zip",
+        "size": 37354,
+        "crc32": "aadd1051",
+        "sha1": "f12df086c6dcb5b02eca5af3bd92c1cf9b77d5f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GCCSDK.ppt",
+        "format": "ppt",
+        "size": 93696,
+        "crc32": "a4ebea63",
+        "sha1": "5396117dcef40db2d6bec6630d7ed164cd697334",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: g++lib.spk",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

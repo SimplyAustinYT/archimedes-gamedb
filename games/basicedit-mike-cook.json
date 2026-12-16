@@ -1,0 +1,47 @@
+{
+  "id": "basicedit-mike-cook",
+  "title": "BasicEdit (Mike Cook)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BasicEdit"
+    ],
+    "dumps": [
+      {
+        "name": "BasicEdit 1.0 ()(Mike Cook).zip",
+        "format": "zip",
+        "size": 24659,
+        "crc32": "8d2164e6",
+        "sha1": "5ce358e57b3541ab9a40daa408e0a6b3b859b4d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BasicEdit 1.0 ()(Mike Cook).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

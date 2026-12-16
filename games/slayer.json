@@ -1,0 +1,67 @@
+{
+  "id": "slayer",
+  "title": "Slayer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Authorise"
+    ],
+    "dumps": [
+      {
+        "name": "Slayer (FR) 1.01 (2003)(L Graham & R Kendrick).zip",
+        "format": "zip",
+        "size": 213445,
+        "crc32": "afaea8fc",
+        "sha1": "f62899104df47dbd63ea2a1356147e1250596239",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Slayer (FR) 1.01 - Source Code (2003)(L Graham & R Kendrick).zip",
+        "format": "zip",
+        "size": 438274,
+        "crc32": "7a24b24e",
+        "sha1": "38d5b68d7f3a3d3775597c3512caf9466acf7fca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Slayer (FR) 1.01 (2003)(L Graham & R Kendrick).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "L Graham & R Kendrick",
+  "tags": [
+    "freeware"
+  ]
+}

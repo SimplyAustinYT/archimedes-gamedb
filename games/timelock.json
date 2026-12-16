@@ -1,0 +1,49 @@
+{
+  "id": "timelock",
+  "title": "TimeLock",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TimeLock"
+    ],
+    "dumps": [
+      {
+        "name": "TimeLock (1990)(Clive Egginton).zip",
+        "format": "zip",
+        "size": 4182,
+        "crc32": "29ecf52f",
+        "sha1": "242335e883b5e53af8cee7c3e32d34880944b697",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TimeLock (1990)(Clive Egginton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Clive Egginton"
+}

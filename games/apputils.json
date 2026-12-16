@@ -1,0 +1,53 @@
+{
+  "id": "apputils",
+  "title": "AppUtils",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AppUtils"
+    ],
+    "dumps": [
+      {
+        "name": "AppUtils (FR) 0.23 (2021)(Steve Drain).zip",
+        "format": "zip",
+        "size": 21188,
+        "crc32": "322543da",
+        "sha1": "8d520b5b37f38ebf6b7b3c3b74a17647088e6262",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AppUtils (FR) 0.23 (2021)(Steve Drain).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Steve Drain",
+  "tags": [
+    "freeware"
+  ]
+}

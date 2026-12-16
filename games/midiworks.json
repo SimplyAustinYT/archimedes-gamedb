@@ -1,0 +1,73 @@
+{
+  "id": "midiworks",
+  "title": "MidiWorks",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MidiWorks"
+    ],
+    "dumps": [
+      {
+        "name": "MidiWorks 1.00 ()(Oregan Developments).zip",
+        "format": "zip",
+        "size": 503574,
+        "crc32": "4f807283",
+        "sha1": "76f527b86083c5912bde95722bb6c3f4e87cf999",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MidiWorks 1.01 ()(Oregan Developments).zip",
+        "format": "zip",
+        "size": 657473,
+        "crc32": "bc83f18a",
+        "sha1": "e0d5130eda354169b5e16f157f309210a65334fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MidiWorks 1.20 ()(Oregan Developments).zip",
+        "format": "zip",
+        "size": 624177,
+        "crc32": "62347d59",
+        "sha1": "de5a13f685d3a40a1a46f61f8a7af3f6eb011ae1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MidiWorks 1.00 ()(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

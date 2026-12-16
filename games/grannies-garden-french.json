@@ -1,0 +1,90 @@
+{
+  "id": "grannies-garden-french",
+  "title": "Grannies Garden (French)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Grannies Garden (French) 1.00 (1993)(4Mation)(Disc 1 of 4).hfe",
+        "format": "hfe",
+        "size": 2061312,
+        "crc32": "c05ccff0",
+        "sha1": "3af00d79fffc500758783c4e6e62777e7f09abb5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Grannies Garden (French) 1.00 (1993)(4Mation)(Disc 2 of 4).hfe",
+        "format": "hfe",
+        "size": 2060800,
+        "crc32": "db636f6a",
+        "sha1": "e23033860f1ed0db4e00bd558ba1df577ad944bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "Grannies Garden (French) 1.00 (1993)(4Mation)(Disc 3 of 4).hfe",
+        "format": "hfe",
+        "size": 2061312,
+        "crc32": "9e8e665b",
+        "sha1": "abd0d7a48a78e7395d49efe36dd6dbfd52aedf67",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 3
+      },
+      {
+        "name": "Grannies Garden (French) 1.00 (1993)(4Mation)(Disc 4 of 4).hfe",
+        "format": "hfe",
+        "size": 2060800,
+        "crc32": "dcf925c4",
+        "sha1": "7557226d4f3225e4f8ae61cec16637529c49968c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 4
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Grannies Garden (French) 1.00 (1993)(4Mation)(Disc 1 of 4).hfe",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "4Mation"
+}

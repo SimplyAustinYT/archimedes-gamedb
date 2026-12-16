@@ -1,0 +1,88 @@
+{
+  "id": "fonted",
+  "title": "FontEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontEd"
+    ],
+    "dumps": [
+      {
+        "name": "FontEd 0.28 (1990)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 75947,
+        "crc32": "38782fae",
+        "sha1": "678c6173daf746280e2fbc141abd3510af7a5c73",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FontEd 0.31a (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 265914,
+        "crc32": "bc9080b3",
+        "sha1": "0883dde42f810ec8a9a74288590f958bec719aa8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FontEd 0.32 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 128743,
+        "crc32": "ec9000e4",
+        "sha1": "19d1caf7834983411b917b5e76319b14106b44f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FontEd Source Code 0.31a+ (1994)(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "26f1a9b2",
+        "sha1": "fea694a3656a1ad9d058fced7b8e1b1561b2063d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontEd 0.28 (1990)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Acorn Computers"
+}

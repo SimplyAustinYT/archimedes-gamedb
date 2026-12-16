@@ -1,0 +1,53 @@
+{
+  "id": "diffutils",
+  "title": "diffutils",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Manuals"
+    ],
+    "dumps": [
+      {
+        "name": "diffutils (FR) (2001)(Darren Salt et al).zip",
+        "format": "zip",
+        "size": 141103,
+        "crc32": "706f9cae",
+        "sha1": "64416f049bd239db9bb6a758f1ca7d7c8f2fabfb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: diffutils (FR) (2001)(Darren Salt et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Darren Salt et al",
+  "tags": [
+    "freeware"
+  ]
+}

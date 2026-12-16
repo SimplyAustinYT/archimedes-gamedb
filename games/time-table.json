@@ -1,0 +1,53 @@
+{
+  "id": "time-table",
+  "title": "Time Table",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!UndgnD"
+    ],
+    "dumps": [
+      {
+        "name": "Time Table (FR) 6.14 (2021)(Chris Hall).zip",
+        "format": "zip",
+        "size": 12351899,
+        "crc32": "dd076cd6",
+        "sha1": "8776f04154215d78d0018509894a1590ec291cda",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Time Table (FR) 6.14 (2021)(Chris Hall).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Chris Hall",
+  "tags": [
+    "freeware"
+  ]
+}

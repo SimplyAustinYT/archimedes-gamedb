@@ -1,0 +1,135 @@
+{
+  "id": "sdl",
+  "title": "SDL",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SetPaths"
+    ],
+    "dumps": [
+      {
+        "name": "SDL (FR) - Build Support ()().zip",
+        "format": "zip",
+        "size": 2198,
+        "crc32": "a7983fe6",
+        "sha1": "a08c514b153fe87ad72cb8a6c29deb78c3668d18",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SDL (FR) - Extra Libraries ()().zip",
+        "format": "zip",
+        "size": 469412,
+        "crc32": "83ef9a83",
+        "sha1": "88c3c6157b1feb2864a4c714ee4eda1ebb5b5ba7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SDL (FR) - Sound Samples ()().zip",
+        "format": "zip",
+        "size": 10983969,
+        "crc32": "748bb7f4",
+        "sha1": "36865897eee85fd87f38e7bfdc413401bd5ac363",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SDL (FR) - Source Code (2004)(Alan Buckley & Peter Naulls).zip",
+        "format": "zip",
+        "size": 2866973,
+        "crc32": "c92eb034",
+        "sha1": "6b010ec9691658efb08711b72e43cce30c347d8f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SDL (FR) 1.2.6-1 (2003)(Alan Buckley & Peter Naulls).zip",
+        "format": "zip",
+        "size": 199338,
+        "crc32": "e31cbff6",
+        "sha1": "58d6fcf602aceaf5d872bf415df7743669eaa9fa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SDL (FR) 1.2.7-2 (2004)(Alan Buckley & Peter Naulls).zip",
+        "format": "zip",
+        "size": 238280,
+        "crc32": "5d4b0fc3",
+        "sha1": "d16cf089619282e4bc39528d9562b6fc834f823f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SDLBomber (FR) - Source Code ()().zip",
+        "format": "zip",
+        "size": 416222,
+        "crc32": "19a13b49",
+        "sha1": "29371214af2c9c4260699eb2ebdad8368c075f66",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SDL (FR) - Build Support ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

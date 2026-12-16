@@ -1,0 +1,58 @@
+{
+  "id": "twin",
+  "title": "Twin",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TWIN ()(Acorn Computers)(ADFS D format).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7dfdde51",
+        "sha1": "dbaefcb107722aa9bbb2b471442f0fa21dee75ef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TWIN many versions (1987-1991)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 654998,
+        "crc32": "704eab9c",
+        "sha1": "88c686a794f894b479b7652a9396ca7317dc209e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TWIN ()(Acorn Computers)(ADFS D format).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

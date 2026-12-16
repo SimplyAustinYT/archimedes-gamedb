@@ -1,0 +1,79 @@
+{
+  "id": "gamma-rob-davison",
+  "title": "Gamma (Rob Davison)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Gamma"
+    ],
+    "dumps": [
+      {
+        "name": "Gamma (FR) - Update ()(Rob Davison).zip",
+        "format": "zip",
+        "size": 1188,
+        "crc32": "cff3bf03",
+        "sha1": "61de11c68446bb202505b9d225fcca44122caab8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Gamma (FR) 0.05 (1995)(Rob Davison).zip",
+        "format": "zip",
+        "size": 74215,
+        "crc32": "8e3b62fe",
+        "sha1": "963766528a05147d5328e0f6b4618c122ba103d9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Gamma (FR) 0.06 (1995)(Rob Davison).zip",
+        "format": "zip",
+        "size": 77926,
+        "crc32": "af64ae16",
+        "sha1": "555513f225fc1d908d8abe3f568555cbbef3c2fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Gamma (FR) - Update ()(Rob Davison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

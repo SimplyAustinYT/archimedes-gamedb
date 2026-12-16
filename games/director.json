@@ -1,0 +1,95 @@
+{
+  "id": "director",
+  "title": "Director",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Director"
+    ],
+    "dumps": [
+      {
+        "name": "Director (FR) 0.18 (1995)(Nick Craig-Wood).zip",
+        "format": "zip",
+        "size": 139408,
+        "crc32": "0de19570",
+        "sha1": "00f3f2cd2831ee43b1ca3d3558cc5c48b9a53f2b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Director (FR) 0.21 (1995)(Nick Craig-Wood).zip",
+        "format": "zip",
+        "size": 106436,
+        "crc32": "a2782497",
+        "sha1": "b44f437f750378d3dc8f365bdd896d0a7860a709",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Director (FR) 0.39 (2015)(Director Developers).zip",
+        "format": "zip",
+        "size": 395080,
+        "crc32": "af6b353f",
+        "sha1": "ad9fe4fd9e665be3716506635b64dd2f7e9ccfbf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Director (FR) 0.39 - Source Code (2015)(Director Developers).zip",
+        "format": "zip",
+        "size": 561097,
+        "crc32": "9c98707b",
+        "sha1": "33b50c17c5a5d1bd60a03049ed8480703dcab1c2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Director (FR) 0.18 (1995)(Nick Craig-Wood).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Nick Craig-Wood",
+  "tags": [
+    "freeware"
+  ]
+}

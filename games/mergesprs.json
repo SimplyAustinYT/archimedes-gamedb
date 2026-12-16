@@ -1,0 +1,53 @@
+{
+  "id": "mergesprs",
+  "title": "MergeSprs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MergeSprs"
+    ],
+    "dumps": [
+      {
+        "name": "MergeSprs (FR) 0.03 (2000)(Darren Salt).zip",
+        "format": "zip",
+        "size": 28698,
+        "crc32": "30f2183a",
+        "sha1": "29c29c68bd1046efb1c5b50c8acc7f561ab4e736",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MergeSprs (FR) 0.03 (2000)(Darren Salt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Darren Salt",
+  "tags": [
+    "freeware"
+  ]
+}

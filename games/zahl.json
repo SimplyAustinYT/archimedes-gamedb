@@ -1,0 +1,65 @@
+{
+  "id": "zahl",
+  "title": "Zahl",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Zahl (FR) (2018)(Gavin Wraith).zip",
+        "format": "zip",
+        "size": 261443,
+        "crc32": "c30e88f0",
+        "sha1": "8273a8a7d71228606f64546e822b752d43f6cef1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Zahl (FR) - Source Code (2018)(Gavin Wraith).zip",
+        "format": "zip",
+        "size": 245834,
+        "crc32": "619d41a5",
+        "sha1": "5e90b3762ad5348fc55635fb9881028265ea28f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Zahl (FR) (2018)(Gavin Wraith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2018,
+  "publisher": "Gavin Wraith",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "1k-topix",
+  "title": "1K Topix",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "1K Topix (FR) (1996)(Topix).zip",
+        "format": "zip",
+        "size": 2005,
+        "crc32": "cc63cab8",
+        "sha1": "a6ece2f7ec7212ddf045e0a6a025839727c89fb5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 1K Topix (FR) (1996)(Topix).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1996,
+  "publisher": "Topix",
+  "tags": [
+    "freeware"
+  ]
+}

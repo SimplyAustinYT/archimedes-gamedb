@@ -1,0 +1,62 @@
+{
+  "id": "macfs",
+  "title": "MacFS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MacFS"
+    ],
+    "dumps": [
+      {
+        "name": "MacFS 0.64 (1994)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 33024,
+        "crc32": "d115dcbb",
+        "sha1": "5d44fedd38677ba7773f9145337d8946999e5112",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MacFS 1.07 (1996)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 37190,
+        "crc32": "2b9ba5bd",
+        "sha1": "35690f348341a177f556fb944e870fb6586aec25",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MacFS 0.64 (1994)(Computer Concepts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Computer Concepts"
+}

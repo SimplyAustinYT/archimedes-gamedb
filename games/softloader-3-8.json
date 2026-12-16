@@ -1,0 +1,50 @@
+{
+  "id": "softloader-3-8",
+  "title": "Softloader 3.8",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Softloader 3.8 Source Code (1999)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 12378,
+        "crc32": "cc74d662",
+        "sha1": "33e07b74c5ff8df1625578ea661d8481ac869756",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Softloader 3.8 Source Code (1999)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/asrc.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1999,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "source-code"
+  ]
+}

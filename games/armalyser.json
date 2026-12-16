@@ -1,0 +1,95 @@
+{
+  "id": "armalyser",
+  "title": "ARMalyser",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ARMalyser"
+    ],
+    "dumps": [
+      {
+        "name": "ARMalyser (FR) 0.41 (2002)(David J Ruck).zip",
+        "format": "zip",
+        "size": 486609,
+        "crc32": "bf6cc88f",
+        "sha1": "0de416a31278d498c0b0ba73641c1164a0f11aa1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ARMalyser (FR) 0.46 (2003)(David J Ruck).zip",
+        "format": "zip",
+        "size": 642194,
+        "crc32": "97c2b94f",
+        "sha1": "c71f906b1a7f0f60b4e6630a2aef6e5c78b0673d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ARMalyser (FR) 0.62 (2007)(David J Ruck).zip",
+        "format": "zip",
+        "size": 943290,
+        "crc32": "30be6216",
+        "sha1": "b6a1dc5305a9d9de736917f888d8a0b86696a9fb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ARMalyser (FR) 0.67 (2021)(David J Ruck).zip",
+        "format": "zip",
+        "size": 215119,
+        "crc32": "35d83da2",
+        "sha1": "49dcf75bfd8dc009fe4d9da1eb0ca51a0d85b3e9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ARMalyser (FR) 0.41 (2002)(David J Ruck).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "David J Ruck",
+  "tags": [
+    "freeware"
+  ]
+}

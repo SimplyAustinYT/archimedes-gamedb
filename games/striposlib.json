@@ -1,0 +1,53 @@
+{
+  "id": "striposlib",
+  "title": "StripOSLib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "StripOSLib (FR) 2.0 (2002)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 23576,
+        "crc32": "7780e843",
+        "sha1": "4c54fced6cf8076cab67b4ef0db2b55fa9cecc58",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StripOSLib (FR) 2.0 (2002)(Tony Houghton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Tony Houghton",
+  "tags": [
+    "freeware"
+  ]
+}

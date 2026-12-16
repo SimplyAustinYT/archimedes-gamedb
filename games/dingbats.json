@@ -1,0 +1,67 @@
+{
+  "id": "dingbats",
+  "title": "Dingbats",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Dingbats"
+    ],
+    "dumps": [
+      {
+        "name": "Dingbats (FR) 1.01 (2002)(Paul Vigay)(Requires Dingbats font).zip",
+        "format": "zip",
+        "size": 7914,
+        "crc32": "63de5d1a",
+        "sha1": "8814318a9e7f4cb6bd4b7a2337be500f3111837a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Dingbats (FR) 1.xx (1991)(Paul Vigay)(Requires Dingbats font).zip",
+        "format": "zip",
+        "size": 15672,
+        "crc32": "f19c78b6",
+        "sha1": "eaa1dee567a7ec863742a09451bc61cc8ec7913c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dingbats (FR) 1.01 (2002)(Paul Vigay)(Requires Dingbats font).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

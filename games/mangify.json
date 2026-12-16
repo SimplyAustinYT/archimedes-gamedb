@@ -1,0 +1,53 @@
+{
+  "id": "mangify",
+  "title": "Mangify",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Mangify"
+    ],
+    "dumps": [
+      {
+        "name": "Mangify (FR) 0.66 (1995)(Merlin Hughes, Conrad Hughes, Andrew Black).zip",
+        "format": "zip",
+        "size": 27262,
+        "crc32": "9474060a",
+        "sha1": "ca9f5f85bf232b1a3bb3f434a85ca5edf3241cc3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mangify (FR) 0.66 (1995)(Merlin Hughes, Conrad Hughes, Andrew Black).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Merlin Hughes, Conrad Hughes, Andrew Black",
+  "tags": [
+    "freeware"
+  ]
+}

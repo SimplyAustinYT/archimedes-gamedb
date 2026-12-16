@@ -1,0 +1,67 @@
+{
+  "id": "calendar-alex-hopkins",
+  "title": "Calendar (Alex Hopkins)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Calendar"
+    ],
+    "dumps": [
+      {
+        "name": "Calendar (FR) 11.00 (1990)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 11037,
+        "crc32": "6675e94f",
+        "sha1": "738f63a269fa4e9d30e64017bd55489c83741ece",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Calendar (FR) 5.01 (1989)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 6254,
+        "crc32": "13f6f56f",
+        "sha1": "46187d3c0099c7e422b3249d89f7165673eb0931",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Calendar (FR) 11.00 (1990)(Alex Hopkins).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Alex Hopkins",
+  "tags": [
+    "freeware"
+  ]
+}

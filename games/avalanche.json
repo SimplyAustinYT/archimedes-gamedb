@@ -1,0 +1,53 @@
+{
+  "id": "avalanche",
+  "title": "Avalanche",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Avalanche"
+    ],
+    "dumps": [
+      {
+        "name": "Avalanche (FR) 0.22 (2009)(James Peacock).zip",
+        "format": "zip",
+        "size": 83880,
+        "crc32": "c00fb8be",
+        "sha1": "b879e1a73611caf5f2253ee1bfcaa210c41bf5c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Avalanche (FR) 0.22 (2009)(James Peacock).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2009,
+  "publisher": "James Peacock",
+  "tags": [
+    "freeware"
+  ]
+}

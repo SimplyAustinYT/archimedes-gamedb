@@ -1,0 +1,81 @@
+{
+  "id": "junkbuster",
+  "title": "junkbuster",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!System"
+    ],
+    "dumps": [
+      {
+        "name": "junkbuster (FR) 2.0.2-sb2 (2002)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 158582,
+        "crc32": "ad237ebe",
+        "sha1": "43ef5523e893e4f4c85075e17dd00ba2a0f18e9b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "junkbuster (FR) 2.0.2-sb2 - Source Code (2002)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 82360,
+        "crc32": "a2825ac9",
+        "sha1": "590fba20c289d66098ee44ed42fbb1e822a0b178",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "junkbuster (FR) 2.0.8-sb1 - Source Code UNSTABLE (2002)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 84278,
+        "crc32": "59095072",
+        "sha1": "ce214852ead3c4463c7bb19f97a4d1be5bff4610",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: junkbuster (FR) 2.0.2-sb2 (2002)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

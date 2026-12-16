@@ -17,13 +17,123 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Gemini - Demo App and Docs.zip",
+        "format": "zip",
+        "size": 1448478,
+        "crc32": "65a12fac",
+        "sha1": "58f021e44cb4405d937e040014c79fc7f2828f05",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Gemini - Module.zip",
+        "format": "zip",
+        "size": 83441,
+        "crc32": "d306413c",
+        "sha1": "b214ab72fcdf09ea76c90d360b46d4632c5598f9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TMViewer 1.05 (1997)(Sincronia).zip",
+        "format": "zip",
+        "size": 184790,
+        "crc32": "bca21d23",
+        "sha1": "e0573c4b1ef1cdcde3c2ac03f29c4b2b39e1614c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TopModel - Example Models.zip",
+        "format": "zip",
+        "size": 5007794,
+        "crc32": "5d9f59d4",
+        "sha1": "4de5165a57c740df291ee27fbe0362844e0a05ef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TopModel - German Translation.zip",
+        "format": "zip",
+        "size": 401160,
+        "crc32": "8cfe5dda",
+        "sha1": "02d892e6539659aa2f8029ef275fd01d998aa064",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TopModel 1.13 (1996)(Sincronia).zip",
+        "format": "zip",
+        "size": 3277955,
+        "crc32": "7d5306db",
+        "sha1": "7ecb63e1331f7c1be0fa990b8b39505a8f1ee64a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TopModel 2.07 (1997)(Sincronia).zip",
+        "format": "zip",
+        "size": 3976376,
+        "crc32": "595f4828",
+        "sha1": "5ab3e2903e995cc6f41eed7455196427dbbf19ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TopModel 2.15 (1999)(Sincronia).zip",
+        "format": "zip",
+        "size": 13270050,
+        "crc32": "1bd23498",
+        "sha1": "d871329bdca70f7b51b2087e0bf4c4b34aee44bb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
   },
   "notes": "A 3D modelling program. Uses the standard layout until its own controls are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Top Model version 2",
       "url": "https://gamesdb.launchbox-app.com/games/details/80491"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

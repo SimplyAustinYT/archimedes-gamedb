@@ -1,0 +1,49 @@
+{
+  "id": "xenakis16",
+  "title": "Xenakis16",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Xenakis16"
+    ],
+    "dumps": [
+      {
+        "name": "Xenakis16 1.0 Beta (1995)(Dexedream).zip",
+        "format": "zip",
+        "size": 1692976,
+        "crc32": "8b3071d9",
+        "sha1": "2c55ad664d2b6f29605dfe47d9b1074b8e4c2a6e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Xenakis16 1.0 Beta (1995)(Dexedream).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Dexedream"
+}

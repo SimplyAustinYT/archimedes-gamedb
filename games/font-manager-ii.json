@@ -1,0 +1,49 @@
+{
+  "id": "font-manager-ii",
+  "title": "Font Manager II",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BootFM2"
+    ],
+    "dumps": [
+      {
+        "name": "Font Manager II 0.050 (1994)(Andrew P Lindesay).zip",
+        "format": "zip",
+        "size": 223902,
+        "crc32": "9d4346eb",
+        "sha1": "68d05aef22b90d141b684b2875fe137b66dcae0e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Font Manager II 0.050 (1994)(Andrew P Lindesay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Andrew P Lindesay"
+}

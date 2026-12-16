@@ -1,0 +1,53 @@
+{
+  "id": "wtbpatch",
+  "title": "WTBPatch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WTBPatch"
+    ],
+    "dumps": [
+      {
+        "name": "WTBPatch (FR) 0.00 (1997)(DoggySoft)(Requires RISC OS 3.7).zip",
+        "format": "zip",
+        "size": 4476,
+        "crc32": "5c541ca9",
+        "sha1": "dbffd0692dfec45b50315a9b7f651815ff2ad6be",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WTBPatch (FR) 0.00 (1997)(DoggySoft)(Requires RISC OS 3.7).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "DoggySoft",
+  "tags": [
+    "freeware"
+  ]
+}

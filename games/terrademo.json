@@ -1,0 +1,53 @@
+{
+  "id": "terrademo",
+  "title": "TerraDemo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TerraDemo"
+    ],
+    "dumps": [
+      {
+        "name": "TerraDemo (FR) (1995)(S.O.L.).zip",
+        "format": "zip",
+        "size": 766374,
+        "crc32": "b0126bf1",
+        "sha1": "82fd38954c4c658c662a71bedea2705e6d9c696b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TerraDemo (FR) (1995)(S.O.L.).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1995,
+  "publisher": "S.O.L.",
+  "tags": [
+    "freeware"
+  ]
+}

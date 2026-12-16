@@ -1,0 +1,51 @@
+{
+  "id": "colsagogo",
+  "title": "ColsAGoGo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ColsAGoGo (FR) (1997)(Topix).zip",
+        "format": "zip",
+        "size": 63240,
+        "crc32": "0dfdbc67",
+        "sha1": "c28a8ac5f65c693c57759040df77f886b635d40a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ColsAGoGo (FR) (1997)(Topix).zip",
+      "url": "https://arcarc.nl/demos.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "demo",
+  "year": 1997,
+  "publisher": "Topix",
+  "tags": [
+    "freeware"
+  ]
+}

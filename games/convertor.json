@@ -1,0 +1,53 @@
+{
+  "id": "convertor",
+  "title": "Convertor",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Converter"
+    ],
+    "dumps": [
+      {
+        "name": "Converter (FR) 1.50 (1998)(Paul F Johnson)(WBModules).zip",
+        "format": "zip",
+        "size": 43034,
+        "crc32": "1f8a3f2d",
+        "sha1": "f547deaa5d15633999874884aa94071574f7ed5a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Converter (FR) 1.50 (1998)(Paul F Johnson)(WBModules).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Paul F Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

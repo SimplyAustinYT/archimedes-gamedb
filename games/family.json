@@ -1,0 +1,66 @@
+{
+  "id": "family",
+  "title": "Family",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Family"
+    ],
+    "dumps": [
+      {
+        "name": "Family (FR) 2.15 (1996)(Denis Howe).zip",
+        "format": "zip",
+        "size": 115050,
+        "crc32": "4b752181",
+        "sha1": "fde3339e8532fed8bc852cf277c728145afc10d3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Family 2.07 (1994)(Denis Howe).zip",
+        "format": "zip",
+        "size": 108869,
+        "crc32": "b1288fcd",
+        "sha1": "63c296b540e1fd16bf1cf29447c1e44ffb46fde1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Family (FR) 2.15 (1996)(Denis Howe).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Denis Howe",
+  "tags": [
+    "freeware"
+  ]
+}

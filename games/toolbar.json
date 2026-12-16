@@ -1,0 +1,67 @@
+{
+  "id": "toolbar",
+  "title": "Toolbar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Toolbar"
+    ],
+    "dumps": [
+      {
+        "name": "Toolbar (FR) 1.08 (1998)(David Thomas).zip",
+        "format": "zip",
+        "size": 12905,
+        "crc32": "e61ab8cf",
+        "sha1": "2d8b68f7858c46ae368fe8c27e99ec24e3461af2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Toolbar (FR) 1.23 (2020)(David Thomas).zip",
+        "format": "zip",
+        "size": 18032,
+        "crc32": "12175045",
+        "sha1": "f762f592718056169548ae79efa57d6135413f96",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Toolbar (FR) 1.08 (1998)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

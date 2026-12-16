@@ -1,0 +1,51 @@
+{
+  "id": "replaygif",
+  "title": "ReplayGIF",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReplayGIF"
+    ],
+    "dumps": [
+      {
+        "name": "ReplayGIF (FR) ()(William Gibbons).zip",
+        "format": "zip",
+        "size": 6884,
+        "crc32": "8d95edc9",
+        "sha1": "adaf3b7e8e23ad4d394614fa3b13d04d6bcbabcc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ReplayGIF (FR) ()(William Gibbons).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "wimpworks",
+  "title": "WimpWorks",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "WimpWorks 2.28 (2001)(Jaffa Sofware).zip",
+        "format": "zip",
+        "size": 371405,
+        "crc32": "41385816",
+        "sha1": "7fbb7df958e0e97d86e11a61b27c86408d3cd4c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WimpWorks 2.28 (2001)(Jaffa Sofware).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Jaffa Sofware"
+}

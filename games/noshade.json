@@ -1,0 +1,53 @@
+{
+  "id": "noshade",
+  "title": "NoShade",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NoShade"
+    ],
+    "dumps": [
+      {
+        "name": "NoShade (FR) 0.01 (1996)(David Thomas).zip",
+        "format": "zip",
+        "size": 2701,
+        "crc32": "0f8df171",
+        "sha1": "9dd5310b7c983a443bbb92aa9ea646c48443df86",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NoShade (FR) 0.01 (1996)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

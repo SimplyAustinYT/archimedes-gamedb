@@ -1,0 +1,53 @@
+{
+  "id": "netplex",
+  "title": "Netplex",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Netplex"
+    ],
+    "dumps": [
+      {
+        "name": "Netplex (FR) 0.22b (1997)(David Thomas).zip",
+        "format": "zip",
+        "size": 251983,
+        "crc32": "d9ecdcd5",
+        "sha1": "03708efd2a2395a723ee44b8ca7d784a122d052b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Netplex (FR) 0.22b (1997)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

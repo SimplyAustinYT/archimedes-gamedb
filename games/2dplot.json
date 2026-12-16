@@ -1,0 +1,53 @@
+{
+  "id": "2dplot",
+  "title": "2DPlot",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!2D-Plot"
+    ],
+    "dumps": [
+      {
+        "name": "2DPlot (FR) 1.00 (1996)(Tony Swetman).zip",
+        "format": "zip",
+        "size": 175393,
+        "crc32": "8c34de76",
+        "sha1": "ec322e5e0c19a73823e2216be7bb0c6e6fc72e4a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 2DPlot (FR) 1.00 (1996)(Tony Swetman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Tony Swetman",
+  "tags": [
+    "freeware"
+  ]
+}

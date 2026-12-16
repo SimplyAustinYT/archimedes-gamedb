@@ -1,0 +1,67 @@
+{
+  "id": "dirprint",
+  "title": "DirPrint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DirPrnt"
+    ],
+    "dumps": [
+      {
+        "name": "DirPrnt (FR) 1.31 (2007)(Ray Farve).zip",
+        "format": "zip",
+        "size": 23682,
+        "crc32": "84f44b1c",
+        "sha1": "653b30ad7a5db0e97a665f8825a7b34ffaea9b07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DirPrnt (FR) 1.31 - Source Code (2007)(Ray Farve).zip",
+        "format": "zip",
+        "size": 56100,
+        "crc32": "a8ce6826",
+        "sha1": "3f0e0762d46014430d1e8c50efae44b45d1618f0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DirPrnt (FR) 1.31 (2007)(Ray Farve).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Ray Farve",
+  "tags": [
+    "freeware"
+  ]
+}

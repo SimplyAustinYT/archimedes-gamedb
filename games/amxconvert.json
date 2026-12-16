@@ -1,0 +1,47 @@
+{
+  "id": "amxconvert",
+  "title": "AmxConvert",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AmxConvert (1989)(Ting Zwei Kuei).zip",
+        "format": "zip",
+        "size": 1304,
+        "crc32": "e9b6eb85",
+        "sha1": "adcabbd7e1ed0afca0250ffbd8458578934245b8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AmxConvert (1989)(Ting Zwei Kuei).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Ting Zwei Kuei"
+}

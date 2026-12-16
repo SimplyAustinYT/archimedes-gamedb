@@ -1,0 +1,49 @@
+{
+  "id": "fastwipe",
+  "title": "FastWipe",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FastWipe"
+    ],
+    "dumps": [
+      {
+        "name": "FastWipe A1.0 (1991)(Glynn Clements).zip",
+        "format": "zip",
+        "size": 3264,
+        "crc32": "1e32e1ec",
+        "sha1": "1999cdc80cdc4dd95b4ac33939f1cfc3fde9199e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FastWipe A1.0 (1991)(Glynn Clements).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Glynn Clements"
+}

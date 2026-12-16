@@ -1,0 +1,50 @@
+{
+  "id": "biplnwind",
+  "title": "BiPlnWind",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BiPlnWind"
+    ],
+    "dumps": [
+      {
+        "name": "BiPlnWind ()(Edouard Poor).zip",
+        "format": "zip",
+        "size": 2775,
+        "crc32": "9513e6cd",
+        "sha1": "0c7f7e71ee908aad276215f31b6858d8cdc2ce45",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BiPlnWind ()(Edouard Poor).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "desktop-theme"
+  ]
+}

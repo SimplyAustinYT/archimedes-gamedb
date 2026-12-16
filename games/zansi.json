@@ -1,0 +1,49 @@
+{
+  "id": "zansi",
+  "title": "ZAnsi",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ZAnsi"
+    ],
+    "dumps": [
+      {
+        "name": "ZAnsi 1.99c (1992)(Alfred Tascon).zip",
+        "format": "zip",
+        "size": 68789,
+        "crc32": "ee3e6f9f",
+        "sha1": "8efbb3fa334c40a10fa147c85d0cd9803baaca89",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ZAnsi 1.99c (1992)(Alfred Tascon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Alfred Tascon"
+}

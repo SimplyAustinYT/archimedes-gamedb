@@ -1,0 +1,53 @@
+{
+  "id": "sorttest",
+  "title": "SortTest",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SortTest"
+    ],
+    "dumps": [
+      {
+        "name": "SortTest (FR) 0.10 (2014)(Martin Avison).zip",
+        "format": "zip",
+        "size": 22122,
+        "crc32": "0f7e6f42",
+        "sha1": "fa327caa74de53148668b19ce9b6102b23ccc4af",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SortTest (FR) 0.10 (2014)(Martin Avison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Martin Avison",
+  "tags": [
+    "freeware"
+  ]
+}

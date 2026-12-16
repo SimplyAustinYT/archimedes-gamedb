@@ -1,0 +1,51 @@
+{
+  "id": "apoctoobj",
+  "title": "ApocToObj",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ApocToObj (FR) 0.02 (2020)(Christopher Bazley).zip",
+        "format": "zip",
+        "size": 59586,
+        "crc32": "1da6f74f",
+        "sha1": "dd0330651c948b08e08c3055fc9ca02d92279b21",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ApocToObj (FR) 0.02 (2020)(Christopher Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Christopher Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

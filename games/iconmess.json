@@ -1,0 +1,54 @@
+{
+  "id": "iconmess",
+  "title": "IconMess",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IconMess"
+    ],
+    "dumps": [
+      {
+        "name": "IconMess (FR) (1989)(A E Hersee).zip",
+        "format": "zip",
+        "size": 4805,
+        "crc32": "acdc469e",
+        "sha1": "54793505a7231acf5227a7540e6de06a93b073c3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: IconMess (FR) (1989)(A E Hersee).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "A E Hersee",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "uemacs",
+  "title": "uEmacs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!uemacs"
+    ],
+    "dumps": [
+      {
+        "name": "uEmacs (FR) 0.80-3.9f (1991)(Nicko et al).zip",
+        "format": "zip",
+        "size": 97506,
+        "crc32": "0e5b910d",
+        "sha1": "6841bd3c0aa6215d9f7c334c996d69e4f9a67c45",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: uEmacs (FR) 0.80-3.9f (1991)(Nicko et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Nicko et al",
+  "tags": [
+    "freeware"
+  ]
+}

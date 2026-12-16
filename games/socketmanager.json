@@ -1,0 +1,95 @@
+{
+  "id": "socketmanager",
+  "title": "SocketManager",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SocketMgr"
+    ],
+    "dumps": [
+      {
+        "name": "SocketManager (FR) 1.00 (1996)(David Thomas).zip",
+        "format": "zip",
+        "size": 9825,
+        "crc32": "22ba1335",
+        "sha1": "607109363770c13c926cd83190b9465ce78f459f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SocketManager (FR) 1.01 (1997)(David Thomas).zip",
+        "format": "zip",
+        "size": 6222,
+        "crc32": "f8e780eb",
+        "sha1": "c652ce07b9d05f10cf896063fbed178f8492f1dc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SocketManager (FR) 1.05 (1998)(David Thomas).zip",
+        "format": "zip",
+        "size": 5901,
+        "crc32": "9240c6fe",
+        "sha1": "f32b93c3329692435817406f3438418da5752f50",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SocketManager (FR) 1.11 (1998)(David Thomas).zip",
+        "format": "zip",
+        "size": 9945,
+        "crc32": "84ff4ab5",
+        "sha1": "c8a5fb0cfdbe86f19f403e66af6ad68905ed98e3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SocketManager (FR) 1.00 (1996)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

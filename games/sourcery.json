@@ -1,0 +1,67 @@
+{
+  "id": "sourcery",
+  "title": "Sourcery",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Sourcery"
+    ],
+    "dumps": [
+      {
+        "name": "Sourcery (FR) 1.15 (2016)(The Really Small Software Company).zip",
+        "format": "zip",
+        "size": 691038,
+        "crc32": "86b3c385",
+        "sha1": "7f5bf8f22bb740efd9870d54c8076f04cc70a3da",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Sourcery (FR) 1.17 (2012)(The Really Small Software Company).zip",
+        "format": "zip",
+        "size": 675571,
+        "crc32": "deed5f7a",
+        "sha1": "7bf836adb2516f2140249d00f8ff63bffdb8ccf0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sourcery (FR) 1.15 (2016)(The Really Small Software Company).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2016,
+  "publisher": "The Really Small Software Company",
+  "tags": [
+    "freeware"
+  ]
+}

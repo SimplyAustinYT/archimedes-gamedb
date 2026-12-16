@@ -1,0 +1,65 @@
+{
+  "id": "hmail",
+  "title": "hmail",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "hmail (FR) - Source Code (2007)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 21713,
+        "crc32": "c67237b2",
+        "sha1": "395f950ac02aef17c3d8797aab92cf5f07efd2d0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "hmail (FR) 1.01 (2007)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 120632,
+        "crc32": "19b8db52",
+        "sha1": "d7fda5459e35693ee33d834e0ab613a990b0f4b6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: hmail (FR) - Source Code (2007)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

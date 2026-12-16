@@ -1,0 +1,50 @@
+{
+  "id": "crossword-font",
+  "title": "Crossword Font",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Crossword"
+    ],
+    "dumps": [
+      {
+        "name": "Crossword Font ()(Amthony Judd).zip",
+        "format": "zip",
+        "size": 45895,
+        "crc32": "cbe780db",
+        "sha1": "d78b5b2ebae5b542cf6732a29d895ae18b6fc588",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Crossword Font ()(Amthony Judd).zip",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "fonts"
+  ]
+}

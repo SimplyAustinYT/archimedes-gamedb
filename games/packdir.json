@@ -1,0 +1,109 @@
+{
+  "id": "packdir",
+  "title": "PackDir",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PackDir"
+    ],
+    "dumps": [
+      {
+        "name": "PackDir (FR) 1.17 (1991)(Zeridajh).zip",
+        "format": "zip",
+        "size": 26242,
+        "crc32": "7dad90d1",
+        "sha1": "17ea5d16b3a099695a9b87805562002697905275",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackDir (FR) 2.03 (1996)(Zeridajh).zip",
+        "format": "zip",
+        "size": 36289,
+        "crc32": "fef88d2e",
+        "sha1": "df4d9a133301f79f76b192a9502e6e8ccacb97a4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackDir (FR) 2.04 (1997)(Zeridajh)(Self-extracting set filetype to basic).bas",
+        "format": "bas",
+        "size": 70019,
+        "crc32": "db4efe50",
+        "sha1": "2a2fabd28bd9e935e3b683a5129c58a03b579da6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackDir (FR) 2.04 (1997)(Zeridajh).zip",
+        "format": "zip",
+        "size": 36527,
+        "crc32": "42005322",
+        "sha1": "0fd232cc3b606252211c1eaca0dbf393aace3b40",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PackDir (FR) 2.20 (2006)(Zeridajh)(Self-extracting set filetype to absolute).bin",
+        "format": "bin",
+        "size": 90452,
+        "crc32": "c8b8bfc6",
+        "sha1": "ac0506312c230e4b42afae669ba8ec2e25c19cbe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PackDir (FR) 1.17 (1991)(Zeridajh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Zeridajh",
+  "tags": [
+    "freeware"
+  ]
+}

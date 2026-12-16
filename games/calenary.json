@@ -1,0 +1,49 @@
+{
+  "id": "calenary",
+  "title": "Calenary",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Calenary"
+    ],
+    "dumps": [
+      {
+        "name": "Calenary 1.20 (1992)(Ian Palmer).zip",
+        "format": "zip",
+        "size": 33738,
+        "crc32": "a4618e6e",
+        "sha1": "6962272ed00d2d34e460dffd90f3767776e74b94",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Calenary 1.20 (1992)(Ian Palmer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Ian Palmer"
+}

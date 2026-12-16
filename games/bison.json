@@ -1,0 +1,51 @@
+{
+  "id": "bison",
+  "title": "bison",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "bison (FR) (2001)(Paul F Johnson et al).zip",
+        "format": "zip",
+        "size": 97383,
+        "crc32": "3d511449",
+        "sha1": "672f6f9623f326d4493839280bcb918c54c28ce4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: bison (FR) (2001)(Paul F Johnson et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Paul F Johnson et al",
+  "tags": [
+    "freeware"
+  ]
+}

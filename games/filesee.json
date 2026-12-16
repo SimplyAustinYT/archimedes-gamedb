@@ -1,0 +1,49 @@
+{
+  "id": "filesee",
+  "title": "FileSee",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileSee"
+    ],
+    "dumps": [
+      {
+        "name": "FileSee 0.02 (1990)(J D Criffiths).zip",
+        "format": "zip",
+        "size": 9620,
+        "crc32": "78a45858",
+        "sha1": "f5e7930982bba15a280bf779bce3232077c17170",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileSee 0.02 (1990)(J D Criffiths).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "J D Criffiths"
+}

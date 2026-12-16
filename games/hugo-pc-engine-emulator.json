@@ -1,0 +1,53 @@
+{
+  "id": "hugo-pc-engine-emulator",
+  "title": "HuGo (PC Engine emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!HuGo"
+    ],
+    "dumps": [
+      {
+        "name": "HuGo (FR) 0.2b (2000)(Zeograd & David McEwan).zip",
+        "format": "zip",
+        "size": 54209,
+        "crc32": "d517658d",
+        "sha1": "1c3e9bfc8651cb4dad8f05da452d80974ce8df9a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HuGo (FR) 0.2b (2000)(Zeograd & David McEwan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Zeograd & David McEwan",
+  "tags": [
+    "freeware"
+  ]
+}

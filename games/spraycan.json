@@ -1,0 +1,54 @@
+{
+  "id": "spraycan",
+  "title": "SprayCan",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SprayCan"
+    ],
+    "dumps": [
+      {
+        "name": "SprayCan (FR) 1.0 (1990)(Jim Whitehead).zip",
+        "format": "zip",
+        "size": 7577,
+        "crc32": "ac125fb3",
+        "sha1": "ff66dbb1243fb472b1c5b5dc85bfe517b672c97d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SprayCan (FR) 1.0 (1990)(Jim Whitehead).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Jim Whitehead",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

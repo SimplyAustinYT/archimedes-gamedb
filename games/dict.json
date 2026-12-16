@@ -1,0 +1,65 @@
+{
+  "id": "dict",
+  "title": "dict",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "dict (FR) 1.7.1rf (2002)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 119879,
+        "crc32": "b3b0c2ab",
+        "sha1": "52ec7ea3ba749c235fe53c9338edc0630a46c2d6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "dict (FR) 1.7.1rf - Source Code (2002)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 553380,
+        "crc32": "1e05ece8",
+        "sha1": "10990cd189526e055a8a984cf29f72b97ab09f9b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: dict (FR) 1.7.1rf (2002)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

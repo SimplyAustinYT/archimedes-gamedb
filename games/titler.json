@@ -1,0 +1,47 @@
+{
+  "id": "titler",
+  "title": "Titler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Titler 1.08 (1992)(Clares Micro Supplies).zip",
+        "format": "zip",
+        "size": 1062537,
+        "crc32": "e9915cf8",
+        "sha1": "fad46b4f6eeb9c4ecb1685e102fddc97f0c04c67",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Titler 1.08 (1992)(Clares Micro Supplies).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Clares Micro Supplies"
+}

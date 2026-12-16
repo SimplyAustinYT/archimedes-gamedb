@@ -1,0 +1,52 @@
+{
+  "id": "oddities-collection",
+  "title": "Oddities Collection",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Oddities Collection (FR) 2 (2011)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 502943,
+        "crc32": "2fe8e194",
+        "sha1": "92c2d969130106aaec343f22886319190eb07349",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Oddities Collection (FR) 2 (2011)(Martin Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "year": 2011,
+  "publisher": "Martin Bazley",
+  "tags": [
+    "compilation",
+    "freeware"
+  ]
+}

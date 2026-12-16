@@ -1,0 +1,53 @@
+{
+  "id": "stylepick",
+  "title": "StylePick",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StylePick"
+    ],
+    "dumps": [
+      {
+        "name": "StylePick (FR) 1.01 (2000)(Harriet Bazley).zip",
+        "format": "zip",
+        "size": 45452,
+        "crc32": "fa2bd5e3",
+        "sha1": "7d8a3526d886978294ee770791349f7502c7b808",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StylePick (FR) 1.01 (2000)(Harriet Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Harriet Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

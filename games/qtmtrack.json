@@ -1,0 +1,53 @@
+{
+  "id": "qtmtrack",
+  "title": "QTMTrack",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!QTMTrack"
+    ],
+    "dumps": [
+      {
+        "name": "QTMTrack (FR) 1.00 (1994)(QUANTUM).zip",
+        "format": "zip",
+        "size": 64583,
+        "crc32": "c64a9efb",
+        "sha1": "1ec0a525b88ab2f986624435729abd8d6812ca0b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QTMTrack (FR) 1.00 (1994)(QUANTUM).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "QUANTUM",
+  "tags": [
+    "freeware"
+  ]
+}

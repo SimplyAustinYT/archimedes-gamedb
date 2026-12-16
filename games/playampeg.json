@@ -1,0 +1,53 @@
+{
+  "id": "playampeg",
+  "title": "PlayAMPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PlayAMPEG"
+    ],
+    "dumps": [
+      {
+        "name": "PlayAMPEG (FR) 1.11 (1998)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 37673,
+        "crc32": "10f0b1f1",
+        "sha1": "50328b8a3e64d0c22543f32b42ea92b4b254f2cb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PlayAMPEG (FR) 1.11 (1998)(Thomas Olsson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Thomas Olsson",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "putty-tools",
+  "title": "PuTTY Tools",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PuTTY Tools (FR) ()(Alex Macfarlane Smith et al).zip",
+        "format": "zip",
+        "size": 1183164,
+        "crc32": "df4fed77",
+        "sha1": "96f3dcaddd9dc5a77973b98f80214c0595c8980e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PuTTY Tools (FR) 2004-01-31 (2004)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 744290,
+        "crc32": "49176f10",
+        "sha1": "f2197a74b3a6b4e2c40849a519e36c6188fe0b6a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PuTTY Tools (FR) 2004-01-31 - Source Code (2004)(Theo Markettos et al).zip",
+        "format": "zip",
+        "size": 1007669,
+        "crc32": "92049398",
+        "sha1": "0682627586030fd1042fd1720f60dc13f85d1580",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PuTTY Tools (FR) ()(Alex Macfarlane Smith et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

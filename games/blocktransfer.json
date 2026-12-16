@@ -1,0 +1,53 @@
+{
+  "id": "blocktransfer",
+  "title": "BlockTransfer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ReadMe"
+    ],
+    "dumps": [
+      {
+        "name": "BlockTransfer (FR) 1.01 (2020)(nemo).zip",
+        "format": "zip",
+        "size": 1334,
+        "crc32": "a441ec93",
+        "sha1": "623d0e4a6d691e24b06473198934acf67622f933",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BlockTransfer (FR) 1.01 (2020)(nemo).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "nemo",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "makecsv2",
+  "title": "MakeCSV2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MakeCSV2"
+    ],
+    "dumps": [
+      {
+        "name": "MakeCSV2 2.5 (1993)(Justin Williams).zip",
+        "format": "zip",
+        "size": 19436,
+        "crc32": "ae75dcf8",
+        "sha1": "dfd9e807674f7188764cf641651623c54d1338e8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeCSV2 2.5 (1993)(Justin Williams).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Justin Williams"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "switch-2",
+  "title": "Switch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Switch 1.53 (2003)(Nick Craig-Wood & H Bazley).zip",
+        "format": "zip",
+        "size": 26624,
+        "crc32": "0624247d",
+        "sha1": "acca41477222721b9f3b67945fd46722edf67c6b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Switch 1.58 (2003)(Nick Craig-Wood & H Bazley).zip",
+        "format": "zip",
+        "size": 27609,
+        "crc32": "e1d7482e",
+        "sha1": "a50ad59245a64d50c3ad969412314bf805a4dee9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Switch 1.53 (2003)(Nick Craig-Wood & H Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Nick Craig-Wood & H Bazley"
+}

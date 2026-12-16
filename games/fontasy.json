@@ -1,0 +1,49 @@
+{
+  "id": "fontasy",
+  "title": "Fontasy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fontasy"
+    ],
+    "dumps": [
+      {
+        "name": "Fontasy 0.91 (1991)(Ian Copestake Software).zip",
+        "format": "zip",
+        "size": 60064,
+        "crc32": "14901238",
+        "sha1": "239e90b50bd1422af9803f01a822a7f5414e4590",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fontasy 0.91 (1991)(Ian Copestake Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Ian Copestake Software"
+}

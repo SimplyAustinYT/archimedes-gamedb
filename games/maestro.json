@@ -1,0 +1,137 @@
+{
+  "id": "maestro",
+  "title": "Maestro",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Maestro"
+    ],
+    "dumps": [
+      {
+        "name": "Maestro (FR) 1.65 (1989)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 53494,
+        "crc32": "fe4e6f90",
+        "sha1": "d4730ff6eca8dff9aa4caf6988c1d155ff8e6043",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Maestro (FR) 1.66 (1989)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 248009,
+        "crc32": "934c84f0",
+        "sha1": "44a6201905ef502fe02ef8182d631065c9ee1c67",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Maestro (FR) 2.05 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 39349,
+        "crc32": "f241afdf",
+        "sha1": "de4ce6bdc7f0bf689810e8669784d9e017faf834",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Maestro (FR) 2.10 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 37795,
+        "crc32": "eb2cb098",
+        "sha1": "a3479db5d966a8439ac141af7b1e5b48ce3ea94c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Maestro (FR) 2.12 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 39733,
+        "crc32": "c20941f5",
+        "sha1": "2f2dff697a104f76412fd1fdfc63b0ebb1aaa87c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Maestro (FR) 2.13 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 39197,
+        "crc32": "de8c412c",
+        "sha1": "f04ac2df52f7b04f0f613257c9f2180b05803a10",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Maestro (FR) 2.14 (1999)(RISCOS).zip",
+        "format": "zip",
+        "size": 41141,
+        "crc32": "7b887eec",
+        "sha1": "9c39f66e55583bd3068e01d8f9cda0e93db72bd6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Maestro (FR) 1.65 (1989)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

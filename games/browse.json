@@ -1,0 +1,116 @@
+{
+  "id": "browse",
+  "title": "Browse",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Browse 2.01 (1998)(Acorn Computers).iso.zip: Browse 2.01 (1998)(Acorn Computers).iso",
+        "format": "iso",
+        "size": 60221440,
+        "crc32": "688507a3",
+        "sha1": "1610b357ccd2edf4c672d7ede8942c2abdccb1d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      },
+      {
+        "name": "Browse 2.07 (1998)(Acorn Computers)(Update from 2.01).zip",
+        "format": "zip",
+        "size": 2508771,
+        "crc32": "20359d71",
+        "sha1": "5a57d83cab508e8e24707459b37d047e518b2f04",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Browse 2.17 (2020)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 1608516,
+        "crc32": "f0eb7766",
+        "sha1": "c44c4d9ea69a28342af209c1b48d6939030ce9e4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Phoenix 2.06 (1998)(Acorn Computers)(Internal Beta of Browse).zip",
+        "format": "zip",
+        "size": 423056,
+        "crc32": "38538bd9",
+        "sha1": "8a4d3a49413babbba3bef184f863e756009195f6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Phoenix 2.07 (1998)(Acorn Computers)(Internal Beta of Browse).zip",
+        "format": "zip",
+        "size": 433126,
+        "crc32": "84c31a09",
+        "sha1": "15654042bcff8d69c2ee8771de2a7b2de7e65ce2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Phoenix 2.08 (1998)(Acorn Computers)(Internal Beta of Browse).zip",
+        "format": "zip",
+        "size": 577882,
+        "crc32": "f23464d1",
+        "sha1": "cd767a8a0e7625256d718dd3ac9eb5f92a662255",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Browse 2.01 (1998)(Acorn Computers).iso.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "cd-rom"
+  ]
+}

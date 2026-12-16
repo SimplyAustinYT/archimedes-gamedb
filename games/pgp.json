@@ -1,0 +1,93 @@
+{
+  "id": "pgp",
+  "title": "PGP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PGP (FR) 2.6.2i (1997)(Gareth McCaughan et al).zip",
+        "format": "zip",
+        "size": 854480,
+        "crc32": "5ee78371",
+        "sha1": "bdc578d165a0b530e07685a596d082eb812b095f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PGP (FR) 2.6.3ia-1 (1998)(Gareth McCaughan et al).zip",
+        "format": "zip",
+        "size": 948984,
+        "crc32": "bdb2852b",
+        "sha1": "98e3877b6e63a7a8701f73343f13e53d6e640cc3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PGP (FR) 2.6.3ia-2 (2013)(Christopher Bazley et al).zip",
+        "format": "zip",
+        "size": 89729,
+        "crc32": "82c76d75",
+        "sha1": "06c57de78aea0c8e44d52cf5020a214d6bef4e7b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PGP (FR) 2.6.3ia-2 - Source Code (2013)(Christopher Bazley et al).zip",
+        "format": "zip",
+        "size": 424385,
+        "crc32": "f4bb9de5",
+        "sha1": "da525bbb69e5d363441ffa3e53395d157a3e1ee3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PGP (FR) 2.6.2i (1997)(Gareth McCaughan et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Gareth McCaughan et al",
+  "tags": [
+    "freeware"
+  ]
+}

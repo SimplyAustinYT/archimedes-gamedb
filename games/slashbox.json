@@ -1,0 +1,53 @@
+{
+  "id": "slashbox",
+  "title": "Slashbox",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SlashBox"
+    ],
+    "dumps": [
+      {
+        "name": "Slashbox (FR) 0.11 (2012)(Thomas Olsson).zip",
+        "format": "zip",
+        "size": 14891,
+        "crc32": "e78edb0b",
+        "sha1": "56933b7bbf9b54603c544a7e9461fc59292b0c92",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Slashbox (FR) 0.11 (2012)(Thomas Olsson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2012,
+  "publisher": "Thomas Olsson",
+  "tags": [
+    "freeware"
+  ]
+}

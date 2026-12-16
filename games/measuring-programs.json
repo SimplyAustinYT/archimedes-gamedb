@@ -1,0 +1,53 @@
+{
+  "id": "measuring-programs",
+  "title": "Measuring Programs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BURETTE"
+    ],
+    "dumps": [
+      {
+        "name": "Measuring Programs (FR) 2 (1998)(Omer Roucoux).zip",
+        "format": "zip",
+        "size": 21281,
+        "crc32": "176aa08e",
+        "sha1": "78a0437ce7ab43cfe07c6c001422603ade7fa269",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Measuring Programs (FR) 2 (1998)(Omer Roucoux).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1998,
+  "publisher": "Omer Roucoux",
+  "tags": [
+    "freeware"
+  ]
+}

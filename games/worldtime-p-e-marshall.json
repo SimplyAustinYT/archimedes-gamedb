@@ -1,0 +1,67 @@
+{
+  "id": "worldtime-p-e-marshall",
+  "title": "WorldTime (P E Marshall)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WorldTime"
+    ],
+    "dumps": [
+      {
+        "name": "WorldTime (FR) 1.21 (1993)(P E Marshall).zip",
+        "format": "zip",
+        "size": 31265,
+        "crc32": "bccbb9bd",
+        "sha1": "c8d502a105a478dadd869688179a303db57d1f37",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WorldTime (FR) 1.41 (1994)(P E Marshall).zip",
+        "format": "zip",
+        "size": 35092,
+        "crc32": "c6c3f139",
+        "sha1": "a2da9c6853f8cd3c3b88fa1bce65ace3100da4f6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WorldTime (FR) 1.21 (1993)(P E Marshall).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "P E Marshall",
+  "tags": [
+    "freeware"
+  ]
+}

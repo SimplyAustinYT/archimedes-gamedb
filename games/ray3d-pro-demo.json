@@ -1,0 +1,54 @@
+{
+  "id": "ray3d-pro-demo",
+  "title": "Ray3d-Pro (Demo)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help+"
+    ],
+    "dumps": [
+      {
+        "name": "Ray3d-Pro - Demo (FR) 2.10(d) (1995)(Robert Taylor).zip",
+        "format": "zip",
+        "size": 301130,
+        "crc32": "eec6e1fb",
+        "sha1": "4078904a71deeacb3357bc7b7da082aa363c6e3a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Ray3d-Pro - Demo (FR) 2.10(d) (1995)(Robert Taylor).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Robert Taylor",
+  "tags": [
+    "freeware"
+  ]
+}

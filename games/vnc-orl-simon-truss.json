@@ -1,0 +1,53 @@
+{
+  "id": "vnc-orl-simon-truss",
+  "title": "VNC (ORL & Simon Truss)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VNC"
+    ],
+    "dumps": [
+      {
+        "name": "VNC (FR) 1.11 (1999)(ORL & Simon Truss).zip",
+        "format": "zip",
+        "size": 44210,
+        "crc32": "85134679",
+        "sha1": "35c5f958f9d6a294759f4cb071d3addad4122c38",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VNC (FR) 1.11 (1999)(ORL & Simon Truss).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "ORL & Simon Truss",
+  "tags": [
+    "freeware"
+  ]
+}

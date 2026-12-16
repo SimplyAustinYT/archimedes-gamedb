@@ -1,0 +1,91 @@
+{
+  "id": "restore-richard-butler",
+  "title": "Restore (Richard Butler)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Restore (FR) 1.00 ()(Richard Butler)(For RISC OS 3).zip",
+        "format": "zip",
+        "size": 2932,
+        "crc32": "c214dd34",
+        "sha1": "97feb60f5d20af402f308b90cedaecb0f34ae9df",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Restore (FR) 1.00 ()(Richard Butler)(For RISC OS 4).zip",
+        "format": "zip",
+        "size": 2918,
+        "crc32": "851f284f",
+        "sha1": "f04dfb0271ba12ee9f4474f1e11b653236bfa28a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Restore (FR) 1.00 - Source Code ()(Richard Butler)(For RISC OS 3).zip",
+        "format": "zip",
+        "size": 713,
+        "crc32": "1cad1839",
+        "sha1": "c74913dc2ca396b940f29f32b9584f21d1683b4a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Restore (FR) 1.00 - Source Code ()(Richard Butler)(For RISC OS 4).zip",
+        "format": "zip",
+        "size": 664,
+        "crc32": "17250f9c",
+        "sha1": "dbec73fa337035088ebaedc8a6ca18b4b0203621",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Restore (FR) 1.00 ()(Richard Butler)(For RISC OS 3).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

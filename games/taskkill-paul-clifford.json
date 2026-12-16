@@ -1,0 +1,51 @@
+{
+  "id": "taskkill-paul-clifford",
+  "title": "TaskKill (Paul Clifford)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TaskKill (FR) 1.26 (1993)(Paul Clifford).zip",
+        "format": "zip",
+        "size": 10586,
+        "crc32": "d25726cc",
+        "sha1": "a9a3a2da1485965a158b20cb8937dfb4a528bee1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TaskKill (FR) 1.26 (1993)(Paul Clifford).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Paul Clifford",
+  "tags": [
+    "freeware"
+  ]
+}

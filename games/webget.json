@@ -1,0 +1,67 @@
+{
+  "id": "webget",
+  "title": "WebGet",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WebGet"
+    ],
+    "dumps": [
+      {
+        "name": "WebGet (FR) 0.12B (1998)(Jospeh Heenan)(Requires raFS).zip",
+        "format": "zip",
+        "size": 75615,
+        "crc32": "dd1cb7db",
+        "sha1": "d413df72f58eb067f796f8f26ecf2c0b7e5ad8cc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WebGet (FR) 0.17 (1999)(Jospeh Heenan)(Requires raFS).zip",
+        "format": "zip",
+        "size": 76611,
+        "crc32": "e6fb579e",
+        "sha1": "eb7130fd036f145b499e12e24263d93cc0b32fab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WebGet (FR) 0.12B (1998)(Jospeh Heenan)(Requires raFS).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Jospeh Heenan",
+  "tags": [
+    "freeware"
+  ]
+}

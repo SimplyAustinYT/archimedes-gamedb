@@ -1,0 +1,53 @@
+{
+  "id": "restore-alex-waugh",
+  "title": "Restore (Alex Waugh)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Restore"
+    ],
+    "dumps": [
+      {
+        "name": "Restore (FR) 1.02 (2003)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 20106,
+        "crc32": "5a29b79d",
+        "sha1": "62df0c544bd51beb35d0e08438ad97cfd3f80ee1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Restore (FR) 1.02 (2003)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

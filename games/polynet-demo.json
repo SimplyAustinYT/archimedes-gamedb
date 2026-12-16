@@ -1,0 +1,54 @@
+{
+  "id": "polynet-demo",
+  "title": "PolyNet (Demo)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PolyNet"
+    ],
+    "dumps": [
+      {
+        "name": "PolyNet - Demo (FR) 1.11 (1999)(K M Crennell & D J Crennell).zip",
+        "format": "zip",
+        "size": 88351,
+        "crc32": "442a4918",
+        "sha1": "fbf036942a4cff1608eed0955d3614414e29c824",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PolyNet - Demo (FR) 1.11 (1999)(K M Crennell & D J Crennell).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "K M Crennell & D J Crennell",
+  "tags": [
+    "freeware"
+  ]
+}

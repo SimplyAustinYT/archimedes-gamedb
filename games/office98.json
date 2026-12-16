@@ -1,0 +1,67 @@
+{
+  "id": "office98",
+  "title": "Office98",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!!ReadMe!!"
+    ],
+    "dumps": [
+      {
+        "name": "Office98 (FR) 0.40 (1998)(Peter Price).zip",
+        "format": "zip",
+        "size": 191513,
+        "crc32": "e1ab2478",
+        "sha1": "c2eee738a670210539cfd6c1f44a0d40dd0c5395",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Office98 (FR) 2.00 (1998)(Peter Price).zip",
+        "format": "zip",
+        "size": 301046,
+        "crc32": "2d35a8fb",
+        "sha1": "f1c8fdedec714184ec2150ae039805d782cf8298",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Office98 (FR) 0.40 (1998)(Peter Price).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Peter Price",
+  "tags": [
+    "freeware"
+  ]
+}

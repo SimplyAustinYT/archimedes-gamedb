@@ -1,0 +1,52 @@
+{
+  "id": "swat",
+  "title": "Swat",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Swat"
+    ],
+    "dumps": [
+      {
+        "name": "Swat 0.01 (1990)(A M Wall).zip",
+        "format": "zip",
+        "size": 3938,
+        "crc32": "73e864be",
+        "sha1": "234364f180ff9fe3e7ee9a76bc610a9b3fc3ffe6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Swat 0.01 (1990)(A M Wall).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "A M Wall",
+  "tags": [
+    "novelty"
+  ]
+}

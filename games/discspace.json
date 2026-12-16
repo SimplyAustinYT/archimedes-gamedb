@@ -1,0 +1,81 @@
+{
+  "id": "discspace",
+  "title": "DiscSpace",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DiscSpace"
+    ],
+    "dumps": [
+      {
+        "name": "DiscSpace (FR) 1.13b (2000)(Martin Wurthner).zip",
+        "format": "zip",
+        "size": 29479,
+        "crc32": "7c6151fe",
+        "sha1": "f81b970e2588e032c23d96ba0b32f8cc231c6969",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DiscSpace (FR) 1.16 (2001)(Martin Wurthner).zip",
+        "format": "zip",
+        "size": 34883,
+        "crc32": "c10addbb",
+        "sha1": "d19d547e207a53b1899bfdbeffe8685f3e0ed91c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DiscSpace (FR) 1.20 (2002)(Martin Wurthner).zip",
+        "format": "zip",
+        "size": 30916,
+        "crc32": "5c604bab",
+        "sha1": "019e92c6557db827b0b5327e26df545de7564363",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DiscSpace (FR) 1.13b (2000)(Martin Wurthner).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Martin Wurthner",
+  "tags": [
+    "freeware"
+  ]
+}

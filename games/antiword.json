@@ -1,0 +1,81 @@
+{
+  "id": "antiword",
+  "title": "AntiWord",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AntiWord"
+    ],
+    "dumps": [
+      {
+        "name": "AntiWord (FR) 0.25 (1998)(Adri van Os).zip",
+        "format": "zip",
+        "size": 79851,
+        "crc32": "a181f682",
+        "sha1": "7f7c1df46cee0124d61e1a4ca33ae187609a2db7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AntiWord (FR) 0.26 (1998)(Adri van Os).zip",
+        "format": "zip",
+        "size": 68999,
+        "crc32": "186bba9e",
+        "sha1": "4bb4fb1fe2953dc3bbc76ce9c4038e1348a88763",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AntiWord (FR) 0.27 (1998)(Adri van Os).zip",
+        "format": "zip",
+        "size": 91139,
+        "crc32": "4a067538",
+        "sha1": "7fa2528ceeb519b64e5a290c1864e798e532075c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AntiWord (FR) 0.25 (1998)(Adri van Os).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Adri van Os",
+  "tags": [
+    "freeware"
+  ]
+}

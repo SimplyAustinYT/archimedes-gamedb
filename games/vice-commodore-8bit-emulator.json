@@ -1,0 +1,53 @@
+{
+  "id": "vice-commodore-8bit-emulator",
+  "title": "VICE (Commodore 8bit emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ViceRsrc"
+    ],
+    "dumps": [
+      {
+        "name": "VICE (FR) 1.7 (2001)(Andreas Dehmel et al).zip",
+        "format": "zip",
+        "size": 2752980,
+        "crc32": "1b92f0b0",
+        "sha1": "1fab3f65105a0aad6db2748d78c1f5e8315d32ec",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VICE (FR) 1.7 (2001)(Andreas Dehmel et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Andreas Dehmel et al",
+  "tags": [
+    "freeware"
+  ]
+}

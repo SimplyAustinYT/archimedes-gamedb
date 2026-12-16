@@ -1,0 +1,49 @@
+{
+  "id": "junior-database",
+  "title": "Junior Database",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Junior_DB"
+    ],
+    "dumps": [
+      {
+        "name": "Junior Database 1.00 (1991)(Iota).zip",
+        "format": "zip",
+        "size": 262677,
+        "crc32": "2f6165d8",
+        "sha1": "4d9cf39e4557559bbffbba55565df074e42bc498",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Junior Database 1.00 (1991)(Iota).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Iota"
+}

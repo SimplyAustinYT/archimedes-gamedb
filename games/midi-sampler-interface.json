@@ -1,0 +1,45 @@
+{
+  "id": "midi-sampler-interface",
+  "title": "MIDI (Sampler Interface)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MIDI - Sampler Interface (vti) (Program Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c89af199",
+        "sha1": "c15c6aa04074e88b8998a18d61a97227dc225da0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MIDI - Sampler Interface (vti) (Program Disc).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

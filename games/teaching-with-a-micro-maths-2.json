@@ -1,0 +1,49 @@
+{
+  "id": "teaching-with-a-micro-maths-2",
+  "title": "Teaching with a Micro (Maths 2)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Maths2"
+    ],
+    "dumps": [
+      {
+        "name": "Teaching with a Micro - Maths 2 (1988)(ITMA).zip",
+        "format": "zip",
+        "size": 36451,
+        "crc32": "e0da1d85",
+        "sha1": "4d57a4718b5003fa2a7870533a674abfe5fab881",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Teaching with a Micro - Maths 2 (1988)(ITMA).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1988,
+  "publisher": "ITMA"
+}

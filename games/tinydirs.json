@@ -1,0 +1,67 @@
+{
+  "id": "tinydirs",
+  "title": "TinyDirs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TinyDirs"
+    ],
+    "dumps": [
+      {
+        "name": "TinyDirs (FR) 0.50 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 1778,
+        "crc32": "d3a6e300",
+        "sha1": "0ac8bd326895e45d88fe35be08a8b6c0f5449df0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TinyDirs (FR) 0.66 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 1778,
+        "crc32": "e87dfaab",
+        "sha1": "95a3779cb86cd6b62960f82edecf9330a965f123",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TinyDirs (FR) 0.50 (1992)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

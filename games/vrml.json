@@ -1,0 +1,53 @@
+{
+  "id": "vrml",
+  "title": "VRML",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VRML"
+    ],
+    "dumps": [
+      {
+        "name": "VRML (FR) 0.1 Beta (1997)(Duncan McPherson)(Requires Euclid).zip",
+        "format": "zip",
+        "size": 21747,
+        "crc32": "82b8b21c",
+        "sha1": "a8ab3d45353fb2014553f5fe51f67f2764c298a0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VRML (FR) 0.1 Beta (1997)(Duncan McPherson)(Requires Euclid).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Duncan McPherson",
+  "tags": [
+    "freeware"
+  ]
+}

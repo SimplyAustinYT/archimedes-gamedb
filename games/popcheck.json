@@ -1,0 +1,53 @@
+{
+  "id": "popcheck",
+  "title": "POPCheck",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!POPCheck"
+    ],
+    "dumps": [
+      {
+        "name": "POPCheck (FR) 0.05B2 (2001)(Richard Goodwin).zip",
+        "format": "zip",
+        "size": 96204,
+        "crc32": "8ddcc683",
+        "sha1": "9890d33f1e1bb01632e211791532fb9ecfc5c736",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: POPCheck (FR) 0.05B2 (2001)(Richard Goodwin).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Richard Goodwin",
+  "tags": [
+    "freeware"
+  ]
+}

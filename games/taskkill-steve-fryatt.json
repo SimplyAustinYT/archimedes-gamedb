@@ -1,0 +1,65 @@
+{
+  "id": "taskkill-steve-fryatt",
+  "title": "TaskKill (Steve Fryatt)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TaskKill (FR) 1.02 (2019)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 8120,
+        "crc32": "b0d9f0e5",
+        "sha1": "398b9e51a3f9428ebf0c8c44c0eff164020efa7e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "TaskKill (FR) 1.02 - Source Code (2019)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 10226,
+        "crc32": "19b6a0ee",
+        "sha1": "5af08c2a9b19c3dd588a5ec1b439372a69a1fba9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TaskKill (FR) 1.02 (2019)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2019,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

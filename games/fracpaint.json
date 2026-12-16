@@ -1,0 +1,53 @@
+{
+  "id": "fracpaint",
+  "title": "FracPaint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FracPaint"
+    ],
+    "dumps": [
+      {
+        "name": "FracPaint (FR) 2.70 (1994)(Michiel Van Schaik).zip",
+        "format": "zip",
+        "size": 170901,
+        "crc32": "1de05989",
+        "sha1": "16660d26e48dddaa76d2ab887bea3dcd25b335bf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FracPaint (FR) 2.70 (1994)(Michiel Van Schaik).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Michiel Van Schaik",
+  "tags": [
+    "freeware"
+  ]
+}

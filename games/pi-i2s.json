@@ -1,0 +1,53 @@
+{
+  "id": "pi-i2s",
+  "title": "PI_I2S",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Dac+Light"
+    ],
+    "dumps": [
+      {
+        "name": "PI_I2S (FR) 0.10 (2019)(T Swanborough).zip",
+        "format": "zip",
+        "size": 42070,
+        "crc32": "708a3f56",
+        "sha1": "84a2706d268910476f9d62900542251a933b792e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PI_I2S (FR) 0.10 (2019)(T Swanborough).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2019,
+  "publisher": "T Swanborough",
+  "tags": [
+    "freeware"
+  ]
+}

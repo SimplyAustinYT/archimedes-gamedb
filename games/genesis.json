@@ -1,0 +1,73 @@
+{
+  "id": "genesis",
+  "title": "Genesis",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Genesis - Editor (1990)(Software Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0c2d6516",
+        "sha1": "1ed3a55dfac9bdd7e38ac0ac3fd6e2477db83658",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Genesis - Examples (1990)(Software Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f57091f1",
+        "sha1": "45f25b0b199d52f2b84a98741473be835fd87b5c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Genesis - The Learning Curve Applications (1990)(Software Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "074823cc",
+        "sha1": "d60236311822f141e00e4ae439984dd708ea172b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Genesis - Editor (1990)(Software Solutions).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Software Solutions"
+}

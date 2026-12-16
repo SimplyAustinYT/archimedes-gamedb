@@ -1,0 +1,51 @@
+{
+  "id": "arthur-arthur-downgrade",
+  "title": "Arthur (Arthur Downgrade)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Arthur (FR) 1.2 (1994)(David Sharp & Acorn Computers).zip",
+        "format": "zip",
+        "size": 328980,
+        "crc32": "2c1a0a22",
+        "sha1": "98d3d9788ddd4f1b0bddfc2782e4984938b20055",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Arthur (FR) 1.2 (1994)(David Sharp & Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "David Sharp & Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

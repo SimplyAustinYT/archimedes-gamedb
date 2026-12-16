@@ -1,0 +1,67 @@
+{
+  "id": "webalizer",
+  "title": "Webalizer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Webalizer"
+    ],
+    "dumps": [
+      {
+        "name": "Webalizer (FR) 2.01-10 (2006)(David Llewellyn-Jones et al).zip",
+        "format": "zip",
+        "size": 410103,
+        "crc32": "7b7b24b8",
+        "sha1": "3784a8ec63b16b204813a26ebcf4d8a7745dc5e0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Webalizer (FR) 2.01-10 - Source Code (2006)(David Llewellyn-Jones et al).zip.zip",
+        "format": "zip",
+        "size": 884267,
+        "crc32": "18bb0f1c",
+        "sha1": "de7ab866745acacb43e82ddd7d3446a061f0cf19",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Webalizer (FR) 2.01-10 (2006)(David Llewellyn-Jones et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "David Llewellyn-Jones et al",
+  "tags": [
+    "freeware"
+  ]
+}

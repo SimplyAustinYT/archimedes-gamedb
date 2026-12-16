@@ -1,0 +1,88 @@
+{
+  "id": "fileutils",
+  "title": "FileUtils",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileUtils"
+    ],
+    "dumps": [
+      {
+        "name": "FileUtils 1.00 (1990)(B D Summers).zip",
+        "format": "zip",
+        "size": 7999,
+        "crc32": "ebaa8530",
+        "sha1": "59856f1b1d14c416d7aeeeacb4bdbb6554dada46",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FileUtils 3.01 (1990)(Ben Summers).zip",
+        "format": "zip",
+        "size": 34932,
+        "crc32": "7157c0d3",
+        "sha1": "4e189b87382c5d5351049deff78c4b54ce3a2777",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FileUtils 3.03 (1991)(Ben Summers).zip",
+        "format": "zip",
+        "size": 40243,
+        "crc32": "6b2c0420",
+        "sha1": "19abe9c0ae9ebc8192f0de200d4c0db96e6ca64b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FileUtils 4.04 (1992)(Ben Summers).zip",
+        "format": "zip",
+        "size": 54905,
+        "crc32": "f1e03810",
+        "sha1": "24c622f07aa12431fffd4ddb6802135c52e5f12d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileUtils 1.00 (1990)(B D Summers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "B D Summers"
+}

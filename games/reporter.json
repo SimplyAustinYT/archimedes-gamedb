@@ -1,0 +1,95 @@
+{
+  "id": "reporter",
+  "title": "Reporter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!BasicTweak"
+    ],
+    "dumps": [
+      {
+        "name": "BasicTweak (FR) 0.10 (2015)(Martin Avison)(Enables Report commands to be removed from BASIC programs).zip",
+        "format": "zip",
+        "size": 13611,
+        "crc32": "7833925b",
+        "sha1": "388c6b07c840b597780f0babd34d9908cc78116a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ReportRMA (FR) 1.00 (2006)(Martin Avison)(Analyses Relocatable Memory Area (RMA) Storage activity).zip",
+        "format": "zip",
+        "size": 12112,
+        "crc32": "4d5611d9",
+        "sha1": "713b2950e67a7daf485c3c269b8cb1516511b676",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ReportTA (FR) 1.02 (2004)(Martin Avison)(Analyses Trace data from BASIC programs).zip",
+        "format": "zip",
+        "size": 15078,
+        "crc32": "841e7c74",
+        "sha1": "32f9aef9b11bf57863be68f91ebbc19f67a445b1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Reporter (FR) 2.72 (2020)(Martin Avison).zip",
+        "format": "zip",
+        "size": 198102,
+        "crc32": "5cf67c88",
+        "sha1": "f1e4270b8d1805adc092d084aa107d82c067620d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BasicTweak (FR) 0.10 (2015)(Martin Avison)(Enables Report commands to be removed from BASIC programs).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "Martin Avison",
+  "tags": [
+    "freeware"
+  ]
+}

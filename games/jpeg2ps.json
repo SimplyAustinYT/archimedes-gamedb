@@ -1,0 +1,65 @@
+{
+  "id": "jpeg2ps",
+  "title": "jpeg2ps",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "jpeg2ps (FR) 1.8 (2002)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 13999,
+        "crc32": "f21ade9c",
+        "sha1": "54464033c83d2988c3f5d84b8bbbb4e19cae52e9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "jpeg2ps (FR) 1.8 - Source Code (2002)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 13445,
+        "crc32": "d1a8fd3a",
+        "sha1": "ad776f562ad93449c456b0411539d7dad510cdd9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: jpeg2ps (FR) 1.8 (2002)(Stefan Bellon et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Stefan Bellon et al",
+  "tags": [
+    "freeware"
+  ]
+}

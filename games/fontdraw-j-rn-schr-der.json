@@ -1,0 +1,53 @@
+{
+  "id": "fontdraw-j-rn-schr-der",
+  "title": "FontDraw (Jörn Schröder)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FontDraw"
+    ],
+    "dumps": [
+      {
+        "name": "FontDraw (FR) 0.03 (1996)(Jörn Schröder).zip",
+        "format": "zip",
+        "size": 29102,
+        "crc32": "2939625f",
+        "sha1": "9e67eb2a76e2d0ca42c8ef93c321fa266fd108ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FontDraw (FR) 0.03 (1996)(Jörn Schröder).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Jörn Schröder",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "vprotect",
+  "title": "VProtect",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!InstallVP"
+    ],
+    "dumps": [
+      {
+        "name": "VProtect (FR) 3.10 (1998)(Pineapple Software).zip",
+        "format": "zip",
+        "size": 12836,
+        "crc32": "09eaf2aa",
+        "sha1": "e87448d82aa0bcaaef2c1f4777cd4987c2c790ef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VProtect (FR) 3.71 (2001)(Pineapple Software).zip",
+        "format": "zip",
+        "size": 13315,
+        "crc32": "007f8ffb",
+        "sha1": "340a479d8a244c784293bc0e07339cdf57d9dfc3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VProtect (FR) 3.10 (1998)(Pineapple Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Pineapple Software",
+  "tags": [
+    "freeware"
+  ]
+}

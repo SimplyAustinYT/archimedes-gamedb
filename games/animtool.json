@@ -1,0 +1,53 @@
+{
+  "id": "animtool",
+  "title": "AnimTool",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AnimTool"
+    ],
+    "dumps": [
+      {
+        "name": "AnimTool (FR) 0.11 (1996)(Robert Gast).zip",
+        "format": "zip",
+        "size": 7086,
+        "crc32": "7b1a062b",
+        "sha1": "92f6442a4bfa7d3abce4da5f5e349db110052f71",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AnimTool (FR) 0.11 (1996)(Robert Gast).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Robert Gast",
+  "tags": [
+    "freeware"
+  ]
+}

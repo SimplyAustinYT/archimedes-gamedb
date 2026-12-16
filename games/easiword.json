@@ -1,0 +1,61 @@
+{
+  "id": "easiword",
+  "title": "EasiWord",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!EasiWord"
+    ],
+    "dumps": [
+      {
+        "name": "EasiWord 1.01 (1991) (Minerva).zip",
+        "format": "zip",
+        "size": 172925,
+        "crc32": "0e0443e3",
+        "sha1": "2b6233fd9d39358894fcc123eb849a1e5574397d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "EasiWord 1.04mw (1991) (Minerva).adf",
+        "format": "adf",
+        "size": 808960,
+        "crc32": "5c0c2990",
+        "sha1": "935634db14ef773383b572813ab960357944cabc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EasiWord 1.01 (1991) (Minerva).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991
+}

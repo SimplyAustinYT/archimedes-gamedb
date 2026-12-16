@@ -1,0 +1,49 @@
+{
+  "id": "orrery",
+  "title": "Orrery",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Orrery"
+    ],
+    "dumps": [
+      {
+        "name": "Orrery 1.40 (1991)(Spacetech).zip",
+        "format": "zip",
+        "size": 851909,
+        "crc32": "7800ead6",
+        "sha1": "ebca2b0f669d6bd622be75ea8c63b25c636480bf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Orrery 1.40 (1991)(Spacetech).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Spacetech"
+}

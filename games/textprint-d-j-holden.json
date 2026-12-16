@@ -1,0 +1,49 @@
+{
+  "id": "textprint-d-j-holden",
+  "title": "TextPrint (D J Holden)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TextPrint"
+    ],
+    "dumps": [
+      {
+        "name": "TextPrint 1.00 (1990)(D J Holden).zip",
+        "format": "zip",
+        "size": 4845,
+        "crc32": "35a98a53",
+        "sha1": "246834ac5eed31e11229c1ee48e3b9fa4c41e206",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TextPrint 1.00 (1990)(D J Holden).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "D J Holden"
+}

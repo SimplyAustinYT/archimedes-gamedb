@@ -1,0 +1,53 @@
+{
+  "id": "hunter3",
+  "title": "Hunter3",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Hunter3"
+    ],
+    "dumps": [
+      {
+        "name": "Hunter3 (FR) 3.75 (1997)(Kasoft Software).zip",
+        "format": "zip",
+        "size": 70104,
+        "crc32": "56ebd100",
+        "sha1": "4d1cc499714071b9e5c0f306fae9f5b26598e4ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Hunter3 (FR) 3.75 (1997)(Kasoft Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Kasoft Software",
+  "tags": [
+    "freeware"
+  ]
+}

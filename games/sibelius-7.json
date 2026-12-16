@@ -1,0 +1,48 @@
+{
+  "id": "sibelius-7",
+  "title": "Sibelius 7",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Sibelius7"
+    ],
+    "dumps": [
+      {
+        "name": "Sibelius 7 1.22 (1993)().zip",
+        "format": "zip",
+        "size": 536311,
+        "crc32": "5576391d",
+        "sha1": "03cd346178a113c1c69e6fa110fabe179c305e8f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Sibelius 7 1.22 (1993)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993
+}

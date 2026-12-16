@@ -1,0 +1,53 @@
+{
+  "id": "sampconv",
+  "title": "SampConv",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SampConv"
+    ],
+    "dumps": [
+      {
+        "name": "SampConv (FR) 2.11 (1992)(M Farrow).zip",
+        "format": "zip",
+        "size": 26003,
+        "crc32": "04d52450",
+        "sha1": "ea0d910c54fed0aebb54ba989a4f7296fcbec3ca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SampConv (FR) 2.11 (1992)(M Farrow).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "M Farrow",
+  "tags": [
+    "freeware"
+  ]
+}

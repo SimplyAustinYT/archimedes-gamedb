@@ -1,0 +1,49 @@
+{
+  "id": "multiprnt",
+  "title": "MultiPrnt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Multiprnt"
+    ],
+    "dumps": [
+      {
+        "name": "MultiPrnt 1.03 (1991)(E Spier).zip",
+        "format": "zip",
+        "size": 12752,
+        "crc32": "0d3eeeda",
+        "sha1": "e18f0f6a3d35c943c88ac3006995095c79c22490",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MultiPrnt 1.03 (1991)(E Spier).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "E Spier"
+}

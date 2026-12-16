@@ -1,0 +1,53 @@
+{
+  "id": "archimedes-virus-reference-document",
+  "title": "Archimedes Virus Reference Document",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ClearView"
+    ],
+    "dumps": [
+      {
+        "name": "Archimedes Virus Reference Document (FR) 1.82 (1994)(Tor O. Houghton & Alan Glover).zip",
+        "format": "zip",
+        "size": 258928,
+        "crc32": "e9fdae8b",
+        "sha1": "d808c2f799d000eb748efb527e8fe720aafcca4c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Archimedes Virus Reference Document (FR) 1.82 (1994)(Tor O. Houghton & Alan Glover).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Tor O. Houghton & Alan Glover",
+  "tags": [
+    "freeware"
+  ]
+}

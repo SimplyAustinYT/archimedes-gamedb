@@ -1,0 +1,53 @@
+{
+  "id": "disklib",
+  "title": "DiskLib",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DiskLib"
+    ],
+    "dumps": [
+      {
+        "name": "DiskLib (FR) 1.0 (1990)(Chris Payne).zip",
+        "format": "zip",
+        "size": 14815,
+        "crc32": "cbb093c9",
+        "sha1": "f6f02c15ba52e3377a34924691bc432b97e3a4fe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DiskLib (FR) 1.0 (1990)(Chris Payne).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Chris Payne",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "the-hutchinson-encyclopedia-1992-edition",
+  "title": "The Hutchinson Encyclopedia 1992 Edition",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Hutchinson Encyclopedia, The - Installation Disc 1.00 (1993)(Attica Cybernetics & Helicon Publishing & PEP Associates).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "21c9064d",
+        "sha1": "ba6864190551f96ecfa363428724c13a352def3f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Hutchinson Encyclopedia, The - Installation Disc 1.00 (1993)(Attica Cybernetics & Helicon Publishing & PEP Associates).adf",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Attica Cybernetics & Helicon Publishing & PEP Associates"
+}

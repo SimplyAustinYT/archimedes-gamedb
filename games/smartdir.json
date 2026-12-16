@@ -1,0 +1,53 @@
+{
+  "id": "smartdir",
+  "title": "SmartDir",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SmartDir"
+    ],
+    "dumps": [
+      {
+        "name": "SmartDir (FR) 0.23 (1997)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 18354,
+        "crc32": "ebef58bb",
+        "sha1": "6add179b8c6003511849897ea1ded81d5c15bb08",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SmartDir (FR) 0.23 (1997)(Tony Houghton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Tony Houghton",
+  "tags": [
+    "freeware"
+  ]
+}

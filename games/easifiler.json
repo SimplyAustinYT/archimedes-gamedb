@@ -1,0 +1,67 @@
+{
+  "id": "easifiler",
+  "title": "EasiFiler",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!EasiFiler"
+    ],
+    "dumps": [
+      {
+        "name": "EasiFiler (FR) 1.2 (2002)(Craig Burton & Richard Butler).zip",
+        "format": "zip",
+        "size": 255453,
+        "crc32": "a6b1c6ce",
+        "sha1": "2f25085088fc58b4f8adb8b84ace98c836d9996b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "EasiFiler (FR) 1.2 - Source Code (2002)(Craig Burton & Richard Butler).zip",
+        "format": "zip",
+        "size": 263238,
+        "crc32": "fe20b399",
+        "sha1": "ad4d01bea4251eb94c55188f94096d1b0ba76bb7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EasiFiler (FR) 1.2 (2002)(Craig Burton & Richard Butler).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Craig Burton & Richard Butler",
+  "tags": [
+    "freeware"
+  ]
+}

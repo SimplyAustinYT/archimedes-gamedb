@@ -1,0 +1,67 @@
+{
+  "id": "prtinfo",
+  "title": "PrtInfo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PrtInfo"
+    ],
+    "dumps": [
+      {
+        "name": "PrtInfo (FR) 1.08 (2007)(Thomas Milius).zip",
+        "format": "zip",
+        "size": 279324,
+        "crc32": "562e7a7e",
+        "sha1": "e628980a9026e2087ae8bb8e7df40ecd95b9ba8b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "PrtInfo (FR) 1.08 - Source Code (2007)(Thomas Milius).zip",
+        "format": "zip",
+        "size": 53641,
+        "crc32": "85f2e674",
+        "sha1": "fc75b6b3f01361902c91bc5d03d2d5fa9cb314d0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PrtInfo (FR) 1.08 (2007)(Thomas Milius).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Thomas Milius",
+  "tags": [
+    "freeware"
+  ]
+}

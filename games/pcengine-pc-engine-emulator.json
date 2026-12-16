@@ -1,0 +1,53 @@
+{
+  "id": "pcengine-pc-engine-emulator",
+  "title": "PCEngine (PC Engine emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PCEngine"
+    ],
+    "dumps": [
+      {
+        "name": "PCEngine (FR) 0.20 (1998)(Paul Clifford).zip",
+        "format": "zip",
+        "size": 19540,
+        "crc32": "0b6d2f86",
+        "sha1": "aea44af9702fee8dae5fcb9d0102af6f991e3c34",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PCEngine (FR) 0.20 (1998)(Paul Clifford).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Paul Clifford",
+  "tags": [
+    "freeware"
+  ]
+}

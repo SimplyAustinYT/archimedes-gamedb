@@ -1,0 +1,54 @@
+{
+  "id": "nosignal",
+  "title": "NoSignal",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NoSignal"
+    ],
+    "dumps": [
+      {
+        "name": "NoSignal (FR) 1.00 (1995)(Jonathan Hunt).zip",
+        "format": "zip",
+        "size": 60708,
+        "crc32": "6cd4cef1",
+        "sha1": "a07eacbb02e0476286ff901f9f1010885c9a277d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NoSignal (FR) 1.00 (1995)(Jonathan Hunt).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Jonathan Hunt",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

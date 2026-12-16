@@ -1,0 +1,53 @@
+{
+  "id": "link",
+  "title": "Link",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Link"
+    ],
+    "dumps": [
+      {
+        "name": "Link (FR) 1.00 (2010)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 81273,
+        "crc32": "72df99f1",
+        "sha1": "811ef74e0f5cdd1fa7bc38bd65ba843b4a984610",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Link (FR) 1.00 (2010)(Kevin Wells).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2010,
+  "publisher": "Kevin Wells",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "windopen",
+  "title": "WindOpen",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "WindOpen (FR) 1.84 (1998)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 11404,
+        "crc32": "35516edd",
+        "sha1": "146f18300dffd60a4ebd25768e6f3f90a6bfc17e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WindOpen (FR) 1.92 (2002)(DEEJ Technology).zip",
+        "format": "zip",
+        "size": 8535,
+        "crc32": "68069857",
+        "sha1": "78f0739ae18b3402781022c473efae2a80ee3c00",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WindOpen (FR) 1.84 (1998)(DEEJ Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "DEEJ Technology",
+  "tags": [
+    "freeware"
+  ]
+}

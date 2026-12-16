@@ -1,0 +1,49 @@
+{
+  "id": "desktop-database",
+  "title": "Desktop Database",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DesktopDB"
+    ],
+    "dumps": [
+      {
+        "name": "Desktop Database 1.00 (1992)(Iota).zip",
+        "format": "zip",
+        "size": 260653,
+        "crc32": "d588f953",
+        "sha1": "47103ced87c3ab75864138f3ef5a384926d6ebaa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Desktop Database 1.00 (1992)(Iota).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Iota"
+}

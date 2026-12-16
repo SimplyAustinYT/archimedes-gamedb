@@ -1,0 +1,53 @@
+{
+  "id": "webanim8r",
+  "title": "WebAnim8r",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WebAnim8r"
+    ],
+    "dumps": [
+      {
+        "name": "WebAnim8r (FR) 0.04 (2008)(Paul Vigay)(Unregistered Version).zip",
+        "format": "zip",
+        "size": 395266,
+        "crc32": "6bb18494",
+        "sha1": "56e6ee18fe2cec35bd153bee634b58c99594740b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WebAnim8r (FR) 0.04 (2008)(Paul Vigay)(Unregistered Version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

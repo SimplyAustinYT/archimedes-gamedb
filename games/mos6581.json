@@ -1,0 +1,53 @@
+{
+  "id": "mos6581",
+  "title": "MOS6581",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MOS_6581"
+    ],
+    "dumps": [
+      {
+        "name": "MOS6581 (FR) 1.2 (1997)(Daydream software).zip",
+        "format": "zip",
+        "size": 158508,
+        "crc32": "b3a3d36e",
+        "sha1": "35829315e5dd6c969871adad8a13340b80324ed4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MOS6581 (FR) 1.2 (1997)(Daydream software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Daydream software",
+  "tags": [
+    "freeware"
+  ]
+}

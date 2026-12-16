@@ -1,0 +1,65 @@
+{
+  "id": "exifinfo",
+  "title": "EXIFinfo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "EXIF Reference Manual (FR) 1.10 (2003)(Chris Terran & Lee Montgomerie & Vermilion Sands).zip",
+        "format": "zip",
+        "size": 90678,
+        "crc32": "54d8d676",
+        "sha1": "58425cd9bf9c7c38558d1f296dd86645aadba4d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "EXIFinfo (FR) 0.59beta3 (2003)(Chris Terran & Lee Montgomerie & Vermilion Sands).zip",
+        "format": "zip",
+        "size": 115192,
+        "crc32": "6694d2ab",
+        "sha1": "21cad1e8fd448ae16ac5e675ecec861eeec76a8b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: EXIF Reference Manual (FR) 1.10 (2003)(Chris Terran & Lee Montgomerie & Vermilion Sands).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Chris Terran & Lee Montgomerie & Vermilion Sands",
+  "tags": [
+    "freeware"
+  ]
+}

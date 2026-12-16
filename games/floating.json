@@ -1,0 +1,53 @@
+{
+  "id": "floating",
+  "title": "Floating",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Floating"
+    ],
+    "dumps": [
+      {
+        "name": "Floating (FR) 2.09 (1996)(Toby Bryans).zip",
+        "format": "zip",
+        "size": 47913,
+        "crc32": "18d499e5",
+        "sha1": "73df71674bed889a9f2adfd01da8c235d993e841",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Floating (FR) 2.09 (1996)(Toby Bryans).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Toby Bryans",
+  "tags": [
+    "freeware"
+  ]
+}

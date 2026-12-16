@@ -1,0 +1,53 @@
+{
+  "id": "localdisplay",
+  "title": "LocalDisplay",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WARNING!"
+    ],
+    "dumps": [
+      {
+        "name": "LocalDisplay (FR) 2.00 (2003)(Vincent Lefèrve)(RISC OS 4.02 Only).zip",
+        "format": "zip",
+        "size": 7288,
+        "crc32": "dea551e2",
+        "sha1": "886de6f9b6cc3ad0b5a31e5e5dc561dc9124a9f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LocalDisplay (FR) 2.00 (2003)(Vincent Lefèrve)(RISC OS 4.02 Only).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Vincent Lefèrve",
+  "tags": [
+    "freeware"
+  ]
+}

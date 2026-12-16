@@ -1,0 +1,53 @@
+{
+  "id": "makesite",
+  "title": "MakeSite",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MakeSite"
+    ],
+    "dumps": [
+      {
+        "name": "MakeSite (FR) (1998)(Paul Raison).zip",
+        "format": "zip",
+        "size": 11400,
+        "crc32": "32e0f162",
+        "sha1": "52cef48be091a1c7a80ba58ae88f850a404c5a4d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeSite (FR) (1998)(Paul Raison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Paul Raison",
+  "tags": [
+    "freeware"
+  ]
+}

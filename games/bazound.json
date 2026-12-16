@@ -1,0 +1,67 @@
+{
+  "id": "bazound",
+  "title": "Bazound",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Bazound"
+    ],
+    "dumps": [
+      {
+        "name": "Bazound (FR) 0.06 (2003)(Chris Bazley).zip",
+        "format": "zip",
+        "size": 18851,
+        "crc32": "b508d2a6",
+        "sha1": "47c3f233aab861d53d9eda87f5ce45412b9fd28e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Bazound (FR) 0.34 (2007)(Chris Bazley).zip",
+        "format": "zip",
+        "size": 55600,
+        "crc32": "175d4072",
+        "sha1": "ba389b59901108fc58b0fa588c5e427ddb0bce44",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Bazound (FR) 0.06 (2003)(Chris Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Chris Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

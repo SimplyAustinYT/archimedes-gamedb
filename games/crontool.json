@@ -1,0 +1,53 @@
+{
+  "id": "crontool",
+  "title": "CronTool",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CronTool"
+    ],
+    "dumps": [
+      {
+        "name": "CronTool (FR) 0.08 (2008)(Paul Vigay)(Unregistered Version).zip",
+        "format": "zip",
+        "size": 108258,
+        "crc32": "f2052e54",
+        "sha1": "6e4a1d70b65f751b2813c9e759e14fae7b951cb2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CronTool (FR) 0.08 (2008)(Paul Vigay)(Unregistered Version).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

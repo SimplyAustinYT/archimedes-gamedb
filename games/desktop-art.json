@@ -1,0 +1,52 @@
+{
+  "id": "desktop-art",
+  "title": "Desktop Art",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Desktop Art (FR) 1.00 (1996)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 65176,
+        "crc32": "ad208502",
+        "sha1": "9abbe0ebe595312aee8c8316420aead7cee24c03",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Desktop Art (FR) 1.00 (1996)(The Flying Pig).zip",
+      "url": "https://arcarc.nl/themes.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 1996,
+  "publisher": "The Flying Pig",
+  "tags": [
+    "desktop-theme",
+    "freeware"
+  ]
+}

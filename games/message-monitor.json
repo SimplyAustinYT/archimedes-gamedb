@@ -1,0 +1,65 @@
+{
+  "id": "message-monitor",
+  "title": "Message Monitor",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Message Monitor (FR) 1.04 (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 12966,
+        "crc32": "c7c1c09b",
+        "sha1": "d7b98a35c1ef2b6390802e99813684a5eab9dd17",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Message Monitor (FR) 1.04 - Source Code (2020)(Steve Fryatt).zip",
+        "format": "zip",
+        "size": 20000,
+        "crc32": "98a43016",
+        "sha1": "038b2c4da0348d8de67ba69450659d5c72c17ed6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Message Monitor (FR) 1.04 (2020)(Steve Fryatt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Steve Fryatt",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "kinoamp",
+  "title": "KinoAmp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!KinoAMP"
+    ],
+    "dumps": [
+      {
+        "name": "KinoAmp 0.27 (2003)(Peter Everett).zip",
+        "format": "zip",
+        "size": 93641,
+        "crc32": "7df4d748",
+        "sha1": "bd1bf6a713395fe757924394e7098fb79dd92fee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "KinoAmp 0.54 (2020)(KinoAMP developers).zip",
+        "format": "zip",
+        "size": 798976,
+        "crc32": "1f1d95dc",
+        "sha1": "2eddb689924b33fe71a2b2deb3bb171d4e24e4e2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "KinoAmp 0.55 (2021)(KinoAMP developers).zip",
+        "format": "zip",
+        "size": 817014,
+        "crc32": "f9727672",
+        "sha1": "c95b9ba06c6a03d93f0455064f4a15639b4772c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "KinoAmp 0.55 - Source Code (2021)(KinoAMP developers).zip",
+        "format": "zip",
+        "size": 1001001,
+        "crc32": "a5ff76d5",
+        "sha1": "bd871368c8f5eaf4aa378e0befa7758c1e769eb4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: KinoAmp 0.27 (2003)(Peter Everett).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Peter Everett",
+  "tags": [
+    "freeware"
+  ]
+}

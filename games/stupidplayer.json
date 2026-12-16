@@ -1,0 +1,53 @@
+{
+  "id": "stupidplayer",
+  "title": "StupidPlayer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StupidPlayer"
+    ],
+    "dumps": [
+      {
+        "name": "StupidPlayer (FR) 0.4 (2001)(eQ R & D).zip",
+        "format": "zip",
+        "size": 54662,
+        "crc32": "f82af4b7",
+        "sha1": "2b4e07916131845ba54ec2a28d390c5cf83bce99",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StupidPlayer (FR) 0.4 (2001)(eQ R & D).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "eQ R & D",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "circuit",
+  "title": "Circuit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Circuit"
+    ],
+    "dumps": [
+      {
+        "name": "Circuit 1.15 (1994)(Julian Robbins).zip",
+        "format": "zip",
+        "size": 53468,
+        "crc32": "11a9674e",
+        "sha1": "dbe366f83b08f7df847716839c812ea4f4e24f6c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Circuit 1.15 (1994)(Julian Robbins).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Julian Robbins"
+}

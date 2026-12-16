@@ -1,0 +1,47 @@
+{
+  "id": "mpg",
+  "title": "MPG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MPG"
+    ],
+    "dumps": [
+      {
+        "name": "MPG 1.0 ()(D M Hyett).zip",
+        "format": "zip",
+        "size": 19415,
+        "crc32": "03cc3d49",
+        "sha1": "9f1cab4c1fb8fb43777434d2ba5dacafd0246890",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MPG 1.0 ()(D M Hyett).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

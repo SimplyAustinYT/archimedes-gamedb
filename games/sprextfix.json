@@ -1,0 +1,51 @@
+{
+  "id": "sprextfix",
+  "title": "SprExtFix",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SprExtFix (FR) 1.04 (1996)(Nick Craig-Wood).zip",
+        "format": "zip",
+        "size": 37926,
+        "crc32": "921ecaab",
+        "sha1": "bc102a7deeacc44cdb7a804f44d0c0b87d8abf82",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SprExtFix (FR) 1.04 (1996)(Nick Craig-Wood).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Nick Craig-Wood",
+  "tags": [
+    "freeware"
+  ]
+}

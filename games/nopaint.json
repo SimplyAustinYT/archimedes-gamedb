@@ -1,0 +1,81 @@
+{
+  "id": "nopaint",
+  "title": "NoPaint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NoPaint"
+    ],
+    "dumps": [
+      {
+        "name": "NoPaint (FR) 1.00 (1997)(André Timmermans).zip",
+        "format": "zip",
+        "size": 97650,
+        "crc32": "81d60457",
+        "sha1": "8eb3def4b8a9020a3f9faf510ed0bc872bc6defc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NoPaint (FR) 1.03 (1998)(André Timmermans).zip",
+        "format": "zip",
+        "size": 47199,
+        "crc32": "57309c2d",
+        "sha1": "aecad3cf8dd387a5d0749a20f1b0782ecd181f88",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NoPaint (FR) 1.05 (2003)(André Timmermans).zip",
+        "format": "zip",
+        "size": 45819,
+        "crc32": "5e93cfb9",
+        "sha1": "97d1123073a9906e9d57f65963cfd1fdad687810",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NoPaint (FR) 1.00 (1997)(André Timmermans).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "André Timmermans",
+  "tags": [
+    "freeware"
+  ]
+}

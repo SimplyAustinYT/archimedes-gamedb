@@ -1,0 +1,51 @@
+{
+  "id": "unbinhex",
+  "title": "UnBinHex",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "UnBinHex (FR) (1996)(Alex).zip",
+        "format": "zip",
+        "size": 53066,
+        "crc32": "0324b1e6",
+        "sha1": "cec541e8e6f677dab7093cefa73060523df5261e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: UnBinHex (FR) (1996)(Alex).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Alex",
+  "tags": [
+    "freeware"
+  ]
+}

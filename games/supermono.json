@@ -1,0 +1,49 @@
+{
+  "id": "supermono",
+  "title": "SuperMono",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!supermono"
+    ],
+    "dumps": [
+      {
+        "name": "SuperMono 1.00 (1989)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 4900,
+        "crc32": "7c8add68",
+        "sha1": "51ed5d654f62411d6c89b24f7af90f57cc1167c3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SuperMono 1.00 (1989)(Computer Concepts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Computer Concepts"
+}

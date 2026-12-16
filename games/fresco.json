@@ -1,0 +1,114 @@
+{
+  "id": "fresco",
+  "title": "Fresco",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Fresco"
+    ],
+    "dumps": [
+      {
+        "name": "Fresco 1.30 (1996)(ANT).zip",
+        "format": "zip",
+        "size": 308949,
+        "crc32": "38b0af63",
+        "sha1": "1cdada8487cde2c7aa472057154ed75010658628",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fresco 1.63 (1997)(ANT).zip",
+        "format": "zip",
+        "size": 391088,
+        "crc32": "7ba00944",
+        "sha1": "c841f57df8e6bf7483b651263fecf4ba1c2499cd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fresco 1.69 (1998)(ANT).zip",
+        "format": "zip",
+        "size": 380784,
+        "crc32": "cc185d18",
+        "sha1": "e176ba8a34416164161a43deb36d7b2a449aece0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fresco 2.13 (1999)(ANT).zip",
+        "format": "zip",
+        "size": 696548,
+        "crc32": "2eeb3208",
+        "sha1": "ae193b7b91fd9d2d3b5613a422d3946c9cdc2bd1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fresco 2.26-3.20 (2001)(ANT).zip",
+        "format": "zip",
+        "size": 741426,
+        "crc32": "9f2e1e71",
+        "sha1": "11afadf43131c6553d571d8376c770686ce402b3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Fresco 2.32 (1998)(ANT).zip",
+        "format": "zip",
+        "size": 702207,
+        "crc32": "7af70e0a",
+        "sha1": "7c4ac0387448ec8394efb5c264c05f6531373f8b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Fresco 1.30 (1996)(ANT).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "ANT"
+}

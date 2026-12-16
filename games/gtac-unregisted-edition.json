@@ -1,0 +1,80 @@
+{
+  "id": "gtac-unregisted-edition",
+  "title": "GTAC (unregisted edition)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Project"
+    ],
+    "dumps": [
+      {
+        "name": "GTAC (FR) - Demo Adventures ()().zip",
+        "format": "zip",
+        "size": 437336,
+        "crc32": "a67e6eaa",
+        "sha1": "ea5ba1b973878ab496770d5e1e2d3c2b999af691",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GTAC (FR) - Tutorial Resources ()().zip",
+        "format": "zip",
+        "size": 157848,
+        "crc32": "bd64f89c",
+        "sha1": "0b239cea216e7918735d9f68e25560a267450018",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GTAC (FR) 1.09 (1999)(Andrea Gallo).zip",
+        "format": "zip",
+        "size": 188431,
+        "crc32": "d3a61175",
+        "sha1": "eb434448f4a8729e6916cc4c06f9dfaa9fd3170f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GTAC (FR) - Demo Adventures ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

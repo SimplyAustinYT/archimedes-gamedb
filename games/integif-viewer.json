@@ -1,0 +1,81 @@
+{
+  "id": "integif-viewer",
+  "title": "InteGif Viewer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!IGViewer"
+    ],
+    "dumps": [
+      {
+        "name": "InterGif Viewer (FR) 1.02 (1998)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 25432,
+        "crc32": "21839258",
+        "sha1": "af75b9a24170d6ac6c6c2e58c8afbc94a8f65d01",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "InterGif Viewer (FR) 1.03 (1998)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 24276,
+        "crc32": "279a3101",
+        "sha1": "b998444206d3ba7372a38e4f1c790cc595c51edf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "InterGif Viewer (FR) 1.06 (2000)(Peter Hartley).zip",
+        "format": "zip",
+        "size": 26389,
+        "crc32": "78054abc",
+        "sha1": "3205f52cdf6612942103db8732b8122adb12b4f1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: InterGif Viewer (FR) 1.02 (1998)(Peter Hartley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Peter Hartley",
+  "tags": [
+    "freeware"
+  ]
+}

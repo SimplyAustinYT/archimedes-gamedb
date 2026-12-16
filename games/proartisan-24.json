@@ -1,0 +1,73 @@
+{
+  "id": "proartisan-24",
+  "title": "ProArtisan 24",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Pro Artisan 24 (1994) (Clares) (Resource Disc 1).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "4df71f84",
+        "sha1": "9363470d31c7e0c2f424a8d672db03a7a1807cb8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Pro Artisan 24 (1994) (Clares) (Resource Disc 2).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "4685f562",
+        "sha1": "ae46f1cc4fb0409172bb1286f7441ac8796d86cc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Pro Artisan 24 (V1.10) (1994) (Clares) (Program Disc) [b].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "a27e805a",
+        "sha1": "888de56334e37ff7f2970941c6cffc1ed07b5a41",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "bad",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Pro Artisan 24 (1994) (Clares) (Resource Disc 1).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994
+}

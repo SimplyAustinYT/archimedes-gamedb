@@ -1,0 +1,95 @@
+{
+  "id": "spr2png",
+  "title": "Spr2Png",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Spr2Png"
+    ],
+    "dumps": [
+      {
+        "name": "Spr2Png (FR) 0.17 (2000)(Darren Salt).zip",
+        "format": "zip",
+        "size": 142846,
+        "crc32": "0ff039c6",
+        "sha1": "b733df1c93fdf03afd83de580a65b5c40aa97c50",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Spr2Png (FR) 0.21 (2002)(Darren Salt).zip",
+        "format": "zip",
+        "size": 141853,
+        "crc32": "51243ed1",
+        "sha1": "48299509bb52a1abf882843b6f5f8be68dd1d5be",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Spr2Png (FR) 0.22 (2003)(Darren Salt).zip",
+        "format": "zip",
+        "size": 153400,
+        "crc32": "d9de3384",
+        "sha1": "1a95dd4c0bae4e70bbf9589ada9d4fc84980b341",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Spr2Png (FR) 0.26 (2006)(Darren Salt).zip",
+        "format": "zip",
+        "size": 197526,
+        "crc32": "a3ca317f",
+        "sha1": "3fd16db47285949a4e78104fda124f7bee4e8d9e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spr2Png (FR) 0.17 (2000)(Darren Salt).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "publisher": "Darren Salt",
+  "tags": [
+    "freeware"
+  ]
+}

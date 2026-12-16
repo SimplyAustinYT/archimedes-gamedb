@@ -1,0 +1,67 @@
+{
+  "id": "xmlrpcc",
+  "title": "XMLRPCC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!xmlrpcc"
+    ],
+    "dumps": [
+      {
+        "name": "XMLRPCC (FR) 0.9.9 (2004)(David Llewellyn-Jones et al).zip",
+        "format": "zip",
+        "size": 323301,
+        "crc32": "c5c60a8c",
+        "sha1": "720b3bef02d634d7d71af2f59c5ff92dddb13af6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "XMLRPCC (FR) 0.9.9 - Source Code (2004)(David Llewellyn-Jones et al).zip",
+        "format": "zip",
+        "size": 180446,
+        "crc32": "0c2f9d67",
+        "sha1": "12e36a246cd14a05ab709d2b9afea001423d15d4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: XMLRPCC (FR) 0.9.9 (2004)(David Llewellyn-Jones et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2004,
+  "publisher": "David Llewellyn-Jones et al",
+  "tags": [
+    "freeware"
+  ]
+}

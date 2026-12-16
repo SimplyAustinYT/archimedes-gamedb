@@ -1,0 +1,66 @@
+{
+  "id": "snapper-2",
+  "title": "Snapper",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Snapper"
+    ],
+    "dumps": [
+      {
+        "name": "Snapper (FR) 1.32.2 (1996)(David Pilling & Chris Johnson).zip",
+        "format": "zip",
+        "size": 412706,
+        "crc32": "cf968703",
+        "sha1": "c5176649d2e60f127e6d64e055bfdc663da09a0a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Snapper 1.04 (1996)(David Pilling).zip",
+        "format": "zip",
+        "size": 44404,
+        "crc32": "2990fff5",
+        "sha1": "7b7113d00872dadbd5cc878209b7d2124e47617a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Snapper (FR) 1.32.2 (1996)(David Pilling & Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "David Pilling & Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

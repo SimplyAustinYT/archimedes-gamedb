@@ -1,0 +1,49 @@
+{
+  "id": "iconize",
+  "title": "Iconize",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Iconize"
+    ],
+    "dumps": [
+      {
+        "name": "Iconize 0.01 (1990)(R Mokady).zip",
+        "format": "zip",
+        "size": 31633,
+        "crc32": "87aaa384",
+        "sha1": "779653632022f7f720b3b24b16e61d48da495af9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Iconize 0.01 (1990)(R Mokady).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "R Mokady"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "hid",
+  "title": "HID",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "HID (FR) 0.89 (2021)(Paul Reuvers)(Requires USB).zip",
+        "format": "zip",
+        "size": 1275137,
+        "crc32": "7b2174b0",
+        "sha1": "45df21cb7115541953aca4c36ee5da3c7d7469de",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HID (FR) 0.89 (2021)(Paul Reuvers)(Requires USB).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Paul Reuvers",
+  "tags": [
+    "freeware"
+  ]
+}

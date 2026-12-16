@@ -1,0 +1,75 @@
+{
+  "id": "digital-symphony",
+  "title": "Digital Symphony",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Symphony"
+    ],
+    "dumps": [
+      {
+        "name": "Digital Symphony 1.20 (1993)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 131465,
+        "crc32": "11c6a149",
+        "sha1": "ce231eaacede5305ee8129aa74ec7616ada8b708",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Digital Symphony 1.31 (1994)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 160016,
+        "crc32": "5448ddc8",
+        "sha1": "ba33148ac8e3dcd1acf9c6dde8bdc771d11a7f88",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Digital Symphony 1.40 (1997)(Oregan Developments).zip",
+        "format": "zip",
+        "size": 469284,
+        "crc32": "bdcc2e5e",
+        "sha1": "25c016585d0020338ef3e066f5bb928eed83d5db",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Digital Symphony 1.20 (1993)(Oregan Developments).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Oregan Developments"
+}

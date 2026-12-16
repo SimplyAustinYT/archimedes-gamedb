@@ -1,0 +1,88 @@
+{
+  "id": "compo",
+  "title": "Compo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AWViewer"
+    ],
+    "dumps": [
+      {
+        "name": "Compo 1.02 (1995)(Clares).zip",
+        "format": "zip",
+        "size": 679265,
+        "crc32": "eacf99c1",
+        "sha1": "2362806659ce5c97138d26d5cf0a03074168145a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Compo 1.10 - Program and Tutorial Disc 1.10 (1995)(Clares).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "edd1275e",
+        "sha1": "6574ab378dde885a2dac3fecf5fa6f96ec9ccfc3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Compo 1.10 - Resource Disc 1  (1995)(Clares).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "2571de1a",
+        "sha1": "702015ea35f5e7e5d1a08f05ac722f849dadbc86",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Compo 1.10 - Resource Disc 2 (1995)(Clares).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "afe621d9",
+        "sha1": "0ae366971a853b46dacbe91fa78ab9e5db2773f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Compo 1.02 (1995)(Clares).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Clares"
+}

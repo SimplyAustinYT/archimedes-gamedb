@@ -1,0 +1,52 @@
+{
+  "id": "zenta-font-emporium",
+  "title": "Zenta Font Emporium",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Zenta Font Emporium 1.00 (1995)(Zenta Multimedia).iso.zip: Zenta Font Emporium 1.00 (1995)(Zenta Multimedia).iso",
+        "format": "iso",
+        "size": 180217856,
+        "crc32": "6524a571",
+        "sha1": "e8cdbec968a8039e79b707d4bd12b0fa22e40344",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Zenta Font Emporium 1.00 (1995)(Zenta Multimedia).iso.zip",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1995,
+  "publisher": "Zenta Multimedia",
+  "tags": [
+    "fonts",
+    "cd-rom"
+  ]
+}

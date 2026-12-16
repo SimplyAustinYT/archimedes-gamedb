@@ -1,0 +1,53 @@
+{
+  "id": "madnes-nes-emulator",
+  "title": "MadNES (NES emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MadNES"
+    ],
+    "dumps": [
+      {
+        "name": "MadNes (FR) 0.10 (1999)(Roberto Rosario & David McEwen).zip",
+        "format": "zip",
+        "size": 36057,
+        "crc32": "4e70de66",
+        "sha1": "c011b9308a5ebc7bb3a43072ac9fed9944028dcc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MadNes (FR) 0.10 (1999)(Roberto Rosario & David McEwen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Roberto Rosario & David McEwen",
+  "tags": [
+    "freeware"
+  ]
+}

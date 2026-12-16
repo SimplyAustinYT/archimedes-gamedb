@@ -1,0 +1,107 @@
+{
+  "id": "steve-drain-basic-libraries",
+  "title": "Steve Drain BASIC Libraries",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawIt"
+    ],
+    "dumps": [
+      {
+        "name": "DrawIt (FR) 0.20 ()(Steve Drain).zip",
+        "format": "zip",
+        "size": 84388,
+        "crc32": "be65a288",
+        "sha1": "fe51d320804ccdbc49244e50c3f22af715961518",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Heap (FR) 0.93 ()(Steve Drain).zip",
+        "format": "zip",
+        "size": 894,
+        "crc32": "86ced49b",
+        "sha1": "feda6a03228b09972aa5ce1d360effba10a29503",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Longs (FR) 0.32 ()(Steve Drain).zip",
+        "format": "zip",
+        "size": 19338,
+        "crc32": "fddbf4bb",
+        "sha1": "8a97701d6fb59f3c09fdd7eb64b1e962870aa12c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Strings (FR) 0.53 ()(Steve Drain).zip",
+        "format": "zip",
+        "size": 25170,
+        "crc32": "7ee62fc0",
+        "sha1": "eac72765242e8867101250f7cd3f6b76cafb05ee",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Structs (FR) 0.72 ()(Steve Drain).zip",
+        "format": "zip",
+        "size": 25595,
+        "crc32": "4bb1c957",
+        "sha1": "fd8a51c2f1b5045d7cdb8a8337105c5ac0efdabd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawIt (FR) 0.20 ()(Steve Drain).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

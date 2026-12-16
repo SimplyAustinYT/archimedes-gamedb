@@ -1,0 +1,121 @@
+{
+  "id": "morekeys",
+  "title": "MoreKeys",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MoreKeys"
+    ],
+    "dumps": [
+      {
+        "name": "MoreKeys (FR) 0.02 ()(Rick Murray).zip",
+        "format": "zip",
+        "size": 15726,
+        "crc32": "803beebf",
+        "sha1": "c7c88db6e04c4f3fdb1fb617063cd2678c08af71",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MoreKeys (FR) 0.03 ()(Rick Murray).zip",
+        "format": "zip",
+        "size": 16121,
+        "crc32": "138a885e",
+        "sha1": "1aeb191775f77fbf568db2ff098821d965b2f031",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MoreKeys (FR) 0.04 ()(Rick Murray).zip",
+        "format": "zip",
+        "size": 18819,
+        "crc32": "acd4df52",
+        "sha1": "03d45d44467bee87e7254206c0f20d1adaddf71f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MoreKeys (FR) 0.05 ()(Rick Murray).zip",
+        "format": "zip",
+        "size": 19397,
+        "crc32": "075bbcf9",
+        "sha1": "2f7ace1746eb5bf1e7e362ffad15dec94ca6c4b4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MoreKeys (FR) 0.06 ()(Rick Murray).zip",
+        "format": "zip",
+        "size": 19975,
+        "crc32": "dc36007a",
+        "sha1": "351591d66334629baff704e6b35808dcc0e3534c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MoreKeys (FR) 0.08 ()(Rick Murray).zip",
+        "format": "zip",
+        "size": 23498,
+        "crc32": "6c9da0f7",
+        "sha1": "4548b95f465d261717363f9806606998077dc53b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MoreKeys (FR) 0.02 ()(Rick Murray).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

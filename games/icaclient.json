@@ -1,0 +1,62 @@
+{
+  "id": "icaclient",
+  "title": "ICAClient",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Icaclient"
+    ],
+    "dumps": [
+      {
+        "name": "ICAClient 0.32 (1998)(Citrix Systems & Acorn Computers).zip",
+        "format": "zip",
+        "size": 128168,
+        "crc32": "daa712c0",
+        "sha1": "1cec7a350b7ad059c1d7f0fb4aa120997c52990e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ICAClient 0.33 (1998)(Citrix Systems & Acorn Computers).zip",
+        "format": "zip",
+        "size": 124795,
+        "crc32": "e8cea33a",
+        "sha1": "45679beb0e4b37cebdd2cc4cf1bce50a5d4891c4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ICAClient 0.32 (1998)(Citrix Systems & Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Citrix Systems & Acorn Computers"
+}

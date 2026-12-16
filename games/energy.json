@@ -1,0 +1,53 @@
+{
+  "id": "energy",
+  "title": "Energy",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Energy"
+    ],
+    "dumps": [
+      {
+        "name": "Energy (FR) 1.10 (2003)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 46261,
+        "crc32": "f1edd4b9",
+        "sha1": "88e014fc77c15591714ef89a154bdfd65a35d541",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Energy (FR) 1.10 (2003)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

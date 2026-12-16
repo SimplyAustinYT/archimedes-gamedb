@@ -1,0 +1,109 @@
+{
+  "id": "csvamp",
+  "title": "CSVamp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CSVamp"
+    ],
+    "dumps": [
+      {
+        "name": "CSVamp (FR) 3.10 (2008)(Ray Farve).zip",
+        "format": "zip",
+        "size": 45780,
+        "crc32": "f057703b",
+        "sha1": "33ab4637fbae08376080b50eba9ede2f6a18b2e2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CSVamp (FR) 3.10 - Manual HTML Format (2008)(Ray Farve).zip",
+        "format": "zip",
+        "size": 325733,
+        "crc32": "92663632",
+        "sha1": "86037b9ec9bff841ada70a4aecba66da39f1583d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CSVamp (FR) 3.10 - Manual Impression Format (2008)(Ray Farve).zip",
+        "format": "zip",
+        "size": 145547,
+        "crc32": "4d3e9b81",
+        "sha1": "f71ab948fb125ad8dac7c58c5b9bd0513960eeb1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CSVamp (FR) 3.10 - Manual Ovation Pro Format (2008)(Ray Farve).zip",
+        "format": "zip",
+        "size": 145189,
+        "crc32": "6d06ae50",
+        "sha1": "6dbc1fa50124d3989b5569bee30abc2612054a17",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CSVamp (FR) 3.10 - Source Code (2008)(Ray Farve).zip",
+        "format": "zip",
+        "size": 77644,
+        "crc32": "3a64f07e",
+        "sha1": "a818e93db0a2fab8982a8093e08c95ebefc1e749",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CSVamp (FR) 3.10 (2008)(Ray Farve).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2008,
+  "publisher": "Ray Farve",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "putadrlis",
+  "title": "PutAdrLis",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Instructn"
+    ],
+    "dumps": [
+      {
+        "name": "PutAdrLis (FR) (1996)(Soft Rock Software).zip",
+        "format": "zip",
+        "size": 6645,
+        "crc32": "50c45144",
+        "sha1": "e0d83f1516bfce81a5fa8a59588e7221e34e9fef",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PutAdrLis (FR) (1996)(Soft Rock Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Soft Rock Software",
+  "tags": [
+    "freeware"
+  ]
+}

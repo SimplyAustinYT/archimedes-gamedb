@@ -1,0 +1,47 @@
+{
+  "id": "basic-j-o-linton",
+  "title": "Basic (J O Linton)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Basic"
+    ],
+    "dumps": [
+      {
+        "name": "Basic ()(J O Linton).zip",
+        "format": "zip",
+        "size": 27463,
+        "crc32": "6b8f8b51",
+        "sha1": "ae14d65007bebc0a5666fa3817c8af19e068f63f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Basic ()(J O Linton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

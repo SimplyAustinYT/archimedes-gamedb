@@ -1,0 +1,49 @@
+{
+  "id": "superspot",
+  "title": "SuperSpot",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SuperSpot"
+    ],
+    "dumps": [
+      {
+        "name": "SuperSpot 0.10a (1991)(Z-Ample Technology).zip",
+        "format": "zip",
+        "size": 13528,
+        "crc32": "134aea22",
+        "sha1": "4318458512b74062e26c4029907a915d037c3eb0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SuperSpot 0.10a (1991)(Z-Ample Technology).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Z-Ample Technology"
+}

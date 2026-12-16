@@ -1,0 +1,62 @@
+{
+  "id": "coeden",
+  "title": "Coeden",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Coeden"
+    ],
+    "dumps": [
+      {
+        "name": "Coeden 0.01 (1996)(Barry Wickett).zip",
+        "format": "zip",
+        "size": 15012,
+        "crc32": "f46f0fe2",
+        "sha1": "d1838f151945524cc63a96492e9075e11cd186d0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Coeden 0.08 (1999)(Barry Wickett).zip",
+        "format": "zip",
+        "size": 13211,
+        "crc32": "e9082c22",
+        "sha1": "128ac662281d0edab21f6a5a50b3201b4a447b25",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Coeden 0.01 (1996)(Barry Wickett).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Barry Wickett"
+}

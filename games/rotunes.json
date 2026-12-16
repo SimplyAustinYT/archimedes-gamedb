@@ -1,0 +1,53 @@
+{
+  "id": "rotunes",
+  "title": "ROTunes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Install"
+    ],
+    "dumps": [
+      {
+        "name": "ROTunes (FR) 0.15 (2007)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 199534,
+        "crc32": "aad0b524",
+        "sha1": "cedb4bdd8ea16cc3c4801a3df4700ac5454b6208",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ROTunes (FR) 0.15 (2007)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

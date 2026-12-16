@@ -1,0 +1,47 @@
+{
+  "id": "midi-sampler-interface-control-software",
+  "title": "MIDI Sampler Interface Control Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MIDI Sampler Interface Control Software (1991)(The Serial Port).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ae35f701",
+        "sha1": "1ca8a17412458b958d539319c31a3e5a4450a369",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MIDI Sampler Interface Control Software (1991)(The Serial Port).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "The Serial Port"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "the-bcf-cryptosystem",
+  "title": "The BCF Cryptosystem",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "BCF Cryptosystem, The - 25 (2003)(Brown, Craig-Wood & Foot).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "18a882aa",
+        "sha1": "d914af7bf1a877d7dd7a781b49df950e010e360d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "BCF Cryptosystem. The - 29 (2003)(Brown, Craig-Wood & Foot).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "f93d77f4",
+        "sha1": "9589f5ba7893ab23f5f9bbf5d7332d90836deb9f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BCF Cryptosystem, The - 25 (2003)(Brown, Craig-Wood & Foot).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Brown, Craig-Wood & Foot"
+}

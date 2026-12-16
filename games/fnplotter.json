@@ -1,0 +1,53 @@
+{
+  "id": "fnplotter",
+  "title": "FnPlotter",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FnPlotter"
+    ],
+    "dumps": [
+      {
+        "name": "FnPlotter (FR) 2.00 (2018)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 115529,
+        "crc32": "8725b314",
+        "sha1": "d828e5a7b42c9e4c9a780777e5778bddd8d46a65",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FnPlotter (FR) 2.00 (2018)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2018,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

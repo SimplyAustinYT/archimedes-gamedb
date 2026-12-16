@@ -1,0 +1,53 @@
+{
+  "id": "inferno-patch",
+  "title": "Inferno Patch",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!InfPatch"
+    ],
+    "dumps": [
+      {
+        "name": "Inferno Patch (FR) (2013)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 6484,
+        "crc32": "698ff137",
+        "sha1": "a3cac3bac61fe900a7168132729c02c3d22e57dd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Inferno Patch (FR) (2013)(Martin Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2013,
+  "publisher": "Martin Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

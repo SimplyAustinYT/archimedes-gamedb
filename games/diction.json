@@ -1,0 +1,49 @@
+{
+  "id": "diction",
+  "title": "Diction",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Diction"
+    ],
+    "dumps": [
+      {
+        "name": "Diction (1990)(I A Jones).zip",
+        "format": "zip",
+        "size": 12187,
+        "crc32": "a7aad014",
+        "sha1": "d68ade6ee8a96b61897df27db07166addf58ef65",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Diction (1990)(I A Jones).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "I A Jones"
+}

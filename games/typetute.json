@@ -1,0 +1,53 @@
+{
+  "id": "typetute",
+  "title": "TypeTute",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!TypeTute"
+    ],
+    "dumps": [
+      {
+        "name": "TypeTute (FR) 1.00 (1992)(John Davey).zip",
+        "format": "zip",
+        "size": 43059,
+        "crc32": "65df25ab",
+        "sha1": "351505c0db83c58c3cb2c9561650c4af7eac9a1b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TypeTute (FR) 1.00 (1992)(John Davey).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "John Davey",
+  "tags": [
+    "freeware"
+  ]
+}

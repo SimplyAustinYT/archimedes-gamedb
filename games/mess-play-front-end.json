@@ -1,0 +1,51 @@
+{
+  "id": "mess-play-front-end",
+  "title": "MESS Play (Front End)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "MESS Play - Front End (FR) 1.01 ()(R R Chasmer)(Requires MESS).zip",
+        "format": "zip",
+        "size": 36830,
+        "crc32": "7fb4936a",
+        "sha1": "5fc836d666f0a821d88831fcf0bc734881e7ca87",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MESS Play - Front End (FR) 1.01 ()(R R Chasmer)(Requires MESS).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

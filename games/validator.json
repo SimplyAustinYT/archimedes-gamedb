@@ -1,0 +1,53 @@
+{
+  "id": "validator",
+  "title": "Validator",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Validator"
+    ],
+    "dumps": [
+      {
+        "name": "Validator (FR) 0.30 (1998)(John Alldred).zip",
+        "format": "zip",
+        "size": 24576,
+        "crc32": "6757c24f",
+        "sha1": "a860fcab1979c20342603b1a7a0489fdd82757bc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Validator (FR) 0.30 (1998)(John Alldred).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "John Alldred",
+  "tags": [
+    "freeware"
+  ]
+}

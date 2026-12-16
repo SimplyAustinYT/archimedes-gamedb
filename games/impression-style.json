@@ -128,6 +128,129 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Impression Style 3.01 (1993)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 623826,
+        "crc32": "88079b16",
+        "sha1": "6044bab9d3cce23d4f80fdd7f1b558d80a7baa9d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Impression Style 3.05N (1994)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 2598727,
+        "crc32": "8a2b6a67",
+        "sha1": "dc5d3133d54a404ae853f41aaf5f7daf4610c28d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Impression Style 3.07N (1995)(Computer Concepts).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "5ad92203",
+        "sha1": "b7f2bba1f84c2b92b2543460609c16c7a29b20c7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Impression Style 3.10 (1996)(Computer Concepts)(Disc 1 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "dda18387",
+        "sha1": "97ade42a823b4f99559343b1b7eaedcdc71638dc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Impression Style 3.10 (1996)(Computer Concepts)(Disc 2 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "33b2135c",
+        "sha1": "64359cea0ba1f44f3164324e51879c1d151c306d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "Impression Style 3.10 (1996)(Computer Concepts)(Disc 3 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6503bd94",
+        "sha1": "b8a77df3197279bb726d54963140e1315222f7e8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 3
+      },
+      {
+        "name": "Impression Style 3.10 (1996)(Computer Concepts)(Disc 4 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e8bb7aab",
+        "sha1": "673d552a882cdb4efcd97d34fa118631349ef759",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 4
+      },
+      {
+        "name": "Impression Style 3.10 (1996)(Computer Concepts)(Disc 5 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d8b7fd2e",
+        "sha1": "5286bfbb55f68c7e4244b38458f2e7a66cc79eb9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 5
+      },
+      {
+        "name": "Impression Style 3.10 (1996)(Computer Concepts)(Disc 6 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "78496e4c",
+        "sha1": "57c9c7cc1650adce3473558717d3605040f32d62",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 6
       }
     ]
   },
@@ -136,6 +259,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

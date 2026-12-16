@@ -1,0 +1,53 @@
+{
+  "id": "fakefreespace",
+  "title": "FakeFreeSpace",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Help"
+    ],
+    "dumps": [
+      {
+        "name": "FakeFreeSpace (FR) 1.00 (2001)(Justin Fletcher & Andy Wingate).zip",
+        "format": "zip",
+        "size": 2867,
+        "crc32": "4295a84b",
+        "sha1": "221fc9adce2e23fe977c91886c3c4fbf31a10db5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FakeFreeSpace (FR) 1.00 (2001)(Justin Fletcher & Andy Wingate).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Justin Fletcher & Andy Wingate",
+  "tags": [
+    "freeware"
+  ]
+}

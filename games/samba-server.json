@@ -1,0 +1,64 @@
+{
+  "id": "samba-server",
+  "title": "Samba Server",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Samba Server (FR) 0.07a (2000)().zip",
+        "format": "zip",
+        "size": 959182,
+        "crc32": "58a3da7f",
+        "sha1": "38995890bf889a640733b38683ea5aa09ee73aff",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Samba Server (FR) 0.08 (2001)().zip",
+        "format": "zip",
+        "size": 820647,
+        "crc32": "42e23f32",
+        "sha1": "0c33ac7cdb3a5eb6c7d239c197dea569947818c9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Samba Server (FR) 0.07a (2000)().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2000,
+  "tags": [
+    "freeware"
+  ]
+}

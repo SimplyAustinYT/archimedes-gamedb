@@ -1,0 +1,67 @@
+{
+  "id": "vrmleyes",
+  "title": "VRMLeyes",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VRMLeyes"
+    ],
+    "dumps": [
+      {
+        "name": "VRMLeyes (FR) 1.00 (1996)(Aspex Software).zip",
+        "format": "zip",
+        "size": 472845,
+        "crc32": "14f97171",
+        "sha1": "7589f43f357096d1ed2fb65ae92e6973c7196c9d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VRMLeyes (FR) 1.00D (1996)(Aspex Software).zip",
+        "format": "zip",
+        "size": 404122,
+        "crc32": "06cda3d7",
+        "sha1": "064478d5b60a6fb4a0ae35f5cabf604cfa27b696",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VRMLeyes (FR) 1.00 (1996)(Aspex Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Aspex Software",
+  "tags": [
+    "freeware"
+  ]
+}

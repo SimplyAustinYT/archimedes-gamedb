@@ -1,0 +1,47 @@
+{
+  "id": "readers",
+  "title": "ReaderS",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ReaderS 1.67XS (1992)(Anthony Frost, VCS Kernow)(Not RPC).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c8b6414b",
+        "sha1": "5fef32057494a7e0255493bb0e71caa4b84b1162",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ReaderS 1.67XS (1992)(Anthony Frost, VCS Kernow)(Not RPC).adf",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Anthony Frost, VCS Kernow"
+}

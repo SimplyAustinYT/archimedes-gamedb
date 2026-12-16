@@ -1,0 +1,53 @@
+{
+  "id": "filefind-id-software",
+  "title": "FileFind (ID Software)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FileFind"
+    ],
+    "dumps": [
+      {
+        "name": "FileFind (FR) 1.11 (1998)(ID Software).zip",
+        "format": "zip",
+        "size": 23945,
+        "crc32": "e6d2bdeb",
+        "sha1": "7fba8ef37270c1e35348440fe5257c19ee0d997d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileFind (FR) 1.11 (1998)(ID Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "ID Software",
+  "tags": [
+    "freeware"
+  ]
+}

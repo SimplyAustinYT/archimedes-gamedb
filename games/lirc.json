@@ -1,0 +1,81 @@
+{
+  "id": "lirc",
+  "title": "LIRC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!LIRC"
+    ],
+    "dumps": [
+      {
+        "name": "LIRC (FR) 1.79 (1998)(Zappo).zip",
+        "format": "zip",
+        "size": 173968,
+        "crc32": "9feac491",
+        "sha1": "db88cc547eb187b379758d8030ccae06675fa5e7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LIRC (FR) 1.81 (1999)(Zappo).zip",
+        "format": "zip",
+        "size": 194566,
+        "crc32": "8fbe44fe",
+        "sha1": "d45bcb8c432bc25c241bb7fe3eb16bce709967bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LIRC (FR) 1.85 (2001)(Zappo).zip",
+        "format": "zip",
+        "size": 195191,
+        "crc32": "f070812a",
+        "sha1": "d27348b61b1df541755e59efb4f9271db2f0dbc6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LIRC (FR) 1.79 (1998)(Zappo).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Zappo",
+  "tags": [
+    "freeware"
+  ]
+}

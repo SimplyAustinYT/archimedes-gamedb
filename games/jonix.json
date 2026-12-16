@@ -1,0 +1,53 @@
+{
+  "id": "jonix",
+  "title": "Jonix",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Jonix"
+    ],
+    "dumps": [
+      {
+        "name": "Jonix (FR) 0.01 (1996)(Christopher Rutter).zip",
+        "format": "zip",
+        "size": 34302,
+        "crc32": "5e820917",
+        "sha1": "a20e930dda0a57da9831550c7ecbe74701907b9a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Jonix (FR) 0.01 (1996)(Christopher Rutter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Christopher Rutter",
+  "tags": [
+    "freeware"
+  ]
+}

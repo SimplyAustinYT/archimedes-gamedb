@@ -1,0 +1,67 @@
+{
+  "id": "thsound",
+  "title": "THSound",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Make"
+    ],
+    "dumps": [
+      {
+        "name": "THSound (FR) 2.21 (2003)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 57379,
+        "crc32": "f77889d0",
+        "sha1": "0971828c69895096d04f70056fb63b764a3cd2d8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "THSound (FR) 2.22 (2008)(Tony Houghton et al).zip",
+        "format": "zip",
+        "size": 57876,
+        "crc32": "d5da7b10",
+        "sha1": "1f9070d13c8ae4173e7f755a21f566d00340e56a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: THSound (FR) 2.21 (2003)(Tony Houghton).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Tony Houghton",
+  "tags": [
+    "freeware"
+  ]
+}

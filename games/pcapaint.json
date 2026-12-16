@@ -1,0 +1,51 @@
+{
+  "id": "pcapaint",
+  "title": "PCAPaint",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PCAPaint (FR) 0.37 (2003)(Rob Davison).zip",
+        "format": "zip",
+        "size": 1009945,
+        "crc32": "45acd242",
+        "sha1": "5e93447069df96a12f67a07c5e248d55f31e76ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PCAPaint (FR) 0.37 (2003)(Rob Davison).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2003,
+  "publisher": "Rob Davison",
+  "tags": [
+    "freeware"
+  ]
+}

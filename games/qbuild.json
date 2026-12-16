@@ -1,0 +1,65 @@
+{
+  "id": "qbuild",
+  "title": "QBuild",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "QBuild (FR) - StrongHelp Manual (1997)(FishNet Software).zip",
+        "format": "zip",
+        "size": 24235,
+        "crc32": "4237ef70",
+        "sha1": "7833572cdc83369402a383a3722ed71e6f812334",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "QBuild (FR) 1.00 (1997)(FishNet Software).zip",
+        "format": "zip",
+        "size": 144753,
+        "crc32": "7591535a",
+        "sha1": "96803ec1037c18704594bb9d19c363fa2230ba05",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: QBuild (FR) - StrongHelp Manual (1997)(FishNet Software).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "FishNet Software",
+  "tags": [
+    "freeware"
+  ]
+}

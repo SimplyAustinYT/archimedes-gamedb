@@ -1,0 +1,88 @@
+{
+  "id": "supergram",
+  "title": "SuperGram",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boring"
+    ],
+    "dumps": [
+      {
+        "name": "SuperGram 4.11 (1991)(William Tunstall-Pedoe).zip",
+        "format": "zip",
+        "size": 312619,
+        "crc32": "2675c2d7",
+        "sha1": "a042c7706023d72ffb660e45c71981a84b558c07",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SuperGram 5.10(E) (1993)(William Tunstall-Pedoe).zip",
+        "format": "zip",
+        "size": 224748,
+        "crc32": "86a8caab",
+        "sha1": "4b4e4f4b97098c98d5f9d46d13a949b215a15bc8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SuperGram 5.15(E) (1993)(William Tunstall-Pedoe).zip",
+        "format": "zip",
+        "size": 157446,
+        "crc32": "f743b48b",
+        "sha1": "a9a0aa2a45af6df28e170227009cb74b2bb15168",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SuperGram x.xx (1991)(William Tunstall-Pedoe).zip",
+        "format": "zip",
+        "size": 378992,
+        "crc32": "8b21f38c",
+        "sha1": "a4c02868b603189803a95d9810ed2f2b956573f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SuperGram 4.11 (1991)(William Tunstall-Pedoe).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "William Tunstall-Pedoe"
+}

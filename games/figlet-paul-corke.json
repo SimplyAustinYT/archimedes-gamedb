@@ -1,0 +1,67 @@
+{
+  "id": "figlet-paul-corke",
+  "title": "Figlet (Paul Corke)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Figlet"
+    ],
+    "dumps": [
+      {
+        "name": "Figlet (FR) 0.01-2.0.0 (1996)(Paul Corke et al).zip",
+        "format": "zip",
+        "size": 36762,
+        "crc32": "807cff8e",
+        "sha1": "e0ec5f16643ed63875892de732d6a4278a5f9444",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Figlet (FR) 1.00-2.1.1 (1996)(Paul Corke et al).zip",
+        "format": "zip",
+        "size": 219014,
+        "crc32": "664c711a",
+        "sha1": "2ad39ea0b0a66e271436b318c9893995953707a4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Figlet (FR) 0.01-2.0.0 (1996)(Paul Corke et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Paul Corke et al",
+  "tags": [
+    "freeware"
+  ]
+}

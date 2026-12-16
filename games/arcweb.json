@@ -1,0 +1,67 @@
+{
+  "id": "arcweb",
+  "title": "ArcWeb",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ARCWEB"
+    ],
+    "dumps": [
+      {
+        "name": "ArcWeb (FR) 0.38 (1995)(Stewart Brodie).zip",
+        "format": "zip",
+        "size": 208069,
+        "crc32": "a036eee4",
+        "sha1": "a998e45f043f32da5f2220ae4cd2a5072bbe0e85",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArcWeb (FR) 1.92 - German Translation (1999)(Richard Atterer)(Requires base 1.92).zip",
+        "format": "zip",
+        "size": 21948,
+        "crc32": "d63aaefe",
+        "sha1": "0076d7908f5df6dfe36758ca796253710c3e534b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArcWeb (FR) 0.38 (1995)(Stewart Brodie).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Stewart Brodie",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "househunt",
+  "title": "HouseHunt",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!HouseHunt"
+    ],
+    "dumps": [
+      {
+        "name": "HouseHunt ()(Uli Reutter).zip",
+        "format": "zip",
+        "size": 3042,
+        "crc32": "a34a5d7b",
+        "sha1": "f7a7c631d81877ca11f3f99d272409ea7261b2f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HouseHunt ()(Uli Reutter).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

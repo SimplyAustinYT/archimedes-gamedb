@@ -1,0 +1,67 @@
+{
+  "id": "wiresalmon",
+  "title": "Wiresalmon",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Wiresalmon"
+    ],
+    "dumps": [
+      {
+        "name": "Wiresalmon (FR) 1.00 (2007)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 220068,
+        "crc32": "deae873d",
+        "sha1": "7138fb1a7877eee15bf54e3d439eb34194af9be6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Wiresalmon (FR) 1.00 - Source Code (2007)(Alex Waugh).zip",
+        "format": "zip",
+        "size": 42380,
+        "crc32": "3d9c7fc8",
+        "sha1": "f3c50dcebd33fbc357638f877424f0e8f921e08a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Wiresalmon (FR) 1.00 (2007)(Alex Waugh).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2007,
+  "publisher": "Alex Waugh",
+  "tags": [
+    "freeware"
+  ]
+}

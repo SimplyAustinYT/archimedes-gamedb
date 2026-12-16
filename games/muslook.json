@@ -1,0 +1,53 @@
+{
+  "id": "muslook",
+  "title": "MusLook",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MusLook"
+    ],
+    "dumps": [
+      {
+        "name": "MusLook (FR) 1.02 (1998)(Musus Umbra).zip",
+        "format": "zip",
+        "size": 26414,
+        "crc32": "ce2de112",
+        "sha1": "f3530b691c3c2ec1dd3ace81507b6e6811751c8e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MusLook (FR) 1.02 (1998)(Musus Umbra).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Musus Umbra",
+  "tags": [
+    "freeware"
+  ]
+}

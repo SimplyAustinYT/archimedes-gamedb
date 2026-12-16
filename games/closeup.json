@@ -1,0 +1,67 @@
+{
+  "id": "closeup",
+  "title": "CloseUp",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!CloseUp"
+    ],
+    "dumps": [
+      {
+        "name": "CloseUp (FR) 3.07 (1994)(S Hickenbottom & Acorn Computers).zip",
+        "format": "zip",
+        "size": 6833,
+        "crc32": "8a3f2250",
+        "sha1": "e4671598b37e8de27b1bcea76c27724a75a770aa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CloseUp (FR) 3.09 (1994)(S Hickenbottom & Acorn Computers).zip",
+        "format": "zip",
+        "size": 6481,
+        "crc32": "87c0746a",
+        "sha1": "4b191a0fa08b7cceac2ebc3c434401788425b552",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: CloseUp (FR) 3.07 (1994)(S Hickenbottom & Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "S Hickenbottom & Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

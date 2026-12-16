@@ -1,0 +1,53 @@
+{
+  "id": "mcpio",
+  "title": "MCPIO",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MCPIOMod"
+    ],
+    "dumps": [
+      {
+        "name": "MCPIO (FR) 0.30 (2020)(Steve Drain).zip",
+        "format": "zip",
+        "size": 24031,
+        "crc32": "b868852f",
+        "sha1": "ab1df38adb78c6370a528e05daafe43f6fcbc4fc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MCPIO (FR) 0.30 (2020)(Steve Drain).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2020,
+  "publisher": "Steve Drain",
+  "tags": [
+    "freeware"
+  ]
+}

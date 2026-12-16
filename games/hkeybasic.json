@@ -1,0 +1,47 @@
+{
+  "id": "hkeybasic",
+  "title": "HKeyBASIC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!HkeyBASIC"
+    ],
+    "dumps": [
+      {
+        "name": "HKeyBASIC ()(Tom Lakofski).zip",
+        "format": "zip",
+        "size": 2417,
+        "crc32": "1e6d94fe",
+        "sha1": "2f21e8f75b472365b2db72438905af761a9af127",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: HKeyBASIC ()(Tom Lakofski).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

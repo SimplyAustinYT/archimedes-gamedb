@@ -1,0 +1,54 @@
+{
+  "id": "stars",
+  "title": "Stars",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Stars"
+    ],
+    "dumps": [
+      {
+        "name": "Stars (FR) 1.08 (1995)(Jonathan Hunt).zip",
+        "format": "zip",
+        "size": 4129,
+        "crc32": "d280e1bc",
+        "sha1": "838c27905cebb826b0f47be857eb1a4c9f5e1819",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Stars (FR) 1.08 (1995)(Jonathan Hunt).zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Jonathan Hunt",
+  "tags": [
+    "novelty",
+    "freeware"
+  ]
+}

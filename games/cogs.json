@@ -1,0 +1,53 @@
+{
+  "id": "cogs",
+  "title": "Cogs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cogs"
+    ],
+    "dumps": [
+      {
+        "name": "Cogs (FR) 2.00 (2011)(Martin Bazley).zip",
+        "format": "zip",
+        "size": 130953,
+        "crc32": "5a038e79",
+        "sha1": "385c2898b0179b3fab6a006bcd1dda7876d7dad9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cogs (FR) 2.00 (2011)(Martin Bazley).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2011,
+  "publisher": "Martin Bazley",
+  "tags": [
+    "freeware"
+  ]
+}

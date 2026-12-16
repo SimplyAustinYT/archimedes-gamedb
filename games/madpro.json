@@ -1,0 +1,51 @@
+{
+  "id": "madpro",
+  "title": "MadPro",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MadPro"
+    ],
+    "dumps": [
+      {
+        "name": "MadPro 1.00 (1990)().zip",
+        "format": "zip",
+        "size": 6821,
+        "crc32": "7ab42850",
+        "sha1": "cfc201dd690e422bdb20b665c2e77b859cba034a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MadPro 1.00 (1990)().zip",
+      "url": "https://arcarc.nl/sillies.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "tags": [
+    "novelty"
+  ]
+}

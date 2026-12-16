@@ -1,0 +1,63 @@
+{
+  "id": "armedit",
+  "title": "ARMEdit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ARMEdit (FR) - Source code ()(A Thoukydides).zip",
+        "format": "zip",
+        "size": 535383,
+        "crc32": "91f24d62",
+        "sha1": "493521c9338d345980b0c72dd20d1e5ade1f1acb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ARMEdit (FR) 1.04b (1997)(A Thoukydides).zip",
+        "format": "zip",
+        "size": 342746,
+        "crc32": "c4d8f83d",
+        "sha1": "50fa352c270781d514c93a0eec52159cbcb256b1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ARMEdit (FR) - Source code ()(A Thoukydides).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

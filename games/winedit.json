@@ -1,0 +1,91 @@
+{
+  "id": "winedit",
+  "title": "WinEdit",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WinEdit"
+    ],
+    "dumps": [
+      {
+        "name": "WinEdit 1.01 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 65544,
+        "crc32": "498afe89",
+        "sha1": "9ef8df379d4b9d91fe596f370231bd4875635eb5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEdit 1.02 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 65926,
+        "crc32": "ab414a59",
+        "sha1": "4ad52a3f85cd197d43517bb11ae5ff4a839b5df3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEdit 1.05 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 66712,
+        "crc32": "d4be1ab0",
+        "sha1": "ca26c201d52d77c308426305e42ed233d082a81d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "WinEdit Source Code 1.05 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 311082,
+        "crc32": "4f1491a4",
+        "sha1": "142c3034149b7d1a1c6d7708211056b55e17b7d6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WinEdit 1.01 (1994)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

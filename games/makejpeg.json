@@ -1,0 +1,67 @@
+{
+  "id": "makejpeg",
+  "title": "MakeJPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!MakeJPEG"
+    ],
+    "dumps": [
+      {
+        "name": "MakeJPEG (FR) 2.03 (1995)(David Thomas).zip",
+        "format": "zip",
+        "size": 213123,
+        "crc32": "e645bacb",
+        "sha1": "b4c76aa58f2c003065f80905239c527a3497b7ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "MakeJPEG (FR) 2.04 (1996)(David Thomas).zip",
+        "format": "zip",
+        "size": 210201,
+        "crc32": "a8f2d1c1",
+        "sha1": "ef2742c32fb8a8dc95a99f96fff0a1bcb0eb0347",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MakeJPEG (FR) 2.03 (1995)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

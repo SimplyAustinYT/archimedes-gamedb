@@ -1,0 +1,53 @@
+{
+  "id": "phunlogck",
+  "title": "PhunLogCk",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!PhunLogCk"
+    ],
+    "dumps": [
+      {
+        "name": "PhunLogCk (FR) 1.00l (2005)(Iain Logan).zip",
+        "format": "zip",
+        "size": 23226,
+        "crc32": "eee07be0",
+        "sha1": "0a396e7a940133755b51933767a1a93caecb05cd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: PhunLogCk (FR) 1.00l (2005)(Iain Logan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2005,
+  "publisher": "Iain Logan",
+  "tags": [
+    "freeware"
+  ]
+}

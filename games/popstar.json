@@ -1,0 +1,109 @@
+{
+  "id": "popstar",
+  "title": "POPstar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!POPstar"
+    ],
+    "dumps": [
+      {
+        "name": "POPstar (FR) 2.01-B7 (1998)(Tony Houghton & Jospeh Heenan).zip",
+        "format": "zip",
+        "size": 48744,
+        "crc32": "5b27c9c4",
+        "sha1": "83b238e8fcb83d877f6a7e056127f2fe1b024179",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "POPstar (FR) 2.03 (2001)(Tony Houghton & Jospeh Heenan).zip",
+        "format": "zip",
+        "size": 50935,
+        "crc32": "5244812e",
+        "sha1": "ea2a812c2d2c307f0d9d3c42c912914efdb3be7f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "POPstar (FR) 2.06-ds.5 (2005)(Darren Salt & Tony Houghton & Jospeh Heenan).zip",
+        "format": "zip",
+        "size": 94410,
+        "crc32": "78b152b9",
+        "sha1": "c0a40852072be72128ee5cdbcaaad2694d686337",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "POPstar (FR) 2.06-ds.5 - Backend Source Code (2005)(Darren Salt & Tony Houghton & Jospeh Heenan).zip",
+        "format": "zip",
+        "size": 59946,
+        "crc32": "e05ea045",
+        "sha1": "f6b0fad893591cb0ef421e816d979025b110af34",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "POPstar (FR) 2.06-ds.5 - Source Code (2005)(Darren Salt & Tony Houghton & Jospeh Heenan).zip",
+        "format": "zip",
+        "size": 94378,
+        "crc32": "6327685f",
+        "sha1": "2283439f81c3dc1126a1813fda083b2fb434865e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: POPstar (FR) 2.01-B7 (1998)(Tony Houghton & Jospeh Heenan).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Tony Houghton & Jospeh Heenan",
+  "tags": [
+    "freeware"
+  ]
+}

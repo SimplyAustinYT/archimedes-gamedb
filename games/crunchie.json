@@ -1,0 +1,53 @@
+{
+  "id": "crunchie",
+  "title": "Crunchie",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Crunchie"
+    ],
+    "dumps": [
+      {
+        "name": "Crunchie (FR) 0.93 (2021)(Steve Drain).zip",
+        "format": "zip",
+        "size": 225948,
+        "crc32": "b5d533b0",
+        "sha1": "a87b83d1b125e00ec3ac4a3f14232122fdf7d2b7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Crunchie (FR) 0.93 (2021)(Steve Drain).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2021,
+  "publisher": "Steve Drain",
+  "tags": [
+    "freeware"
+  ]
+}

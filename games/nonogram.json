@@ -1,0 +1,53 @@
+{
+  "id": "nonogram",
+  "title": "Nonogram",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Nonogram"
+    ],
+    "dumps": [
+      {
+        "name": "Nonogram (FR) 1.02 (2015)(Jan de Boer).zip",
+        "format": "zip",
+        "size": 151383,
+        "crc32": "369ce0db",
+        "sha1": "bb2966c388d7c2bc760da736667b0da1d5fa9bab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Nonogram (FR) 1.02 (2015)(Jan de Boer).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "Jan de Boer",
+  "tags": [
+    "freeware"
+  ]
+}

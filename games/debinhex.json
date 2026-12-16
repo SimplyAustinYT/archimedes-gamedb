@@ -1,0 +1,53 @@
+{
+  "id": "debinhex",
+  "title": "DeBinHex",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DeBinHex"
+    ],
+    "dumps": [
+      {
+        "name": "DeBinHex (FR) 0.04 (1996)(Alex Howarth et al).zip",
+        "format": "zip",
+        "size": 17234,
+        "crc32": "2ee20c3b",
+        "sha1": "43149ae48b58e4dad18db4b1a733c205345bb51f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DeBinHex (FR) 0.04 (1996)(Alex Howarth et al).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Alex Howarth et al",
+  "tags": [
+    "freeware"
+  ]
+}

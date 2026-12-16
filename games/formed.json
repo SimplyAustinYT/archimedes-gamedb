@@ -1,0 +1,101 @@
+{
+  "id": "formed",
+  "title": "FormEd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FormEd"
+    ],
+    "dumps": [
+      {
+        "name": "FormEd 1.01 (1989)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 39691,
+        "crc32": "9edcd085",
+        "sha1": "d09c73e215fd688518b4e6586a99d9c858ff0364",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FormEd 1.26 (1991)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 37604,
+        "crc32": "5a5b111b",
+        "sha1": "aabf27fd559f2c0b4d61311cbd08468ddebfc991",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FormEd 2.87 (1991)(The RISC Squad & Acorn Computers).zip",
+        "format": "zip",
+        "size": 64301,
+        "crc32": "f1a3a8ca",
+        "sha1": "53534c3ebcfb27d550ff0df7a66cf6f9cbbbe5c7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FormEd 2.87-1 (1992)(The RISC Squad & Acorn Computers).zip",
+        "format": "zip",
+        "size": 61610,
+        "crc32": "d1653b5e",
+        "sha1": "7118ab94babe3fd660a6d9678490a179bb7d645e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "FormEd 3.59 (2002)(Darren Salt & The RISC Squad & Acorn Computers).zip",
+        "format": "zip",
+        "size": 77003,
+        "crc32": "a0c8855b",
+        "sha1": "444a802f3f09ad4ac0eaa006678373dbe29cb77f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FormEd 1.01 (1989)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Acorn Computers"
+}

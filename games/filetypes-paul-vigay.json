@@ -1,0 +1,53 @@
+{
+  "id": "filetypes-paul-vigay",
+  "title": "FileTypes (Paul Vigay)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "FileTypes (FR) 0.01 (2006)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 21801,
+        "crc32": "2629b074",
+        "sha1": "bb0c8f9acb1307d49f92e13560ee1688ae1cebc0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FileTypes (FR) 0.01 (2006)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2006,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

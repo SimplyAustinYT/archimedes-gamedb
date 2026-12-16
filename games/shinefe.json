@@ -1,0 +1,53 @@
+{
+  "id": "shinefe",
+  "title": "ShineFE",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Shine"
+    ],
+    "dumps": [
+      {
+        "name": "ShineFE (FR) 0.01 (2001)(rjek).zip",
+        "format": "zip",
+        "size": 26626,
+        "crc32": "7ef8d640",
+        "sha1": "b072630924362c68a51a71339d93bc664a8b7d56",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ShineFE (FR) 0.01 (2001)(rjek).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "rjek",
+  "tags": [
+    "freeware"
+  ]
+}

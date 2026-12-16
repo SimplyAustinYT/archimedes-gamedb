@@ -1,0 +1,67 @@
+{
+  "id": "switfjpeg",
+  "title": "SwitfJPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SwiftJPEG"
+    ],
+    "dumps": [
+      {
+        "name": "SwiftJPEG (FR) 0.09 (1996)(Hipposoft)(Risc PC only).zip",
+        "format": "zip",
+        "size": 71336,
+        "crc32": "696105f1",
+        "sha1": "2333431744b307e4ae7f39110d0345c5db7fef0c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SwiftJPEG (FR) 1.00 (1996)(Hipposoft).zip",
+        "format": "zip",
+        "size": 74032,
+        "crc32": "f179632a",
+        "sha1": "7861d92b2dee6dbe3990f7e9c3c23f1b4cf2b31c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SwiftJPEG (FR) 0.09 (1996)(Hipposoft)(Risc PC only).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Hipposoft",
+  "tags": [
+    "freeware"
+  ]
+}

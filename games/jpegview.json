@@ -1,0 +1,49 @@
+{
+  "id": "jpegview",
+  "title": "JPEGView",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!JPEGView"
+    ],
+    "dumps": [
+      {
+        "name": "JPEGView 0.06 (1996)(Five Star Software)(Requires SpriteExtend).zip",
+        "format": "zip",
+        "size": 173745,
+        "crc32": "07ac3f1c",
+        "sha1": "2e2e5e63206cd62c128c877b62e75aee028fc27c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: JPEGView 0.06 (1996)(Five Star Software)(Requires SpriteExtend).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Five Star Software"
+}

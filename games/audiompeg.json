@@ -1,0 +1,53 @@
+{
+  "id": "audiompeg",
+  "title": "AudioMPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AudioMPEG"
+    ],
+    "dumps": [
+      {
+        "name": "AudioMPEG (FR) (1997)(bITmASTER).zip",
+        "format": "zip",
+        "size": 11510,
+        "crc32": "245528b0",
+        "sha1": "c6ee46db1e0bc7347bf24d9fddd4cc64a8e03fe8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AudioMPEG (FR) (1997)(bITmASTER).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "bITmASTER",
+  "tags": [
+    "freeware"
+  ]
+}

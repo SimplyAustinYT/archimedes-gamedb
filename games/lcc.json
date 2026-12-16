@@ -1,0 +1,77 @@
+{
+  "id": "lcc",
+  "title": "LCC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "LCC (FR) ()().zip",
+        "format": "zip",
+        "size": 428699,
+        "crc32": "8a43ded9",
+        "sha1": "594a6b0c4083923322b1aa972aee55170293f423",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LCC (FR) 4.2 (2003)(Peter Naulls et al).zip",
+        "format": "zip",
+        "size": 759577,
+        "crc32": "8d3f7837",
+        "sha1": "481a20df739896a252f2b52400f43c7a9fa17035",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "LCC (FR) 4.2 - Source Code (2003)(Peter Naulls et al).zip",
+        "format": "zip",
+        "size": 2596782,
+        "crc32": "b63fe5ba",
+        "sha1": "2fd552d0e4c40123a6f8d16e3698e3326f78c732",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: LCC (FR) ()().zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}

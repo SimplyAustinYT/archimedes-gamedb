@@ -1,0 +1,52 @@
+{
+  "id": "riscx-demo",
+  "title": "RiscX Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RiscX Demo (FR) 0.07 (2002)(Leo White).zip",
+        "format": "zip",
+        "size": 1561847,
+        "crc32": "f9cb1d86",
+        "sha1": "3919f4b9d65a2498f3fa4354af9453ed476a74c5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: RiscX Demo (FR) 0.07 (2002)(Leo White).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Leo White",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "unitconv",
+  "title": "UnitConv",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!UnitConv"
+    ],
+    "dumps": [
+      {
+        "name": "UnitConv (FR) 2.39 (2019)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 367637,
+        "crc32": "ad749ec8",
+        "sha1": "b8b5d37cae2f58a3ab470b47c8945f1918f9c596",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "UnitConv (FR) 2.39 - Source Code (2019)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 81497,
+        "crc32": "7017215d",
+        "sha1": "891b5b7ef32bd510c1105d1c104807a8dd961fe9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: UnitConv (FR) 2.39 (2019)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2019,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "vncviewer",
+  "title": "VNCViewer",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!VNCViewer"
+    ],
+    "dumps": [
+      {
+        "name": "VNCViewer (FR) 0.08 (1998)(Leo White).zip",
+        "format": "zip",
+        "size": 171039,
+        "crc32": "df4861f7",
+        "sha1": "e8196dc9f64937a7164701a22201fc89fb58f93e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "VNCViewer (FR) 0.09 (1999)(Leo White).zip",
+        "format": "zip",
+        "size": 33470,
+        "crc32": "20363f14",
+        "sha1": "31f62f1359dfa59c2a46534eadbefa4ca5f5be60",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: VNCViewer (FR) 0.08 (1998)(Leo White).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1998,
+  "publisher": "Leo White",
+  "tags": [
+    "freeware"
+  ]
+}

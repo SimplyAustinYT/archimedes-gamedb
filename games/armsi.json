@@ -1,0 +1,94 @@
+{
+  "id": "armsi",
+  "title": "ArmSI",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ArmSI"
+    ],
+    "dumps": [
+      {
+        "name": "ArmSI (FR) 3.31H (1992)(J Abbot & Nick Smith).zip",
+        "format": "zip",
+        "size": 80054,
+        "crc32": "4c53585e",
+        "sha1": "bafd011932de76bf58355f8f1e9e34654638c20b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArmSI (FR) 3.46H (1993)(J Abbot & Nick Smith).zip",
+        "format": "zip",
+        "size": 91005,
+        "crc32": "3fe2ad9d",
+        "sha1": "c3ed0e2a96b38ccca337daad97563fcc416683bd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ArmSI (FR) 4.00 (1996)(J Abbot & Nick Smith & M Smith).zip",
+        "format": "zip",
+        "size": 74135,
+        "crc32": "fb158baa",
+        "sha1": "7e871e9c9030df1ad6f729eaac9ab4d3746250d3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SI 3.12 (1991)(J Abbott).zip",
+        "format": "zip",
+        "size": 19016,
+        "crc32": "5157e192",
+        "sha1": "850c5094d117e95f58e5e8e8c4603233092d58b7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ArmSI (FR) 3.31H (1992)(J Abbot & Nick Smith).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "J Abbot & Nick Smith",
+  "tags": [
+    "freeware"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "changefsi",
+  "title": "ChangeFSI",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ChangeFSI"
+    ],
+    "dumps": [
+      {
+        "name": "ChangeFSI (FR) 0.90 (1992)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 131638,
+        "crc32": "0db15e1b",
+        "sha1": "b128e058adcd0a58f795378eb3f91d71a322736d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ChangeFSI (FR) 0.95 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 179796,
+        "crc32": "c92c1b51",
+        "sha1": "7a656525f1c108450e63e006f9936cc91f8c1aac",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ChangeFSI (FR) 0.98 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 208852,
+        "crc32": "3c9d12da",
+        "sha1": "d4ea6582098ec308906293a04caac353d669421b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ChangeFSI (FR) 1.01 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 181750,
+        "crc32": "7b44327b",
+        "sha1": "fe6662679ce4d8e1dea2d8b29ae2c98a0c6ec319",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ChangeFSI (FR) 1.12 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 228910,
+        "crc32": "1398f8a1",
+        "sha1": "be29aeebb38cc6e7bbba5e2c7033d2c27e79e46f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ChangeFSI (FR) 1.15 RC (1997)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 368851,
+        "crc32": "cb330546",
+        "sha1": "fe028e95317de4b7b17eab724a79f4a7600f912a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ChangeFSI (FR) 1.16 (1997)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 236621,
+        "crc32": "23fea14d",
+        "sha1": "9e297ad546b85ff0168645cf3dca1597aac45e90",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ChangeFSI (FR) 1.17 (2000)(Pace Microtechnology).zip",
+        "format": "zip",
+        "size": 235921,
+        "crc32": "eb2e1514",
+        "sha1": "40683a9bb7664d7389a7bbcb2312a25dbdf1c217",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ChangeFSI (FR) 0.90 (1992)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "freeware"
+  ]
+}

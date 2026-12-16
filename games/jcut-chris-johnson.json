@@ -1,0 +1,53 @@
+{
+  "id": "jcut-chris-johnson",
+  "title": "JCut (Chris Johnson)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Jcut"
+    ],
+    "dumps": [
+      {
+        "name": "JCut (FR) 3.02 (2014)(Chris Johnson).zip",
+        "format": "zip",
+        "size": 124698,
+        "crc32": "bedf177b",
+        "sha1": "653c7c4353c15453724d3b19dcc4cc838975f659",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: JCut (FR) 3.02 (2014)(Chris Johnson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2014,
+  "publisher": "Chris Johnson",
+  "tags": [
+    "freeware"
+  ]
+}

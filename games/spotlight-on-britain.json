@@ -1,0 +1,53 @@
+{
+  "id": "spotlight-on-britain",
+  "title": "Spotlight on Britain",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SLOB"
+    ],
+    "dumps": [
+      {
+        "name": "Spotlight on Britain (FR) 1.92 (1991)(J David Barrow).zip",
+        "format": "zip",
+        "size": 39520,
+        "crc32": "50773160",
+        "sha1": "465b5efd51aceeec906212c28ca7e94f63b1f34c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Spotlight on Britain (FR) 1.92 (1991)(J David Barrow).zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1991,
+  "publisher": "J David Barrow",
+  "tags": [
+    "freeware"
+  ]
+}

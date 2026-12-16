@@ -1,0 +1,109 @@
+{
+  "id": "uucoder",
+  "title": "UUcoder",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!UUCODER"
+    ],
+    "dumps": [
+      {
+        "name": "UUcoder (FR) 1.12 (1995)(John Allen).zip",
+        "format": "zip",
+        "size": 49223,
+        "crc32": "80521b15",
+        "sha1": "119a71d9641254b020d20a288894cefbee29ec99",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "UUcoder (FR) 1.21 (1996)(John Allen).zip",
+        "format": "zip",
+        "size": 49495,
+        "crc32": "6946ffe7",
+        "sha1": "60d59c33aec36792f04b5c9077119fcb0ab6d9bc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "UUcoder (FR) 1.23 (1997)(John Allen).zip",
+        "format": "zip",
+        "size": 53598,
+        "crc32": "578b2232",
+        "sha1": "e6746b6f4176771a9c1558c66011845b82ea55d4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "UUcoder (FR) 1.24 (1997)(John Allen).zip",
+        "format": "zip",
+        "size": 55491,
+        "crc32": "62004a4c",
+        "sha1": "5f5a232964d79815c4b7b7904f5273fe1b4ea454",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "UUcoder (FR) 1.26 (2002)(John Allen).zip",
+        "format": "zip",
+        "size": 71629,
+        "crc32": "237bccbc",
+        "sha1": "1fe16aea712e682bcc724529cae37422641ba912",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: UUcoder (FR) 1.12 (1995)(John Allen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "John Allen",
+  "tags": [
+    "freeware"
+  ]
+}

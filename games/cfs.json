@@ -1,0 +1,49 @@
+{
+  "id": "cfs",
+  "title": "Cfs",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Cfs"
+    ],
+    "dumps": [
+      {
+        "name": "Cfs 1.17 (1992)(Computer Concepts).zip",
+        "format": "zip",
+        "size": 17137,
+        "crc32": "b0b80e8e",
+        "sha1": "52416a2024f1d92bfe507db545fca6ac1a056cbe",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cfs 1.17 (1992)(Computer Concepts).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Computer Concepts"
+}

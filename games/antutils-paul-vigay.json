@@ -1,0 +1,81 @@
+{
+  "id": "antutils-paul-vigay",
+  "title": "AntUtils (Paul Vigay)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!AntUtils"
+    ],
+    "dumps": [
+      {
+        "name": "AntUtils (FR) 1.24 (1999)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 163251,
+        "crc32": "1b99144f",
+        "sha1": "205f04f7486573af35368f2adf17acb9665ceff3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AntUtils (FR) 1.39 (2000)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 162022,
+        "crc32": "32bbbdbd",
+        "sha1": "6fe09d57c1786248da0701ba09b6866765961aa9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "AntUtils (FR) 1.56 (2003)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 150854,
+        "crc32": "fe823b0c",
+        "sha1": "146af25a191516e93529c2e70e2a3fe50b730280",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: AntUtils (FR) 1.24 (1999)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1999,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

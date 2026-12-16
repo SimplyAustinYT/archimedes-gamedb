@@ -1,0 +1,62 @@
+{
+  "id": "shapefx",
+  "title": "ShapeFX",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ShapeFX"
+    ],
+    "dumps": [
+      {
+        "name": "ShapeFX 1.00 (1991)(Data Store).zip",
+        "format": "zip",
+        "size": 48354,
+        "crc32": "e8ca3b88",
+        "sha1": "72293b47dbc61a3a9c641605bb94bf0eea1d345c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ShapeFX 1.01 (1992)(Data Store).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b5085607",
+        "sha1": "1a054ca3ab43d200bb545a8ecf6e3c8accf4012c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ShapeFX 1.00 (1991)(Data Store).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Data Store"
+}

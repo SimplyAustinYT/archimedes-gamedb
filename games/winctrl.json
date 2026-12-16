@@ -1,0 +1,53 @@
+{
+  "id": "winctrl",
+  "title": "WinCtrl",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!WinCtrl"
+    ],
+    "dumps": [
+      {
+        "name": "WinCtrl (FR) 1.04 (1994)(David Thomas).zip",
+        "format": "zip",
+        "size": 12307,
+        "crc32": "39756fac",
+        "sha1": "dded7bbda727b1f518157a264706d6001e4a364d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: WinCtrl (FR) 1.04 (1994)(David Thomas).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "David Thomas",
+  "tags": [
+    "freeware"
+  ]
+}

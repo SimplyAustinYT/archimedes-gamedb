@@ -1,0 +1,86 @@
+{
+  "id": "rescreate",
+  "title": "ResCreate",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ResCreate 0.01 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 13419,
+        "crc32": "f36342cb",
+        "sha1": "67d6b03e5be27594114452fd9deefbe6851f3802",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ResCreate 0.02 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 13786,
+        "crc32": "9ff6fdff",
+        "sha1": "99c69fb69253377d057ad896c726c920d5a8c739",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ResCreate 0.03 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 13936,
+        "crc32": "b1bef762",
+        "sha1": "6c5a08a3f216c5f9b2b3fe5672b78f1cf3e9d8a0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "ResCreate Source Code 0L04 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 41031,
+        "crc32": "e742a53c",
+        "sha1": "383795512fab5e266e50b071673308029f5118d1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ResCreate 0.01 (1995)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Acorn Computers"
+}

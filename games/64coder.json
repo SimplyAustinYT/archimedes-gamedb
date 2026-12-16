@@ -1,0 +1,53 @@
+{
+  "id": "64coder",
+  "title": "64coder",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!64coder"
+    ],
+    "dumps": [
+      {
+        "name": "64coder (FR) 1.00 (1996)(John Allen).zip",
+        "format": "zip",
+        "size": 44654,
+        "crc32": "524c4707",
+        "sha1": "ac4109bb7b6fab097bb51247a491ea5271cb0fab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: 64coder (FR) 1.00 (1996)(John Allen).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "John Allen",
+  "tags": [
+    "freeware"
+  ]
+}

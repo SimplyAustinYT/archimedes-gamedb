@@ -1,0 +1,67 @@
+{
+  "id": "shape-screensaver",
+  "title": "Shape Screensaver",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Shape3"
+    ],
+    "dumps": [
+      {
+        "name": "Shape Screensaver (FR) 1.00 - RISC OS 3 version (2001)(Richard Coleman).zip",
+        "format": "zip",
+        "size": 5492,
+        "crc32": "cd590fba",
+        "sha1": "47e6c2c17ee3d3e0a491be84fd00ebfbd249028d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Shape Screensaver (FR) 1.00 - RISC OS 4 version (2001)(Richard Coleman).zip",
+        "format": "zip",
+        "size": 14175,
+        "crc32": "1cd45149",
+        "sha1": "a081a71998c2b65863b253fffbd862fe10dc033e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Shape Screensaver (FR) 1.00 - RISC OS 3 version (2001)(Richard Coleman).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2001,
+  "publisher": "Richard Coleman",
+  "tags": [
+    "freeware"
+  ]
+}

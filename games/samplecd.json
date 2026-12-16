@@ -1,0 +1,81 @@
+{
+  "id": "samplecd",
+  "title": "SampleCD",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!SampleCD"
+    ],
+    "dumps": [
+      {
+        "name": "SampleCD (FR) 1.00 (1995)(Paul Wilkinson).zip",
+        "format": "zip",
+        "size": 13649,
+        "crc32": "6aa4ad07",
+        "sha1": "35dcfccdd1dc3abe9a66a8b20ef63e56fe0f32da",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SampleCD (FR) 1.12 (1995)(Paul Wilkinson).zip",
+        "format": "zip",
+        "size": 45482,
+        "crc32": "a86da247",
+        "sha1": "3dafeff3572657f71893b60db2e4319599e67d8c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "SampleCD (FR) 1.15 (1996)(Paul Wilkinson).zip",
+        "format": "zip",
+        "size": 49334,
+        "crc32": "c18e2797",
+        "sha1": "aa7fe391bb1d1e02f7ad342acbaefb87aa3b4a50",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: SampleCD (FR) 1.00 (1995)(Paul Wilkinson).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Paul Wilkinson",
+  "tags": [
+    "freeware"
+  ]
+}

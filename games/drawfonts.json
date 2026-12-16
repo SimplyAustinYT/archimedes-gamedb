@@ -1,0 +1,47 @@
+{
+  "id": "drawfonts",
+  "title": "DrawFonts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!DrawFonts"
+    ],
+    "dumps": [
+      {
+        "name": "DrawFonts 3.0 ()(A E Hersee).zip",
+        "format": "zip",
+        "size": 11737,
+        "crc32": "0cbac0fc",
+        "sha1": "f76f4da488d0131a2b90ae988bf6d04c6b1e8c32",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DrawFonts 3.0 ()(A E Hersee).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application"
+}

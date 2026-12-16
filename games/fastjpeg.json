@@ -1,0 +1,53 @@
+{
+  "id": "fastjpeg",
+  "title": "FastJPEG",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!FastJPEG"
+    ],
+    "dumps": [
+      {
+        "name": "FastJPEG (FR) 1.02 (1996)(Frank Hertel).zip",
+        "format": "zip",
+        "size": 36015,
+        "crc32": "6f1a4b16",
+        "sha1": "42e0cd38359dfb5329591659ed72a24fca76d407",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: FastJPEG (FR) 1.02 (1996)(Frank Hertel).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Frank Hertel",
+  "tags": [
+    "freeware"
+  ]
+}

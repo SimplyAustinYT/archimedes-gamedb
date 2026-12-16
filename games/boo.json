@@ -1,0 +1,49 @@
+{
+  "id": "boo",
+  "title": "Boo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Boo"
+    ],
+    "dumps": [
+      {
+        "name": "Boo 0.1 (1990)(John Gordon).zip",
+        "format": "zip",
+        "size": 21987,
+        "crc32": "db15518a",
+        "sha1": "7bc629c0167d49d8740ab977c232ddf9a34a7471",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Boo 0.1 (1990)(John Gordon).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1990,
+  "publisher": "John Gordon"
+}

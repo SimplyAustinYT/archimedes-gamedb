@@ -1,0 +1,49 @@
+{
+  "id": "delirium",
+  "title": "Delirium",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Delirium"
+    ],
+    "dumps": [
+      {
+        "name": "Delirium 2.40 (2002)(Kulture).zip",
+        "format": "zip",
+        "size": 2044338,
+        "crc32": "51ee7180",
+        "sha1": "cf038ea2aa26d66ed75ba9137ce085e7d3297111",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Delirium 2.40 (2002)(Kulture).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2002,
+  "publisher": "Kulture"
+}

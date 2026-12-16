@@ -1,0 +1,51 @@
+{
+  "id": "mtx-mtx-emulator",
+  "title": "MTX (MTX Emulator)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!mtx"
+    ],
+    "dumps": [
+      {
+        "name": "MTX (FR) 1.42 ()(Martin Allcorn).zip",
+        "format": "zip",
+        "size": 343283,
+        "crc32": "6a1a30e6",
+        "sha1": "df224798dc387f937f3b9636653d3c0f13745348",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: MTX (FR) 1.42 ()(Martin Allcorn).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "freeware"
+  ]
+}
