@@ -177,5 +177,15 @@
       "url": "https://arcarc.nl/archive/Games/M/Mig%2029%20Fulcrum/"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "xref": {
+    "mame": [
+      "mig29"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 75029,
+      "title": "MiG-29 Fulcrum"
+    }
+  }
 }

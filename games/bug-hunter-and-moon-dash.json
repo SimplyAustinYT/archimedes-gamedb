@@ -1,0 +1,40 @@
+{
+  "id": "bug-hunter-and-moon-dash",
+  "title": "Bug Hunter and Moon Dash",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (bugmoon)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "bugmoon"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80358,
+      "title": "Bug Hunter Together With Moon Dash"
+    }
+  },
+  "publisher": "Minerva",
+  "year": 1990,
+  "aliases": [
+    "Bug Hunter Together With Moon Dash"
+  ]
+}

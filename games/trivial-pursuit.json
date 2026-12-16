@@ -1,0 +1,40 @@
+{
+  "id": "trivial-pursuit",
+  "title": "Trivial Pursuit",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (trivial)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "trivial"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80494,
+      "title": "Trivial Pursuit: The Computer Game: Genus Edition"
+    }
+  },
+  "publisher": "Domark",
+  "year": 1989,
+  "aliases": [
+    "Trivial Pursuit: The Computer Game: Genus Edition"
+  ]
+}

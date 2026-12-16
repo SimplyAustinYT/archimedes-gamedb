@@ -82,5 +82,19 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "requires": {
+    "ram_kb": 2048,
+    "screen_mode": 15
+  },
+  "xref": {
+    "mame": [
+      "2067bc"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 79724,
+      "title": "2067 BC"
+    }
+  }
 }

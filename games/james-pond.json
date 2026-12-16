@@ -57,5 +57,19 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "jpond",
+      "jponda"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80031,
+      "title": "James Pond: Underwater Agent"
+    }
+  },
+  "aliases": [
+    "James Pond: Underwater Agent"
+  ]
 }

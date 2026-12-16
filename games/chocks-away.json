@@ -102,5 +102,16 @@
     }
   ],
   "status": "from-reference",
-  "rma_kb": 256
+  "rma_kb": 256,
+  "xref": {
+    "mame": [
+      "chokaway",
+      "chokawaya"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 32283,
+      "title": "Chocks Away"
+    }
+  }
 }

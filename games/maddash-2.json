@@ -92,5 +92,15 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "maddash2"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 127425,
+      "title": "MadDash 2"
+    }
+  }
 }

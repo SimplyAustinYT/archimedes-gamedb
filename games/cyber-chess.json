@@ -36,5 +36,14 @@
       "url": "https://arcarc.nl/archive/Games/C/Cyber%20Chess/Cyber%20Chess%20-%20Manual%20(1992)(Fourth%20Dimension).pdf"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "requires": {
+    "riscos": "3+"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 79784,
+      "title": "Cyber Chess"
+    }
+  }
 }

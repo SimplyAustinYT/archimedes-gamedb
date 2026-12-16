@@ -54,5 +54,15 @@
       "url": "https://gamesdb.launchbox-app.com/games/details/80443-the-crystal-maze"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "crysmaze"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80443,
+      "title": "The Crystal Maze"
+    }
+  }
 }

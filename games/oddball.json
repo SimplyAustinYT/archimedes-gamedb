@@ -88,5 +88,15 @@
       "url": ""
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "xref": {
+    "mame": [
+      "oddball"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80084,
+      "title": "Oddball"
+    }
+  }
 }

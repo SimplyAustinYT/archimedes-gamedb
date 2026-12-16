@@ -28,5 +28,21 @@
       "url": ""
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "requires": {
+    "protection": "colour-codes"
+  },
+  "xref": {
+    "mame": [
+      "interdc2"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80027,
+      "title": "Interdictor: Mission 2"
+    }
+  },
+  "aliases": [
+    "Interdictor: Mission 2"
+  ]
 }

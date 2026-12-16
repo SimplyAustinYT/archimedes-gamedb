@@ -54,5 +54,14 @@
     "commands": [
       "Filer_OpenDir adfs::0.$"
     ]
+  },
+  "requires": {
+    "riscos": "3+"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 80042,
+      "title": "Magnetoids"
+    }
   }
 }

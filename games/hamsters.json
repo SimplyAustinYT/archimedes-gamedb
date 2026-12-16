@@ -20,5 +20,16 @@
       "url": ""
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "hamsters"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 127424,
+      "title": "Hamsters"
+    }
+  },
+  "year": 1994
 }

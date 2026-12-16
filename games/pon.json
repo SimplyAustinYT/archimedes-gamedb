@@ -44,5 +44,14 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "requires": {
+    "riscos": "2"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 114319,
+      "title": "Pon!"
+    }
+  }
 }

@@ -73,5 +73,16 @@
       "url": "https://arcarc.nl/archive/Games/N/Nevryon/"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "nevryon",
+      "nevryonc"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80081,
+      "title": "Nevryon"
+    }
+  }
 }

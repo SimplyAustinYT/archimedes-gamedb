@@ -56,5 +56,15 @@
       "url": "https://en.wikipedia.org/wiki/Powerband_(video_game)"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "powrband"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80098,
+      "title": "Powerband"
+    }
+  }
 }

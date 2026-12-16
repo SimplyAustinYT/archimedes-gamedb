@@ -3,7 +3,8 @@
   "title": "SimCity",
   "aliases": [
     "Sim City",
-    "Sim City - The City Simulator"
+    "Sim City - The City Simulator",
+    "Sim City: The City Simulator"
   ],
   "year": 1993,
   "publisher": "Krisalis Software",
@@ -36,5 +37,15 @@
       "url": "https://pixelatedarcade.com/games/simcity/techspecs"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "simcity"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80452,
+      "title": "Sim City: The City Simulator"
+    }
+  }
 }

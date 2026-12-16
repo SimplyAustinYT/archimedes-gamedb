@@ -1,0 +1,40 @@
+{
+  "id": "arcade-soccer",
+  "title": "Arcade Soccer",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Arcade Soccer",
+      "url": "https://gamesdb.launchbox-app.com/games/details/420620-arcade-soccer"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 420620,
+      "title": "Arcade Soccer"
+    }
+  },
+  "publisher": "4th Dimension",
+  "year": 1989,
+  "requires": {
+    "riscos": "2"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "blood-sport",
+  "title": "Blood Sport",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Blood Sport",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79756-blood-sport"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): ??",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79756,
+      "title": "Blood Sport"
+    }
+  },
+  "publisher": "Matt Black",
+  "year": 1993
+}

@@ -88,5 +88,20 @@
       "url": "https://arcarc.nl/archive/Games/F/Flashback/Flashback%20-%20Data%20Card%20(1994)(US%20Gold).pdf"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "requires": {
+    "protection": "manual"
+  },
+  "xref": {
+    "mame": [
+      "flashbd",
+      "flashbk",
+      "flashbkc"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 79808,
+      "title": "Flashback"
+    }
+  }
 }

@@ -1,0 +1,39 @@
+{
+  "id": "virtual-golf-augusta-course",
+  "title": "Virtual Golf: Augusta Course",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Virtual Golf: Augusta Course",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80497-virtual-golf-augusta-course"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80497,
+      "title": "Virtual Golf: Augusta Course"
+    }
+  },
+  "publisher": "4th Dimension",
+  "requires": {
+    "riscos": "3"
+  }
+}

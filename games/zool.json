@@ -74,12 +74,28 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Move with the d-pad or left stick (Z, X, ' and /). A jumps (up), B or RT fires, Start pauses, X switches the sound between none, music and effects. The game also reads an A3010 or RTFM joystick.",
+  "notes": "Move with the d-pad or left stick (Z, X, ' and /). A jumps (up), B or RT fires, Start pauses, X switches the sound between none, music and effects. The game also reads an A3010 or RTFM joystick. The original disc asks for a code from the code wheel that came in the box before the game starts: if Zool seems to hang at start-up, that check is what it is waiting for (MAME notes it too).",
   "sources": [
     {
       "what": "The game's readme on disc 1 (The Archimedes Archive): keys and joystick support",
       "url": "https://arcarc.nl/archive/Games/Z/Zool/"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "requires": {
+    "protection": "code-wheel"
+  },
+  "xref": {
+    "mame": [
+      "zool"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80509,
+      "title": "Zool: Ninja of the 'Nth' Dimension"
+    }
+  },
+  "aliases": [
+    "Zool: Ninja of the 'Nth' Dimension"
+  ]
 }

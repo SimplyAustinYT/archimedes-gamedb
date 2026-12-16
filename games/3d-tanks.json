@@ -64,5 +64,15 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "3dtanks"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 108971,
+      "title": "3D Tanks"
+    }
+  }
 }

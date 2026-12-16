@@ -58,5 +58,16 @@
   "status": "unverified",
   "boot": {
     "run": "!Sr2000"
+  },
+  "xref": {
+    "mame": [
+      "stuntr2k",
+      "stuntr2kx"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80433,
+      "title": "Stunt Racer 2000"
+    }
   }
 }

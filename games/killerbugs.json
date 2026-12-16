@@ -1,0 +1,40 @@
+{
+  "id": "killerbugs",
+  "title": "Killerbugs",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Killerbugs",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80035-killerbugs"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscPC & ??",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80035,
+      "title": "Killerbugs"
+    }
+  },
+  "publisher": "CIS",
+  "year": 1993,
+  "requires": {
+    "cpu": "risc-pc"
+  }
+}

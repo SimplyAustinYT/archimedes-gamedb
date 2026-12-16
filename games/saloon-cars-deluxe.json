@@ -115,5 +115,14 @@
       "url": "https://arcarc.nl/archive/Games/S/Saloon%20Cars/Saloon%20Cars%20-%20Manual%20()(Fourth%20Dimension).pdf"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "requires": {
+    "riscos": "2+"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 80413,
+      "title": "Saloon Cars DELUXE"
+    }
+  }
 }

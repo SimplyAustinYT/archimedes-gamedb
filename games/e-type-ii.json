@@ -24,5 +24,17 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 82242,
+      "title": "E-Type 2"
+    }
+  },
+  "aliases": [
+    "E-Type 2"
+  ],
+  "requires": {
+    "riscos": "2+"
+  }
 }

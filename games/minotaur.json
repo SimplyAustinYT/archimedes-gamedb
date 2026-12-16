@@ -1,0 +1,37 @@
+{
+  "id": "minotaur",
+  "title": "Minotaur",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (minotaur)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "minotaur"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80077,
+      "title": "Minotaur"
+    }
+  },
+  "publisher": "Minerva",
+  "year": 1987
+}

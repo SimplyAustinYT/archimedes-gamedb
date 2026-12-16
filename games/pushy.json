@@ -1,0 +1,40 @@
+{
+  "id": "pushy",
+  "title": "Pushy",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Pushy",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80101-pushy"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80101,
+      "title": "Pushy"
+    }
+  },
+  "publisher": "4th Dimension",
+  "year": 1997,
+  "requires": {
+    "riscos": "3+"
+  }
+}

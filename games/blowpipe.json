@@ -43,5 +43,15 @@
       "Filer_Run adfs::0.$.JoyStick",
       "Filer_Run adfs::0.$.!Blowpipe"
     ]
+  },
+  "xref": {
+    "mame": [
+      "blowpipe"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 79758,
+      "title": "Blowpipe"
+    }
   }
 }

@@ -50,5 +50,16 @@
       "url": "https://discmaster.textfiles.com/file/12460/67.img/POPDOX.ZIP/POPULOUS.WP/POPULOUS.pdf"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "populous",
+      "populousc"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 76346,
+      "title": "Populous"
+    }
+  }
 }

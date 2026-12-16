@@ -167,5 +167,15 @@
       "url": "https://arcarc.nl/archive/Games/T/Time%20Zone/"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "xref": {
+    "mame": [
+      "timezone"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 127700,
+      "title": "Time Zone"
+    }
+  }
 }

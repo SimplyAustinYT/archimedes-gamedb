@@ -63,5 +63,15 @@
     "righttrigger": "Mouse Select"
   },
   "notes": "The d-pad moves (Z, X, ' and /). A or B is Return, X is Ctrl, Y is Shift, Start is Space. LB and RB also go left and right. The right stick moves the mouse, RT and LT are the left and right mouse buttons, R3 is the middle button.",
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "blackhrt"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 127422,
+      "title": "Castle Black Heart"
+    }
+  }
 }

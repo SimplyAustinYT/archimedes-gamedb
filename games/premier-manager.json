@@ -17,7 +17,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Needs RISC OS 3.1 and screen mode 13, and asks for a code from the code wheel in the box.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -28,5 +28,20 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "requires": {
+    "riscos": "3.1+",
+    "protection": "code-wheel",
+    "screen_mode": 13
+  },
+  "xref": {
+    "mame": [
+      "premmngr"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80099,
+      "title": "Premier Manager"
+    }
+  }
 }

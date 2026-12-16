@@ -117,5 +117,18 @@
     }
   ],
   "status": "from-manual",
-  "rma_kb": 256
+  "rma_kb": 256,
+  "requires": {
+    "needs_game": "Chocks Away"
+  },
+  "xref": {
+    "mame": [
+      "chokawym"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 79861,
+      "title": "Chocks Away: Extra Missions"
+    }
+  }
 }

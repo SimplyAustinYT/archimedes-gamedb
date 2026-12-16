@@ -67,5 +67,16 @@
       "url": ""
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "etype",
+      "etypetd"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 79798,
+      "title": "E-Type"
+    }
+  }
 }

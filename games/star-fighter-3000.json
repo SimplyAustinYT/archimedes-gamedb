@@ -81,5 +81,19 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "requires": {
+    "ram_kb": 2048
+  },
+  "xref": {
+    "mame": [
+      "starf3k",
+      "starf3kd"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80427,
+      "title": "Starfighter 3000"
+    }
+  }
 }

@@ -1,0 +1,40 @@
+{
+  "id": "zelanites-the-onslaught",
+  "title": "Zelanites: The Onslaught",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Zelanites: The Onslaught",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80507-zelanites-the-onslaught"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80507,
+      "title": "Zelanites: The Onslaught"
+    }
+  },
+  "publisher": "Micro Power",
+  "year": 1991,
+  "requires": {
+    "riscos": "2"
+  }
+}

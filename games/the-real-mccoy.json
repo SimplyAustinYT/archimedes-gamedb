@@ -1,0 +1,40 @@
+{
+  "id": "the-real-mccoy",
+  "title": "The Real McCoy",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: The Real McCoy",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80482-the-real-mccoy"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80482,
+      "title": "The Real McCoy"
+    }
+  },
+  "publisher": "4th Dimension",
+  "year": 1990,
+  "requires": {
+    "riscos": "2"
+  }
+}

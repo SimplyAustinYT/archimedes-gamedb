@@ -53,5 +53,17 @@
       "url": "https://spheresofchaos.com/p/tips.php"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "spheres",
+      "spheresa",
+      "spheresc"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 81122,
+      "title": "Spheres of Chaos"
+    }
+  }
 }

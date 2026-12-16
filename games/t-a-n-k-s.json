@@ -1,0 +1,40 @@
+{
+  "id": "t-a-n-k-s",
+  "title": "T.A.N.K.S.",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: T.A.N.K.S.",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80438-tanks"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80438,
+      "title": "T.A.N.K.S."
+    }
+  },
+  "publisher": "Werewolf Software",
+  "year": 1996,
+  "requires": {
+    "riscos": "3+"
+  }
+}

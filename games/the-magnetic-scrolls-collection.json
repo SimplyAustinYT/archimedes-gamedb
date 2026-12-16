@@ -1,0 +1,41 @@
+{
+  "id": "the-magnetic-scrolls-collection",
+  "title": "The Magnetic Scrolls Collection",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. MAME notes: Requires a second floppy drive and RiscOS 2.xx",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (magscrolls)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "magscrolls"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80451,
+      "title": "The Magnetic Scrolls Collection"
+    }
+  },
+  "publisher": "Magnetic Scrolls",
+  "year": 1991,
+  "requires": {
+    "drives": 2,
+    "riscos": "2"
+  }
+}

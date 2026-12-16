@@ -89,5 +89,16 @@
       "url": "https://arcarc.nl/archive/Games/M/Mr%20Doo/"
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "mrdoo",
+      "mrdooa"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 122739,
+      "title": "Mr Doo"
+    }
+  }
 }

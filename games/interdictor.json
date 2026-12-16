@@ -37,5 +37,14 @@
       "url": "https://arcarc.nl/archive/Games/I/Interdictor/"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "requires": {
+    "riscos": "2"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 80026,
+      "title": "Interdictor"
+    }
+  }
 }

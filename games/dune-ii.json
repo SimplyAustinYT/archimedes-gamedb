@@ -3,7 +3,8 @@
   "title": "Dune II",
   "aliases": [
     "Dune II The Battle for Arrakis",
-    "Dune 2"
+    "Dune 2",
+    "Dune II: The Battle for Arrakis"
   ],
   "year": 1995,
   "publisher": "Eclipse / Virgin",
@@ -43,5 +44,19 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "requires": {
+    "protection": "manual",
+    "monitor": "vga"
+  },
+  "xref": {
+    "mame": [
+      "dune2"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 74947,
+      "title": "Dune II: The Battle for Arrakis"
+    }
+  }
 }

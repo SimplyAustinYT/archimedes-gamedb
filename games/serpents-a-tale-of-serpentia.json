@@ -1,0 +1,40 @@
+{
+  "id": "serpents-a-tale-of-serpentia",
+  "title": "Serpents: A Tale of Serpentia",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (serpents)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "serpents"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80416,
+      "title": "Serpents"
+    }
+  },
+  "publisher": "Cambridge International Software",
+  "year": 1993,
+  "aliases": [
+    "Serpents"
+  ]
+}

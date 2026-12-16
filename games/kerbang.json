@@ -1,0 +1,40 @@
+{
+  "id": "kerbang",
+  "title": "Kerbang",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Kerbang",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80034-kerbang"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80034,
+      "title": "Kerbang"
+    }
+  },
+  "publisher": "Eterna",
+  "year": 1991,
+  "requires": {
+    "riscos": "2"
+  }
+}

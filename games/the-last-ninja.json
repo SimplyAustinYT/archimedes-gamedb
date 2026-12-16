@@ -64,5 +64,19 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "requires": {
+    "riscos": "3.1+"
+  },
+  "xref": {
+    "mame": [
+      "lastninja",
+      "lastninjac"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 74599,
+      "title": "The Last Ninja"
+    }
+  }
 }

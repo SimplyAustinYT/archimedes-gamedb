@@ -89,5 +89,15 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "xref": {
+    "mame": [
+      "lotustc2"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80495,
+      "title": "Lotus Turbo Challenge 2"
+    }
+  }
 }

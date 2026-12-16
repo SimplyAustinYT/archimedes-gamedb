@@ -26,5 +26,14 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "requires": {
+    "riscos": "3+"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 423275,
+      "title": "Exodus"
+    }
+  }
 }

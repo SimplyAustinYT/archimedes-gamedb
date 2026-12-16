@@ -82,5 +82,15 @@
       "url": "https://discmaster.textfiles.com/file/20944/AUCD4.iso/web/agamingweb/free/moonq.htm"
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "moonquak"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 127426,
+      "title": "Moonquake"
+    }
+  }
 }

@@ -56,5 +56,16 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "speedbl2",
+      "speedbl2a"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 74948,
+      "title": "Speedball 2"
+    }
+  }
 }

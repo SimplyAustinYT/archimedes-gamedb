@@ -1,0 +1,37 @@
+{
+  "id": "countdown-to-doom",
+  "title": "Countdown to Doom",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (ctodoom)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "ctodoom"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 79783,
+      "title": "Countdown to Doom"
+    }
+  },
+  "publisher": "Topologika",
+  "year": 1991
+}

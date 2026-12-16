@@ -29,5 +29,17 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 79800,
+      "title": "Emotions: Search For Humanity"
+    }
+  },
+  "aliases": [
+    "Emotions: Search For Humanity"
+  ]
 }

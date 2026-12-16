@@ -57,5 +57,18 @@
       "url": "https://arcarc.nl/archive/Games/S/Simon%20The%20Sorcerer/Simon%20the%20Sorceror%20-%20Manual%20(1994)(Gamesware).pdf"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "requires": {
+    "protection": "manual"
+  },
+  "xref": {
+    "mame": [
+      "simonsor"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80420,
+      "title": "Simon the Sorcerer"
+    }
+  }
 }

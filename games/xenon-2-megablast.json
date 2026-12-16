@@ -66,5 +66,18 @@
       "url": ""
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "requires": {
+    "drives": 2
+  },
+  "xref": {
+    "mame": [
+      "xenon2"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 74949,
+      "title": "Xenon 2: Megablast"
+    }
+  }
 }

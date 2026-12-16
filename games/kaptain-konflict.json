@@ -1,0 +1,40 @@
+{
+  "id": "kaptain-konflict",
+  "title": "Kaptain Konflict",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (kaptkonf)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "kaptkonf"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 420622,
+      "title": "Kaptain Konflikt"
+    }
+  },
+  "publisher": "Calderglen Computers",
+  "year": 1990,
+  "aliases": [
+    "Kaptain Konflikt"
+  ]
+}

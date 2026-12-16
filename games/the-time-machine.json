@@ -1,0 +1,40 @@
+{
+  "id": "the-time-machine",
+  "title": "The Time Machine",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: The Time Machine",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80486-the-time-machine"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80486,
+      "title": "The Time Machine"
+    }
+  },
+  "publisher": "4th Dimension",
+  "year": 1994,
+  "requires": {
+    "riscos": "3"
+  }
+}

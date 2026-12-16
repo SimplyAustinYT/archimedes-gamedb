@@ -120,5 +120,15 @@
       "url": "https://arcarc.nl/archive/Games/C/Chopper%20Force/Chopper%20Force%20-%20Manual%20(1992)(Fourth%20Dimension).pdf"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "xref": {
+    "mame": [
+      "chopperf"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 79776,
+      "title": "Chopper Force"
+    }
+  }
 }

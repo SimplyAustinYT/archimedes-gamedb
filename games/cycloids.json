@@ -51,5 +51,15 @@
       "url": ""
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "cycloids"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 79787,
+      "title": "Cycloids"
+    }
+  }
 }

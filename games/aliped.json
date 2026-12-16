@@ -41,5 +41,16 @@
       "url": "https://www.myabandonware.com/game/aliped-pzi"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "aliped",
+      "alipeda"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 74470,
+      "title": "Aliped"
+    }
+  }
 }

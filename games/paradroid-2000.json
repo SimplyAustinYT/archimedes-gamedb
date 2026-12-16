@@ -72,5 +72,16 @@
       "url": "https://retrogames.biz/games/amiga/paradroid-90"
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "paradr2k",
+      "paradr2ka"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80091,
+      "title": "Paradroid 2000"
+    }
+  }
 }

@@ -68,5 +68,15 @@
     }
   ],
   "status": "from-reference",
-  "fast_load": "startup"
+  "fast_load": "startup",
+  "xref": {
+    "mame": [
+      "swiv"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80437,
+      "title": "SWIV"
+    }
+  }
 }

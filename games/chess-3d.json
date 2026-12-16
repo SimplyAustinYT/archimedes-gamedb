@@ -59,5 +59,16 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "chess3d",
+      "chess3da"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 127421,
+      "title": "Chess 3D"
+    }
+  }
 }

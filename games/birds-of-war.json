@@ -133,5 +133,14 @@
       "url": "https://arcarc.nl/archive/Games/B/Birds%20of%20War/Birds%20of%20War%20-%20Replacement%20Manual%20(Stephen%20Scorr).pdf"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "requires": {
+    "riscos": "3+"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 81898,
+      "title": "Birds of War"
+    }
+  }
 }

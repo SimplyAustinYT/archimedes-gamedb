@@ -53,5 +53,8 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "requires": {
+    "riscos": "3+"
+  }
 }

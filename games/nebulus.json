@@ -45,5 +45,15 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "nebulus"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 75030,
+      "title": "Nebulus"
+    }
+  }
 }

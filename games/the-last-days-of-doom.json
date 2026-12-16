@@ -1,0 +1,40 @@
+{
+  "id": "the-last-days-of-doom",
+  "title": "The Last Days of Doom",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (ldaydoom)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "ldaydoom"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80450,
+      "title": "The Last Days of Doom: Part 3"
+    }
+  },
+  "publisher": "Topologika",
+  "year": 1993,
+  "aliases": [
+    "The Last Days of Doom: Part 3"
+  ]
+}

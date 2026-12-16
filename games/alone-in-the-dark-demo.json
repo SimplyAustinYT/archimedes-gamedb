@@ -32,5 +32,15 @@
       "url": ""
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "requires": {
+    "protection": "manual",
+    "hard_disc": true
+  },
+  "xref": {
+    "mame": [
+      "alonedark"
+    ],
+    "mame_works": "no"
+  }
 }

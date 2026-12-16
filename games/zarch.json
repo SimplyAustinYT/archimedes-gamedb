@@ -57,5 +57,16 @@
       "url": "https://lander.bbcelite.com/pdfs/Archimedes_User_Guide_Lander.pdf"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "zarch",
+      "zarchc"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 32250,
+      "title": "Zarch"
+    }
+  }
 }

@@ -68,5 +68,15 @@
     }
   ],
   "status": "unverified",
-  "install": true
+  "install": true,
+  "xref": {
+    "mame": [
+      "wolf3d"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80499,
+      "title": "Wolfenstein 3D"
+    }
+  }
 }

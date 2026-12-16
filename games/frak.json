@@ -64,7 +64,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Trogg the caveman. The BBC original uses Z, X, * (up/jump) and ? (down), Return for the yo-yo (hold it to throw further), Copy to pause and Delete to resume. The Archimedes keyboard has ' and / where * and ? were, so this layout uses them: d-pad moves, A jumps, B or X throws the yo-yo, Start pauses and Y resumes. Return starts the game. Not checked on the Archimedes version: tell us if the keys differ. Escape quits, so it isn't on a button.",
+  "notes": "Trogg the caveman. The BBC original uses Z, X, * (up/jump) and ? (down), Return for the yo-yo (hold it to throw further), Copy to pause and Delete to resume. The Archimedes keyboard has ' and / where * and ? were, so this layout uses them: d-pad moves, A jumps, B or X throws the yo-yo, Start pauses and Y resumes. Return starts the game. Not checked on the Archimedes version: tell us if the keys differ. Escape quits, so it isn't on a button. The ProAction Archimedes release is listed as needing a Risc PC, so it may not run here.",
   "sources": [
     {
       "what": "Frak! instructions (BBC/Electron)",
@@ -75,5 +75,8 @@
       "url": "https://www.computinghistory.org.uk/det/21533/Frak!/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

@@ -64,5 +64,16 @@
       "url": "https://8bs.com/elecgame/repton_3.htm"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "repton3",
+      "repton3c"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80107,
+      "title": "Repton 3"
+    }
+  }
 }

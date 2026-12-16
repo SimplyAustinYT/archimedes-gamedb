@@ -75,5 +75,18 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "requires": {
+    "riscos": "3.1+"
+  },
+  "xref": {
+    "mame": [
+      "cataclys"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 73775,
+      "title": "Cataclysm"
+    }
+  }
 }

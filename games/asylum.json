@@ -48,5 +48,18 @@
       "url": "https://arcarc.nl/archive/Games/A/Asylum/"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "requires": {
+    "riscos": "3.1+"
+  },
+  "xref": {
+    "mame": [
+      "asylum"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80632,
+      "title": "Asylum"
+    }
+  }
 }

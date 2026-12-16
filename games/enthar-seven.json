@@ -1,0 +1,33 @@
+{
+  "id": "enthar-seven",
+  "title": "Enthar Seven",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (enthar7)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "enthar7"
+    ],
+    "mame_works": "no"
+  },
+  "publisher": "Robico",
+  "year": 1988
+}

@@ -1,0 +1,40 @@
+{
+  "id": "orion",
+  "title": "Orion",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Orion",
+      "url": "https://gamesdb.launchbox-app.com/games/details/81479-orion"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2 & 3",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 81479,
+      "title": "Orion"
+    }
+  },
+  "publisher": "Minerva",
+  "year": 1988,
+  "requires": {
+    "riscos": "2+"
+  }
+}

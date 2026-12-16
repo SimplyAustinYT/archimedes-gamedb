@@ -1,0 +1,40 @@
+{
+  "id": "elite",
+  "title": "Elite",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Protection requires manual",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (elite)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "elite"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 47417,
+      "title": "Elite"
+    }
+  },
+  "publisher": "Hybrid Technology",
+  "year": 1991,
+  "requires": {
+    "protection": "manual"
+  }
+}

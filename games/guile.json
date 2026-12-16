@@ -45,5 +45,16 @@
     ]
   },
   "notes": "Guile is packed with Computer Concepts' compressed filing system: !Cfs is started first, then !Guile, which opens the game's folder.",
-  "status": "unverified"
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "guile"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80013,
+      "title": "Guile"
+    }
+  },
+  "year": 1992
 }

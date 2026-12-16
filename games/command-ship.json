@@ -1,0 +1,39 @@
+{
+  "id": "command-ship",
+  "title": "Command Ship",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Command Ship",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79779-command-ship"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79779,
+      "title": "Command Ship"
+    }
+  },
+  "year": 1995,
+  "requires": {
+    "riscos": "3+"
+  }
+}

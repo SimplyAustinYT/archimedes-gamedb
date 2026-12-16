@@ -1,0 +1,40 @@
+{
+  "id": "high-risc-racing",
+  "title": "High Risc Racing",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: High Risc Racing",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80016-high-risc-racing"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80016,
+      "title": "High Risc Racing"
+    }
+  },
+  "publisher": "Davyn",
+  "year": 1995,
+  "requires": {
+    "riscos": "3+"
+  }
+}

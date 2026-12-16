@@ -1,0 +1,39 @@
+{
+  "id": "bloodlust",
+  "title": "BloodLust",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: BloodLust",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79757-bloodlust"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79757,
+      "title": "BloodLust"
+    }
+  },
+  "publisher": "4th Dimension",
+  "requires": {
+    "riscos": "3+"
+  }
+}

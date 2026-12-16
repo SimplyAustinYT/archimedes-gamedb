@@ -1,0 +1,37 @@
+{
+  "id": "aldebaran",
+  "title": "Aldebaran",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (aldebaran)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "aldebaran"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 79749,
+      "title": "Aldebaran"
+    }
+  },
+  "publisher": "Evolution Trading",
+  "year": 1991
+}

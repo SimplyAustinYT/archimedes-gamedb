@@ -65,5 +65,17 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "mariarti",
+      "mariartia",
+      "mariartib"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80040,
+      "title": "Mad Professor Mariarti"
+    }
+  }
 }

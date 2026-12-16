@@ -24,5 +24,17 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80414,
+      "title": "Scrabble: The World's Leading Word Game"
+    }
+  },
+  "aliases": [
+    "Scrabble: The World's Leading Word Game"
+  ],
+  "requires": {
+    "riscos": "3+"
+  }
 }

@@ -57,5 +57,15 @@
       "url": "https://arcarc.nl/archive/Games/G/Gorm/"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "xref": {
+    "mame": [
+      "gorm"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 149518,
+      "title": "Gorm"
+    }
+  }
 }

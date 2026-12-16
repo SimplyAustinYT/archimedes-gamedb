@@ -53,5 +53,15 @@
     }
   ],
   "status": "from-reference",
-  "machine": "a3010"
+  "machine": "a3010",
+  "xref": {
+    "mame": [
+      "airsuprm"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 41408,
+      "title": "Air Supremacy"
+    }
+  }
 }

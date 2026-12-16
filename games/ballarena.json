@@ -1,0 +1,40 @@
+{
+  "id": "ballarena",
+  "title": "Ballarena",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Ballarena",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79754-ballarena"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79754,
+      "title": "Ballarena"
+    }
+  },
+  "publisher": "Eterna",
+  "year": 1990,
+  "requires": {
+    "riscos": "2"
+  }
+}

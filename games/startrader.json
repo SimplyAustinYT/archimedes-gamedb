@@ -28,5 +28,15 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "startrdr"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80430,
+      "title": "Startrader"
+    }
+  }
 }

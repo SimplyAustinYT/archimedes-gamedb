@@ -78,5 +78,15 @@
       "url": "https://arcarc.nl/archive/Games/A/Aggressor/Aggressor%20-%20Instructions%20(1992)(Atomic%20Software).pdf"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "xref": {
+    "mame": [
+      "aggress"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 41407,
+      "title": "Aggressor"
+    }
+  }
 }

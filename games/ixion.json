@@ -52,5 +52,15 @@
       "url": ""
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "ixion"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80029,
+      "title": "Ixion"
+    }
+  }
 }

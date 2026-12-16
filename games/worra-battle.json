@@ -1,0 +1,40 @@
+{
+  "id": "worra-battle",
+  "title": "Worra Battle",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Worra Battle",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80504-worra-battle"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2+",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80504,
+      "title": "Worra Battle"
+    }
+  },
+  "publisher": "Oak Solutions",
+  "year": 1989,
+  "requires": {
+    "riscos": "2+"
+  }
+}

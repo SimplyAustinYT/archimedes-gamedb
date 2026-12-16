@@ -68,5 +68,15 @@
     }
   ],
   "status": "from-reference",
-  "machine": "a5000"
+  "machine": "a5000",
+  "xref": {
+    "mame": [
+      "conquer"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 81711,
+      "title": "Conqueror"
+    }
+  }
 }

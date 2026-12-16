@@ -1,0 +1,40 @@
+{
+  "id": "chequered-flag",
+  "title": "Chequered Flag",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Chequered Flag",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79781-chequered-flag"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79781,
+      "title": "Chequered Flag"
+    }
+  },
+  "publisher": "CIS",
+  "year": 1991,
+  "requires": {
+    "riscos": "3+"
+  }
+}

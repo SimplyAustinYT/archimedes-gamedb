@@ -1,0 +1,37 @@
+{
+  "id": "the-guild-of-thieves",
+  "title": "The Guild of Thieves",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (guildthvs)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "guildthvs"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80448,
+      "title": "The Guild of Thieves"
+    }
+  },
+  "publisher": "Magnetic Scrolls",
+  "year": 1989
+}

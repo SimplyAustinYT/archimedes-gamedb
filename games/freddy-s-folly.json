@@ -1,0 +1,37 @@
+{
+  "id": "freddy-s-folly",
+  "title": "Freddy's Folly",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (fredfolly)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "fredfolly"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 32286,
+      "title": "Freddy's Folly"
+    }
+  },
+  "publisher": "Minerva",
+  "year": 1988
+}

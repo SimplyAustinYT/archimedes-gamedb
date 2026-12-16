@@ -28,5 +28,14 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "requires": {
+    "riscos": "2"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 420621,
+      "title": "U.I.M."
+    }
+  }
 }

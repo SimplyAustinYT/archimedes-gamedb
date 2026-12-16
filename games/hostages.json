@@ -1,0 +1,40 @@
+{
+  "id": "hostages",
+  "title": "Hostages",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Requires RiscOS 2.01 or above",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (hostages)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "hostages"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 122743,
+      "title": "Hostages"
+    }
+  },
+  "publisher": "Superior Software/Acornsoft",
+  "year": 1990,
+  "requires": {
+    "riscos": "2+"
+  }
+}

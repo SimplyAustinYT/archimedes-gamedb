@@ -43,5 +43,15 @@
     }
   ],
   "status": "from-reference",
-  "machine": "a5000"
+  "machine": "a5000",
+  "xref": {
+    "mame": [
+      "cfodder"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 74595,
+      "title": "Cannon Fodder"
+    }
+  }
 }

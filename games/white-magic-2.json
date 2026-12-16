@@ -77,5 +77,15 @@
       "url": "https://acornelectron.co.uk/info/electron/4thdimension/White-Magic-2.html"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "whitema2"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80041,
+      "title": "White Magic 2"
+    }
+  }
 }

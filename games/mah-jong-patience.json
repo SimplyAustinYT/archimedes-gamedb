@@ -1,0 +1,39 @@
+{
+  "id": "mah-jong-patience",
+  "title": "Mah-Jong Patience",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Mah-Jong Patience",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80072-mah-jong-patience"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80072,
+      "title": "Mah-Jong Patience"
+    }
+  },
+  "publisher": "CIS",
+  "requires": {
+    "riscos": "2"
+  }
+}

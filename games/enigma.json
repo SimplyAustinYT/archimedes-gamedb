@@ -1,0 +1,37 @@
+{
+  "id": "enigma",
+  "title": "Enigma",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (enigma)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "enigma"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 149515,
+      "title": "Enigma"
+    }
+  },
+  "publisher": "Archimedes World",
+  "year": 1993
+}

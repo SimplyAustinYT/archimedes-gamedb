@@ -1,0 +1,39 @@
+{
+  "id": "the-chaos-engine",
+  "title": "The Chaos Engine",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: The Chaos Engine",
+      "url": "https://gamesdb.launchbox-app.com/games/details/81737-the-chaos-engine"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 81737,
+      "title": "The Chaos Engine"
+    }
+  },
+  "publisher": "R-Comp Interactive",
+  "requires": {
+    "riscos": "3+"
+  }
+}

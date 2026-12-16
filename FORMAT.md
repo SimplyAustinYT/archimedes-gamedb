@@ -114,6 +114,25 @@ buttons. A player's own saved layout always comes first.
 | `mouse_speed` | 1-10 (for `steer`, how far the stick reaches) |
 | a button | a key name, a mouse button, a joystick action, or `none` |
 
+### What a game needs, and where else it is listed
+
+These optional fields let Archimedes' Box pick settings by itself, and let
+other tools line the database up with their own lists.
+
+| Field | Meaning |
+|---|---|
+| `requires.riscos` | RISC OS the game was made for: `2`, `2+`, `3`, `3+` or `3.1+` |
+| `requires.ram_kb` | memory it needs; over 2048 picks the A5000 when no `machine` is set |
+| `requires.cpu` | `risc-pc` or `strongarm`: needs a Risc PC, which this emulator does not cover |
+| `requires.drives` | `2`: the game reads two drives at once; the next disc of its set goes in drive 1 |
+| `requires.protection` | `manual`, `code-wheel` or `colour-codes`: the original copy check asks for something from the box |
+| `requires.screen_mode`, `requires.monitor` | a screen mode it needs, or `vga` for a VGA-style monitor |
+| `requires.hard_disc` | `true` if it has to be installed on a hard disc |
+| `requires.needs_game` | another game it adds to (extra missions, track discs) |
+| `features` | extra hardware it can use: `cdrom`, `midi` |
+| `xref.mame` | MAME `archimedes` software list names for its discs; `xref.mame_works` is MAME's own `yes`, `partial` or `no` |
+| `xref.launchbox` | the LaunchBox Games Database `id` and `title` (Acorn Archimedes platform). Media from LaunchBox and EmuMovies is named by that title, so it is also kept in `aliases` |
+
 **Templates:** a pad can start from a template in `templates/` and list
 only what differs: `"pad": { "template": "point-and-click", "b": "Space" }`.
 `point-and-click` (Cannon Fodder, Lemmings: left stick points, A/B are the

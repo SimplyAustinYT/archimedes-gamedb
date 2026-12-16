@@ -20,5 +20,11 @@
   ],
   "status": "unverified",
   "sprite_kb": 256,
-  "notes": "Reserves 256K of system sprite area at start, which fixes 'No memory in system sprite area'."
+  "notes": "Reserves 256K of system sprite area at start, which fixes 'No memory in system sprite area'.",
+  "xref": {
+    "mame": [
+      "deeva"
+    ],
+    "mame_works": "partial"
+  }
 }

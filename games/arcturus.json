@@ -45,5 +45,14 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "requires": {
+    "riscos": "3+"
+  },
+  "xref": {
+    "launchbox": {
+      "id": 79728,
+      "title": "Arcturus"
+    }
+  }
 }

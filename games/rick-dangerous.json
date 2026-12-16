@@ -1,0 +1,40 @@
+{
+  "id": "rick-dangerous",
+  "title": "Rick Dangerous",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Rick Dangerous",
+      "url": "https://gamesdb.launchbox-app.com/games/details/374668-rick-dangerous"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2+",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 374668,
+      "title": "Rick Dangerous"
+    }
+  },
+  "publisher": "The Hitmen Software",
+  "year": 1995,
+  "requires": {
+    "riscos": "2+"
+  }
+}

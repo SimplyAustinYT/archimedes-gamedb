@@ -76,5 +76,15 @@
       "url": "https://discmaster.textfiles.com/view/6360/DATAFILE_PDCD2.iso/demos/_pipedemo/!PipeDemo/!Help"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "xref": {
+    "mame": [
+      "pipmania"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80094,
+      "title": "Pipe Mania!!"
+    }
+  }
 }

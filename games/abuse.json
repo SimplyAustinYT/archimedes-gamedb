@@ -1,0 +1,40 @@
+{
+  "id": "abuse",
+  "title": "Abuse",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Abuse",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79725-abuse"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscPC & StrongARM",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79725,
+      "title": "Abuse"
+    }
+  },
+  "publisher": "R-Comp Interactive",
+  "year": 1998,
+  "requires": {
+    "cpu": "risc-pc"
+  }
+}

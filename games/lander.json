@@ -53,5 +53,11 @@
       "url": "https://lander.bbcelite.com/deep_dives/flying_by_mouse.html"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "lander"
+    ],
+    "mame_works": "yes"
+  }
 }

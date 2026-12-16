@@ -1,0 +1,40 @@
+{
+  "id": "the-olympics",
+  "title": "The Olympics",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: The Olympics",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80480-the-olympics"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80480,
+      "title": "The Olympics"
+    }
+  },
+  "publisher": "4th Dimension",
+  "year": 1990,
+  "requires": {
+    "riscos": "2"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "fish",
+  "title": "Fish!",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (fish)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "fish"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 79807,
+      "title": "Fish!"
+    }
+  },
+  "publisher": "Magnetic Scrolls",
+  "year": 1990
+}

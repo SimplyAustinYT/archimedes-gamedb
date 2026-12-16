@@ -35,5 +35,16 @@
       "url": "https://www.pixelatedarcade.com/games/oh-no-more-lemmings"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "morelemm",
+      "morelemma"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80085,
+      "title": "Oh No! More Lemmings"
+    }
+  }
 }

@@ -70,5 +70,15 @@
       "url": ""
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "xref": {
+    "mame": [
+      "alerion"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 41409,
+      "title": "Alerion"
+    }
+  }
 }

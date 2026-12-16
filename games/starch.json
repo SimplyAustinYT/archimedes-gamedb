@@ -1,0 +1,37 @@
+{
+  "id": "starch",
+  "title": "Starch",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "sources": [
+    {
+      "what": "MAME Archimedes software list (starch)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "starch"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 80429,
+      "title": "Starch"
+    }
+  },
+  "publisher": "Archimedes World",
+  "year": 1990
+}

@@ -78,5 +78,16 @@
       "url": ""
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "alieninv",
+      "alieninva"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 79727,
+      "title": "Alien Invasion"
+    }
+  }
 }

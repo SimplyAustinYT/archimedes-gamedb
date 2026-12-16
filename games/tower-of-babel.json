@@ -46,5 +46,19 @@
       "url": "https://www.atarimania.com/game-atari-st-tower-of-babel_24746.html"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "requires": {
+    "ram_kb": 4096
+  },
+  "xref": {
+    "mame": [
+      "towbabel"
+    ],
+    "mame_works": "yes",
+    "launchbox": {
+      "id": 80492,
+      "title": "Tower of Babel"
+    }
+  },
+  "machine": "a5000"
 }

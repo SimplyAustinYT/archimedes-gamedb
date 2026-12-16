@@ -67,5 +67,15 @@
       "url": "https://arcarc.nl/archive/Games/H/Heimdall/"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "xref": {
+    "mame": [
+      "heimdall"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80014,
+      "title": "Heimdall"
+    }
+  }
 }

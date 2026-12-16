@@ -1,0 +1,36 @@
+{
+  "id": "sporting-triangles",
+  "title": "Sporting Triangles",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Sporting Triangles",
+      "url": "https://gamesdb.launchbox-app.com/games/details/422845-sporting-triangles"
+    },
+    {
+      "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): ??",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 422845,
+      "title": "Sporting Triangles"
+    }
+  },
+  "year": 1990
+}

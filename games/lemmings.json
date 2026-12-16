@@ -33,5 +33,16 @@
       "url": "https://www.lemmingsforums.net/index.php?msg=77099"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "lemmings",
+      "lemmingsa"
+    ],
+    "mame_works": "partial",
+    "launchbox": {
+      "id": 80038,
+      "title": "Lemmings"
+    }
+  }
 }

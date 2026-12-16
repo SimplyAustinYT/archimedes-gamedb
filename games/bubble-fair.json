@@ -70,5 +70,15 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "from-reference"
+  "status": "from-reference",
+  "xref": {
+    "mame": [
+      "bublfair"
+    ],
+    "mame_works": "no",
+    "launchbox": {
+      "id": 79766,
+      "title": "Bubble Fair"
+    }
+  }
 }
