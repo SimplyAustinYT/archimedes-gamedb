@@ -81,7 +81,7 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Starts the game directly: its own start-up box ('All data will be lost. Close all applications.') is skipped, since nothing else is running.",
+  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Starts the game directly: its own start-up box ('All data will be lost. Close all applications.') is skipped, since nothing else is running. Logging the keys it reads in play shows Z, X, O, K and Space, and keypad 0, 1, 2, 6 and minus (likely a second set); which key does what is still to be checked.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
