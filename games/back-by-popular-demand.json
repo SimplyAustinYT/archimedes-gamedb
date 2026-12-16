@@ -1,0 +1,36 @@
+{
+  "id": "back-by-popular-demand",
+  "title": "Back by Popular Demand",
+  "year": 2020,
+  "publisher": "Bitshifters and Torment",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Back by Popular Demand (2020-06-20)(Bitshifters - Torment)(MIT).arc",
+        "format": "arc",
+        "size": 1215660,
+        "crc32": "31c3aba0",
+        "sha1": "a47076b407067fa341744e1a1ddbcc20d6f41e15",
+        "source": "TOSEC"
+      }
+    ]
+  },
+  "notes": "A demoscene production (June 2020): it plays by itself. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

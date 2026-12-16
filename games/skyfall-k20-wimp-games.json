@@ -1,0 +1,41 @@
+{
+  "id": "skyfall-k20-wimp-games",
+  "title": "Skyfall PD Games: Wimp Games",
+  "publisher": "SkyFall",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall K20 - PD Games.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5e31b37a",
+        "sha1": "41015329efede18a9def64d6616c63c92a395c20",
+        "source": "MAME",
+        "mame": "sfk20"
+      }
+    ]
+  },
+  "notes": "It is a compilation of several games on one disc. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "sfk20"
+    ]
+  }
+}

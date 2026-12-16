@@ -158,6 +158,15 @@
         "source": "The Archimedes Archive",
         "disc": 1,
         "cdrom": true
+      },
+      {
+        "name": "Simon the Sorcerer CD: Simon the Sorcerer (UK).bin",
+        "format": "bin",
+        "size": 301432320,
+        "crc32": "19908f17",
+        "sha1": "b4574e516425a4cb5652ee027e36886865714723",
+        "source": "Redump",
+        "cdrom": true
       }
     ]
   },
@@ -174,6 +183,10 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
     }
   ],
   "status": "from-reference",

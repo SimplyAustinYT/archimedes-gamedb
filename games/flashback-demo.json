@@ -86,6 +86,16 @@
         "sha1": "fcdc8c2118e218c252af4394847e9eb418b7d1f8",
         "source": "Archimedes Archive",
         "demo": true
+      },
+      {
+        "name": "Flashback (demo): flashback v1.0 (demo) (1992)(delphine).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "072f93cd",
+        "sha1": "7153b6b25222be07a47af360407bb0b7828ecc8c",
+        "source": "MAME",
+        "mame": "flashbd",
+        "disc": 1
       }
     ]
   },
@@ -98,6 +108,10 @@
     {
       "what": "Same keys as the full game's entry (flashback), whose layout came from its manual or reference",
       "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/flashback.json"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

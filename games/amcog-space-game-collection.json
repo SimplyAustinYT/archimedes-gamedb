@@ -1,0 +1,35 @@
+{
+  "id": "amcog-space-game-collection",
+  "title": "The AmCoG Space Game Collection",
+  "publisher": "AMCOG Games",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AmCoG Space Game Collection, The (United Kingdom) (Flash Media).bin",
+        "format": "bin",
+        "size": 1006632960,
+        "crc32": "26027afd",
+        "sha1": "0ffceca53fb5013e01ce929eceed5822061b14c9",
+        "source": "No-Intro"
+      }
+    ]
+  },
+  "notes": "It is a compilation of several games on one memory card image. Released on flash media. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "No-Intro Acorn Archimedes and RISC OS lists (2022-2023): disc image checksums",
+      "url": "https://datomatic.no-intro.org/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -99,6 +99,15 @@
         "source": "MAME",
         "mame": "alonedark",
         "disc": 8
+      },
+      {
+        "name": "Alone in the Dark (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "d8d9ae66",
+        "sha1": "cd0da67aee1c26f2fbd231edb84614e01de2fa4c",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -115,6 +124,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

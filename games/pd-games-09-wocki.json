@@ -1,0 +1,36 @@
+{
+  "id": "pd-games-09-wocki",
+  "title": "PD Games 09 (Wocki)",
+  "year": 2003,
+  "publisher": "Wocki",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PD Games 09 (2003)(Wocki)(DE).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "01484cb3",
+        "sha1": "c77d6380e7587075fd7ebaedc34d77cf0c871183",
+        "source": "TOSEC"
+      }
+    ]
+  },
+  "notes": "A disc of public domain games put together by Wocki. It is a compilation of several games on it. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

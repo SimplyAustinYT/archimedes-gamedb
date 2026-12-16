@@ -1,0 +1,36 @@
+{
+  "id": "heimdall-magic-pockets-and-populous-demos",
+  "title": "Heimdall, Magic Pockets & Populous (playable demos)",
+  "year": 1993,
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Heimdall (demo-playable) (1993)(Krisalis)(GB) & Magic Pockets (demo-playable) (1993)(Krisalis)(GB) & Populous (demo-playable) (1993)(Krisalis)(GB).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "176748b4",
+        "sha1": "20ed6ef8871fe07bf421e1572e0369f1ac11ccc5",
+        "source": "TOSEC",
+        "demo": true
+      }
+    ]
+  },
+  "notes": "A disc holding playable demos of more than one game. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

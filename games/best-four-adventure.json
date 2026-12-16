@@ -1,0 +1,42 @@
+{
+  "id": "best-four-adventure",
+  "title": "Best Four Adventure",
+  "year": 1991,
+  "publisher": "ESM",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Best Four Adventure (1991)(ESM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "50bbb52c",
+        "sha1": "514e359ffb18e2c9fa591ca548573d38a6d4d3b3",
+        "source": "MAME",
+        "mame": "best4adv"
+      }
+    ]
+  },
+  "notes": "It is a compilation of several games on one disc. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "best4adv"
+    ]
+  }
+}

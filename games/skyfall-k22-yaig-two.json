@@ -1,0 +1,41 @@
+{
+  "id": "skyfall-k22-yaig-two",
+  "title": "Skyfall PD Games: Yaig Two",
+  "publisher": "SkyFall",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall K22 - PD Games.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "11f8404a",
+        "sha1": "146127ec47ba25ffcf7e42505ddce0466f0e90b4",
+        "source": "MAME",
+        "mame": "sfk22"
+      }
+    ]
+  },
+  "notes": "It is a compilation of several games on one disc. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "sfk22"
+    ]
+  }
+}

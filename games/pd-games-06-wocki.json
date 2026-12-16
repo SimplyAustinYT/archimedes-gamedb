@@ -1,0 +1,36 @@
+{
+  "id": "pd-games-06-wocki",
+  "title": "PD Games 06 (Wocki)",
+  "year": 2002,
+  "publisher": "Wocki",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PD Games 06 (2002)(Wocki)(DE).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "ac3ae61a",
+        "sha1": "4f5e94f8f3ad09af83b96b715be7ec4b66404148",
+        "source": "TOSEC"
+      }
+    ]
+  },
+  "notes": "A disc of public domain games put together by Wocki. It is a compilation of several games on it. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

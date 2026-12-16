@@ -1,0 +1,36 @@
+{
+  "id": "cataclysm-and-james-pond-2-demos",
+  "title": "Cataclysm & James Pond 2 (playable demos)",
+  "year": 1991,
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Cataclysm (demo-playable) (1991)(The Fourth Dimension)(GB) & James Pond 2 - Robocod (demo-playable) (199x)(Eclipse)(GB).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d7bfde95",
+        "sha1": "3a96bdc6a341ebfd09ac837f93e3917e655a17aa",
+        "source": "TOSEC",
+        "demo": true
+      }
+    ]
+  },
+  "notes": "A disc holding playable demos of more than one game. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

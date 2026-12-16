@@ -68,6 +68,25 @@
         "sha1": "e7a91814f5c0a8cbb72978ab53bf2fc45c28e1a1",
         "source": "Archimedes Archive",
         "demo": true
+      },
+      {
+        "name": "Star Fighter 3000 (demo): star fighter 3000 (1994)(fednet).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b894e371",
+        "sha1": "6f2c094fd7d1c7eaebb79e8343d52cf6bfb86d1b",
+        "source": "MAME",
+        "mame": "starf3kd",
+        "disc": 1
+      },
+      {
+        "name": "Star Fighter 3000 (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fa5cad28",
+        "sha1": "02a548106287f0ea662fe404cb2fcdc7f14089dd",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -80,6 +99,14 @@
     {
       "what": "Same keys as the full game's entry (star-fighter-3000), whose layout came from its testing",
       "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/star-fighter-3000.json"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

@@ -1,0 +1,37 @@
+{
+  "id": "logic-mania",
+  "title": "Logic Mania",
+  "year": 1996,
+  "publisher": "The Fourth Dimension",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "!ogic Mania (UK).bin",
+        "format": "bin",
+        "size": 5270832,
+        "crc32": "cc8ce67e",
+        "sha1": "be5ae61dc865c4c7bece838a960ad73954946b38",
+        "source": "Redump",
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "The CD-ROM holding Atomix, Gloop and Tilt, which are also listed on their own. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

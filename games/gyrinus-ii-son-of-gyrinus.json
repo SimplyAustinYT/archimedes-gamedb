@@ -62,6 +62,26 @@
         "source": "MAME",
         "mame": "gyrinusa",
         "disc": 1
+      },
+      {
+        "name": "Skyfall PD discs K29-K30: Skyfall K29 - Gyrinus2_1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7b6ad906",
+        "sha1": "e7eb579c5b8963860168f903464fb52188641a08",
+        "source": "MAME",
+        "mame": "sfk29",
+        "disc": 1
+      },
+      {
+        "name": "Skyfall PD discs K29-K30: Skyfall K30 - Gyrinus2_2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3d5a5d12",
+        "sha1": "486278712f02fb0182b1e25c8f837cc23986e195",
+        "source": "MAME",
+        "mame": "sfk29",
+        "disc": 2
       }
     ]
   },

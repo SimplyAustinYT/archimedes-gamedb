@@ -193,6 +193,15 @@
         "source": "The Archimedes Archive",
         "disc": 1,
         "cdrom": true
+      },
+      {
+        "name": "Dune II - Battle for Arrakis CD: Dune II - Battle for Arrakis (UK).bin",
+        "format": "bin",
+        "size": 305049696,
+        "crc32": "23ba6d27",
+        "sha1": "319245d5bbeada6dffd09bce822ba59fa9afcb28",
+        "source": "Redump",
+        "cdrom": true
       }
     ]
   },
@@ -213,6 +222,10 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
     }
   ],
   "status": "from-manual",

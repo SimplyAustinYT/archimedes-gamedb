@@ -1,0 +1,36 @@
+{
+  "id": "lemmings-and-oh-no-more-lemmings-demos",
+  "title": "Lemmings & Oh No! More Lemmings (playable demos)",
+  "year": 1991,
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Lemmings (demo-playable) (1991)(Psygnosis)(GB) & Oh No! More Lemmings (demo-playable) (1991)(Psygnosis)(GB).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f3f1ad85",
+        "sha1": "3a6ed8a1688abb1e74046258979fac27ad3d11d0",
+        "source": "TOSEC",
+        "demo": true
+      }
+    ]
+  },
+  "notes": "A disc holding playable demos of more than one game. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}
