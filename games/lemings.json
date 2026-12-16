@@ -1,6 +1,6 @@
 {
   "id": "lemings",
-  "title": "Lemings",
+  "title": "Lemings (Tom Cooper)",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -14,10 +14,14 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Freeware by Tom Cooper, not Krisalis's Lemmings. Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (lemings)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME Archimedes software list: Lemings, homebrew by Tom Cooper (pd lemings (19xx)(cooper, tom).adf)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
@@ -27,5 +31,9 @@
       "lemings"
     ],
     "mame_works": "yes"
-  }
+  },
+  "aliases": [
+    "Lemings"
+  ],
+  "publisher": "Tom Cooper"
 }
