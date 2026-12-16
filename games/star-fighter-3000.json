@@ -66,7 +66,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Start plays a mission from the title and pilot screens (the game says \"press Escape to play mission\") and leaves one; A toggles the demonstrations there. Up on the pad dives and down climbs, like an aircraft stick. The game can also be flown with the mouse (choose Mouse under Control in the game's menu); the right stick then flies. In release 1 the key redefinition prompts for Climb and Dive are the wrong way round (fixed in release 2).",
+  "notes": "Start plays a mission from the title and pilot screens (the game says \"press Escape to play mission\") and leaves one; A toggles the demonstrations there. Up on the pad dives and down climbs, like an aircraft stick. The game can also be flown with the mouse (choose Mouse under Control in the game's menu); the right stick then flies. In release 1 the key redefinition prompts for Climb and Dive are the wrong way round (fixed in release 2). Needs 1344K free for itself (it says \"Application needs at least 1344K to start up\" on a 2MB machine once the desktop is loaded), so it gets the 4MB A5000.",
   "sources": [
     {
       "what": "Official manual, section 2.5.1 Default Flight Controls",
@@ -95,5 +95,6 @@
       "id": 80427,
       "title": "Starfighter 3000"
     }
-  }
+  },
+  "machine": "a5000"
 }
