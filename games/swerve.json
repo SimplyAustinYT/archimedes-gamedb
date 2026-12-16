@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Swerve"
+    ],
+    "dumps": [
+      {
+        "name": "Swerve (FR) (1992)(Jason Williams).zip",
+        "format": "spark",
+        "size": 23264,
+        "crc32": "0b84bff2",
+        "sha1": "a735614fff48559ec95ebaef2e7183f0f63fa3c8",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Kevmon"
+    ],
+    "dumps": [
+      {
+        "name": "Kevmon (FR) 1.02 (2012)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 80823,
+        "crc32": "7d63edae",
+        "sha1": "329786d63b2c3fd46314ff51da18e7985b7fa555",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!4Square"
+    ],
+    "dumps": [
+      {
+        "name": "4Square (FR) 1.03 (1995)(D Salt).zip",
+        "format": "zip",
+        "size": 10693,
+        "crc32": "fcd02162",
+        "sha1": "10862cf62bff8e9079a5ff144e0da87f84ed40be",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

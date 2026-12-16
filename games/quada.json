@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!QuAda"
+    ],
+    "dumps": [
+      {
+        "name": "QuAda (FR) 1.00ß (1999)(Stefan Bellon).zip",
+        "format": "zip",
+        "size": 193145,
+        "crc32": "f7db301f",
+        "sha1": "9f4e95838cb49798828f5bcbd9cb75194b51a13f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

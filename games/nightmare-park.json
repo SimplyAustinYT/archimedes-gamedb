@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Nightmare"
+    ],
+    "dumps": [
+      {
+        "name": "Nightmare Park (FR) (1995)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 20874,
+        "crc32": "ad1ec4ae",
+        "sha1": "a1852afb7bea09af017d8cfff1cb0414bb26656a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

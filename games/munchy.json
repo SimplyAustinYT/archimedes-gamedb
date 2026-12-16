@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Munchy"
+    ],
+    "dumps": [
+      {
+        "name": "Munchy (FR) 1.06 (2022)(T Swanborough).zip",
+        "format": "zip",
+        "size": 13348676,
+        "crc32": "938d1288",
+        "sha1": "a1af519a388da118745c484b0d754900515b4a70",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

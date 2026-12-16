@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Atomix"
+    ],
+    "dumps": [
+      {
+        "name": "Atomix (FR) ()(Terje Folmo).zip",
+        "format": "spark",
+        "size": 206893,
+        "crc32": "a71feba4",
+        "sha1": "00981c8fa7a95f72fe2f2ec868feeb577329536b",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

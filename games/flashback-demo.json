@@ -74,8 +74,20 @@
     "start": "Escape"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Flashdemo"
+    ],
+    "dumps": [
+      {
+        "name": "Flashback Demo 1.00 ()(Krisalis).zip",
+        "format": "zip",
+        "size": 627851,
+        "crc32": "dc4fe4d9",
+        "sha1": "fcdc8c2118e218c252af4394847e9eb418b7d1f8",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "A demo of Flashback, with the full game's keys. Keyboard controls from the data card, so it works on any machine. The d-pad or left stick moves Conrad and the cursor in menus. A (or RT) is Action: run, jump and pick up, held with a direction. B is Use, X (or RB) draws and holsters the gun, Y opens the inventory. Start opens the game's options screen (Escape here only opens options). On low-density discs the game comes on 5 discs. It needs about 720K of free memory.",
   "sources": [

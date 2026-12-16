@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Bug"
+    ],
+    "dumps": [
+      {
+        "name": "Bug (FR) ()(The Manic Hacker).zip",
+        "format": "zip",
+        "size": 45568,
+        "crc32": "b1ac969c",
+        "sha1": "36aab36be169b1a413a3fa2b1eacb9252fc2fb42",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

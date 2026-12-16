@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Os_and_Xs"
+    ],
+    "dumps": [
+      {
+        "name": "3D Os and Xs (FR) 4.51 (1990)(A Thoukydides).zip",
+        "format": "zip",
+        "size": 17206,
+        "crc32": "64e945bd",
+        "sha1": "ae59ae34f8f069c22809259732bb2393e2fd7a17",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

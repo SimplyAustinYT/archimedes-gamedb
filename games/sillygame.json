@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!SillyGame"
+    ],
+    "dumps": [
+      {
+        "name": "SillyGame (FR) 2.1 (1991)(S J Clayton).zip",
+        "format": "zip",
+        "size": 4607,
+        "crc32": "90d94108",
+        "sha1": "473465e047ddfd3212f52cf772e711ba1a3ed979",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Battle (FR) (1990)(Mike Williams)(Requires MemAlloc).zip",
+        "format": "spark",
+        "size": 90492,
+        "crc32": "332d3490",
+        "sha1": "72b42335c176be6ee8b8dcb8e4b07db5834e3dd4",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc.",
   "sources": [

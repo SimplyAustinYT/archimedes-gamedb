@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Exeria2_A"
+    ],
+    "dumps": [
+      {
+        "name": "Escape from Exeria 2 (FR) (1996)(Soft Rock Software)(31).zip",
+        "format": "arcfs",
+        "size": 196769,
+        "crc32": "4e04330e",
+        "sha1": "25d2fe16f8a111157ee2a0cae0c632de2a581623",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

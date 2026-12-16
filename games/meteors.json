@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Meteors"
+    ],
+    "dumps": [
+      {
+        "name": "Meteors (FR) x.xx ()(Acorn Computers).zip",
+        "format": "zip",
+        "size": 11925,
+        "crc32": "d2f94c12",
+        "sha1": "a548c5313bf62aba58a93beba55172445bc1ac32",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

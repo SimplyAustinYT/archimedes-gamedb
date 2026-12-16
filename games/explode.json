@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Explode"
+    ],
+    "dumps": [
+      {
+        "name": "Explode (FR) ()(Mike Williams).zip",
+        "format": "spark",
+        "size": 3400,
+        "crc32": "63256fcc",
+        "sha1": "3d3239843d10c8b8698a590685411e08e8617040",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

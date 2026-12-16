@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Maddingly"
+    ],
+    "dumps": [
+      {
+        "name": "Maddingly (FR) (1988)(Chris Cullen).zip",
+        "format": "zip",
+        "size": 104810,
+        "crc32": "427618ae",
+        "sha1": "ba532a31d77817b170176ff8dbf7f900102da015",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

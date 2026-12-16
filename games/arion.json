@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Arion"
+    ],
+    "dumps": [
+      {
+        "name": "Arion (FR) 1.00 (1994)(Michael Goarly).zip",
+        "format": "zip",
+        "size": 321571,
+        "crc32": "6e1e6f83",
+        "sha1": "b5447bc549dcbe3ec4b54851c30efdfc2bf1471f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Darkwood Demo (FR) (1995)(Eclipse).zip",
+        "format": "arcfs",
+        "size": 488447,
+        "crc32": "1dc52b92",
+        "sha1": "f5eaf60e84a6bf6200d0b025d6f0e4caab0f13ac",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

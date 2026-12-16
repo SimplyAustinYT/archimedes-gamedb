@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Triple3"
+    ],
+    "dumps": [
+      {
+        "name": "Triple3 (FR) 1.00 (1993)(Tony Houghton).zip",
+        "format": "zip",
+        "size": 8488,
+        "crc32": "3615eaa5",
+        "sha1": "a8be7d05893e44baa61d48e7d5abc00abf03bd83",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

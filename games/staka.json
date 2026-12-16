@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Staka"
+    ],
+    "dumps": [
+      {
+        "name": "Staka (FR) (1992)(Ian Palmer).zip",
+        "format": "zip",
+        "size": 89367,
+        "crc32": "4add08c3",
+        "sha1": "bf1252bd5c9f05928b42f3dbf970542d74a36687",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

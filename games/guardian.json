@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Guardian"
+    ],
+    "dumps": [
+      {
+        "name": "Guardian (FR) 1.02 (2002)(Micheal Foot).zip",
+        "format": "spark",
+        "size": 97057,
+        "crc32": "7db07d2f",
+        "sha1": "9f91e75431180d127ac3c050bb6030bd41b0554f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Kingdom of Relative Concepts, The.zip",
+        "format": "spark",
+        "size": 253819,
+        "crc32": "31e55e6f",
+        "sha1": "ef8991a77bd6728224e9bf67155f449100ea9857",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Chain"
+    ],
+    "dumps": [
+      {
+        "name": "Chain (FR) 0.01 ()(Steve Bosman).zip",
+        "format": "zip",
+        "size": 12474,
+        "crc32": "ebb86f15",
+        "sha1": "ac5dc2461f67dcfb95b5fad6618a3d27f2d2a454",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

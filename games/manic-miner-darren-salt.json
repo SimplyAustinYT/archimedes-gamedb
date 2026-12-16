@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Manic"
+    ],
+    "dumps": [
+      {
+        "name": "Manic Miner (FR) 1.6.3 (2006)(Darren Salt).zip",
+        "format": "zip",
+        "size": 136295,
+        "crc32": "9bfaf541",
+        "sha1": "a9e01e9339b6403c6809b3f7b048d23a1356214d",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

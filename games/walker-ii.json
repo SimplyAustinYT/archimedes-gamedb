@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Walker2"
+    ],
+    "dumps": [
+      {
+        "name": "Walker II (FR) 2.10 (1995)(Nicholas Kingsley).zip",
+        "format": "zip",
+        "size": 267030,
+        "crc32": "4d0dd8d6",
+        "sha1": "5d110aa7a8d4077194b731d7425260aa22938b2a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

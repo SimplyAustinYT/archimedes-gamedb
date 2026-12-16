@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Crystal"
+    ],
+    "dumps": [
+      {
+        "name": "Purple Crystal of the Heavens, The Demo (FR) (1996)(Soft Rock Software).zip",
+        "format": "arcfs",
+        "size": 215201,
+        "crc32": "1079c0d2",
+        "sha1": "dfb2ed8254d75035857e2689c339db4605a4c94e",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

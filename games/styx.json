@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Styx"
+    ],
+    "dumps": [
+      {
+        "name": "Styx (FR) 2.5 Demo ()(Tom Cooper).zip",
+        "format": "zip",
+        "size": 493190,
+        "crc32": "faa1c44a",
+        "sha1": "fd8b445f4b46b3951de093e01164ea897d35bb47",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

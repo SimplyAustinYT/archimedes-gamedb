@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!WarJet"
+    ],
+    "dumps": [
+      {
+        "name": "WarJet (FR) (1993)(David Woods).zip",
+        "format": "zip",
+        "size": 205534,
+        "crc32": "c858e5de",
+        "sha1": "58b4e735c00340f49469053c8c047733e4a144f6",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

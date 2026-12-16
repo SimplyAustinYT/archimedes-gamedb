@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!DavG3Demo"
+    ],
+    "dumps": [
+      {
+        "name": "DavidFame3 Demo (FR) ()(David Spence).zip",
+        "format": "arcfs",
+        "size": 43766,
+        "crc32": "d60c6969",
+        "sha1": "22dcf636cb4ed0ebaea6b76049650ca942cd4fe5",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

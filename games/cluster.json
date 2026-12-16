@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Cluster"
+    ],
+    "dumps": [
+      {
+        "name": "Cluster (FR) 2.00 (1993)(Mike Williams & D Salt).zip",
+        "format": "zip",
+        "size": 9260,
+        "crc32": "50f501bf",
+        "sha1": "3f02d5d5513dec5984de92d9c1bcf302f349e2e0",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

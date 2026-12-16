@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Firebolt (FR) 1.01 (1996)(TAG).zip",
+        "format": "spark",
+        "size": 263587,
+        "crc32": "6276ba18",
+        "sha1": "ec4483268050b0906b0dbcbfc4be9f9cfbae69d0",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

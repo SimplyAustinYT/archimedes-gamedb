@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Codeflow"
+    ],
+    "dumps": [
+      {
+        "name": "CodeFlow (FR) 1.03 (2004)(The Flying Pig).zip",
+        "format": "zip",
+        "size": 66453,
+        "crc32": "11ab5c0b",
+        "sha1": "32be116daacfe1030da7031b57323ea7a682fa83",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

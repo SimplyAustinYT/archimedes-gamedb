@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!dignityD"
+    ],
+    "dumps": [
+      {
+        "name": "Iron Dignity Demo (FR) (1997)(Jared).zip",
+        "format": "spark",
+        "size": 1823701,
+        "crc32": "29e6a540",
+        "sha1": "1d89994e69f150f0443233d813c493f59f7b3c75",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

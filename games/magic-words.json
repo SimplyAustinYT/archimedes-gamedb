@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Magic"
+    ],
+    "dumps": [
+      {
+        "name": "Magic Words 1.2 (1990)(Raffaele Ferrigno).zip",
+        "format": "zip",
+        "size": 12086,
+        "crc32": "97d7b29e",
+        "sha1": "672d24a1a5931835006af473a8007c23288ec690",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

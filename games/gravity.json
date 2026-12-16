@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Gravity"
+    ],
+    "dumps": [
+      {
+        "name": "Gravity (FR) (1996)(ARM'd & Dangerous).zip",
+        "format": "arcfs",
+        "size": 252880,
+        "crc32": "12f38bd1",
+        "sha1": "cf6403977a07aa6fe77e023876c897c1e8fcc3e9",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

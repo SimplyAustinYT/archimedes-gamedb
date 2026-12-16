@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!HighLow"
+    ],
+    "dumps": [
+      {
+        "name": "HighLow (FR) 1.1 (1989)(M J Spearpoint).zip",
+        "format": "zip",
+        "size": 6419,
+        "crc32": "1867f3a5",
+        "sha1": "3b6c6407d032d99daf266dc02c9c6fff51008431",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

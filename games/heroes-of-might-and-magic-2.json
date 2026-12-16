@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Heroes of Might and Magic 2 () (RCI).zip",
+        "format": "zip",
+        "size": 39045629,
+        "crc32": "c76733e4",
+        "sha1": "4d6020d6d625dbbeff0eefd8f52a11b9ae42acc0",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!SC2000"
+    ],
+    "dumps": [
+      {
+        "name": "Sim City 2000 (1993) (Krisalis) (RPC Version).zip",
+        "format": "zip",
+        "size": 1436762,
+        "crc32": "30922fc8",
+        "sha1": "608fd2dfbf9595659ba4d1158abb7f7506a40e3f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC.",
   "sources": [

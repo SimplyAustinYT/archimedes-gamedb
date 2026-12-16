@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Golf-Demo"
+    ],
+    "dumps": [
+      {
+        "name": "International Golf Demo (1991)(QSoft).zip",
+        "format": "zip",
+        "size": 153441,
+        "crc32": "9b752957",
+        "sha1": "f6be39600a0b6c3ac7a80e1f30de1f5b35a4780a",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

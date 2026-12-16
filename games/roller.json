@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Roller+"
+    ],
+    "dumps": [
+      {
+        "name": "Roller+ (FR) ()(Julian Havercroft & R R Chasmer).zip",
+        "format": "zip",
+        "size": 9115,
+        "crc32": "65e1231f",
+        "sha1": "3f5f1e46797f2690476161dafea845584cdada95",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Switch Demo (FR) (1993)(Soft Rock Software).zip",
+        "format": "arcfs",
+        "size": 19321,
+        "crc32": "c7a41e13",
+        "sha1": "8902b16c0f16d8073b7d046494146ee46c87b807",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

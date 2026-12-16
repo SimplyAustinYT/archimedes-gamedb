@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Plumber"
+    ],
+    "dumps": [
+      {
+        "name": "Plumber ()(Andrew S J Innes).zip",
+        "format": "zip",
+        "size": 7820,
+        "crc32": "686c51c1",
+        "sha1": "f48eed9f715d5c551f5f5e04cf262d4663f00292",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

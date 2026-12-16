@@ -56,8 +56,20 @@
     "lefttrigger": "Mouse Adjust"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Star3000"
+    ],
+    "dumps": [
+      {
+        "name": "Star Fighter 3000 Demo (FR) 1.00 (1994)(Fednet).zip",
+        "format": "zip",
+        "size": 440664,
+        "crc32": "7107898e",
+        "sha1": "e7a91814f5c0a8cbb72978ab53bf2fc45c28e1a1",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "A demo of Star Fighter 3000, with the full game's keys. Start plays a mission from the title and pilot screens (the game says \"press Escape to play mission\") and leaves one; A toggles the demonstrations there. Up on the pad dives and down climbs, like an aircraft stick. The game can also be flown with the mouse (choose Mouse under Control in the game's menu); the right stick then flies. In release 1 the key redefinition prompts for Climb and Dive are the wrong way round (fixed in release 2). Needs 1344K free for itself (it says \"Application needs at least 1344K to start up\" on a 2MB machine once the desktop is loaded), so it gets the 4MB A5000.",
   "sources": [

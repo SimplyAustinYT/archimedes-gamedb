@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "DavidRPG2 (FR) 2.05 (1998)(David Spence).zip",
+        "format": "arcfs",
+        "size": 84008,
+        "crc32": "e829303b",
+        "sha1": "316c924284ac994d2197dae1aa1f746bd08c4c4b",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

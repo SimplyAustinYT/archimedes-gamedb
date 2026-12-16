@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!CakeDash"
+    ],
+    "dumps": [
+      {
+        "name": "Cakedash (FR) 4.00b (1997)(Jaded Software).zip",
+        "format": "spark",
+        "size": 131392,
+        "crc32": "eae0ce4f",
+        "sha1": "1997512b8954929b657e85dcf146a6dc8bd13f36",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

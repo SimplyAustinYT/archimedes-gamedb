@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Heretic"
+    ],
+    "dumps": [
+      {
+        "name": "Heretic 1.3 (1999)(R-Comp Interactive).zip",
+        "format": "zip",
+        "size": 7048146,
+        "crc32": "b80077e4",
+        "sha1": "e931e0381d8520217e34203b0c82f578fcc5ea5d",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
   "sources": [

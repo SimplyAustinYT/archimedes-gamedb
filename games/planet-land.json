@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!PlanetLnd"
+    ],
+    "dumps": [
+      {
+        "name": "Planet Land (FR) (1990)(Stuart Tyrrell).zip",
+        "format": "zip",
+        "size": 17439,
+        "crc32": "33a35b09",
+        "sha1": "88ea7e4cbc009ef9e1bcc3d428d57c0b47df7784",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

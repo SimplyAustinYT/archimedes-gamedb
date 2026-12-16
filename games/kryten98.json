@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Kryten98"
+    ],
+    "dumps": [
+      {
+        "name": "Kryten98 (FR) 2.1 (1998)(Andew Titman).zip",
+        "format": "zip",
+        "size": 108126,
+        "crc32": "e967c961",
+        "sha1": "21c7f1c8bede4a646b23ac8db679b56461a6d169",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

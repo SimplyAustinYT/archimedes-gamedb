@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!FarBeyond"
+    ],
+    "dumps": [
+      {
+        "name": "Far Beyond (FR) 1.00 (1991)(Moa's Arc).zip",
+        "format": "zip",
+        "size": 80044,
+        "crc32": "5bd666a5",
+        "sha1": "14750c7ed10794692cbe9cc6ac070d93d2707551",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

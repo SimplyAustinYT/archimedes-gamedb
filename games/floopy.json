@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Floopy"
+    ],
+    "dumps": [
+      {
+        "name": "Floopy (FR) (1993)(Soft Rock Software)(31).zip",
+        "format": "arcfs",
+        "size": 178376,
+        "crc32": "d0fc154a",
+        "sha1": "a47585f2744fe370e61b5b5a0eba6bc373c7bf2d",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

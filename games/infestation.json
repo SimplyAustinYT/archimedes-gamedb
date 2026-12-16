@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Infest"
+    ],
+    "dumps": [
+      {
+        "name": "Infestation (FR) 3.30 (1998)(David Stubbs).zip",
+        "format": "zip",
+        "size": 96832,
+        "crc32": "4341d7d8",
+        "sha1": "4471d54e9871ffb6888148bea3f4b73479404fc6",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

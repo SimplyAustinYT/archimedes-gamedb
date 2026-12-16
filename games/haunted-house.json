@@ -27,7 +27,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Haunted House 1.02 (1999)(The Fourth Dimension).zip",
+        "format": "arcfs",
+        "size": 1071646,
+        "crc32": "60567ac7",
+        "sha1": "6816f9df5e666f9f2f97294906c0c4d94c3a5430",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "A desktop adventure played with the mouse: the left stick moves the pointer, A picks things up and opens doors, X (Menu) describes what's under the pointer, B uses what you carry. The arrow buttons at the top left of the window walk forwards, left, right or back. Closing the window pauses the game; click the door knocker to carry on.",
   "sources": [

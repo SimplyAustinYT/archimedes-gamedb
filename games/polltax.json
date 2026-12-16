@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!PollTax"
+    ],
+    "dumps": [
+      {
+        "name": "PollTax (FR) ()(Quintin Parker).zip",
+        "format": "spark",
+        "size": 226123,
+        "crc32": "d1cabe12",
+        "sha1": "e786feee4becd417b91052f917123437c55a6293",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

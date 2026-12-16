@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!ArcRoids"
+    ],
+    "dumps": [
+      {
+        "name": "ArcRoids (FR) ()(Steve Turnbull).zip",
+        "format": "spark",
+        "size": 15671,
+        "crc32": "5f801bf6",
+        "sha1": "e153cff8a63c334122a027986abb15c257f94f95",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

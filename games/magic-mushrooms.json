@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!MagicMush"
+    ],
+    "dumps": [
+      {
+        "name": "Magic Mushrooms (FR) ()(Martin Bazley)(Requires TimPlayer).zip",
+        "format": "zip",
+        "size": 521261,
+        "crc32": "aecc0a06",
+        "sha1": "ccc7a5f9f7c5edb32e8ca4f12ed079a1b05290ef",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the TimPlayer module.",
   "sources": [

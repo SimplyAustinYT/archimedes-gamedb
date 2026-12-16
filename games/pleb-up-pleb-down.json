@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Pleb"
+    ],
+    "dumps": [
+      {
+        "name": "Pleb Up Pleb Down (FR) ()(GEM Electronics).zip",
+        "format": "zip",
+        "size": 49374,
+        "crc32": "07fce912",
+        "sha1": "443cc019c6b6eafbd38c6903bdbaff5019bfad7d",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

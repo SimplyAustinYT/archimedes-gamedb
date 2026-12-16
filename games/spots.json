@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Spots"
+    ],
+    "dumps": [
+      {
+        "name": "Spots (FR) 1.5 ()({Patrick Hinrichs).zip",
+        "format": "zip",
+        "size": 238832,
+        "crc32": "01a48b8a",
+        "sha1": "c4c942614a30771ce5a3fb87b00c9a77af25e96e",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

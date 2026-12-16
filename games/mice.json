@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!MICE"
+    ],
+    "dumps": [
+      {
+        "name": "Mice (FR) (1998)(VOTI).zip",
+        "format": "arcfs",
+        "size": 235422,
+        "crc32": "e70c48c0",
+        "sha1": "124d5268116f6cfc64e70c5d23ee945f16c08874",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

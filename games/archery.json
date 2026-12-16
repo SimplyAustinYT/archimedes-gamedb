@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Archery"
+    ],
+    "dumps": [
+      {
+        "name": "Archery (FR) (1990)(Tim Jones).zip",
+        "format": "zip",
+        "size": 12287,
+        "crc32": "365d7aec",
+        "sha1": "065b9c3a947ebef7ed595172a3a77f885d93fad2",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

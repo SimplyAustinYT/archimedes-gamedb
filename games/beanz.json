@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Beanz"
+    ],
+    "dumps": [
+      {
+        "name": "Beanz (FR) 1.0 ()(ARM'd & Dangerous).zip",
+        "format": "spark",
+        "size": 78580,
+        "crc32": "015d5175",
+        "sha1": "bc5682c6b01866fc7a7f579d1ff699268c65701f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

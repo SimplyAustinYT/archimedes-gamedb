@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!tkgs"
+    ],
+    "dumps": [
+      {
+        "name": "TKGS (FR) 1.00 - Part 1 (1996)(Nicholas Kingsley)(Requries Part2).zip",
+        "format": "zip",
+        "size": 557588,
+        "crc32": "b17f7821",
+        "sha1": "425795432cbee2077fde134e6605156d7b7968d0",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked. Comes in two parts: keep both files together.",
   "sources": [

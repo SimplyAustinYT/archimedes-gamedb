@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Drop Rock 2 Demo (FR) (1997)(Soft Rock Software)(31).zip",
+        "format": "arcfs",
+        "size": 136164,
+        "crc32": "aa3252d3",
+        "sha1": "a95733242d13ff3a5053e6d6ad9a65732667d1f2",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

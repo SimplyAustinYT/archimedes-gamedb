@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Ankh Demo (FR) 1 (1998)(Artex Software).zip",
+        "format": "zip",
+        "size": 1935548,
+        "crc32": "218aef69",
+        "sha1": "ef08f295a0790c888e26848b1395f3e22cf89a52",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

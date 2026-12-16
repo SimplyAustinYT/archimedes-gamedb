@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Bumper"
+    ],
+    "dumps": [
+      {
+        "name": "Bumper (FR) ()(ARM'd & Dangerous).zip",
+        "format": "arcfs",
+        "size": 97420,
+        "crc32": "447b4c27",
+        "sha1": "3b8bc72919976dd0e898fb0412e383f4b3dba96f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

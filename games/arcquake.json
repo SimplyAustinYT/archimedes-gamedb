@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!ArcQuake"
+    ],
+    "dumps": [
+      {
+        "name": "ArcQuake (FR) 1.00-1.01 (1997)(Peter Teichmann et al)(Requires demo or full Quake data files).zip",
+        "format": "zip",
+        "size": 312052,
+        "crc32": "2080df8b",
+        "sha1": "794475aefece1c26e013223eaf0bf7388b8e38bf",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the Quake data files.",
   "sources": [

@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Exodus - Demo (FR) 1.00 (1998)(Artex Software).zip",
+        "format": "zip",
+        "size": 3421254,
+        "crc32": "76cd0481",
+        "sha1": "726ebf0d4fd04c215b827f9a691be74419befc46",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Gauntlet"
+    ],
+    "dumps": [
+      {
+        "name": "Gauntlet (FR) ()().zip",
+        "format": "zip",
+        "size": 30877,
+        "crc32": "1f72201b",
+        "sha1": "d5bb61b71c4be9ad473b6dea60fb25bab63623f7",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

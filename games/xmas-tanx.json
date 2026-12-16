@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Tanx"
+    ],
+    "dumps": [
+      {
+        "name": "XmasTanx (FR) ()().zip",
+        "format": "arcfs",
+        "size": 273648,
+        "crc32": "a15c5d42",
+        "sha1": "c329d89f4d0395aab47a929478a90309fa8d4726",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Shells"
+    ],
+    "dumps": [
+      {
+        "name": "Shells (FR) ()(Robery Templeman).zip",
+        "format": "zip",
+        "size": 54756,
+        "crc32": "d3ae9a2f",
+        "sha1": "647204ee3bc713de1c4a6a5e962dd2e0e099dcdd",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

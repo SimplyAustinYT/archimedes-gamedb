@@ -22,8 +22,20 @@
     "leftshoulder": "none"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Lem2Demo"
+    ],
+    "dumps": [
+      {
+        "name": "Lemmings 2 - The Tribes Demo (FR) (1993)(Krisalis).zip",
+        "format": "zip",
+        "size": 448408,
+        "crc32": "3723a0d1",
+        "sha1": "6e4f07c3dbcc5350c02fc03e72cdfe20b081c32f",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "A demo of Lemmings 2: The Tribes, with the full game's keys. A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it).",
   "sources": [

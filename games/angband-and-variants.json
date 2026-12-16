@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Angband"
+    ],
+    "dumps": [
+      {
+        "name": "Angband (FR) 2.7.8 Release 2 (1995)(Ben Harrison & Kevin Bracey et al).zip",
+        "format": "spark",
+        "size": 445029,
+        "crc32": "3e75cb86",
+        "sha1": "4358be28f6b776b81ba81838c718abca708732dc",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Swarm"
+    ],
+    "dumps": [
+      {
+        "name": "Swarm (FR) 1.05a ()(Matthew Bloch).zip",
+        "format": "zip",
+        "size": 554948,
+        "crc32": "a037ebce",
+        "sha1": "da18b06ec8eddf440302ffba2a78d3700295137e",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

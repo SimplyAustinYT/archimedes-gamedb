@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!ExeriaDem"
+    ],
+    "dumps": [
+      {
+        "name": "Escape from Exeria 2 Demo (FR) (1996)(Soft Rock Software).zip",
+        "format": "arcfs",
+        "size": 72647,
+        "crc32": "47ddc7d3",
+        "sha1": "7829ed86361c126d15d8f649faa442b96254de26",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

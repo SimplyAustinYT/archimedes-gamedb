@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!BIATetris"
+    ],
+    "dumps": [
+      {
+        "name": "BIATetris (FR) (1990)(Oddvar Kloster).zip",
+        "format": "zip",
+        "size": 94277,
+        "crc32": "4ff8b1fd",
+        "sha1": "e09ab45cc5e2ca56659c5a0a6ef5536a4a2d8309",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

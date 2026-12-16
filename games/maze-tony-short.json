@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Maze 1.01 (1991)(Tony Short).zip",
+        "format": "zip",
+        "size": 28418,
+        "crc32": "ac0cb477",
+        "sha1": "a850ca7949c1a71e17ec306d2e5693183c1cd639",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

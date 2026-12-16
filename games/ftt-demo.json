@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!FTT"
+    ],
+    "dumps": [
+      {
+        "name": "FTT Demo (FR) (1994)(TBA Software).zip",
+        "format": "zip",
+        "size": 256114,
+        "crc32": "7de0125e",
+        "sha1": "b0b718e7cee8d56b60540c0beabe0af13ef65317",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

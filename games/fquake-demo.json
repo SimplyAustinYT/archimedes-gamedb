@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!FQuake"
+    ],
+    "dumps": [
+      {
+        "name": "FQuake Demo (FR) 1.11 (1997)(Jan Vlietinck).zip",
+        "format": "zip",
+        "size": 656555,
+        "crc32": "61bf896c",
+        "sha1": "01f1c8b7b528d74287c555ed46a6b898bd616c14",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

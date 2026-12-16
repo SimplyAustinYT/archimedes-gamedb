@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Caveadv"
+    ],
+    "dumps": [
+      {
+        "name": "Adventure (FR) ()(et al).zip",
+        "format": "zip",
+        "size": 107792,
+        "crc32": "6a4cae26",
+        "sha1": "21f8d095f0bc636cdc07bbdb0edd057d21161ce9",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

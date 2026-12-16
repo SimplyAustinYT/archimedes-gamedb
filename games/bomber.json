@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Bomber"
+    ],
+    "dumps": [
+      {
+        "name": "Bomber (FR) ()(Richard Whincup).zip",
+        "format": "zip",
+        "size": 97966,
+        "crc32": "8b4f4f23",
+        "sha1": "032e339d80fd6e59d92afcc2037698484c7dccef",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

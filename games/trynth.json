@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Trynth"
+    ],
+    "dumps": [
+      {
+        "name": "Trynth (FR) 0.19 (1993)(David Jones).zip",
+        "format": "zip",
+        "size": 65769,
+        "crc32": "203edacb",
+        "sha1": "c4f99b5e5a8c1b2199b0af865cf75135bd112d1f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

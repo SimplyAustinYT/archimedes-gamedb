@@ -23,12 +23,16 @@ are often renamed or zipped, so a game is recognised in this order:
    a disc is (or that it isn't in the database). Stored on the player's own PC only.
 2. **The exact disc image:** SHA-1, or CRC32 plus size, of the image itself.
    For a zip it is the image *inside* the zip, so the zip's name and
-   compression don't matter. Only published reference checksums
+   compression don't matter. A game shared as an application archive
+   (Spark, ArcFS or a RISC OS zip holding `!Game` rather than a disc image)
+   is identified by the archive file itself; its `format` is `spark`,
+   `arcfs` or `zip`. Only published reference checksums
    are listed (such as TOSEC's); never ones taken from players' copies.
 3. **The programs on the disc:** the names in the floppy's root directory,
    such as `!Chess3D`. This recognises renamed files, other dumps of the same
    release and other packagings of the same disc. All names listed in `disc_apps` must be
-   on the disc. (Read from `.adf`/`.adl` images.)
+   on the disc. (Read from `.adf`/`.adl` images, and from the top level of
+   application archives.)
 4. **The title from the file name**, ignoring case, spaces and punctuation,
    with TOSEC/GoodTools tags removed: `StarFighter_3000_(1994)(FEDNET)[cr].adf`
    matches *Star Fighter 3000*. `aliases` add other names.

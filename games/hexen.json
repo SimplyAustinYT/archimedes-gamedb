@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Hexen (1999) (RCI).zip",
+        "format": "zip",
+        "size": 9137512,
+        "crc32": "a5cf2343",
+        "sha1": "0d78934cad023a19e430068eef054fe45652f787",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
   "sources": [

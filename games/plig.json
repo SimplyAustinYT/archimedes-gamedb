@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Plig"
+    ],
+    "dumps": [
+      {
+        "name": "Plig (FR) 1.02 (1997)(Skullsoft).zip",
+        "format": "arcfs",
+        "size": 424939,
+        "crc32": "f8cdda16",
+        "sha1": "8f146622ea9226a3287c2f49ea259204ec10bce1",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

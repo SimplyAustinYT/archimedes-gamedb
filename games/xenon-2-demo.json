@@ -48,7 +48,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Xenon 2 Demo (FR) ()(Eclipse).zip",
+        "format": "arcfs",
+        "size": 331268,
+        "crc32": "c16fb028",
+        "sha1": "b90c97e64f59cffe5d8ce0b5b55a5e5f1828768f",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "A demo of Xenon 2: Megablast, with the full game's keys. Hold A (or RT) to fire. In the shop, move with the d-pad and press A to choose; press A twice to buy. The game also supports the Vertical Twist (Serial Port) joystick interface: switch under Controller settings if you prefer.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Blurp"
+    ],
+    "dumps": [
+      {
+        "name": "Blurp (FR) ()(Rich Talbot-Watkins & Matthew Godbolt).zip",
+        "format": "zip",
+        "size": 214162,
+        "crc32": "4533d992",
+        "sha1": "4337fcc12b5cc2d984430c46071148bb97bd673e",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

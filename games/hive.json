@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Hive"
+    ],
+    "dumps": [
+      {
+        "name": "Hive (FR) 0.01 ()(Matthew Bloch).zip",
+        "format": "zip",
+        "size": 416408,
+        "crc32": "178c4434",
+        "sha1": "1672a221aefc28d41ef4ac35bda5000288095ca8",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

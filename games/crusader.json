@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Crusader"
+    ],
+    "dumps": [
+      {
+        "name": "Crusader (FR) 1.1 (1993)(Steve O'Leary & Archimedes World).zip",
+        "format": "zip",
+        "size": 91691,
+        "crc32": "5fa4c2c9",
+        "sha1": "529735fb2a2b7605fb6d9eaeba20fa1fafb50fff",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Pento"
+    ],
+    "dumps": [
+      {
+        "name": "Pentominoes (FR) (1989)(Geoff Gibson).zip",
+        "format": "zip",
+        "size": 8146,
+        "crc32": "37af9551",
+        "sha1": "a3bb81c7faafaa3b53e6be349c71b8f175dda2c6",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

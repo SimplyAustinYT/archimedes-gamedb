@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!SpaceTaxi"
+    ],
+    "dumps": [
+      {
+        "name": "Space Taxi (FR) 1.21 (1996)(Marvin & Ford PI).zip",
+        "format": "zip",
+        "size": 76778,
+        "crc32": "e8c526ce",
+        "sha1": "cd5fcf130c609b5b494e7afe355d74e2c7111cd2",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

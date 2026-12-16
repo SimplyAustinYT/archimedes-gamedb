@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Coll4"
+    ],
+    "dumps": [
+      {
+        "name": "Collisions 4000 (FR) ()().zip",
+        "format": "zip",
+        "size": 133608,
+        "crc32": "47c3d51a",
+        "sha1": "ba9429e87db176878d0b3716b12e1456d1c7f576",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

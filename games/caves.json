@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Caves"
+    ],
+    "dumps": [
+      {
+        "name": "Caves (FR) (1999)(Matthew Wilson).zip",
+        "format": "zip",
+        "size": 148395,
+        "crc32": "04bbd004",
+        "sha1": "db64e7ab67622b8b1827a2b7c65365acddccd90d",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

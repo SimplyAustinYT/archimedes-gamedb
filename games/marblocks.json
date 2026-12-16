@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!MarBlocks"
+    ],
+    "dumps": [
+      {
+        "name": "MarBlocks (FR) ()(A Wood).zip",
+        "format": "zip",
+        "size": 101513,
+        "crc32": "22164c89",
+        "sha1": "bed7b668102d51198229368dcc9b5bc772dc22b7",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

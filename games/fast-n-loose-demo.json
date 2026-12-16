@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!FastDemo"
+    ],
+    "dumps": [
+      {
+        "name": "Fast n Loose Demo (FR) ()(Pirate Software).zip",
+        "format": "zip",
+        "size": 229972,
+        "crc32": "989de28a",
+        "sha1": "64d194cf388ea8c35c67a3e5c76b878fc2840915",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

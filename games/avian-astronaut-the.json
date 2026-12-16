@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Avian"
+    ],
+    "dumps": [
+      {
+        "name": "Avian Astronaut, The (FR) 1.04 (1996)(Software Interupt Developments).zip",
+        "format": "arcfs",
+        "size": 164700,
+        "crc32": "baa2dcc1",
+        "sha1": "fd09d524d15f17f6802d8b1e35a9de1975265e5d",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

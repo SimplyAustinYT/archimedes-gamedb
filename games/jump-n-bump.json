@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!jumpnbump"
+    ],
+    "dumps": [
+      {
+        "name": "Jump n Bump (FR) 1.50 (2005)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 1019687,
+        "crc32": "2952143f",
+        "sha1": "623da202bdccfacdc72736a1d4e0e241bd05d713",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

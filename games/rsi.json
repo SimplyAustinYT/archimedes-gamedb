@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!RSI"
+    ],
+    "dumps": [
+      {
+        "name": "RSI (FR) 1.1 ()(John Knight).zip",
+        "format": "zip",
+        "size": 57205,
+        "crc32": "9d61b0a3",
+        "sha1": "b33cf3809510b6995d269032ed0693403903c15b",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

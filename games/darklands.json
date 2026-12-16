@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Darklands"
+    ],
+    "dumps": [
+      {
+        "name": "Darklands (1993)(Archimedes World).zip",
+        "format": "spark",
+        "size": 486683,
+        "crc32": "2f8d2a58",
+        "sha1": "12461e766888394c69997586694ec29f76f5d5e1",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

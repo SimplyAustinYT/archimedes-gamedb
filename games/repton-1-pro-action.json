@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Repton 1 (1997) (ProAction-RCI).zip",
+        "format": "zip",
+        "size": 79928,
+        "crc32": "6774596a",
+        "sha1": "00168954655b1727128b2491a834662cca0e609f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "The Archimedes conversion of the 1985 BBC Micro game (LaunchBox lists it as Repton). Uses the standard layout until its own keys are checked.",
   "sources": [

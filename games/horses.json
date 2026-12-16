@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Horses"
+    ],
+    "dumps": [
+      {
+        "name": "Horses (FR) ()().zip",
+        "format": "zip",
+        "size": 10038,
+        "crc32": "17db7e6c",
+        "sha1": "6936bf067e604c5f9035f0c06dbfc6d427559994",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

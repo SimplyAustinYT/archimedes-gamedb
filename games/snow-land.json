@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!SnowLand"
+    ],
+    "dumps": [
+      {
+        "name": "Snow Land (FR) 1.10 ()(Matthew Wilson).zip",
+        "format": "spark",
+        "size": 18008,
+        "crc32": "4a6941d7",
+        "sha1": "025887edd2c996a11bce6e91d410de5db34da20d",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

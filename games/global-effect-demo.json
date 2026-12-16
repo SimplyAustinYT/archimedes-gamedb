@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Global Effect Demo 1.00 (1995)(Eclipse).zip",
+        "format": "arcfs",
+        "size": 611990,
+        "crc32": "33b33a38",
+        "sha1": "cac030bba99cb74c41935548feafb5e87655265a",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Snapper"
+    ],
+    "dumps": [
+      {
+        "name": "Snapper (FR) ()().zip",
+        "format": "zip",
+        "size": 57458,
+        "crc32": "21863803",
+        "sha1": "9d075ed376d11337b2722daa91bc0f58f096456c",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

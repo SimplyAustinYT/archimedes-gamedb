@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Micron"
+    ],
+    "dumps": [
+      {
+        "name": "Micron Machines (FR) (2005)(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 86218,
+        "crc32": "306f7f20",
+        "sha1": "3059579788a9d66624332f6ab37d9423828ac918",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

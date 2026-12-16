@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!DareDevil"
+    ],
+    "dumps": [
+      {
+        "name": "Dare Devil Denis (FR) 1.03 (2003)(Michael Foot).zip",
+        "format": "spark",
+        "size": 79464,
+        "crc32": "996edf22",
+        "sha1": "afc0873c02d546d0d5b4c6b7b83cf80404082301",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

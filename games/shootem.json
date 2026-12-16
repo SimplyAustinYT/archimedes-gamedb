@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Shootem"
+    ],
+    "dumps": [
+      {
+        "name": "Shootem (FR) (1990)(Alpine Software).zip",
+        "format": "zip",
+        "size": 102826,
+        "crc32": "0eb28df3",
+        "sha1": "35f93b105c90f0941046b676dceac9812a5541a7",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

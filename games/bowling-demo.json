@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Bowling"
+    ],
+    "dumps": [
+      {
+        "name": "Bowling - Demo (FR) 1.03 (1996)(Uwe Kiwitt-Frischenbruder).zip",
+        "format": "spark",
+        "size": 148749,
+        "crc32": "44c81968",
+        "sha1": "a524c6855cbf9cc41ae35b0ddc90cd4d2090dccd",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

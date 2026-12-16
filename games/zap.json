@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Zap"
+    ],
+    "dumps": [
+      {
+        "name": "Zap! (FR) ()(Jonathon Whelan).zip",
+        "format": "zip",
+        "size": 126278,
+        "crc32": "77a34dec",
+        "sha1": "4efb5e934b5b5f146b2cb3c6aab6f212c11862d4",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

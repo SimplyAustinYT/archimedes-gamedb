@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!trapper"
+    ],
+    "dumps": [
+      {
+        "name": "Trapper (FR) ()(Kevin Edwards)(Risc PC only).zip",
+        "format": "zip",
+        "size": 15586,
+        "crc32": "ca071f20",
+        "sha1": "3a8e86fcb353b371fb94031cc8ac2746d12232b4",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs a Risc PC.",
   "sources": [

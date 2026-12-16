@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "BBCGames (FR) (1995)(R R Chasmer et al).zip",
+        "format": "zip",
+        "size": 16316,
+        "crc32": "65169273",
+        "sha1": "3821cdf6d93bfc429602b03457078d04bf869aca",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

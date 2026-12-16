@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Scavenger"
+    ],
+    "dumps": [
+      {
+        "name": "Scavenger (FR) 1.4.2 (2001)(Darren Salt).zip",
+        "format": "zip",
+        "size": 133112,
+        "crc32": "7a5cbe28",
+        "sha1": "b95378aa5de16717d9e36ce9b952c4a9145e9b1f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

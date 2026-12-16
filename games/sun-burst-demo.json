@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!SBDemo"
+    ],
+    "dumps": [
+      {
+        "name": "Sun Burst - Demo (FR) (1998)(VOTI).zip",
+        "format": "zip",
+        "size": 378669,
+        "crc32": "9235aaf4",
+        "sha1": "7b90040f3c3cc6f4e2f1728ca0d4a0991a18accf",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

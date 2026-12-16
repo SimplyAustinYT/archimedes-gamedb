@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!FarWest"
+    ],
+    "dumps": [
+      {
+        "name": "Far West (FR) 1.09 (1999)(Frederico Gallo).zip",
+        "format": "zip",
+        "size": 88234,
+        "crc32": "84c5e460",
+        "sha1": "a721098a6d64bc2b1076e1d1c939675b344a248b",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

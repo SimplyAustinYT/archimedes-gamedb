@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!EmoDmo"
+    ],
+    "dumps": [
+      {
+        "name": "Emotions Demo (FR) (1997)(The Datafile & GEK).zip",
+        "format": "zip",
+        "size": 490899,
+        "crc32": "43be2ce1",
+        "sha1": "73ce03ad4b1828fd3e15ebbb5fddc4e67cca308e",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

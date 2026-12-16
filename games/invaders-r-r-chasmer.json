@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!here"
+    ],
+    "dumps": [
+      {
+        "name": "Invaders (FR) ()(R R Chasmer).zip",
+        "format": "arcfs",
+        "size": 6776,
+        "crc32": "678d84b8",
+        "sha1": "e2dce5fc964b4570c7ae2b01b7d8833094c75743",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

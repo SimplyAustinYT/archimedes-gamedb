@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Repton 2 (1997) (ProAction-RCI).zip",
+        "format": "zip",
+        "size": 92808,
+        "crc32": "81b4905e",
+        "sha1": "37fc013ca858c70e51855095aeea6fda53c7eced",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

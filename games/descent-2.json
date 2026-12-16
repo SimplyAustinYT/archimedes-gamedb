@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Descent2"
+    ],
+    "dumps": [
+      {
+        "name": "Descent 2 (1998) (RCI).zip",
+        "format": "zip",
+        "size": 23286899,
+        "crc32": "b75ca55f",
+        "sha1": "ba39cae3fd8aa6b6c4a225c3496d02083b628a8f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

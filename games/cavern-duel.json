@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Cavern Duel (FR) - Demo 1.05 (1997)(Graeme Scott & Stephen Scott).zip",
+        "format": "zip",
+        "size": 108489,
+        "crc32": "cab893c5",
+        "sha1": "ae9b6871f576ab6c21dfb7bb559baf725e8feea3",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

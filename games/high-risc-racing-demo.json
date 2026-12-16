@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!HRR"
+    ],
+    "dumps": [
+      {
+        "name": "High Risc Racing Demo 1.00d (1995)(Modus Software).zip",
+        "format": "zip",
+        "size": 723036,
+        "crc32": "a922d2a0",
+        "sha1": "e91f881492b01ab282bd7489b31055152f2fe4ea",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

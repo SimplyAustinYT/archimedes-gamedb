@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!DeadEnd"
+    ],
+    "dumps": [
+      {
+        "name": "DeadEnd (1989)(Minerva Software).zip",
+        "format": "zip",
+        "size": 74345,
+        "crc32": "444e76c5",
+        "sha1": "da86ee40c8c178e0f963b3d74321e66cffd61e4c",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

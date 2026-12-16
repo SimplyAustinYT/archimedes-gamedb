@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Battlshps"
+    ],
+    "dumps": [
+      {
+        "name": "Battleships (FR) 0.20 (1990)(Sandie the Walrus).zip",
+        "format": "zip",
+        "size": 11124,
+        "crc32": "e3ffc3ad",
+        "sha1": "35eef362f859aa379605305d481d30a08a3a1b92",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

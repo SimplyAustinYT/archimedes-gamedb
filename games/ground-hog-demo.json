@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!HogDemo"
+    ],
+    "dumps": [
+      {
+        "name": "Ground Hog Demo (FR) 1.0 ()(ARM'd & Dangerous).zip",
+        "format": "arcfs",
+        "size": 197318,
+        "crc32": "283dc67b",
+        "sha1": "c89cd17d45c4f23499d7ee3c990f86dda90f30a3",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

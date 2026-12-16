@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!LUKE"
+    ],
+    "dumps": [
+      {
+        "name": "Luke's Quest (FR) ()(Tom Melson & G Stanley & Matt Bellamy).zip",
+        "format": "zip",
+        "size": 49872,
+        "crc32": "2b7ad591",
+        "sha1": "90e1d594e6a4467c219d918b15171c03c8b59448",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

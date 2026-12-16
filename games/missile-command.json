@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Missile"
+    ],
+    "dumps": [
+      {
+        "name": "Missile Command (FR) 0.20 (1988)(Mark Atkinson).zip",
+        "format": "zip",
+        "size": 15611,
+        "crc32": "dccf1663",
+        "sha1": "7ff9e6f9f63c61d266b628bc178c860c0a57abc2",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

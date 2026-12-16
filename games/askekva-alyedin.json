@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Ashekva"
+    ],
+    "dumps": [
+      {
+        "name": "Ashekva Alyedin (FR) 1.00 (1994)(AMF the Doomwatcher).zip",
+        "format": "zip",
+        "size": 211016,
+        "crc32": "e3289200",
+        "sha1": "01a24ca2b445641b593724fafa7296c8346ab8c7",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

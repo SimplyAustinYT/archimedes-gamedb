@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!ArchBall"
+    ],
+    "dumps": [
+      {
+        "name": "Archienoid (FR) (1987Keith McAlpine & A&B Computing).zip",
+        "format": "zip",
+        "size": 8172,
+        "crc32": "14ec3216",
+        "sha1": "5d119c7a428ec6789b2bac9ac1f3e18c84eeaa34",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

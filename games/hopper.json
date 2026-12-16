@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Hopper"
+    ],
+    "dumps": [
+      {
+        "name": "Hopper (FR) 0.83b (1996)(Simon Foster).zip",
+        "format": "zip",
+        "size": 325957,
+        "crc32": "a283deac",
+        "sha1": "2746a07c4d81a73e3fcd84841aaeea9de5c4e696",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

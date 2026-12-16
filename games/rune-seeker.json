@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!RuneS"
+    ],
+    "dumps": [
+      {
+        "name": "Rune Seeker (FR) 1.08 (2006)(Paul Vigay)(26bit version).zip",
+        "format": "zip",
+        "size": 425843,
+        "crc32": "e9d86a74",
+        "sha1": "ad9b4be38df52897cff71d79b5769ac37d9d40e1",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

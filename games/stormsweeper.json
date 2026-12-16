@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!StrmSweep"
+    ],
+    "dumps": [
+      {
+        "name": "Stormsweeper (FR) 0.03 (1995)(Andrew Garrard).zip",
+        "format": "spark",
+        "size": 17557,
+        "crc32": "2b148cce",
+        "sha1": "0027410051c9347453c4365b97c789e36a79ab61",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

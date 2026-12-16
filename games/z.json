@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Z"
+    ],
+    "dumps": [
+      {
+        "name": "Z (FR) ()(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 56327,
+        "crc32": "c60bc937",
+        "sha1": "78b62f37482508493669c4e7181f2e3b45c0480a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

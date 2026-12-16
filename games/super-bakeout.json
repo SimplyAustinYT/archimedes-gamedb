@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Bakeout"
+    ],
+    "dumps": [
+      {
+        "name": "Super Bakeout (FR) ()(Jeffrey Lee).zip",
+        "format": "zip",
+        "size": 52932,
+        "crc32": "00fef0fd",
+        "sha1": "d3672a45196394414bbeb4829a3c07fa75e8a63e",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Warfare"
+    ],
+    "dumps": [
+      {
+        "name": "Warfare (FR) (1994)(Robery Taylor).zip",
+        "format": "zip",
+        "size": 77786,
+        "crc32": "0fdec6c3",
+        "sha1": "9af69481a58b8954a6fe7a13b3137fc6ff780ae4",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

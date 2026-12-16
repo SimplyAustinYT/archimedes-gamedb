@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!High.Low"
+    ],
+    "dumps": [
+      {
+        "name": "HighLow (FR) ()().zip",
+        "format": "zip",
+        "size": 5944,
+        "crc32": "2a6867c7",
+        "sha1": "0d87259c47accf78890fe51b4f33926125586199",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "The Archimedes Archive describes it as a desktop betting card game; its author isn't listed. Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Impact"
+    ],
+    "dumps": [
+      {
+        "name": "Impact (FR) ()().zip",
+        "format": "spark",
+        "size": 19779,
+        "crc32": "792a2e79",
+        "sha1": "5d722d1c68f3730da0f8b20889d9f12f72069483",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

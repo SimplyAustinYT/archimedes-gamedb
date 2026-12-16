@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!lbreakout2"
+    ],
+    "dumps": [
+      {
+        "name": "LBreakout2 (FR) 2.5.1 (2005)(The Really Small Software Company et al).zip",
+        "format": "zip",
+        "size": 3465934,
+        "crc32": "b5738056",
+        "sha1": "be9515f519a2261f0d09e5ac99c365208540cb05",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

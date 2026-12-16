@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!BoxIt"
+    ],
+    "dumps": [
+      {
+        "name": "BoxIt ()().zip",
+        "format": "zip",
+        "size": 6615,
+        "crc32": "e6515a8c",
+        "sha1": "752f0d62de39e7f99f1953f5b03adbc7c063d4d8",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

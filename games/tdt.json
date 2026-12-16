@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!TDT"
+    ],
+    "dumps": [
+      {
+        "name": "TDT (FR) (1995)(Visions of the Impossible).zip",
+        "format": "zip",
+        "size": 158042,
+        "crc32": "e93ca0b0",
+        "sha1": "99fcc206bb50b3f1c2ad1253fc775c7e0f6051dc",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

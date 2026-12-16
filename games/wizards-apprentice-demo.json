@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Wizards Apprentice - Demo (FR) 0.3 (1998)(Fantasia).zip",
+        "format": "zip",
+        "size": 1488656,
+        "crc32": "c78b98de",
+        "sha1": "c4954b7cfbdd82f3dc6db2f40fbd07dc5f5e8c37",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

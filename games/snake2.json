@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Snake2+"
+    ],
+    "dumps": [
+      {
+        "name": "Snake2+ (FR) ()()(Requires Memalloc)(Requires Joymod).zip",
+        "format": "zip",
+        "size": 9758,
+        "crc32": "c41dfd8f",
+        "sha1": "7fa60a4539748e9108c29c6821bd5da1dae315fe",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc.",
   "sources": [

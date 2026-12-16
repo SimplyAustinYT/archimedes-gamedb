@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Aiwid"
+    ],
+    "dumps": [
+      {
+        "name": "A.I.W.I.D (FR) (1989)(Stuart Cupit & Simon Cruse).zip",
+        "format": "zip",
+        "size": 14979,
+        "crc32": "2b3b91b0",
+        "sha1": "593ef8e3fa1e99b69b198f3adc443d0515fc8bbb",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

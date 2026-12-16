@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!DigDemo"
+    ],
+    "dumps": [
+      {
+        "name": "Diggers Demo (FR) (1994)(Millennium Interactive).zip",
+        "format": "zip",
+        "size": 504146,
+        "crc32": "3c4869e0",
+        "sha1": "693bda3b09af9a3544dfd19c759579303c4c0ab3",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Towers"
+    ],
+    "dumps": [
+      {
+        "name": "Towers (FR) 1.00 (1992)(D T Michaelides).zip",
+        "format": "zip",
+        "size": 24552,
+        "crc32": "4aae87e9",
+        "sha1": "2002117cb1d4952cf139fe2d438efc15e5d664ec",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

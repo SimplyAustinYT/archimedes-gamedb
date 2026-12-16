@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!StarTrek"
+    ],
+    "dumps": [
+      {
+        "name": "StarTrek (FR) 1.5 (1989)(Alex Hopkins).zip",
+        "format": "zip",
+        "size": 32928,
+        "crc32": "53677459",
+        "sha1": "5abda9e1834b9a02c3fafaf7d0b41acb827c86b5",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

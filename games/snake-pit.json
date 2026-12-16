@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!SnakePit"
+    ],
+    "dumps": [
+      {
+        "name": "SnakePit (FR) 2.00 (1995)(Darren Salt).zip",
+        "format": "zip",
+        "size": 26302,
+        "crc32": "0bdc54bf",
+        "sha1": "79fe4f8e53d08034c5eeeb634228bde09e2df34a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

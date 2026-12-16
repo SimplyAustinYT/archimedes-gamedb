@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!3DBounce"
+    ],
+    "dumps": [
+      {
+        "name": "3D Bat n Ball Demo (FR) (1990)(Peter van der Ploeg).zip",
+        "format": "zip",
+        "size": 4603,
+        "crc32": "7a0622be",
+        "sha1": "14c19c7b4aa3eef432766566363852814100527d",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Marsquake"
+    ],
+    "dumps": [
+      {
+        "name": "Mars Quake (FR) 1.00 (1993)(Paul Taylor).zip",
+        "format": "zip",
+        "size": 256038,
+        "crc32": "2b1fe1ba",
+        "sha1": "65a56cda638c1fa81c3d15c9f14008314736d0fe",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Pyramid"
+    ],
+    "dumps": [
+      {
+        "name": "Sacred Pyramid, The Demo (FR) (1996)(Soft Rock Software).zip",
+        "format": "arcfs",
+        "size": 257485,
+        "crc32": "98d7a1c3",
+        "sha1": "650a1ad29a9e508830821f8fc29fc50d5f97301f",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

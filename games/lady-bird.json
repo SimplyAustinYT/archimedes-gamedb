@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Lady-Bird"
+    ],
+    "dumps": [
+      {
+        "name": "Lady-Bird (FR) ()(SPEMSoft).zip",
+        "format": "spark",
+        "size": 75957,
+        "crc32": "74d98ef2",
+        "sha1": "35b5ce6bde4d314bd5b36fa4b27ffd5981101832",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

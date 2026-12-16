@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Botkiller"
+    ],
+    "dumps": [
+      {
+        "name": "Botkiller (FR) (1998)(Artex Software).zip",
+        "format": "arcfs",
+        "size": 896720,
+        "crc32": "a8a6f740",
+        "sha1": "23f7ebd882ac63b5baee2996c550a02ab430882e",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

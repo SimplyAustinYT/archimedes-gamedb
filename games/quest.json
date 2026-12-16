@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Quest"
+    ],
+    "dumps": [
+      {
+        "name": "Quest (1992)(Matt Lucas).zip",
+        "format": "spark",
+        "size": 55826,
+        "crc32": "b336c654",
+        "sha1": "1a30a1dc269a3e5190632957e1d952c774885ddd",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

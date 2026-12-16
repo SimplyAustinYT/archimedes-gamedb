@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!GryThnder"
+    ],
+    "dumps": [
+      {
+        "name": "Grey Thnder (FR) 1.03 (1994)(Colin McEwan).zip",
+        "format": "zip",
+        "size": 15005,
+        "crc32": "ef47885d",
+        "sha1": "3a125ebbbc7587f1aa4e1831f64d23512c235de5",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

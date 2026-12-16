@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Space Invaders (FR) (1990)(Chris Payne).zip",
+        "format": "zip",
+        "size": 34465,
+        "crc32": "b9ad8676",
+        "sha1": "d70d2df33a4b6dc1d5325d8177898ca44ff437dd",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

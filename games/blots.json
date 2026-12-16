@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Blots"
+    ],
+    "dumps": [
+      {
+        "name": "Blots (FR) (1992)(Martin Bright).zip",
+        "format": "zip",
+        "size": 62517,
+        "crc32": "9b256ec7",
+        "sha1": "6d1a05ad21222e26eb244fa0ca5d059b2f97496f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

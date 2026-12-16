@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!L9"
+    ],
+    "dumps": [
+      {
+        "name": "Level 9 (FR) ()().zip",
+        "format": "spark",
+        "size": 32365,
+        "crc32": "b9eee8a4",
+        "sha1": "de64b0ac2b986db2468f0e0f069c432c5babe8b2",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

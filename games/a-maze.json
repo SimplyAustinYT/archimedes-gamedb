@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!aMaze"
+    ],
+    "dumps": [
+      {
+        "name": "a-Maze (FR) 310.3a (1989)(A B Christie).zip",
+        "format": "zip",
+        "size": 27360,
+        "crc32": "dc4f9609",
+        "sha1": "e6c6f497e35c3d1a0d8292bc1186317b75aed384",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

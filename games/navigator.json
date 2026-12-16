@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Navigator"
+    ],
+    "dumps": [
+      {
+        "name": "Navigator (FR) ()(Mike Williams)(Requires MemAlloc).zip",
+        "format": "spark",
+        "size": 12701,
+        "crc32": "bf387611",
+        "sha1": "381ff0f38b2c80f15bafe6034d352be48d34a589",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc.",
   "sources": [

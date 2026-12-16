@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!3DMaze"
+    ],
+    "dumps": [
+      {
+        "name": "3D-Maze (FR) 1.02 (1993)(Barry Wickett & Archimedes World).zip",
+        "format": "zip",
+        "size": 5689,
+        "crc32": "3a251c98",
+        "sha1": "553256fc017d62766b4d32d5879ef19cd4cfcde3",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!13s"
+    ],
+    "dumps": [
+      {
+        "name": "13s (FR) 1.00 (2010)(Kevin Wells).zip",
+        "format": "zip",
+        "size": 649266,
+        "crc32": "49bc97b4",
+        "sha1": "2da4a7ec9bc2ef514a18692c2fe78edeb538d010",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

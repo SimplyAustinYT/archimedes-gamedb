@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Tet"
+    ],
+    "dumps": [
+      {
+        "name": "Tet (FR) 1.00 ()().zip",
+        "format": "zip",
+        "size": 22164,
+        "crc32": "a351cd34",
+        "sha1": "2c2eea90c37381a686d4944198a9c7c5806f8a54",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Willy"
+    ],
+    "dumps": [
+      {
+        "name": "Jet Set Willy (FR) 1.2 ()(M Edwards).zip",
+        "format": "zip",
+        "size": 85547,
+        "crc32": "d8a6bb34",
+        "sha1": "2980293967fdecce72a75715b8eb82cd1008b7c4",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Last Offence Demo (FR) (1997)(Modus Software).zip",
+        "format": "spark",
+        "size": 3134698,
+        "crc32": "48c68108",
+        "sha1": "b8ac74874f4501a61846d7cc894bab3d979bd0c3",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

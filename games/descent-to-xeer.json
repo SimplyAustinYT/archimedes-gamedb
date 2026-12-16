@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Descent"
+    ],
+    "dumps": [
+      {
+        "name": "Descent to Xeer (FR) (1988)(D J Holden).zip",
+        "format": "zip",
+        "size": 15048,
+        "crc32": "821b752f",
+        "sha1": "afe9f92e8a7b9df7d1e85ebfed25c95d5f1455a8",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Flood"
+    ],
+    "dumps": [
+      {
+        "name": "Flood (FR) 1.0 (1996)(ARM'd & Dangerous).zip",
+        "format": "arcfs",
+        "size": 115274,
+        "crc32": "05a01fe4",
+        "sha1": "ed71b49a7fb8e34ee92f7e8927ea5b5dbfbc43ae",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

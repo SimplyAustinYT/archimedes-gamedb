@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Quadris"
+    ],
+    "dumps": [
+      {
+        "name": "Quadris (FR) 1.1 (1996)(Graham Hick).zip",
+        "format": "spark",
+        "size": 146783,
+        "crc32": "1d092580",
+        "sha1": "7a6654f40a4cafd89ba002347d4d13d7f737b6c5",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

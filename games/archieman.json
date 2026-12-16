@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!ArchieMan"
+    ],
+    "dumps": [
+      {
+        "name": "ArchieMan (FR) 1.00 (1991)(Robert Armes & Mark Syms).zip",
+        "format": "zip",
+        "size": 11598,
+        "crc32": "82deb3da",
+        "sha1": "45f19684b86ad8df76c4e506217d2e4b23e73b86",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

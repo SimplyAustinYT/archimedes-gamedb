@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!SynDemo"
+    ],
+    "dumps": [
+      {
+        "name": "Syndicate+ Demo (FR) 1.03 (1998)(RCI).zip",
+        "format": "zip",
+        "size": 694845,
+        "crc32": "e307b05b",
+        "sha1": "9e2148edbd345d5f18855752415370b40ac34e13",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!ArchiF"
+    ],
+    "dumps": [
+      {
+        "name": "Archi Fighters (FR) 1.66B ()(Cyber Soft).zip",
+        "format": "zip",
+        "size": 151020,
+        "crc32": "849d7c2b",
+        "sha1": "f1d0f3384eedf45bd07a947aab2f4c63f365fc15",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!King"
+    ],
+    "dumps": [
+      {
+        "name": "King (FR) (1991)(Albert Gardner & Dragonrider).zip",
+        "format": "zip",
+        "size": 5771,
+        "crc32": "4b9ee8bb",
+        "sha1": "653896c853fa81d9491672e58586b5337f904aa9",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

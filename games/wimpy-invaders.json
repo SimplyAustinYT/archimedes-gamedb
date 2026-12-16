@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!WimpyInv"
+    ],
+    "dumps": [
+      {
+        "name": "Wimpy Invaders (FR) (1988)(GEM Electronics).zip",
+        "format": "zip",
+        "size": 5742,
+        "crc32": "b40325ca",
+        "sha1": "fee568e6ded4d02574c0c31198926616c3a0a4ca",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

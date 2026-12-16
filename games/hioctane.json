@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!HiOctane"
+    ],
+    "dumps": [
+      {
+        "name": "HiOctane (FR) (1994)(Frank Isidor).zip",
+        "format": "zip",
+        "size": 90271,
+        "crc32": "11c93804",
+        "sha1": "0b890678add5f07e0d9a1419442191bb0e4b88c9",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

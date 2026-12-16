@@ -11,8 +11,20 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!ChaosDemo"
+    ],
+    "dumps": [
+      {
+        "name": "Chaos Engine, The - Demo (FR) ()(RCI).zip",
+        "format": "zip",
+        "size": 1302520,
+        "crc32": "7c76dbc6",
+        "sha1": "cf0e344bd8b167c6cfd723dee13dc32a06284dd6",
+        "source": "Archimedes Archive",
+        "demo": true
+      }
+    ]
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Pest"
+    ],
+    "dumps": [
+      {
+        "name": "Pest Control (FR) (1996)(ARM'd and Dangerous).zip",
+        "format": "zip",
+        "size": 136177,
+        "crc32": "3a65b013",
+        "sha1": "636dc83a459892b5fd399723a5f79bbf0ccffb3f",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

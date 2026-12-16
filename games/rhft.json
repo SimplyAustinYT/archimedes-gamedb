@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "RHFT (FR) 1.00 (1996)(Mike Goarly).zip",
+        "format": "spark",
+        "size": 563063,
+        "crc32": "e0a29cc1",
+        "sha1": "5a223fc4bc85023c8fd18587aaaa9ec5ccebc35d",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

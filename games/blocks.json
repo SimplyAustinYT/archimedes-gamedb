@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Blocks"
+    ],
+    "dumps": [
+      {
+        "name": "Blocks (FR) (1991)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 10764,
+        "crc32": "6692875f",
+        "sha1": "d374158ac46682f7740e14479c6796b1f9dff493",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "crafty (FR) 18.15 (2003)(Stefan Bellon et al).zip",
+        "format": "zip",
+        "size": 310426,
+        "crc32": "c53ea9d6",
+        "sha1": "73b592e469576df57183afe8042c734442a9759e",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

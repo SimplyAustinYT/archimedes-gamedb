@@ -12,7 +12,16 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Enthar7 (Robico).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "701c8e07",
+        "sha1": "621abffd8aad89c79cfaf57ee65a8ee5de2a2e98",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [

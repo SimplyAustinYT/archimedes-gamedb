@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Shove"
+    ],
+    "dumps": [
+      {
+        "name": "Shove (FR) 1.00 (1991)(Mike Williams).zip",
+        "format": "spark",
+        "size": 60359,
+        "crc32": "7b83d8fe",
+        "sha1": "e0b234775c181ef726fa6638a47180795de2c900",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!Battle_Is"
+    ],
+    "dumps": [
+      {
+        "name": "Battle Isle (FR) 0.17 (1995)(Robert R Chasmer & Simon P Forey).zip",
+        "format": "spark",
+        "size": 136996,
+        "crc32": "b997efb8",
+        "sha1": "3fd9d524ad6133cc385e1b89e24aae4f345f64c6",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [

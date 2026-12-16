@@ -11,8 +11,19 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
-    "dumps": []
+    "disc_apps": [
+      "!InvaderII"
+    ],
+    "dumps": [
+      {
+        "name": "Invaders (FR) (1992)(Tim Peugniez).zip",
+        "format": "zip",
+        "size": 561309,
+        "crc32": "c5dbbe9f",
+        "sha1": "a7768790c01420b8abc770d051310c15aa15005a",
+        "source": "Archimedes Archive"
+      }
+    ]
   },
   "notes": "Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [
