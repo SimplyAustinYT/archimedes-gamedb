@@ -14,7 +14,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Heretic 1.3 (1999)(R-Comp Interactive).zip",
@@ -23,5 +23,8 @@
   ],
   "status": "unverified",
   "year": 1999,
-  "publisher": "R-Comp Interactive"
+  "publisher": "R-Comp Interactive",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

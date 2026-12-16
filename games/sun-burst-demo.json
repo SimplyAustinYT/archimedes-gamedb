@@ -23,5 +23,8 @@
   ],
   "status": "unverified",
   "year": 1998,
-  "publisher": "VOTI"
+  "publisher": "VOTI",
+  "requires": {
+    "riscos": "3+"
+  }
 }
