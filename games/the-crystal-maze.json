@@ -48,6 +48,16 @@
         "mame": "crysmaze",
         "disc": 1,
         "status": "baddump"
+      },
+      {
+        "name": "Crystal Maze, The (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2dd96e66",
+        "sha1": "f0f1190d00f55f6b491efcfd5db24d546f56d49e",
+        "source": "No-Intro",
+        "disc": 1,
+        "demo": true
       }
     ]
   },
@@ -68,6 +78,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

@@ -31,7 +31,35 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Cyborg (United Kingdom) (v1.01) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 412024,
+        "crc32": "8039079d",
+        "sha1": "7d4900a1c3f6331abbd176947ea158af862f0b33",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Cyborg (United Kingdom) (v1.01) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 620858,
+        "crc32": "aa45116f",
+        "sha1": "cfea220c5fcff8c064821e0cd12abbc77147d4b9",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Cyborg (United Kingdom) (v1.01) (Disk 3).jfd",
+        "format": "jfd",
+        "size": 674152,
+        "crc32": "7c60b820",
+        "sha1": "6a3dd1055bb9ab560c1d92f5107c7fb2f6486b0c",
+        "source": "No-Intro",
+        "disc": 3
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the sight (push it to the edge to scroll), A fires the selected weapon, X steps through the weapons you've collected, B turns the tractor beam on or off (with it on, A picks things up instead of firing).",
   "sources": [
@@ -46,6 +74,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

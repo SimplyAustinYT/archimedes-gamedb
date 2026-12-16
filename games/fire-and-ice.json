@@ -56,6 +56,24 @@
         "source": "MAME",
         "mame": "fireice",
         "disc": 2
+      },
+      {
+        "name": "Fire & Ice (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 271482,
+        "crc32": "5bfec338",
+        "sha1": "8463452f4ee4e867762aca425c58eaf6127befa3",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Fire & Ice (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 620181,
+        "crc32": "70121bd9",
+        "sha1": "0838b3ea28fde1d2ec44971b4a64d8c65589b5ff",
+        "source": "No-Intro",
+        "disc": 2
       }
     ]
   },
@@ -76,6 +94,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

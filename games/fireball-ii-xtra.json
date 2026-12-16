@@ -32,6 +32,15 @@
         "source": "MAME",
         "mame": "firebal2e",
         "disc": 1
+      },
+      {
+        "name": "Fireball II (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 374132,
+        "crc32": "77d11829",
+        "sha1": "d4b84e9e83c47c44cb92167845d43f6cbaee8461",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -44,6 +53,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

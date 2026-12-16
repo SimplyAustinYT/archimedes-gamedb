@@ -1,0 +1,48 @@
+{
+  "id": "mirror-image-and-merp",
+  "title": "Mirror Image and Merp",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Mirror Image and Merp (United Kingdom) (Disk 1 - Mirror Image).jfd",
+        "format": "jfd",
+        "size": 599042,
+        "crc32": "65d3cb87",
+        "sha1": "1004668e56eaaa833d523c45dc1762fd661d9d2d",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Mirror Image and Merp (United Kingdom) (Disk 2 - Merp).jfd",
+        "format": "jfd",
+        "size": 529102,
+        "crc32": "0f1fd54a",
+        "sha1": "fe1f782455c72a3fb1ecf12253cd4713ded14646",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "No-Intro / TOSEC Archimedes disc lists: Mirror Image and Merp",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
+    }
+  ],
+  "status": "unverified"
+}

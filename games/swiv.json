@@ -56,6 +56,24 @@
         "source": "MAME",
         "mame": "swiv",
         "disc": 1
+      },
+      {
+        "name": "S.W.I.V. (United Kingdom) (BUZZ Version).jfd",
+        "format": "jfd",
+        "size": 672491,
+        "crc32": "df8ced1e",
+        "sha1": "ee4a59a1831f0b33499d7f887ffdf28a52c9368e",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "S.W.I.V. (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 675095,
+        "crc32": "d8b2702f",
+        "sha1": "ac0d99254b117c24d78c45af59142e38401ded82",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -80,6 +98,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

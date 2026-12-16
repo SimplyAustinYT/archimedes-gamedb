@@ -12,13 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Giant Killer (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 26631,
+        "crc32": "be045fbe",
+        "sha1": "93fb012bb50d5d4558666714f337ee2b392f1ecd",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Giant Killer",
       "url": "https://gamesdb.launchbox-app.com/games/details/80017-giant-killer"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

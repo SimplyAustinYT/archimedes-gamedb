@@ -40,6 +40,15 @@
         "source": "MAME",
         "mame": "guile",
         "disc": 1
+      },
+      {
+        "name": "Guile (United Kingdom) (1600K).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "02b2ba66",
+        "sha1": "62c091132b60974c942a0b11f37b59512cbc3812",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -51,6 +60,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "boot": {

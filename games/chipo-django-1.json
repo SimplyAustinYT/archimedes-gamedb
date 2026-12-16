@@ -13,13 +13,27 @@
   "pad": {},
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chipo Django 1 (2022-01-17)(Bitshifters - Rabenauge).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a7189fe3",
+        "sha1": "15724b9946ef17d4ba2b416a02a1980e79fcc7eb",
+        "source": "TOSEC",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A demoscene music disk. It needs the A5000 to run; the standard controls are fine.",
   "sources": [
     {
       "what": "Player report: needs the A5000, controls fine",
       "url": ""
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "tested"

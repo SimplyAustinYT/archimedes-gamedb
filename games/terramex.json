@@ -116,6 +116,24 @@
         "source": "MAME",
         "mame": "terramexa",
         "disc": 1
+      },
+      {
+        "name": "Terramex (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 140033,
+        "crc32": "c846269c",
+        "sha1": "97e5341ef1bb7eaebf7b409e0ce688e2c1617412",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Terramex (1988)(Grand Slam)[b].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "08d5f4a9",
+        "sha1": "c1e62d3846c9c61075226782cd209aa57c1d473d",
+        "source": "TOSEC",
+        "disc": 1
       }
     ]
   },
@@ -132,6 +150,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

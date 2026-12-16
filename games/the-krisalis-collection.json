@@ -12,13 +12,54 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Krisalis Collection, The (United Kingdom) (Disk 1 - Mad Professor Mariarti - BUZZ Version).jfd",
+        "format": "jfd",
+        "size": 403043,
+        "crc32": "0e37e124",
+        "sha1": "58982cfa228aa5df4efc0a6b58592d70e98d9a2b",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Krisalis Collection, The (United Kingdom) (Disk 2 - Pipe Mania).jfd",
+        "format": "jfd",
+        "size": 320174,
+        "crc32": "1bf33501",
+        "sha1": "7479c965527621cd470291d4813d8b0ef133002f",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Krisalis Collection, The (United Kingdom) (Disk 3 - Revelation! - BUZZ Version).jfd",
+        "format": "jfd",
+        "size": 213832,
+        "crc32": "92f309aa",
+        "sha1": "d39632935e54acec840878de56bc4326f9148da5",
+        "source": "No-Intro",
+        "disc": 3
+      },
+      {
+        "name": "Krisalis Collection, The (United Kingdom) (Disk 4 - Terramex).jfd",
+        "format": "jfd",
+        "size": 203713,
+        "crc32": "8877b886",
+        "sha1": "973a4ca8041b56bc2ed8cf24bc73640765271720",
+        "source": "No-Intro",
+        "disc": 4
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs.",
   "sources": [
     {
       "what": "LaunchBox Games Database: The Krisalis Collection",
       "url": "https://gamesdb.launchbox-app.com/games/details/80449-the-krisalis-collection"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

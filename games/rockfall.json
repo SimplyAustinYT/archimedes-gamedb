@@ -35,7 +35,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Rockfall (France).jfd",
+        "format": "jfd",
+        "size": 437578,
+        "crc32": "764566a0",
+        "sha1": "ab1f903b209458bc2d8a74965d87a7bf599c043b",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
   "sources": [
@@ -50,6 +60,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

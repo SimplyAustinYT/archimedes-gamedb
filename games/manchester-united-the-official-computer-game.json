@@ -35,7 +35,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Manchester United (United Kingdom) (v2.01) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 386651,
+        "crc32": "be1484d0",
+        "sha1": "ff9e8a87768787e43a8629f67652b5cbc36077a4",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Manchester United (United Kingdom) (v2.01) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 343279,
+        "crc32": "1e8f99df",
+        "sha1": "4cb9018e0b7691f7f9d4cd9db7115ead5dfbefdc",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: Disk Options, football with ?, DEFINE KEYS FOR JOYSTICK, M to enable. This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
   "sources": [
@@ -50,6 +69,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

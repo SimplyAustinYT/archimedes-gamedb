@@ -92,7 +92,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "WolfPack (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 163954,
+        "crc32": "62db91a4",
+        "sha1": "d712253f230419ddc2d7686c63c165b16c808769",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "WolfPack (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 210621,
+        "crc32": "0efa024e",
+        "sha1": "7485a210ba80088c44a7fa6fde9323df0df7fded",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
   },
   "notes": "A Flight Sim Toolkit game, flown with the cursor keys (Ctrl-K): the left stick or d-pad rolls and pitches (push to dive). RT fires the cannon, A the selected weapon, X picks a weapon, B locks a target. RB/LB throttle up and down, LT the air brakes, Y the landing gear, clicking the left stick the autostabiliser. Start pauses. Ctrl-M flies with the mouse instead; the engine (E), wheel brakes (W), views (keypad) and the rest are on the on-screen keyboard.",
   "sources": [
@@ -107,6 +126,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2+",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

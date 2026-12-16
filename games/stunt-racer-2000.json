@@ -87,6 +87,15 @@
         "source": "MAME",
         "mame": "stuntr2kx",
         "disc": 1
+      },
+      {
+        "name": "Stunt Racer (19xx)(-)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "5434dea2",
+        "sha1": "e72e65babcd3db339fea0391aa6cad3c70ee2f60",
+        "source": "TOSEC",
+        "disc": 2
       }
     ]
   },
@@ -111,6 +120,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

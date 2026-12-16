@@ -13,13 +13,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Gags (2001)(Wocki)(DE).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "578e8228",
+        "sha1": "723dfde37abbbdcebf696eac74871ae1e788f4ca",
+        "source": "TOSEC",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The disc holds a single program called Gags with no application around it; Archimedes' Box runs it directly.",
   "sources": [
     {
       "what": "Player report: the disc opens as a folder holding Gags",
       "url": ""
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified"

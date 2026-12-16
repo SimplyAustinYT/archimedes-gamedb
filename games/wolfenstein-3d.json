@@ -134,6 +134,33 @@
         "source": "MAME",
         "mame": "wolf3d",
         "disc": 3
+      },
+      {
+        "name": "Wolfenstein 3D (Europe) (Disk 1) [b].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "97fc0c5d",
+        "sha1": "a6502faf15ddb4acaed2ca859cedc1225e7fa762",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Wolfenstein 3D (Europe) (Disk 2) [b].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "6d700df9",
+        "sha1": "81bfd4ab92c538f5b15ad64bba625aac2ffb243d",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Wolfenstein 3D (Europe) (Disk 3) [b].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "9147da43",
+        "sha1": "39318695b6e64c9d7270f2b6d8213a7d4b0b0c43",
+        "source": "No-Intro",
+        "disc": 3
       }
     ]
   },
@@ -154,6 +181,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

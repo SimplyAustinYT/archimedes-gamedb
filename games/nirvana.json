@@ -13,13 +13,27 @@
   "fast_load": "off",
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Nirvana (1992-09)(Bytepool Produxions)(DE)(en).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e83fdbf1",
+        "sha1": "62f5619de90668a9a0b936a1d58ab75d9f3a9a0e",
+        "source": "TOSEC",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A music demo: nothing to control. Fast loading is off so the music and effects play at the right speed.",
   "sources": [
     {
       "what": "Player report: a music demo, needs no fast loading",
       "url": ""
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "tested"

@@ -12,7 +12,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Bambuzle (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7a7ce25c",
+        "sha1": "829a018623c88d237c43c5ea83e68dd87f9e5071",
+        "source": "No-Intro",
+        "disc": 1,
+        "demo": true
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
@@ -23,6 +34,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

@@ -12,13 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Plague Planet (United Kingdom) (v2.1).jfd",
+        "format": "jfd",
+        "size": 92442,
+        "crc32": "8f4e2c99",
+        "sha1": "8111458e823b41fbc5545fff8d547df028d3a679",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Plague Planet (1988)(Philip Hawthorne & Alpine Software).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

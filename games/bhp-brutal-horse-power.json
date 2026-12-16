@@ -12,13 +12,45 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Brutal Horse Power (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 695707,
+        "crc32": "5152feeb",
+        "sha1": "c2c8cb19a1a35c58a179c1648b685367ef86d4bd",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Brutal Horse Power (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 1541319,
+        "crc32": "9b01abd1",
+        "sha1": "3169c5e035f41e4f3244db2c14ed9adf61489dc1",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Brutal Horse Power (United Kingdom) (Disk 3).jfd",
+        "format": "jfd",
+        "size": 1354126,
+        "crc32": "ac618ecc",
+        "sha1": "ab48288cdc69608eb047741c32f00fb70604dba4",
+        "source": "No-Intro",
+        "disc": 3
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: BHP: Brutal Horse Power",
       "url": "https://gamesdb.launchbox-app.com/games/details/79857-bhp-brutal-horse-power"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

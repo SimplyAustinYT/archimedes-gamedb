@@ -25,6 +25,24 @@
         "source": "MAME",
         "mame": "premmngr",
         "disc": 1
+      },
+      {
+        "name": "Premier Manager (United Kingdom) (v1.06).jfd",
+        "format": "jfd",
+        "size": 485468,
+        "crc32": "94eb87a2",
+        "sha1": "431f9781a9ea013dc04465f0cfafd5afd27d93dc",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Premier Manager (United Kingdom) (v1.08) (SA Version).jfd",
+        "format": "jfd",
+        "size": 539509,
+        "crc32": "9ca21d4f",
+        "sha1": "2b70617df5bee6509dcb9bd355666377a17d93bd",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -41,6 +59,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

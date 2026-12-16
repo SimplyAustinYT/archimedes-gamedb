@@ -55,7 +55,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Blaston (France).jfd",
+        "format": "jfd",
+        "size": 179026,
+        "crc32": "ca6d4e06",
+        "sha1": "fac982710fda89ece3292fb2dbe8d7604a0004f4",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the keys: the d-pad or left stick moves, A or RT fires, B selects a bonus, Start begins a game. Shoot a bonus only once; its colour matters. Each level has three minutes. The game also reads the RTFM joystick directly (the bonus is still chosen with Space).",
   "sources": [
@@ -70,6 +80,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

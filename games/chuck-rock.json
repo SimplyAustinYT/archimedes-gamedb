@@ -73,6 +73,33 @@
         "source": "MAME",
         "mame": "chuckrck",
         "disc": 2
+      },
+      {
+        "name": "Chuck Rock (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 542129,
+        "crc32": "2f22a5ca",
+        "sha1": "38d10e49d23f72fba616ece8ed22b00d8866c44e",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Chuck Rock (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 674295,
+        "crc32": "57c64367",
+        "sha1": "ad7f3b864feaf2ad714fec5bea8cf28f480ae479",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Chuck Rock (United Kingdom) (SA Version).jfd",
+        "format": "jfd",
+        "size": 1381961,
+        "crc32": "664639c4",
+        "sha1": "871bc5d66230edd6a92a81e8050e41f200cf286f",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -85,6 +112,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

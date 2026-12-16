@@ -56,6 +56,24 @@
         "source": "MAME",
         "mame": "jponda",
         "disc": 1
+      },
+      {
+        "name": "James Pond (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 632089,
+        "crc32": "45ae63c3",
+        "sha1": "a7ccee85d708a2614ffb4e63c8f6916a208553fd",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "James Pond (United Kingdom) (SA Version).jfd",
+        "format": "jfd",
+        "size": 838879,
+        "crc32": "c8fafcde",
+        "sha1": "7bd929272792ab463e6bc9d0eaf6a87371bb3b76",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -80,6 +98,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "tested",

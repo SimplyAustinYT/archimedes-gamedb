@@ -12,13 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Redshift (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 470378,
+        "crc32": "5dc50866",
+        "sha1": "1bb1b7a0651e3f5565823e60a6666cd42bd9b1fa",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Redshift",
       "url": "https://gamesdb.launchbox-app.com/games/details/82860-redshift"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

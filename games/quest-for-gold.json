@@ -36,7 +36,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Quest for Gold (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 346008,
+        "crc32": "cafd550a",
+        "sha1": "3c519c4ebbae60543e45881df36782aacb37c931",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Quest for Gold (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 331343,
+        "crc32": "031b44c0",
+        "sha1": "bfcd11a5e1bd2e6ad4619a8ddb1ad1c96492a19e",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
   "sources": [
@@ -51,6 +70,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

@@ -1,0 +1,41 @@
+{
+  "id": "clockwise",
+  "title": "Clockwise",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Clockwise v2.31 (1992)(Greygum Software)(AU).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "95b97083",
+        "sha1": "221954319f9239dfae154d79a739530fbff09c2f",
+        "source": "TOSEC",
+        "disc": 1
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "No-Intro / TOSEC Archimedes disc lists: Clockwise",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
+    }
+  ],
+  "status": "unverified",
+  "year": 1992,
+  "publisher": "Greygum Software"
+}

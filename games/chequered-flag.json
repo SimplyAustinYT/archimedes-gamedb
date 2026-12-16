@@ -66,7 +66,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chequered Flag (United Kingdom) (Risc OS 3 Version).jfd",
+        "format": "jfd",
+        "size": 444510,
+        "crc32": "4064594c",
+        "sha1": "0613e6aa989073a9ffd7bb79679a62d8f9cb90e7",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Driven with the mouse: the left stick steers and springs back to the middle, RT (or A) accelerates and LT (or B) brakes. With the manual gearbox, RB changes up and LB down. X restarts the engine after a crash, hold Y while accelerating to reverse. Start pauses. Escape (back to the selection screen) is on no button. The steering sensitivity can be changed in the game's settings.",
   "sources": [
@@ -81,6 +91,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

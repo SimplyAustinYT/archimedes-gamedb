@@ -59,6 +59,15 @@
         "source": "MAME",
         "mame": "bobbyblk",
         "disc": 1
+      },
+      {
+        "name": "Bobby Blockhead vs The Dark Planet (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 244897,
+        "crc32": "cd437999",
+        "sha1": "ab14b31361ac83492e8f6f014ff82477e1d5fcd6",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -75,6 +84,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

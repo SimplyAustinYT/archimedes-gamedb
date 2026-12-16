@@ -35,7 +35,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Aleph One PC Software v1.00 (1992-12-01)(Aleph One).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8f358b48",
+        "sha1": "db9acba8c326cb373e1814b8ffbad76973956e97",
+        "source": "TOSEC",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Desktop software for Aleph One's 386/486 PC card, a hardware card that ran MS-DOS and Windows 3.1 PC software in a RISC OS window. Archimedes' Box fits the emulated card automatically. To actually run a PC it needs a DOS partition and MS-DOS (not supplied), set up with the software's !PCConfig as the Aleph One manual describes. The left stick moves the pointer. A is Select, B is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return, Start is Space and R3 is Escape. Press Back for the on-screen keyboard.",
   "sources": [
@@ -46,6 +56,10 @@
     {
       "what": "Arculator emulates the Aleph One PC Card (podules/pccard)",
       "url": ""
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

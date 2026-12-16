@@ -16,7 +16,35 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Emotions - Search for Humanity (United Kingdom) (v1.11) (Disk 1 - Installation Disc One).jfd",
+        "format": "jfd",
+        "size": 1257426,
+        "crc32": "b5144cb3",
+        "sha1": "39f705de252c3a6321c26cf1ce3c99504a8c13c1",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Emotions - Search for Humanity (United Kingdom) (v1.11) (Disk 2 - Installation Disc Two).jfd",
+        "format": "jfd",
+        "size": 1588673,
+        "crc32": "3acf0c45",
+        "sha1": "7ee9bd2f2ed0330e97e2d98bb4c189e24541ed43",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Emotions - Search for Humanity (United Kingdom) (v1.11) (Disk 3 - Installation Disc Three).jfd",
+        "format": "jfd",
+        "size": 1501164,
+        "crc32": "502263a4",
+        "sha1": "b72a59a6bb62f92948fcf6c4a62663e78d0be926",
+        "source": "No-Intro",
+        "disc": 3
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Needs more memory than the A3000 has, so it runs on the A5000 (4MB). Not checked yet.",
   "sources": [
@@ -27,6 +55,10 @@
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

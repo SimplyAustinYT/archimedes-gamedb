@@ -15,13 +15,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Diggers (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ce75689f",
+        "sha1": "44e71d71d0b88a5b9f71c1ff0ccaa1c329e68276",
+        "source": "No-Intro",
+        "disc": 1,
+        "demo": true
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

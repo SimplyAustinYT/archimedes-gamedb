@@ -47,6 +47,15 @@
         "source": "MAME",
         "mame": "allinbox",
         "disc": 1
+      },
+      {
+        "name": "All-In Boxing (1994)(Archimedes World)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "48d74d8b",
+        "sha1": "38fcf7b7c1a0b55cab74610c915cde03ad7069f3",
+        "source": "TOSEC",
+        "disc": 1
       }
     ]
   },
@@ -59,6 +68,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

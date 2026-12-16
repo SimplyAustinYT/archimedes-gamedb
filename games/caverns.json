@@ -22,6 +22,15 @@
         "source": "MAME",
         "mame": "caverns",
         "disc": 1
+      },
+      {
+        "name": "Caverns (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 110131,
+        "crc32": "da580208",
+        "sha1": "090278741a1fd4f28f41c9ed769f6af259d3e347",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -34,6 +43,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

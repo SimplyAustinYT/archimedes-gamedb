@@ -56,6 +56,15 @@
         "source": "MAME",
         "mame": "conquer",
         "disc": 1
+      },
+      {
+        "name": "Conqueror (Europe).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d4935557",
+        "sha1": "c7a67d2f7b6095581ba3e19139e5f539c7b89109",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -80,6 +89,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

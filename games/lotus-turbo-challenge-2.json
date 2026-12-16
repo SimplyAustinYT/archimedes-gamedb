@@ -92,6 +92,24 @@
         "source": "MAME",
         "mame": "lotustc2",
         "disc": 2
+      },
+      {
+        "name": "Lotus Turbo Challenge 2 (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 599729,
+        "crc32": "f6f1729a",
+        "sha1": "4dfeb0c185f6342e1c3725c92b55b97f9a46718c",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Lotus Turbo Challenge 2 (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 601555,
+        "crc32": "3e78eaf4",
+        "sha1": "ad07b4a9ab494153e3246476372b02b1d3701a17",
+        "source": "No-Intro",
+        "disc": 2
       }
     ]
   },
@@ -112,6 +130,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

@@ -32,6 +32,15 @@
         "source": "MAME",
         "mame": "talismana",
         "disc": 1
+      },
+      {
+        "name": "Talisman (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 84042,
+        "crc32": "2565a8f9",
+        "sha1": "f11baba32d2062b88fbedc2e108288f6f5d3b680",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -44,6 +53,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

@@ -8,7 +8,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Adventure Collection, The (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 287384,
+        "crc32": "aeab2fdb",
+        "sha1": "622143bfdb56f34692019c45b5404a924533c63f",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Adventure Collection, The (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 228236,
+        "crc32": "e00a2df3",
+        "sha1": "596709cbb21857c37b0ac8cc4254ee012c128af3",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
   },
   "sources": [
     {
@@ -18,6 +37,10 @@
     {
       "what": "Centre for Computing History: The Adventure Collection (Plague Planet, Cops, Kidnapping)",
       "url": "https://computinghistory.org.uk/det/21976/The Adventure Collection"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "pad": {

@@ -12,13 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Bug Hunter 2 v3.22 (1990)(Minerva)[h].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c1df774f",
+        "sha1": "9b65347ce1445f6c1fcafe2cf3b7fe25c2d9d7bf",
+        "source": "TOSEC",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bug Hunter 2 V3.22 (1990)(Minerva)[h].adf",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

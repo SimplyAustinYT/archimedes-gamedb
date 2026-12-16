@@ -1,0 +1,114 @@
+{
+  "id": "alone-in-the-dark",
+  "title": "Alone in the Dark",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Alone in the Dark (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 736122,
+        "crc32": "29599354",
+        "sha1": "b483ff99d2f7d08cbce1e1fef67c32977b3f1122",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Alone in the Dark (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 790170,
+        "crc32": "9f9f9823",
+        "sha1": "f212558f46576d119518c560a20f4f70b7f20e94",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Alone in the Dark (United Kingdom) (Disk 3).jfd",
+        "format": "jfd",
+        "size": 803753,
+        "crc32": "909552c4",
+        "sha1": "7ab6e9ce047f5e4d8a44bb9ec9d5eb9c0deb4dc6",
+        "source": "No-Intro",
+        "disc": 3
+      },
+      {
+        "name": "Alone in the Dark (United Kingdom) (Disk 4).jfd",
+        "format": "jfd",
+        "size": 807722,
+        "crc32": "ed6974fc",
+        "sha1": "3030725b55c724ba71d2c4cbe2225f176ec6e80f",
+        "source": "No-Intro",
+        "disc": 4
+      },
+      {
+        "name": "Alone in the Dark (United Kingdom) (Disk 5).jfd",
+        "format": "jfd",
+        "size": 742732,
+        "crc32": "a2210b55",
+        "sha1": "cac0c40f8c5672d24056bb89cf8608e4356fbc6f",
+        "source": "No-Intro",
+        "disc": 5
+      },
+      {
+        "name": "Alone in the Dark (United Kingdom) (Disk 6).jfd",
+        "format": "jfd",
+        "size": 727196,
+        "crc32": "c2ac34a5",
+        "sha1": "d58e303b58646026196d32ed5073646ca9cf1803",
+        "source": "No-Intro",
+        "disc": 6
+      },
+      {
+        "name": "Alone in the Dark (United Kingdom) (Disk 7).jfd",
+        "format": "jfd",
+        "size": 691592,
+        "crc32": "5fd33741",
+        "sha1": "bf2fe4e8fad3937049e57d0ff7a56329d13c8d5d",
+        "source": "No-Intro",
+        "disc": 7
+      },
+      {
+        "name": "Alone in the Dark (United Kingdom) (Disk 8).jfd",
+        "format": "jfd",
+        "size": 59634,
+        "crc32": "c4e8566e",
+        "sha1": "0f43bc11f770192fbb117fbbfc23acd8570267d3",
+        "source": "No-Intro",
+        "disc": 8
+      },
+      {
+        "name": "Alone in the Dark (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "d8d9ae66",
+        "sha1": "cd0da67aee1c26f2fbd231edb84614e01de2fa4c",
+        "source": "No-Intro",
+        "disc": 1,
+        "demo": true
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "No-Intro / TOSEC Archimedes disc lists: Alone in the Dark",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
+    }
+  ],
+  "status": "unverified",
+  "year": 1995,
+  "publisher": "Krisalis Software"
+}

@@ -56,6 +56,24 @@
         "source": "MAME",
         "mame": "sensoccr",
         "disc": 2
+      },
+      {
+        "name": "Sensible Soccer (United Kingdom) (v1.1) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 223999,
+        "crc32": "f26ba90b",
+        "sha1": "53bac5fd2b940a399fbf163363a2920c3cd225e2",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Sensible Soccer (United Kingdom) (v1.1) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 446826,
+        "crc32": "7bd3e9e7",
+        "sha1": "493b0ba31b1ebcc0f9e807297eb54eb23bce5fca",
+        "source": "No-Intro",
+        "disc": 2
       }
     ]
   },
@@ -72,6 +90,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

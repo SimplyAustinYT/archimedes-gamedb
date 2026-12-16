@@ -22,6 +22,15 @@
         "source": "MAME",
         "mame": "minotaur",
         "disc": 1
+      },
+      {
+        "name": "Minotaur (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 36203,
+        "crc32": "48bc1e6a",
+        "sha1": "60a83b38ec52abf7b57c1d438be49a4c4e89fcc5",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -34,6 +43,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

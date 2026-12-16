@@ -12,13 +12,36 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Flying High (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 1107730,
+        "crc32": "519ef228",
+        "sha1": "bc05319838a93356127a96a1279fe58ce35bd434",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Flying High (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 1292083,
+        "crc32": "7fe185ae",
+        "sha1": "817ab2f5b8e799b4653364ef160e89debd168bef",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Flying High",
       "url": "https://gamesdb.launchbox-app.com/games/details/79817-flying-high"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

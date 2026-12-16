@@ -94,6 +94,16 @@
         "source": "MAME",
         "mame": "starf3kd",
         "disc": 1
+      },
+      {
+        "name": "Star Fighter 3000 (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fa5cad28",
+        "sha1": "02a548106287f0ea662fe404cb2fcdc7f14089dd",
+        "source": "No-Intro",
+        "disc": 1,
+        "demo": true
       }
     ]
   },
@@ -114,6 +124,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "tested",

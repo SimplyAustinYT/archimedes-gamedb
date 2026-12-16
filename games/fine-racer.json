@@ -59,7 +59,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Fine Racer (France).jfd",
+        "format": "jfd",
+        "size": 222809,
+        "crc32": "146e4da9",
+        "sha1": "515ed18e46067e6a3b3750ad08e81efc1977265c",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the keys: the d-pad or left stick turns the car, up, RT or A accelerates, B drops a bomb, X or RB is the turbo. Start (Space) starts the race. The game also has an RTFM joystick mode (R switches between joystick and keyboard; the joystick's fire drops bombs, turbo stays on Space). Continue Play costs 500 credits.",
   "sources": [
@@ -78,6 +88,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

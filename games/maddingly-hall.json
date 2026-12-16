@@ -12,13 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Maddingly Hall (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 108227,
+        "crc32": "ed68fd2e",
+        "sha1": "2ca800926c264b11d4716fb634601f6e7fa8b922",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Maddingly Hall",
       "url": "https://gamesdb.launchbox-app.com/games/details/82901-maddingly-hall"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

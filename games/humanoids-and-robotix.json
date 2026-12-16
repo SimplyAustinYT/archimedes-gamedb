@@ -67,7 +67,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Humanoids and Robotix (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 164484,
+        "crc32": "53cce5ac",
+        "sha1": "eb4aedf32361a570ba143f9da6455af82d436bb1",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Two games. Humanoids (Defender style): the d-pad or left stick climbs and dives, left or right (or X) reverses, RT or B thrusts, A fires, Start begins. Robotix moves with the mouse and fires with the cursor keys: the right stick fires in its direction; for moving, choose a right-stick mouse in the in-game menu. The smart bomb key didn't survive in the scan; R redefines the keys. Escape quits.",
   "sources": [
@@ -78,6 +88,10 @@
     {
       "what": "LaunchBox Games Database: Humanoids and Robotix",
       "url": "https://gamesdb.launchbox-app.com/games/details/80022-humanoids-and-robotix"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

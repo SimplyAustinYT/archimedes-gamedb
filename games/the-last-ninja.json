@@ -71,6 +71,16 @@
         "source": "MAME",
         "mame": "lastninjac",
         "disc": 1
+      },
+      {
+        "name": "Last Ninja, The (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d33458b5",
+        "sha1": "c8ddee99f42b1e54954a21095313b0c2924afe0c",
+        "source": "No-Intro",
+        "disc": 1,
+        "demo": true
       }
     ]
   },
@@ -87,6 +97,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "tested",

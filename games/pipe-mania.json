@@ -77,6 +77,15 @@
         "source": "MAME",
         "mame": "pipmania",
         "disc": 1
+      },
+      {
+        "name": "Pipe Mania (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 321582,
+        "crc32": "8ae71a11",
+        "sha1": "1f6ac34a030aeb956d9517cbad3e34602d145596",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -89,6 +98,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

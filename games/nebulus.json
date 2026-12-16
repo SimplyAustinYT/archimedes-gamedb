@@ -42,6 +42,15 @@
         "source": "MAME",
         "mame": "nebulus",
         "disc": 1
+      },
+      {
+        "name": "Nebulus (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 253974,
+        "crc32": "ff39409e",
+        "sha1": "7d43c3adc0dfb7d7005c5628cdc3c7214090d702",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -58,6 +67,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

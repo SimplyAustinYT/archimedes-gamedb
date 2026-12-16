@@ -36,7 +36,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Hoverbod (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 68288,
+        "crc32": "02743cf1",
+        "sha1": "e42da1b2e1251810fd35ea58e121663814de981a",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick rolls Hoverbod left and right; up or A hovers (watch the hover meter at the top left). B or RT fires, but only while the gun icon is lit. Green blastable blocks can only be blown up from the side the icons show.",
   "sources": [
@@ -51,6 +61,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

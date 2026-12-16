@@ -40,6 +40,33 @@
         "source": "MAME",
         "mame": "lemmingsa",
         "disc": 1
+      },
+      {
+        "name": "Lemmings (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 560615,
+        "crc32": "4c75f9a0",
+        "sha1": "0b0d5332bf4abb5bd2ca5c37e802f5aa942a3aa6",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Lemmings (United Kingdom) (RPC Version).jfd",
+        "format": "jfd",
+        "size": 625465,
+        "crc32": "c4d35b0e",
+        "sha1": "8fa065cd44c9d2b298088f53585f2b9a2faf04e5",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Lemmings (Europe) (Alt 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "efab55c9",
+        "sha1": "f5892ed264bc1a36467798d8e54ce138bf3ac490",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -56,6 +83,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

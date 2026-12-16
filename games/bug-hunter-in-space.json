@@ -22,6 +22,15 @@
         "source": "MAME",
         "mame": "bughunt2",
         "disc": 1
+      },
+      {
+        "name": "Bug Hunter in Space (United Kingdom) (v1.10).jfd",
+        "format": "jfd",
+        "size": 207822,
+        "crc32": "6398832f",
+        "sha1": "62e2174ef45fe59e281bcf834c0dd77ebbd142b5",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -34,6 +43,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

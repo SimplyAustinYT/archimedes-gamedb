@@ -74,6 +74,24 @@
         "source": "MAME",
         "mame": "spheresa",
         "disc": 1
+      },
+      {
+        "name": "Spheres of Chaos (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 244895,
+        "crc32": "3fb93200",
+        "sha1": "e911a7b6671f1ae3889699f4ffd67d7d380cafa0",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Spheres of Chaos (1993)(Black, Matt - McLeod, Iain)[a2].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "24683c11",
+        "sha1": "afbab8e7d2512c0d8f217f016ed8aabc53342689",
+        "source": "TOSEC",
+        "disc": 1
       }
     ]
   },
@@ -86,6 +104,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

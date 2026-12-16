@@ -113,6 +113,16 @@
         "source": "MAME",
         "mame": "chokawym",
         "disc": 1
+      },
+      {
+        "name": "Chocks Away - Extra Missions (United Kingdom) (Demo) (BBC User Exclusive).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b395ba19",
+        "sha1": "9da357d456122fbfc78dff53165e828526815216",
+        "source": "No-Intro",
+        "disc": 1,
+        "demo": true
       }
     ]
   },
@@ -129,6 +139,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

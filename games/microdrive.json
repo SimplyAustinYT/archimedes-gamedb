@@ -31,7 +31,35 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "MicroDrive (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 234896,
+        "crc32": "e292bc1a",
+        "sha1": "dc11f6d8ff7f9c2d8217f72e3b640a77c2bcec84",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "MicroDrive (United Kingdom) (World Edition) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 237568,
+        "crc32": "e78e0f76",
+        "sha1": "368d9c69f37e53810258a154ea06bda0df1f9daf",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "MicroDrive (United Kingdom) (World Edition) (Disk 2 - Courses).jfd",
+        "format": "jfd",
+        "size": 179721,
+        "crc32": "a51bf0a4",
+        "sha1": "9945604eaa8631f5f97b7afb2ff39057433e0a4b",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Golf with the mouse: move the left stick up or down to pick a club and press A, left or right to line up, then three presses of A: start the backswing, start the downswing, and release halfway down for a straight shot (early hooks, late slices). X goes back a stage, B shows the hole plan. Player names are typed with the on-screen keyboard.",
   "sources": [
@@ -42,6 +70,10 @@
     {
       "what": "Archimedes Archive game list: MicroDrive (1990)(CIS).adf",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

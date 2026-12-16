@@ -21,6 +21,15 @@
         "source": "MAME",
         "mame": "hamsters",
         "disc": 1
+      },
+      {
+        "name": "Hamsters (United Kingdom) (v1.10).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "5e2b405e",
+        "sha1": "d9563ef272d14d397a522c8d0ad18a0bbfeb83ed",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -33,6 +42,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

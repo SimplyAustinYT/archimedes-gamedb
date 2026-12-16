@@ -1,0 +1,41 @@
+{
+  "id": "car-wars",
+  "title": "Car Wars",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Car Wars (1993)(Archimedes World).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9665e9d0",
+        "sha1": "37bb879b964ba9358dc25b2faf797263aee2c47c",
+        "source": "TOSEC",
+        "disc": 1
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "No-Intro / TOSEC Archimedes disc lists: Car Wars",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
+    }
+  ],
+  "status": "unverified",
+  "year": 1993,
+  "publisher": "Archimedes World"
+}

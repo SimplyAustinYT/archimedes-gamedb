@@ -1,0 +1,48 @@
+{
+  "id": "cyber-ape",
+  "title": "Cyber Ape",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Cyber Ape (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 556558,
+        "crc32": "e3619d53",
+        "sha1": "8cd5e75bfd2e5a9374a0ec13cbd7827a45f36fb1",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Cyber Ape (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 769807,
+        "crc32": "83e9216c",
+        "sha1": "ecddad8e603a794ae0dfc53b8a274e1baffa8d23",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "No-Intro / TOSEC Archimedes disc lists: Cyber Ape",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
+    }
+  ],
+  "status": "unverified"
+}

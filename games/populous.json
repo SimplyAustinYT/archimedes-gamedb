@@ -53,6 +53,33 @@
         "source": "MAME",
         "mame": "populousc",
         "disc": 1
+      },
+      {
+        "name": "Populous (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 428753,
+        "crc32": "e8d4d3ce",
+        "sha1": "5a541ea99fd3e143285922799fd33628d8a4830c",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Populous (United Kingdom) (RPC Version).jfd",
+        "format": "jfd",
+        "size": 495365,
+        "crc32": "24fb8efc",
+        "sha1": "1113b08a53e8cf4c97e5e6582c95a1e4b40ae78d",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Populous (1989)(Bullfrog)[b].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "07cc7b41",
+        "sha1": "68c27f6cb1477b71e6e6e0502486e77ca96e7624",
+        "source": "TOSEC",
+        "disc": 1
       }
     ]
   },
@@ -73,6 +100,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

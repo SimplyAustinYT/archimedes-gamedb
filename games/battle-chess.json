@@ -26,7 +26,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Battle Chess (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 209670,
+        "crc32": "8b9c26e3",
+        "sha1": "2436a6ccc3794bdd6e8b2c85da99e51915aa219d",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Battle Chess (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 710513,
+        "crc32": "d2cff3a4",
+        "sha1": "2c847a6dbb72725d77556163f67ff8d3d1136cf0",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A picks a piece up and puts it down, X is the menu button. The copy check needs the manual. Don't press a key at the Krisalis logo or at 'Insert second disk' until disc 2 is in: click a mouse button (A) to pass the logo instead, or the game won't see disc 2.",
   "sources": [
@@ -41,6 +60,10 @@
     {
       "what": "Retro Games: computer version controls are mouse Select and Menu",
       "url": "https://retrogames.biz/games/amiga/battle-chess/"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

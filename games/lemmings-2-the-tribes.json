@@ -68,6 +68,51 @@
         "source": "MAME",
         "mame": "lemmings2",
         "disc": 4
+      },
+      {
+        "name": "Lemmings 2 - The Tribes (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 632890,
+        "crc32": "2e721105",
+        "sha1": "2b76b9e91ee2a1226198c3bd06d6d7bfa49bdb75",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Lemmings 2 - The Tribes (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 240980,
+        "crc32": "57df8cbe",
+        "sha1": "1314f13f9b23e7d20ac9dca0e0978b96aa519596",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Lemmings 2 - The Tribes (United Kingdom) (Disk 3).jfd",
+        "format": "jfd",
+        "size": 590705,
+        "crc32": "e6cb2986",
+        "sha1": "b4e44fbf1110ea14d9c7ac90a485f78bcac36aea",
+        "source": "No-Intro",
+        "disc": 3
+      },
+      {
+        "name": "Lemmings 2 - The Tribes (United Kingdom) (Disk 4 - Introduction Disk).jfd",
+        "format": "jfd",
+        "size": 542886,
+        "crc32": "19ee692e",
+        "sha1": "3f974cc3804eed9338e7d6dc25be0ff00aedae2a",
+        "source": "No-Intro",
+        "disc": 4
+      },
+      {
+        "name": "Lemmings 2 - The Tribes (United Kingdom) (SA Version).jfd",
+        "format": "jfd",
+        "size": 1533739,
+        "crc32": "10810d68",
+        "sha1": "52a821c531322b17f1a167c2bf0dc982667810ac",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -84,6 +129,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

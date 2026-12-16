@@ -56,6 +56,15 @@
         "source": "MAME",
         "mame": "empsoccr94",
         "disc": 1
+      },
+      {
+        "name": "Empire Soccer '94 (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 414781,
+        "crc32": "7250d6a4",
+        "sha1": "c087c02ff6e10cdeb261ecfbe331bb13a91e42e6",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -80,6 +89,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

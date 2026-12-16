@@ -81,7 +81,7 @@ is the main naming scheme for them, but entries don't depend on any one.
 | `pad2` | Second player's buttons for a keyboard game (optional): button name to key, keys only. The second controller then plays player 2 and the others player 1. |
 | `boot.commands` | Start-up lines run from the desktop instead (optional), for games that wait for a click on their icon bar icon: what the icon would do. Only `Set`/`SetEval` of the game's own variables (a `$Path` must point into the floppy, `adfs::0.$.`), and `Run`, `Filer_Run` or `Filer_Boot` of something on the floppy, and `Dir` of a folder on it (a game's !Run often sets the current folder before loading its files). Older copies of Archimedes' Box don't know `Dir` and use their usual start instead. The emulator checks every line and ignores the list if one isn't allowed. |
 | `match.disc_apps` | Names that must be in the disc's root directory. |
-| `match.dumps` | Known disc images. Hashes are of the image itself, lower-case hex. |
+| `match.dumps` | Known disc images. Hashes are of the image itself, lower-case hex. `source` is where the checksum comes from (MAME, No-Intro, TOSEC); `disc` is the disc number in a multi-disc set (1 if missing); `demo: true` marks a demo of the game kept with the full game's entry (it shares its controls); `mame` names MAME's set. |
 | `notes` | Tips shown to the player. |
 | `sources` | Where the information came from. At least one is required. |
 | `status` | `tested` (played with this layout), `from-manual`, `from-reference` (a review, wiki or the game's code), or `unverified`. |

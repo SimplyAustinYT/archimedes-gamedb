@@ -1,0 +1,48 @@
+{
+  "id": "raw-power",
+  "title": "Raw Power",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Raw Power (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 333662,
+        "crc32": "3c94f0eb",
+        "sha1": "0632942827b97955bb5c050c403e4e2116b9fb03",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Raw Power (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 481977,
+        "crc32": "9558a998",
+        "sha1": "c1ea7c400510b12ce57519bb22f5fe9787019333",
+        "source": "No-Intro",
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "No-Intro / TOSEC Archimedes disc lists: Raw Power",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
+    }
+  ],
+  "status": "unverified"
+}

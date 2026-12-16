@@ -1,0 +1,39 @@
+{
+  "id": "crisis",
+  "title": "Crisis",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Crisis (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 300227,
+        "crc32": "537346c2",
+        "sha1": "d95de1113f678d411c87ee2d61f15fd74baf14c6",
+        "source": "No-Intro",
+        "disc": 1
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "No-Intro / TOSEC Archimedes disc lists: Crisis",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
+    }
+  ],
+  "status": "unverified"
+}

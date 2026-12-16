@@ -46,6 +46,15 @@
         "source": "MAME",
         "mame": "manchutd",
         "disc": 1
+      },
+      {
+        "name": "Manchester United Europe (United Kingdom) (v2.1).jfd",
+        "format": "jfd",
+        "size": 566433,
+        "crc32": "9964e6dc",
+        "sha1": "22126c9d912d4beb242473c704a588ac7e1cc26d",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -66,6 +75,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

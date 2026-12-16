@@ -54,6 +54,15 @@
         "source": "MAME",
         "mame": "jksquash",
         "disc": 1
+      },
+      {
+        "name": "Jahangir Khan World Championship Squash (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 526114,
+        "crc32": "f205ee76",
+        "sha1": "20e7a4cb7edef7c2d215d1f537dfe75785b9aa4f",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -78,6 +87,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

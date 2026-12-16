@@ -91,6 +91,33 @@
         "source": "MAME",
         "mame": "godsc",
         "disc": 2
+      },
+      {
+        "name": "Gods (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 521376,
+        "crc32": "b994184f",
+        "sha1": "b42403c8313d170e601d3569e573aaea447909e4",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Gods (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 467883,
+        "crc32": "9ed6ad3f",
+        "sha1": "4c36f115a3d8f27c1c35ab5839d1b6985b7e8ad4",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Gods (United Kingdom) (RPC Version).jfd",
+        "format": "jfd",
+        "size": 1396862,
+        "crc32": "70338feb",
+        "sha1": "bab9355d57b0537d338480436f020ec77621bd71",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -107,6 +134,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",

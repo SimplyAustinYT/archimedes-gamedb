@@ -55,6 +55,33 @@
         "source": "MAME",
         "mame": "ixion",
         "disc": 2
+      },
+      {
+        "name": "Ixion (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 271380,
+        "crc32": "a10f643a",
+        "sha1": "1ec824040fc34aed14ff9c3501fbc186841baced",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Ixion (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 155298,
+        "crc32": "dd75e7a7",
+        "sha1": "ed2f92fa6d95474df9b75c45374238ec02e21436",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Ixion (2004)(Imparo)(FW).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "37fb990a",
+        "sha1": "2f4dfac0a2aa4547547c96ce0f0a51a8fea5f090",
+        "source": "TOSEC",
+        "disc": 1
       }
     ]
   },
@@ -75,6 +102,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-reference",

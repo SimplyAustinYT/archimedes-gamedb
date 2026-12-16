@@ -36,7 +36,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Magnetoids (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "942f2552",
+        "sha1": "502d7f78bf828462a181c62d878dfb812976d2ad",
+        "source": "No-Intro",
+        "disc": 1,
+        "demo": true
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Opens the disc's folder so you can start the game yourself: on its own the launcher picked the instructions document.",
   "sources": [
@@ -47,6 +58,10 @@
     {
       "what": "Player report: opens the document instead of the game; start it from the disc folder",
       "url": ""
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

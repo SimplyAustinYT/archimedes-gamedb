@@ -67,6 +67,24 @@
         "source": "MAME",
         "mame": "speedbl2a",
         "disc": 1
+      },
+      {
+        "name": "SpeedBall 2 (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 523502,
+        "crc32": "c3e95b75",
+        "sha1": "e6e0868803ce961f09680387767eb36fd5982c75",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "SpeedBall 2 (United Kingdom) (RPC Version).jfd",
+        "format": "jfd",
+        "size": 874419,
+        "crc32": "4f1c57cb",
+        "sha1": "0643ff628d74cbf375e52ff7162e6f18cd4c15a7",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -79,6 +97,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "tested",

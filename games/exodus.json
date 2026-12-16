@@ -13,7 +13,35 @@
   "pad": {},
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Exodus (United Kingdom) (Disk 1).jfd",
+        "format": "jfd",
+        "size": 1150930,
+        "crc32": "df8fe606",
+        "sha1": "47e22ef17aae82d8b57a98b23d8dd7216a131d14",
+        "source": "No-Intro",
+        "disc": 1
+      },
+      {
+        "name": "Exodus (United Kingdom) (Disk 2).jfd",
+        "format": "jfd",
+        "size": 1509391,
+        "crc32": "497a2ee9",
+        "sha1": "ad6cbb402bd3143d00d98c271d2b66a0766a3a7c",
+        "source": "No-Intro",
+        "disc": 2
+      },
+      {
+        "name": "Exodus (United Kingdom) (Disk 3).jfd",
+        "format": "jfd",
+        "size": 1403406,
+        "crc32": "15f67f78",
+        "sha1": "c4e6fedcdeb1ea66b97902458fb2b24fce08fbc9",
+        "source": "No-Intro",
+        "disc": 3
+      }
+    ]
   },
   "notes": "Needs more memory than the A3000 has, so it runs on the A5000 (4MB). Not checked yet.",
   "sources": [
@@ -24,6 +52,10 @@
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

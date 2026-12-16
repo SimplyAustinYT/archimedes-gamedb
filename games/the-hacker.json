@@ -28,6 +28,15 @@
         "source": "MAME",
         "mame": "hackera",
         "disc": 1
+      },
+      {
+        "name": "Hacker, The (Europe) (v3.05) (Alt 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "12864add",
+        "sha1": "8dcc0c2d7074e62d34eb0727d5d4e484117be496",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -39,6 +48,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "pad": {

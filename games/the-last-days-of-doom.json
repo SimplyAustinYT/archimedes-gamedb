@@ -22,6 +22,15 @@
         "source": "MAME",
         "mame": "ldaydoom",
         "disc": 1
+      },
+      {
+        "name": "Last Days of Doom and Hezarin, The (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 358970,
+        "crc32": "f8aaacbb",
+        "sha1": "2faad1de66f728b26658fb80c0b55a3721de19e7",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -34,6 +43,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "unverified",

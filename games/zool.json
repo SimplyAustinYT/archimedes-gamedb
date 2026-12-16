@@ -92,6 +92,15 @@
         "source": "MAME",
         "mame": "zool",
         "disc": 2
+      },
+      {
+        "name": "Zool - Ninja of the 'Nth' Dimension (United Kingdom) (32-bit Version).jfd",
+        "format": "jfd",
+        "size": 892737,
+        "crc32": "7ffe1878",
+        "sha1": "e54675569ee5b54394a8a962966894cb7eeed3ad",
+        "source": "No-Intro",
+        "disc": 1
       }
     ]
   },
@@ -104,6 +113,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
+      "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
   "status": "from-manual",
