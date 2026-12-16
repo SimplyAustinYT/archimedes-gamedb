@@ -21,7 +21,7 @@ ACTIONS = {"Mouse Select", "Mouse Menu", "Mouse Adjust", "Mouse Select+Adjust", 
 STATUS = {"tested", "from-manual", "from-reference", "unverified"}
 FAST_LOAD = {"always", "startup", "off"}
 CARDS = {"pccard", "aka10", "morley_uap", "aka12", "aka16", "midimax", "lark", "ultimatecdrom",
-         "aka31", "oak_scsi", "aeh50", "aeh54", "aka05", "designit_e200"}
+         "aka31", "aka32", "oak_scsi", "aeh50", "aeh54", "aka05", "e200"}
 MACHINES = {"a3000", "a3010", "a5000", "a5000-8mb", "a3000-ro2", "a310-arthur"}
 CATEGORIES = {"game", "game-demo", "demo", "application", "utility", "educational", "magazine",
               "collection", "operating-system", "data", "blank", "unknown"}
