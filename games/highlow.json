@@ -1,6 +1,6 @@
 {
   "id": "highlow",
-  "title": "HighLow",
+  "title": "HighLow (desktop betting game)",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -14,12 +14,15 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "The Archimedes Archive describes it as a desktop betting card game; its author isn't listed. Freeware. Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: HighLow (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "aliases": [
+    "HighLow"
+  ]
 }
