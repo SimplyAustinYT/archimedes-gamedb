@@ -51,7 +51,48 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Gods: Gods (1992)(Krisalis Software)(Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 684177,
+        "crc32": "23d36a1e",
+        "sha1": "f0e649a4243da86ff7450a78eb90bca9171d7aa9",
+        "source": "MAME",
+        "mame": "gods",
+        "disc": 1
+      },
+      {
+        "name": "Gods: Gods (1992)(Krisalis Software)(Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 681223,
+        "crc32": "b1684199",
+        "sha1": "2e191cec0b7524b0a035d735f74cfe9aadff2473",
+        "source": "MAME",
+        "mame": "gods",
+        "disc": 2
+      },
+      {
+        "name": "Gods (cracked): Gods (19xx)(Krisalis)(Disc 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fab73a40",
+        "sha1": "a8de15c8032ec3c24a7d5e1fcec5e69123a12047",
+        "source": "MAME",
+        "mame": "godsc",
+        "disc": 1
+      },
+      {
+        "name": "Gods (cracked): Gods (19xx)(Krisalis)(Disc 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cf6721d4",
+        "sha1": "b7139d9bd927b8e4d933fd8aa3080a7249117495",
+        "source": "MAME",
+        "mame": "godsc",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the A3010's joystick port, so it runs on the A3010 machine. The left stick or d-pad moves: diagonally up-left or up-right jumps. A or RT fires, Start pauses (Space). On the selection screen, the stick highlights and fire selects. The game's README on the disc also lists keyboard keys.",
   "sources": [
@@ -62,6 +103,10 @@
     {
       "what": "JASPP: Joystick Support (reads the Acorn/A3010 joystick)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

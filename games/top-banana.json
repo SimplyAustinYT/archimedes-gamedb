@@ -35,7 +35,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Top Banana: top banana (19xx)(-).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9fee315d",
+        "sha1": "c86c55cf671d1c899fdabd781442a7a4f63464d2",
+        "source": "MAME",
+        "mame": "topbanan",
+        "disc": 1
+      },
+      {
+        "name": "Top Banana (alt): topbanana.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e6f1ac74",
+        "sha1": "84f46f76b8d61f8a5701fb43388d6da9727e81ef",
+        "source": "MAME",
+        "mame": "topbanana",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
   "sources": [
@@ -46,6 +67,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

@@ -28,13 +28,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Blowpipe: blowpipe (19xx)(eclipse)(disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "30fe3db6",
+        "sha1": "252bfde8d602fe171e0657fa3f9dfeba1803e6eb",
+        "source": "MAME",
+        "mame": "blowpipe",
+        "disc": 1
+      },
+      {
+        "name": "Blowpipe: blowpipe (19xx)(eclipse)(disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a753a85e",
+        "sha1": "0088bc7f35b3399b8373c81ff5d6b86398d0b6f7",
+        "source": "MAME",
+        "mame": "blowpipe",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the Serial Port joystick: Archimedes' Box loads the joystick module from disc 1 first (as the readme says to), then starts the game. The d-pad or left stick moves, A or RT fires. The game doesn't return to the desktop.",
   "sources": [
     {
       "what": "The game's !ReadMe and !run on disc 1 (The Archimedes Archive): Serial Port joystick, module on the disc",
       "url": "https://arcarc.nl/archive/Games/B/Blowpipe/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

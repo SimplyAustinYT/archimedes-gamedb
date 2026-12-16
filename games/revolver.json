@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Revolver: revolver.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "364c1f7f",
+        "sha1": "ccf071462971caa310993503542029b96b13a138",
+        "source": "MAME",
+        "mame": "revolver",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (revolver)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

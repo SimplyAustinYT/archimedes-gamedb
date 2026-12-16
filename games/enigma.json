@@ -12,19 +12,45 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Enigma: enigma (1993)(archimedes world).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "99524aab",
+        "sha1": "9651d10b2fea745ef9d9e404ee799c351d55239d",
+        "source": "MAME",
+        "mame": "enigma",
+        "disc": 1
+      },
+      {
+        "name": "Enigma (alt): enigma (1993)(archimedes world)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9277d658",
+        "sha1": "2bdd2d1f53ee5f359f12adb8b20e915d12978de0",
+        "source": "MAME",
+        "mame": "enigmaa",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (enigma)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",
   "xref": {
     "mame": [
-      "enigma"
+      "enigma",
+      "enigmaa"
     ],
     "mame_works": "yes",
     "launchbox": {

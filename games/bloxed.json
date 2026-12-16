@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Bloxed (v1.09, 23 Feb 1995): bloxed (1995)(singer, steven)[h].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "e47bf8f9",
+        "sha1": "f1c1b534ae17d20765862f8776408132e3245d26",
+        "source": "MAME",
+        "mame": "bloxed",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (bloxed)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

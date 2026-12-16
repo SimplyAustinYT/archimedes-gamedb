@@ -45,7 +45,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Pac-Mania: pacmania (1991)(krisalis).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "97c95a4d",
+        "sha1": "a84c0bbb6702e7c58de1f109c03cb6f2057a91c7",
+        "source": "MAME",
+        "mame": "pacmania",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick moves Pac-Man (Z, X, P, L), A or B jumps (Space). Tested on the Archimedes version: up and down are P and L, not the O and K some guides list. Pause, sound and the other extras are Shift plus a key (use the on-screen keyboard), so they can't be pressed by accident.",
   "sources": [
@@ -56,6 +67,10 @@
     {
       "what": "The Micro User review (Archimedes): keys can be redefined; pause, sound etc. are Shifted keys",
       "url": "https://everygamegoing.com/larticle/Pac-Mania-000/18797/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

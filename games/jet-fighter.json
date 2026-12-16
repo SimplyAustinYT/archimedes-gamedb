@@ -12,12 +12,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Jet Fighter: jet fighter (1988)(mb dixon).adf",
+        "format": "adf",
+        "size": 809984,
+        "crc32": "826d3820",
+        "sha1": "8ee37be632ec6082367bf31d65e94d8dc23a8d7c",
+        "source": "MAME",
+        "mame": "jetfight",
+        "disc": 1,
+        "status": "baddump"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (jetfight)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

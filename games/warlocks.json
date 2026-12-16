@@ -12,12 +12,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Warlocks (demo): warlocks (demo) (1993)(network xxiii)[b].adf",
+        "format": "adf",
+        "size": 499604,
+        "crc32": "980c95d8",
+        "sha1": "af5d9ed5829057c4f6bedc8075df5bf091d0298b",
+        "source": "MAME",
+        "mame": "warlocks",
+        "disc": 1,
+        "status": "baddump"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (warlocks)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

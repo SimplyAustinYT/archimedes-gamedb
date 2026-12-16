@@ -10,12 +10,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Castle Black Heart: castle black heart (1991)(watson, james).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6917a651",
+        "sha1": "38c61cec58c91843ef1ac91f12c93c52eda57a40",
+        "source": "MAME",
+        "mame": "blackhrt",
+        "disc": 1
+      }
+    ]
   },
   "sources": [
     {
       "what": "Player's own tested layout",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "controls": [

@@ -37,13 +37,28 @@
     "disc_apps": [
       "!Boxing"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "All-In Boxing: all in boxing (1994)(arc world).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f1501841",
+        "sha1": "8debd965e8cc3ee8a8675a7379ac141e74059dd0",
+        "source": "MAME",
+        "mame": "allinbox",
+        "disc": 1
+      }
+    ]
   },
   "notes": "No manual or key list could be found, so these keys were read from the game's own code: it checks Z, X, full stop, slash and Right Shift together (the fighting keys), and Space, P, O, Q, 1, Left Shift and Ctrl elsewhere. D-pad left and right are Z and X, A is full stop, B is slash, X is Right Shift, Y is Left Shift, Start is Space, LB is 1, RB is Ctrl, LT is O and RT is P. Q is left off the pad in case it quits. Which key does which move hasn't been checked yet.",
   "sources": [
     {
       "what": "Keyboard checks decoded from the game's code (!Boxing.!BOXING, The Archimedes Archive copy)",
       "url": "https://arcarc.nl/archive/Games/A/All%20In%20Boxing/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

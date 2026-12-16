@@ -15,13 +15,48 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Super Pool: super pool (1991)(fourth dimension).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e3847c77",
+        "sha1": "9d5b0fc6efb984ba8811316e6438e8fce2326d4c",
+        "source": "MAME",
+        "mame": "suprpool",
+        "disc": 1
+      },
+      {
+        "name": "Super Pool (alt): super pool (1991)(fourth dimension)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8fa28978",
+        "sha1": "10d451076f38ab48e4b9bd754fdcb4c634935c36",
+        "source": "MAME",
+        "mame": "suprpoola",
+        "disc": 1
+      },
+      {
+        "name": "Super Pool (alt 2): super pool (1991)(fourth dimension)[a2].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ae41840c",
+        "sha1": "4617e05a275253b3cf859f3012d753f2e92b1523",
+        "source": "MAME",
+        "mame": "suprpoolb",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

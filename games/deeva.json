@@ -10,12 +10,27 @@
   "pad": {},
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Deeva: deeva.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8fc8d8a2",
+        "sha1": "932e529a7782f8c4288220f9918a1150826fce18",
+        "source": "MAME",
+        "mame": "deeva",
+        "disc": 1
+      }
+    ]
   },
   "sources": [
     {
       "what": "Player report: 'No memory in system sprite area' on the A3000 and A5000",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

@@ -12,7 +12,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Lemings: pd lemings (19xx)(cooper, tom).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "48cf93ab",
+        "sha1": "41db87bc9d9b0cc7709557a9266ef998440fb45c",
+        "source": "MAME",
+        "mame": "lemings",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Freeware by Tom Cooper, not Krisalis's Lemmings. Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
@@ -22,6 +33,10 @@
     },
     {
       "what": "MAME Archimedes software list: Lemings, homebrew by Tom Cooper (pd lemings (19xx)(cooper, tom).adf)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

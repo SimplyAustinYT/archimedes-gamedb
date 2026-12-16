@@ -46,13 +46,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Blue Thunder (v1.2): Blue Thunder.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "501dc7ec",
+        "sha1": "4bd9c317df89246b38b398beddab365b82ca7cc8",
+        "source": "MAME",
+        "mame": "bluethndr",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick moves, A or RT fires, B and Start are Return.",
   "sources": [
     {
       "what": "Player report: Q up, A down, O left, P right, Space fire, Return on B",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

@@ -40,7 +40,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Zarch: Zarch (1987)(Superior Software).apd",
+        "format": "apd",
+        "size": 332598,
+        "crc32": "052c6a08",
+        "sha1": "1acddc24bda274a747ea22f1b39b483b4cdef252",
+        "source": "MAME",
+        "mame": "zarch",
+        "disc": 1
+      },
+      {
+        "name": "Zarch (cracked): Zarch (1987)(Superior).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f168c848",
+        "sha1": "089912e90a6ba485e7fc81acd00ecec87e8946d1",
+        "source": "MAME",
+        "mame": "zarchc",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Flown with the mouse, like Lander: the left stick tilts the ship and springs back to the middle. RT thrusts, A or LT fires, RB drops a smart bomb (where Lander has hover). Very sensitive: small stick movements.",
   "sources": [
@@ -55,6 +76,10 @@
     {
       "what": "Lander user guide (Archimedes): Select thrusts",
       "url": "https://lander.bbcelite.com/pdfs/Archimedes_User_Guide_Lander.pdf"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

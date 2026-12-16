@@ -38,7 +38,18 @@
     "disc_apps": [
       "!Cycloids"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Cycloids: Cycloids (1993)(Software 42) [m].apd",
+        "format": "apd",
+        "size": 814898,
+        "crc32": "65f9ddd0",
+        "sha1": "576e191c85b53cbefe18b08d353f8c4d6b377e08",
+        "source": "MAME",
+        "mame": "cycloids",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A unicycling clown platform game. The d-pad moves, A or d-pad up jumps. While loading it asks whether you want music or sound effects: if the screen stays black, press Back for the on-screen keyboard and answer it. The keys can be changed with !CycKeys on the disc. The 1993 original is copy-protected; the freeware re-release (2004) works on every RISC OS version.",
   "sources": [
@@ -49,6 +60,10 @@
     {
       "what": "Player report: black screen on the A3010 and A5000",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

@@ -53,13 +53,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chuck Rock: chuck rock (1991)(krisalis)(disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5a00dbe3",
+        "sha1": "827c1cf0c18e2c5c58379ac8230b570ab3680fe6",
+        "source": "MAME",
+        "mame": "chuckrck",
+        "disc": 1
+      },
+      {
+        "name": "Chuck Rock: chuck rock (1991)(krisalis)(disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a5ec364c",
+        "sha1": "61b6da4dda85f65fad13067082b9e67dabfee566",
+        "source": "MAME",
+        "mame": "chuckrck",
+        "disc": 2
+      }
+    ]
   },
   "notes": "The d-pad or left stick moves (Z, X, P, L), A or RT is fire (Space), B jumps (up, P), Start pauses (F1). Escape quits to the title screen, so it's left off the controller. The game is on two discs: swap from the in-game menu when it asks.",
   "sources": [
     {
       "what": "Chuck Rock Archimedes instructions (Krisalis): keyboard controls",
       "url": "https://www.everygamegoing.com/pdf/info/archimedes/en/krisalis/Chuck-Rock-1.pdf"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

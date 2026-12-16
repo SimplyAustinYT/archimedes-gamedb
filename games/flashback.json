@@ -79,13 +79,118 @@
     "disc_apps": [
       "!Flashback"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Flashback (demo): flashback v1.0 (demo) (1992)(delphine).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "072f93cd",
+        "sha1": "7153b6b25222be07a47af360407bb0b7828ecc8c",
+        "source": "MAME",
+        "mame": "flashbd",
+        "disc": 1
+      },
+      {
+        "name": "Flashback: Flashback (1994)(US Gold)(Disk 1 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "25f92865",
+        "sha1": "784f2421b626251d6a6eaf76fb4413788f264179",
+        "source": "MAME",
+        "mame": "flashbk",
+        "disc": 1
+      },
+      {
+        "name": "Flashback: Flashback (1994)(US Gold)(Disk 2 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "88f38016",
+        "sha1": "ea4d71344a1c48d1d77920703828ed476ee127f8",
+        "source": "MAME",
+        "mame": "flashbk",
+        "disc": 2
+      },
+      {
+        "name": "Flashback: Flashback (1994)(US Gold)(Disk 3 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "45d0bcde",
+        "sha1": "a5262af281bc639d8f890bc0df7cf847bf3b67b5",
+        "source": "MAME",
+        "mame": "flashbk",
+        "disc": 3
+      },
+      {
+        "name": "Flashback: Flashback (1994)(US Gold)(Disk 4 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8090a1c3",
+        "sha1": "673188a5afa9b70a95d6235305edcec17003f2bd",
+        "source": "MAME",
+        "mame": "flashbk",
+        "disc": 4
+      },
+      {
+        "name": "Flashback: Flashback (1994)(US Gold)(Disk 5 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2e9e576e",
+        "sha1": "4ddc56374eba7bfe79885a79ddf91ddd118099b1",
+        "source": "MAME",
+        "mame": "flashbk",
+        "disc": 5
+      },
+      {
+        "name": "Flashback: Flashback (1994)(US Gold)(Disk 6 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "225b5346",
+        "sha1": "171f3a7ed4cc68a4d5942b6512e1b25011878c44",
+        "source": "MAME",
+        "mame": "flashbk",
+        "disc": 6
+      },
+      {
+        "name": "Flashback (cracked manual protection): Flashback (1994)(US Gold)(Disc 1 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c29b07a3",
+        "sha1": "7815f2e4484c77d82e16caa65c79e495033bd0db",
+        "source": "MAME",
+        "mame": "flashbkc",
+        "disc": 1
+      },
+      {
+        "name": "Flashback (cracked manual protection): Flashback (1994)(US Gold)(Disc 3 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e70f03d7",
+        "sha1": "cee9c5a4c41ce0c6a1027afe635e65a1db55ae6e",
+        "source": "MAME",
+        "mame": "flashbkc",
+        "disc": 3
+      },
+      {
+        "name": "Flashback (cracked manual protection): Flashback (1994)(US Gold)(Disc 5 of 6).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "97ff63f6",
+        "sha1": "a4e4343cdd9f7488a2634e9de9c65e84e3c13090",
+        "source": "MAME",
+        "mame": "flashbkc",
+        "disc": 5
+      }
+    ]
   },
   "notes": "Keyboard controls from the data card, so it works on any machine. The d-pad or left stick moves Conrad and the cursor in menus. A (or RT) is Action: run, jump and pick up, held with a direction. B is Use, X (or RB) draws and holsters the gun, Y opens the inventory. Start opens the game's options screen (Escape here only opens options). On low-density discs the game comes on 5 discs. It needs about 720K of free memory.",
   "sources": [
     {
       "what": "Flashback Acorn Archimedes and RISC PC data card (US Gold, 1994): Controls",
       "url": "https://arcarc.nl/archive/Games/F/Flashback/Flashback%20-%20Data%20Card%20(1994)(US%20Gold).pdf"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

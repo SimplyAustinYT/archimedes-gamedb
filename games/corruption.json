@@ -12,12 +12,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Corruption: corruption (19xx)(Magnetic Scrolls)[b].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "2f8ba19c",
+        "sha1": "7deebf17db394b5ae964324136d91d002a6c4634",
+        "source": "MAME",
+        "mame": "corrupt",
+        "disc": 1,
+        "status": "baddump"
+      }
+    ]
   },
   "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
   "sources": [
     {
       "what": "MAME Archimedes software list (corrupt)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

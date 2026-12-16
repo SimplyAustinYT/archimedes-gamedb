@@ -46,7 +46,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Conqueror: Conqueror (1988)(Superior Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f6fc9510",
+        "sha1": "baa5dc8148cdca11753ac61f9c73df83f17f4301",
+        "source": "MAME",
+        "mame": "conquer",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A tank game where each track is driven separately. The right stick aims the gun like the mouse and RT fires; the mouse also buys and sells tanks and sends them across the map. On the main menu, Start (F9) chooses the control set-up, including the computer as driver or gunner (the easiest way to play with one controller). The driving keys aren't known yet: the game shows them, and they can't be changed. Reviews call the keys awkward. Runs best on the A5000. The game starts from its own menu: pick a mode (arcade, attrition or strategy) there; reviews say the mouse is poor for driving, so use the keys shown on its screen.",
   "sources": [
@@ -65,6 +76,10 @@
     {
       "what": "Player report: runs better on the A5000",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

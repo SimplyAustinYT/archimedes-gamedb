@@ -47,13 +47,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Speedball 2: speedball 2 - brutal deluxe (1992)(krisalis).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "bf91eeb5",
+        "sha1": "614b8b7c735851697a4b16df916c07e8be7b504f",
+        "source": "MAME",
+        "mame": "speedbl2",
+        "disc": 1
+      },
+      {
+        "name": "Speedball 2 (alt): speedball 2 - brutal deluxe (1992)(krisalis)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "29250d5d",
+        "sha1": "d7e816511a67edf4237138207c5ddf027dd04e60",
+        "source": "MAME",
+        "mame": "speedbl2a",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Only directions and fire: the d-pad or left stick moves (W, A, X, D), A fires, shoots and selects on the menus (Q); RT and Start do the same. Escape is deliberately not on any button: it drops straight back to the main menu, even mid-match.",
   "sources": [
     {
       "what": "Player testing: layout set up and confirmed in Archimedes' Box on the Krisalis 1992 release",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

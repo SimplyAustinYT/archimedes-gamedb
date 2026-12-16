@@ -58,7 +58,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Legend of the Lost Temple: legendlosttemple.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "807ca016",
+        "sha1": "3a4f443d5744fe58109aa5ae1378439f736aa84f",
+        "source": "MAME",
+        "mame": "losttmpl",
+        "disc": 1
+      },
+      {
+        "name": "Legend of the Lost Temple: legendlosttemple2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ff98fc34",
+        "sha1": "5fc29d8003260736b2fdca470299e3ce14ae18d8",
+        "source": "MAME",
+        "mame": "losttmpl",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Keyboard control, as the manual recommends: the d-pad or left stick moves, up (or A) jumps and climbs, down climbs down, B or RT fires. Start pauses; fire carries on. The options screen also offers the Voltmace (Joystick 1) and RTFM (Joystick 2) joysticks and the mouse, and lets you redefine the keys. Escape (abort, while paused) is on no button.",
   "sources": [
@@ -73,6 +94,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

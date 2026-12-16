@@ -33,7 +33,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Tower of Babel: tower of babel (1991)(cygnus).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "1b918df1",
+        "sha1": "9e656be2f1f09d2859cf68200d8f2794fa795e49",
+        "source": "MAME",
+        "mame": "towbabel",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A puzzle game played with the mouse: you program three robot spiders or steer them directly. The left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu. The d-pad is the cursor keys, LB is Return and Start is Space.",
   "sources": [
@@ -44,6 +55,10 @@
     {
       "what": "Atarimania: Tower of Babel (mouse controlled)",
       "url": "https://www.atarimania.com/game-atari-st-tower-of-babel_24746.html"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

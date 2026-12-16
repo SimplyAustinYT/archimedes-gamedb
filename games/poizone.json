@@ -35,7 +35,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Poizone: poizone (19xx)(eterna).adf",
+        "format": "adf",
+        "size": 815104,
+        "crc32": "1842f2b1",
+        "sha1": "affba8e6070150970f5de0ceb4de520794bf3918",
+        "source": "MAME",
+        "mame": "poizone",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Starts the game directly: its own start-up box ('All data will be lost. Close all applications.') is skipped, since nothing else is running.",
   "sources": [
@@ -54,6 +65,10 @@
     {
       "what": "The disc's own !Run (warning box, then !RUN3) and a test start in Archimedes' Box",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

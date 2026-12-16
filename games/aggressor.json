@@ -69,13 +69,28 @@
     "disc_apps": [
       "!Aggressor"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Aggressor: agressor (1992)(atomic).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "746491d7",
+        "sha1": "2114b1ca4ee2575147890056d0328f15d9fcdddf",
+        "source": "MAME",
+        "mame": "aggress",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Player 1 (Kosh): the d-pad or left stick moves, A or RT fires, B turns, X loads, Y fires a nuke, Start pauses. The game's panel of icons is used with the mouse: the right stick moves the pointer and LT clicks. Player 2 (Heckler) uses the keyboard: cursor keys, Page Down, keypad 6, 3, + and 0. The keys can be changed on the option screen. The first time, the disc needs preparing with its own !Copy program.",
   "sources": [
     {
       "what": "Aggressor instructions (Atomic Software, 1992): Controls, Preparing the Game Disk",
       "url": "https://arcarc.nl/archive/Games/A/Aggressor/Aggressor%20-%20Instructions%20(1992)(Atomic%20Software).pdf"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

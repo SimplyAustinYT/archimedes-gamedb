@@ -36,7 +36,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Axis: TBA_AXIS_Disc1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fdda50c0",
+        "sha1": "b0055702d2908f59056f02f319052b2714b7753e",
+        "source": "MAME",
+        "mame": "axis",
+        "disc": 1
+      },
+      {
+        "name": "Axis: TBA_AXIS_Disc2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3c297eaf",
+        "sha1": "9c82f7d55b125b945b925906fa97fb5b87c23e0c",
+        "source": "MAME",
+        "mame": "axis",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
   "sources": [
@@ -47,6 +68,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

@@ -32,7 +32,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Sim City: sim city (1993)(krisalis).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "0c9221a9",
+        "sha1": "62baf7ffd2162b58ec7e8b2b611dea830d449caa",
+        "source": "MAME",
+        "mame": "simcity",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A RISC OS desktop game played with the mouse: the left stick moves the pointer, A is Select (build, pick tools), B is Adjust (an icon's second choice, such as the nuclear rather than coal power plant; held near the edge of the city or map it scrolls), X is Menu. Pause and the speeds are in the game's own menu. F12 (the command line) is on no button.",
   "sources": [
@@ -47,6 +58,10 @@
     {
       "what": "Pixelated Arcade: the Amiga and ST versions it was converted from use the mouse",
       "url": "https://pixelatedarcade.com/games/simcity/techspecs"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

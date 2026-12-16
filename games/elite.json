@@ -135,7 +135,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Elite: elite (1991)(hybrid technology).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "c4c32b35",
+        "sha1": "fde0f540e0d5732646c1eebb54629a162f40db91",
+        "source": "MAME",
+        "mame": "elite",
+        "disc": 1
+      },
+      {
+        "name": "Elite (cracked copy protection): archimedes elite (1991)(hybrid technology).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "156d7bd6",
+        "sha1": "49c495bc8001141fecce35469c3de976aae8b32b",
+        "source": "MAME",
+        "mame": "elitea",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Flown with the mouse, as the manual recommends: the left stick rolls (left/right) and climbs or dives (pull/push), and springs back to the middle. RT fires the laser, RB accelerates, LT slows down. A fires a missile, B targets one, X is ECM, Y the interspace jump, LB the docking computer, clicking the right stick hyperspaces, the left stick untargets. The d-pad and Start are F1-F4: launch and the front, rear, left and right views. Charts (F5-F7), status (F8) and the rest are on the on-screen keyboard. F12 (back to the desktop) is on no button. Mouse sensitivity (1-9) is in Elite's Preferences. The copy check asks for a word from the manual.",
   "sources": [
@@ -150,12 +171,17 @@
     {
       "what": "MAME Archimedes software list (elite)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",
   "xref": {
     "mame": [
-      "elite"
+      "elite",
+      "elitea"
     ],
     "mame_works": "no",
     "launchbox": {

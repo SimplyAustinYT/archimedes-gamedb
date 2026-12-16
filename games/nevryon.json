@@ -64,13 +64,58 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Nevryon: Nevryon (1990) (The Fourth Dimension) (Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 362255,
+        "crc32": "7dc1f132",
+        "sha1": "f74b2382471303caf85ab92f963a0023c15a3b67",
+        "source": "MAME",
+        "mame": "nevryon",
+        "disc": 1
+      },
+      {
+        "name": "Nevryon: Nevryon (1990) (The Fourth Dimension) (Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 370162,
+        "crc32": "0ed5681d",
+        "sha1": "1758aa3e11b83a7aca1fad23b336d8a34441959a",
+        "source": "MAME",
+        "mame": "nevryon",
+        "disc": 2
+      },
+      {
+        "name": "Nevryon (cracked): Nevryon_Disc_1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cefed5f5",
+        "sha1": "a4b6b3fd8b009c974fe271545df4ce40602ece0e",
+        "source": "MAME",
+        "mame": "nevryonc",
+        "disc": 1
+      },
+      {
+        "name": "Nevryon (cracked): Nevryon_Disc_2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "15696f05",
+        "sha1": "7dd8500e574bdae0d8a063731da4cdf7d750fcca",
+        "source": "MAME",
+        "mame": "nevryonc",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Move with the d-pad or left stick (Z, X, ' and /). A or RT fires, B fires the secondary weapon and X picks which one, Y fires or recalls the shields, RB recalls the gun droids, Start pauses. The title options use the mouse: right stick and LT. When it asks whether to redefine the keys, answer No.",
   "sources": [
     {
       "what": "The game's default key file (!Nevryon.PermKey) and key program (NevKey) on disc 1 (The Archimedes Archive)",
       "url": "https://arcarc.nl/archive/Games/N/Nevryon/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

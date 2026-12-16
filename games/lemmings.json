@@ -20,7 +20,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Lemmings: lemmings (1991)(krisalis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "113fdda5",
+        "sha1": "8db181f24881545a73898bb3b924e5b5c98dbc7c",
+        "source": "MAME",
+        "mame": "lemmings",
+        "disc": 1
+      },
+      {
+        "name": "Lemmings (alt): lemmings (1991)(krisalis)[a].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "22adcaac",
+        "sha1": "d64ef85d2e70487591fa623c2f4e4e0967c0db12",
+        "source": "MAME",
+        "mame": "lemmingsa",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played entirely with the mouse: the left stick moves the pointer, A clicks. The Archimedes version has no keyboard shortcuts, so pause and nuke are the icons at the bottom of the screen.",
   "sources": [
@@ -31,6 +52,10 @@
     {
       "what": "Lemmings Forums: players note the Archimedes version has no keyboard pause key",
       "url": "https://www.lemmingsforums.net/index.php?msg=77099"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

@@ -12,13 +12,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Play It Again Sam 2: Play It Again Sam 2 (1993)(Superior Software)(Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 775371,
+        "crc32": "855aafe5",
+        "sha1": "87deb213397f4606e714c08fc7f9ace4657f57f0",
+        "source": "MAME",
+        "mame": "pias2",
+        "disc": 1
+      },
+      {
+        "name": "Play It Again Sam 2: Play It Again Sam 2 (1993)(Superior Software)(Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 892420,
+        "crc32": "b12c1ebc",
+        "sha1": "945ca36d9d6b60dcc2abdd4ed468172ee3750532",
+        "source": "MAME",
+        "mame": "pias2",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Play it Again Sam 2",
       "url": "https://gamesdb.launchbox-app.com/games/details/81480-play-it-again-sam-2"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",
@@ -26,7 +51,10 @@
     "launchbox": {
       "id": 81480,
       "title": "Play it Again Sam 2"
-    }
+    },
+    "mame": [
+      "pias2"
+    ]
   },
   "year": 1993
 }

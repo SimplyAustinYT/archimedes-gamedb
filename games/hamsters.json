@@ -11,13 +11,28 @@
   "pad": {},
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Hamsters (demo): hamsters v1.10 (demo) (1994)(gamesware).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "59aa5db5",
+        "sha1": "35e62d089cfaf24b981f3212bc71c4ede0f56890",
+        "source": "MAME",
+        "mame": "hamsters",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Needs the A3010 or better. It waits on the icon bar; Archimedes' Box clicks its icon to start it.",
   "sources": [
     {
       "what": "Player report: needs the A3010, starts from its icon-bar icon",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

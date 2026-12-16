@@ -58,13 +58,68 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Heimdall: Heimdall (1993)(Krisalis)(Disk 0 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a2d638d8",
+        "sha1": "d2209bc3cf1c8e7d887da4f6a7c37e2712628cae",
+        "source": "MAME",
+        "mame": "heimdall",
+        "disc": 1
+      },
+      {
+        "name": "Heimdall: Heimdall (1993)(Krisalis)(Disk 1 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "10355dd8",
+        "sha1": "d20cf25ed9f08ff08ad017d8f037296a884e7f6b",
+        "source": "MAME",
+        "mame": "heimdall",
+        "disc": 2
+      },
+      {
+        "name": "Heimdall: Heimdall (1993)(Krisalis)(Disk 2 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "53522cd6",
+        "sha1": "a1e80b5fd38d124f2bfa04754731a6dbc01ade1a",
+        "source": "MAME",
+        "mame": "heimdall",
+        "disc": 3
+      },
+      {
+        "name": "Heimdall: Heimdall (1993)(Krisalis)(Disk 3 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "63b06f01",
+        "sha1": "4e6c7d4bd4a0d406e53b557bcf1e75a801110670",
+        "source": "MAME",
+        "mame": "heimdall",
+        "disc": 4
+      },
+      {
+        "name": "Heimdall: Heimdall (1993)(Krisalis)(Disk 4 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7d78079d",
+        "sha1": "8e2ed146ad713d65ead1a34f05a022af5f45b3ce",
+        "source": "MAME",
+        "mame": "heimdall",
+        "disc": 5
+      }
+    ]
   },
   "notes": "Move with the d-pad or left stick (Z, X, P and L); A is Space (fire, in the attribute section). The map, inventory and combat screens use the mouse: the right stick moves the pointer, RT and LT are the buttons. Start pauses (F10). An A3010 joystick also works.",
   "sources": [
     {
       "what": "Archimedes instructions card text on disc 0 (The Archimedes Archive)",
       "url": "https://arcarc.nl/archive/Games/H/Heimdall/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

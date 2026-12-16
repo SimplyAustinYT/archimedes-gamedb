@@ -56,7 +56,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Ibix the Viking: ibixtheviking.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "863bfe39",
+        "sha1": "b4230325bb20330f8fbad584e788d964f4f84986",
+        "source": "MAME",
+        "mame": "ibix",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick walks left and right; up or A jumps straight up, X (or LB) jumps left and B (or RB) jumps right. Start plays from the main menu, Y pauses. Collect all the treasure on each level. The keys can be redefined on the title page.",
   "sources": [
@@ -66,6 +77,10 @@
     },
     {
       "what": "MAME Archimedes software list (ibix)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

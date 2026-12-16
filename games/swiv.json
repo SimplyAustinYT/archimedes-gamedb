@@ -46,7 +46,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "SWIV: swiv (1992)(krisalis).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "638dad71",
+        "sha1": "32b2341a0671a974112d6a7fcc1c6a72ac6c4cb0",
+        "source": "MAME",
+        "mame": "swiv",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the A3010's joystick port, so it runs on the A3010 machine. The d-pad or left stick moves, A or RT fires (hold for rapid fire), Start opens the game's controls menu (F1). Fire on the title screen starts the game. The disc also has an RTFM joystick option. Fast loading is used only while the game starts up.",
   "sources": [
@@ -65,6 +76,10 @@
     {
       "what": "Player report: needs fast load at start-up only",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

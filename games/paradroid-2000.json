@@ -55,7 +55,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Paradroid 2000: paradroid 2000 (19xx)(-).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "713366e4",
+        "sha1": "0f7e51aa38f9568bffd231f324793ffe9475f310",
+        "source": "MAME",
+        "mame": "paradr2k",
+        "disc": 1
+      },
+      {
+        "name": "Paradroid 2000 (alt): paradroid2000.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f0eab544",
+        "sha1": "04e2c272f445d4ec4eb7384f4a1c14cb772a6572",
+        "source": "MAME",
+        "mame": "paradr2ka",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick moves (' / Z X), A fires (Return). Hold A and push a direction to shoot that way. Hold A, then touch a droid to start the transfer game (tap A there to fire a pulse along a wire), or touch a lift or console to use it. Start is also Return. The other buttons are the player's own extras.",
   "sources": [
@@ -70,6 +91,10 @@
     {
       "what": "Retro Games: hold fire to transfer; lifts and consoles are used through transfer mode",
       "url": "https://retrogames.biz/games/amiga/paradroid-90"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

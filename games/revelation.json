@@ -48,13 +48,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Revelation: Revelation (1992)(Krisalis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "993e4c34",
+        "sha1": "2758a23bbe6282700e0c3fb4bf9375892fee54e3",
+        "source": "MAME",
+        "mame": "revelatn",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Runs on the A3010 with its joystick port (the game loads Krisalis's A3010 joystick driver itself). Press X (F1) on the title screen to choose the joystick if it isn't already, then the d-pad moves and A fires. Y redefines keys.",
   "sources": [
     {
       "what": "The game's !Read_Me and !Run on the disc (The Archimedes Archive): F1-F4, Esc; A3010, Serial and RTFM joysticks",
       "url": "https://arcarc.nl/archive/Games/R/Revelation/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

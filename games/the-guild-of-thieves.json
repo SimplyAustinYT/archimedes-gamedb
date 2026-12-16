@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "The Guild of Thieves: Guild of Thieves.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "50d40adb",
+        "sha1": "c53b369d6f26a87c4a718af752f7051bc7a00e0f",
+        "source": "MAME",
+        "mame": "guildthvs",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
   "sources": [
     {
       "what": "MAME Archimedes software list (guildthvs)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

@@ -66,13 +66,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Cataclysm: Cataclysm (1991)(Fourth Dimension)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a4e4041f",
+        "sha1": "38590ffdbcaea9dc5fcac7b88eecfb675da16704",
+        "source": "MAME",
+        "mame": "cataclys",
+        "disc": 1
+      },
+      {
+        "name": "Cataclysm: Cataclysm (1991)(Fourth Dimension)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3cb0c04a",
+        "sha1": "73ff11bd4279ba7505ff99b3a3f454e748ae8081",
+        "source": "MAME",
+        "mame": "cataclys",
+        "disc": 2
+      }
+    ]
   },
   "notes": "The player's own layout. The menus need the mouse: the right stick moves the pointer, RT and LT are the left and right buttons, clicking the right stick is the middle button. In play the d-pad or left stick is ', /, Z and X, A and Start are Return, B Space, X Ctrl, Y Shift.",
   "sources": [
     {
       "what": "Player's layout, made in Archimedes' Box: needs the right stick and the mouse triggers for the menus",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

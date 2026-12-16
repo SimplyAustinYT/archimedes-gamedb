@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Word Up Word Down: WordUpWordDown.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "952d4223",
+        "sha1": "2a65460f752df69979dc10b6929176bdf6462f36",
+        "source": "MAME",
+        "mame": "wordupdn",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Requires RiscOS 2.xx",
   "sources": [
     {
       "what": "MAME Archimedes software list (wordupdn)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

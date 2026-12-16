@@ -42,7 +42,48 @@
     "disc_apps": [
       "!Apocalyps"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Apocalypse: Apocalypse (1990)(Fourth Dimension)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c50b4f37",
+        "sha1": "750bc0a919f155d20ed090478dee29dbce7bd908",
+        "source": "MAME",
+        "mame": "apocalyp",
+        "disc": 1
+      },
+      {
+        "name": "Apocalypse: Apocalypse (1990)(Fourth Dimension)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9ab136f3",
+        "sha1": "cf2ba51a077ace7fee78ddeda02623aa2aa19a96",
+        "source": "MAME",
+        "mame": "apocalyp",
+        "disc": 2
+      },
+      {
+        "name": "Apocalypse (alt): apocalypse (1990)(fourth dimension)(disk 1 of 2)[a].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "0fb14aab",
+        "sha1": "6ee5518fac9991e17c5655fe4585d33a39d83eed",
+        "source": "MAME",
+        "mame": "apocalypa",
+        "disc": 1
+      },
+      {
+        "name": "Apocalypse (alt): apocalypse (1990)(fourth dimension)(disk 2 of 2)[a].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "f964c2ad",
+        "sha1": "3aeba194617bf22730ed308f5ce122e7b7d5a78d",
+        "source": "MAME",
+        "mame": "apocalypa",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Flown with the mouse. The left stick moves the pointer, so you can point at a planet in the list and at the drop point on the map, then press A. In flight A (or RB) drives forward, RT or B fires, LT or X climbs. The earlier steering layout sprang the pointer back to the middle, so menus couldn't be clicked.",
   "sources": [
@@ -61,6 +102,10 @@
     {
       "what": "Player report: the steering layout couldn't click anything",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

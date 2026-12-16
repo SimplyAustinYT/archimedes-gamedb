@@ -12,12 +12,37 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "FTT: FTT (1994)(TBA Software)(Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 234117,
+        "crc32": "f4a5bb1c",
+        "sha1": "976c39818fe28964b03d6d3a9962e098c71ffba1",
+        "source": "MAME",
+        "mame": "ftt",
+        "disc": 1
+      },
+      {
+        "name": "FTT: FTT (1994)(TBA Software)(Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 443205,
+        "crc32": "e92d2fe6",
+        "sha1": "c0498df871cccd6598b2c185ce8ab7b9e7b33e63",
+        "source": "MAME",
+        "mame": "ftt",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (ftt)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

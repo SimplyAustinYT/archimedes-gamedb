@@ -49,7 +49,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Bubble Fair: bubble fair (1991)(eterna).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2f9fa2f1",
+        "sha1": "52924827d448385b8088182fc51ad944be49030e",
+        "source": "MAME",
+        "mame": "bublfair",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface: the d-pad or left stick moves, A or RT fires. Start puts a coin in (Insert). Y (F7) changes player 1's controls, F8 player 2's; keys that clash between the two players are ignored.",
   "sources": [
@@ -67,6 +78,10 @@
     },
     {
       "what": "MAME Archimedes software list usage note: Insert key inserts coins, F7 and F8 remap player 1 and 2 controls",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

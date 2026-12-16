@@ -15,7 +15,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Break 147: break 147 (1991)(fourth dimension).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0b2d3654",
+        "sha1": "2c1c0ecbf70cc8c6562b46644f6a94e989b4d589",
+        "source": "MAME",
+        "mame": "break147",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
@@ -26,6 +37,10 @@
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

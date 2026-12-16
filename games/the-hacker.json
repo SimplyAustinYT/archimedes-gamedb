@@ -8,12 +8,37 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "The Hacker (v3.05): hacker, the v3.05 (1993)(doggysoft).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b208c218",
+        "sha1": "bed95cbefaa86a2b8d6d87cf3a6cf1f3d1e9808d",
+        "source": "MAME",
+        "mame": "hacker",
+        "disc": 1
+      },
+      {
+        "name": "The Hacker (v3.05, alt): hacker, the v3.05 (1993)(doggysoft)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c6a88514",
+        "sha1": "b02d6495f6a9a1099cb06cac7d0e0d1756f175a0",
+        "source": "MAME",
+        "mame": "hackera",
+        "disc": 1
+      }
+    ]
   },
   "sources": [
     {
       "what": "Player report: a desktop program",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "pad": {

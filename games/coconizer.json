@@ -42,13 +42,28 @@
     "disc_apps": [
       "!Coconizer"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Coconizer+ (v1.3): coconizer v1.3 (1990)(playfield).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6816bed8",
+        "sha1": "54183952c0ee20cdbd29d73f8e0df4e5e089c8f7",
+        "source": "MAME",
+        "mame": "coconizr",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A music tracker (sound-sample songs, 4 or 8 voices) that fills the whole screen. The left stick moves the pointer, A or RT clicks, B or LT is the right button, X or RB the middle one. The computer keyboard plays notes like a piano, so press Back for the on-screen keyboard to play or type. It runs on the A5000 for the extra memory songs and samples need. Coconizer has no MIDI support: it plays samples through the Archimedes' own sound.",
   "sources": [
     {
       "what": "The program's own screen (player screenshot); Coconizer ReadMe (sample soundtracker, editor and player)",
       "url": "https://discmaster.textfiles.com/view/1392/PD%20Collection%20CD%201.iso/sound/coco/!Coconizer/ReadMe"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

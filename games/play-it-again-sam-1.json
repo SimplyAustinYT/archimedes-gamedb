@@ -12,13 +12,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Play It Again Sam 1: Play It Again Sam 1 (1992)(Superior Software)(Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 570204,
+        "crc32": "29be4276",
+        "sha1": "808e84ae8ecf43b7351759387677dbdd2fe54c4d",
+        "source": "MAME",
+        "mame": "pias1",
+        "disc": 1
+      },
+      {
+        "name": "Play It Again Sam 1: Play It Again Sam 1 (1992)(Superior Software)(Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 475435,
+        "crc32": "28269e50",
+        "sha1": "b7f4d6ea65060330af4b6d3b0f297eb9b4233230",
+        "source": "MAME",
+        "mame": "pias1",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Play it Again Sam 1",
       "url": "https://gamesdb.launchbox-app.com/games/details/420624-play-it-again-sam-1"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",
@@ -26,7 +51,10 @@
     "launchbox": {
       "id": 420624,
       "title": "Play it Again Sam 1"
-    }
+    },
+    "mame": [
+      "pias1"
+    ]
   },
   "year": 1993
 }

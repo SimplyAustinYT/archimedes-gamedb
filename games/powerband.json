@@ -47,13 +47,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Powerband: Powerband (1990) (The Fourth Dimension) (Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 490027,
+        "crc32": "ff490656",
+        "sha1": "721b4141714f66e3740f104837ca991dc506e8a1",
+        "source": "MAME",
+        "mame": "powrband",
+        "disc": 1
+      },
+      {
+        "name": "Powerband: Powerband (1990) (The Fourth Dimension) (Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 184691,
+        "crc32": "4021ac92",
+        "sha1": "720de679e59eb417c9f3bf64aba7f73a02aac326",
+        "source": "MAME",
+        "mame": "powrband",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Steer with the left stick (it springs back like a wheel), accelerate with RT, brake with LT, clutch with A or RB. Gears are on keyboard keys: Up/Down on the d-pad are a guess based on E-Type (same author); if they don't change gear, set the game's gear keys under Buttons: see and change.",
   "sources": [
     {
       "what": "Wikipedia: steered with the mouse, the three buttons are clutch, brake and accelerator from left to right; keyboard keys change gear",
       "url": "https://en.wikipedia.org/wiki/Powerband_(video_game)"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

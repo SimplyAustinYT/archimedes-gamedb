@@ -72,7 +72,28 @@
     "disc_apps": [
       "!Lotus"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Lotus Turbo Challenge 2: Lotus Turbo Challenge 2 (19xx)(Krisalis)(Disc 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6d8ec288",
+        "sha1": "31616b848e20fbac948509cdfdbcc1c54e8f96da",
+        "source": "MAME",
+        "mame": "lotustc2",
+        "disc": 1
+      },
+      {
+        "name": "Lotus Turbo Challenge 2: Lotus Turbo Challenge 2 (19xx)(Krisalis)(Disc 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "167bd24c",
+        "sha1": "76080c2f5ccc6161b196cf42d90b035735249c1c",
+        "source": "MAME",
+        "mame": "lotustc2",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the A3010's joystick port (the start-up sheet plugs the joystick in next to the mouse), so it runs on the A3010 machine. On the main menu, move the red box to the player controls icon and press fire to switch to joystick, and set Acceleration to 'Fire Button': then A or RT accelerates, down brakes, and up and down change gear. X (Alt) stops the demonstration, B is Return for names and passwords, Start pauses (F1). Escape quits the race, so it is left off the pad. JASPP also lists the Krisalis JoyMod (RTFM) and Serial Port interfaces.",
   "sources": [
@@ -87,6 +108,10 @@
     {
       "what": "JASPP: Joystick Support",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

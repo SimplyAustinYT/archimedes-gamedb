@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "CyberZone: CyberZone (1992)(Uffenkamp Computer Systeme).adf",
+        "format": "adf",
+        "size": 92160,
+        "crc32": "88e13c93",
+        "sha1": "fac09467abbdfc541634f5881f2474206cb37b45",
+        "source": "MAME",
+        "mame": "cyberzone",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (cyberzone)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

@@ -54,7 +54,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "E-Type: e-type (1989)(fourth dimension)(disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "42eb6f96",
+        "sha1": "93d539a6535c21d0843664005e05eb15766abaa2",
+        "source": "MAME",
+        "mame": "etype",
+        "disc": 1
+      },
+      {
+        "name": "E-Type: e-type (1989)(fourth dimension)(disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "358868f2",
+        "sha1": "f77234e40e9aae0b6c4d16910ddd8dfbd41ba00c",
+        "source": "MAME",
+        "mame": "etype",
+        "disc": 2
+      },
+      {
+        "name": "E-Type - Track Designer: e-type - track designer (1989)(fourth dimension).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "33c32147",
+        "sha1": "3a670ea136f354913325fe364d05f907dd558d5b",
+        "source": "MAME",
+        "mame": "etypetd",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Archimedes version only: the BBC Micro and Electron versions use keys instead. Steer with the left stick, which works like a steering wheel (it springs back to the middle); accelerate with RT, brake with LT, clutch with A or RB. Up/Down on the d-pad change gear in manual mode. Two discs: when the game asks for the tracks disc, put disc 2 in the drive from the menu (Guide button).",
   "sources": [
@@ -65,6 +96,10 @@
     {
       "what": "E-Type disc 1, !README: gear change keys default to the up and down cursor keys",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

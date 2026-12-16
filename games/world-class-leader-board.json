@@ -15,13 +15,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "World Class Leaderboard: World Class Leaderboard (1993)(Krisalis).apd",
+        "format": "apd",
+        "size": 273337,
+        "crc32": "a61aec90",
+        "sha1": "48eb438d99480814258cfbcfae4b7bf52c6b0dbe",
+        "source": "MAME",
+        "mame": "wcleaderb",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

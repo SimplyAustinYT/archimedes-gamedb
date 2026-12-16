@@ -12,12 +12,37 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "MicroDrive 3D: Microdrive.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0ae2b344",
+        "sha1": "672add2e003b2d5fd82d889bbb1acef56f8b988b",
+        "source": "MAME",
+        "mame": "microdrv",
+        "disc": 1
+      },
+      {
+        "name": "MicroDrive 3D: Microdrive_Extra.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e6348208",
+        "sha1": "2f75a01fb54af28646729f06be6ed002e4b237d2",
+        "source": "MAME",
+        "mame": "microdrv",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (microdrv)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

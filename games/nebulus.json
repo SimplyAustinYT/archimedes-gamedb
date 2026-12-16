@@ -32,7 +32,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Nebulus: nebulus (1992)(krisalis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "06b27097",
+        "sha1": "d3493850e8ed91ae0a55a53866139781ad65e63d",
+        "source": "MAME",
+        "mame": "nebulus",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick: Nebulus loads its own RTFM joystick driver when it starts. The d-pad or left stick moves Pogo, A or RT fires.",
   "sources": [
@@ -43,6 +54,10 @@
     {
       "what": "JASPP: Nebulus listed as joystick compatible",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

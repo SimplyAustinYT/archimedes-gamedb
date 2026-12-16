@@ -147,7 +147,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Interdictor 2: interdictor 2 (1989)(microsupplies).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "43c6ca84",
+        "sha1": "0be4c7d47da5634b68fda1408daa2c9cfd227e2b",
+        "source": "MAME",
+        "mame": "interdc2",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Flown with the mouse, which the game treats as the aircraft's joystick: the left stick flies (push to dive, pull to climb, left/right to roll) and springs back to the middle. RT or A fires, RB adds power and LB takes it off. B picks the gun, X sidewinders, Y rockets. The d-pad's left and right are the rudder, up drops flares, down chaff. LT is the air brake, clicking the left stick the autostab, the right stick the wheel brakes (release them before take-off). Start pauses. Gear (L), engine (E), trim (keypad + and -), the map (keypad #) and the rest are on the on-screen keyboard; Escape (quit) is on no button. Runs on the faster A5000 for a smoother picture. The original disc is copy-protected: a plain .adf copy stops at the title screen. Use a .jfd or .apd copy, which keeps the protection, or a copy with the protection removed.",
   "sources": [
@@ -162,6 +173,10 @@
     {
       "what": "Player report: stops at the title (copy protection)",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

@@ -12,12 +12,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Starch: starch (1990)(alien images).adf",
+        "format": "adf",
+        "size": 634880,
+        "crc32": "5d734c25",
+        "sha1": "58e1e3791a880cdf1544eaccdbe43452f8846ace",
+        "source": "MAME",
+        "mame": "starch",
+        "disc": 1,
+        "status": "baddump"
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (starch)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

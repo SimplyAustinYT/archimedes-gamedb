@@ -15,13 +15,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "The Wimp Game: Wimp Game, The (1990) (The Fourth Dimension).apd",
+        "format": "apd",
+        "size": 279673,
+        "crc32": "9163fa86",
+        "sha1": "f0a0bcfd65997a3d207a78ec946c45def2b724db",
+        "source": "MAME",
+        "mame": "wimpgame",
+        "disc": 1
+      },
+      {
+        "name": "The Wimp Game (cracked): Wimp Game, The (1990) (The Fourth Dimension).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ae4fe051",
+        "sha1": "32c108fae7ba4d4a443f7828b8ebece1bbd0e1c8",
+        "source": "MAME",
+        "mame": "wimpgamec",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

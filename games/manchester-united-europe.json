@@ -36,7 +36,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Manchester United Europe: manchester united europe (1991)(krisalis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "033ad0fc",
+        "sha1": "1a12e36e246fabc6c5c69a1916e561990741c893",
+        "source": "MAME",
+        "mame": "manchutd",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: click ? and switch player 1 to Serial Port or RTFM. This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
   "sources": [
@@ -51,6 +62,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

@@ -83,13 +83,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Blitz!: blitz (1991)(arxe systems).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c835a255",
+        "sha1": "71d5bd09839361743ad3a7bf1d1c896c14da5829",
+        "source": "MAME",
+        "mame": "blitz",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Player 1 on the first controller: the d-pad or left stick moves, A or RT fires, B jumps, Start pauses. Player 2 on the second controller: d-pad moves (1, 2, - and =), A or RT fires (Return). Escape (quit) is left off the pad.",
   "sources": [
     {
       "what": "The game's own title screen (Clay Mill Productions / Arxe Systems, 1991)",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

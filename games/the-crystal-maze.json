@@ -37,7 +37,19 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "The Crystal Maze (demo): crystal maze, the (demo) (19xx)(sherston)[b].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ff81bc79",
+        "sha1": "dc4b2f3543ea3ecf95f9713f27c671d5c83f9c04",
+        "source": "MAME",
+        "mame": "crysmaze",
+        "disc": 1,
+        "status": "baddump"
+      }
+    ]
   },
   "notes": "Sherston's desktop game of the TV show, played with the mouse. The left stick moves the pointer, A or RT clicks, B or LT is the right button, X or RB the middle one. The d-pad is the cursor keys, LB is Return, Start is Space and R3 is Escape. It stopped with 'System resources not found' before Archimedes' Box provided a stand-in !System folder.",
   "sources": [
@@ -52,6 +64,10 @@
     {
       "what": "Player report: 'System resources not found'; LaunchBox/MobyGames: Sherston desktop software (1993)",
       "url": "https://gamesdb.launchbox-app.com/games/details/80443-the-crystal-maze"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

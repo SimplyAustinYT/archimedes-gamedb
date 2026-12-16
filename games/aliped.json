@@ -24,7 +24,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Aliped: aliped (1990)(felix, andrew).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "22ba734a",
+        "sha1": "208209f346f89644127f79f3a9a1e7a5db0bd89b",
+        "source": "MAME",
+        "mame": "aliped",
+        "disc": 1
+      },
+      {
+        "name": "Aliped (alt): aliped.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d8ed2cc2",
+        "sha1": "9cd1ef595872969a651a1d0a507af8aa0d4fd2b7",
+        "source": "MAME",
+        "mame": "alipeda",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. A side-view puzzle game by Felix Andrew, published by Alien Images.",
   "sources": [
@@ -39,6 +60,10 @@
     {
       "what": "MyAbandonware: puzzle game, side view",
       "url": "https://www.myabandonware.com/game/aliped-pzi"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

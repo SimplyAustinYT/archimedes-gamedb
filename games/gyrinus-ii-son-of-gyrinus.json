@@ -12,19 +12,76 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Gyrinus II - Son of Gyrinus (v3.5): gyrinus ii - son of gyrinus (19xx)(cooper, tom)(disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a623bca4",
+        "sha1": "f3170fd9e5177b30689301acdfa6fd326c33c918",
+        "source": "MAME",
+        "mame": "gyrinus2",
+        "disc": 1
+      },
+      {
+        "name": "Gyrinus II - Son of Gyrinus (v3.5): gyrinus ii - son of gyrinus (19xx)(cooper. tom)(disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9e7091de",
+        "sha1": "b17934cbdecbac5ec8144015c4073aa7dcb8af64",
+        "source": "MAME",
+        "mame": "gyrinus2",
+        "disc": 2
+      },
+      {
+        "name": "Gyrinus II - Son of Gyrinus (v3.5, alt): son of gyrinus (19xx)(cooper, tom)(disk 1 of 2).adf",
+        "format": "adf",
+        "size": 815104,
+        "crc32": "3c634824",
+        "sha1": "6cb046751a4c7048f3f8a093c58b5d6ffb62af93",
+        "source": "MAME",
+        "mame": "gyrinus",
+        "disc": 1
+      },
+      {
+        "name": "Gyrinus II - Son of Gyrinus (v3.5, alt): son of gyrinus (19xx)(cooper, tom)(disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cd367dc5",
+        "sha1": "6d4bddda0941f21c8e93bd5d138cf492f84239e4",
+        "source": "MAME",
+        "mame": "gyrinus",
+        "disc": 2
+      },
+      {
+        "name": "Gyrinus II - Son of Gyrinus (v3.5, alt 2): son of gyrinus (19xx)(cooper, tom)(disk 1 of 2)[a].adf",
+        "format": "adf",
+        "size": 815104,
+        "crc32": "6a1a178e",
+        "sha1": "8fe8175b18062566e50bce0c49d019d3940f655f",
+        "source": "MAME",
+        "mame": "gyrinusa",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (gyrinus2)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",
   "xref": {
     "mame": [
-      "gyrinus2"
+      "gyrinus2",
+      "gyrinus",
+      "gyrinusa"
     ],
     "mame_works": "yes",
     "launchbox": {

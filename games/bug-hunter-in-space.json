@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Bug Hunter in Space: Bug Hunter in Space (1990)(Minerva).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8f2b0cd4",
+        "sha1": "b212e07cfbe6a5f3f17748be9a4fc473aed86574",
+        "source": "MAME",
+        "mame": "bughunt2",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (bughunt2)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

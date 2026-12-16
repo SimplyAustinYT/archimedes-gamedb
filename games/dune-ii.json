@@ -31,7 +31,88 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 1 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8279a308",
+        "sha1": "ba0c4a5218b2292ae94b8f2aa0f825cd6019b51b",
+        "source": "MAME",
+        "mame": "dune2",
+        "disc": 1
+      },
+      {
+        "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 2 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "314a0da2",
+        "sha1": "816c1aa3f8848fff6620546189852d86fcad7bbb",
+        "source": "MAME",
+        "mame": "dune2",
+        "disc": 2
+      },
+      {
+        "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 3 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "36a9bfd7",
+        "sha1": "9c050c47138a63ea5cdd17d4974f8a36a370ef6f",
+        "source": "MAME",
+        "mame": "dune2",
+        "disc": 3
+      },
+      {
+        "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 4 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d87a13aa",
+        "sha1": "d6ead5a025322c4c545269dfd62cdcc2d2e9123a",
+        "source": "MAME",
+        "mame": "dune2",
+        "disc": 4
+      },
+      {
+        "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 5 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d96361c1",
+        "sha1": "7c60387241ea1b080b01a9ac015d3e4820015ad1",
+        "source": "MAME",
+        "mame": "dune2",
+        "disc": 5
+      },
+      {
+        "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 6 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "db57332d",
+        "sha1": "8fd65c3f8c8f337d56c3b4b2a3e0cca51e473b07",
+        "source": "MAME",
+        "mame": "dune2",
+        "disc": 6
+      },
+      {
+        "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 7 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5cbe020f",
+        "sha1": "ae5d0e7197a941ed8374917eff8cc9e5383db631",
+        "source": "MAME",
+        "mame": "dune2",
+        "disc": 7
+      },
+      {
+        "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 8 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "82a1c535",
+        "sha1": "13c48d191329a9056c1179e44eeb0d848964cecf",
+        "source": "MAME",
+        "mame": "dune2",
+        "disc": 8
+      }
+    ]
   },
   "notes": "Comes on 8 discs, and installing to the hard disc is highly recommended: run !INSTALL, drag the DUNE II icon into the hard disc folder and click INSTALL. Before playing, click X (the middle button, Menu) on the Dune II icon on the icon bar and choose the monitor type, then A (Select) on the icon to start. Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. Needs 4MB, so it runs on the A5000.",
   "sources": [
@@ -42,6 +123,10 @@
     {
       "what": "JASPP game pages: needs 4MB",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

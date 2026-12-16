@@ -57,7 +57,38 @@
     "disc_apps": [
       "!Sr2000"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Stunt Racer 2000: Stunt Racer 2000 (1993) (The Fourth Dimension) (Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "05f9f5b2",
+        "sha1": "46416a6dbf8c129a3ba198e9af74eae874cfc13f",
+        "source": "MAME",
+        "mame": "stuntr2k",
+        "disc": 1
+      },
+      {
+        "name": "Stunt Racer 2000: Stunt Racer 2000 (1993) (The Fourth Dimension) (Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "bc0c9d91",
+        "sha1": "f346798a42b348790604b37d4273c3b6ffcc0bf2",
+        "source": "MAME",
+        "mame": "stuntr2k",
+        "disc": 2
+      },
+      {
+        "name": "Stunt Racer 2000 - Extra Tracks: Stunt Racer 2000 - Extra Tracks (1994) (The Fourth Dimension).apd",
+        "format": "apd",
+        "size": 232147,
+        "crc32": "0086fb7e",
+        "sha1": "d21917545a1713b7652572638c6e7ef2d76da2fd",
+        "source": "MAME",
+        "mame": "stuntr2kx",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Starts !Sr2000 from the disc (the disc also holds Drivers and Recorder folders).",
   "sources": [
@@ -76,6 +107,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

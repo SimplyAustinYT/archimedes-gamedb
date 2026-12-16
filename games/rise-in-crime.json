@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Rise In Crime: RiseInCrime (Robico).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6d9a76d5",
+        "sha1": "0c14a9bbc6f4cdad47d4429ca4b33c55cc68b8fc",
+        "source": "MAME",
+        "mame": "risecrime",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
   "sources": [
     {
       "what": "MAME Archimedes software list (risecrime)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

@@ -117,7 +117,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Flight Sim Toolkit: Flight Sim Toolkit (1991)(Simis)(Disk 1 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "89086e79",
+        "sha1": "111018275cc5b50cdccc00345ec9a2bba305bdc4",
+        "source": "MAME",
+        "mame": "flsimtkit",
+        "disc": 1
+      },
+      {
+        "name": "Flight Sim Toolkit: Flight Sim Toolkit (1991)(Simis)(Disk 2 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d126a313",
+        "sha1": "90b6bb9a7307422eba78558244037aea59ed57a4",
+        "source": "MAME",
+        "mame": "flsimtkit",
+        "disc": 2
+      },
+      {
+        "name": "Flight Sim Toolkit: Flight Sim Toolkit (1991)(Simis)(Disk 3 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7cfab913",
+        "sha1": "45529122178ad14949e35edd445afeae6a7bfc3c",
+        "source": "MAME",
+        "mame": "flsimtkit",
+        "disc": 3
+      }
+    ]
   },
   "notes": "For the simulations made with the toolkit, flown from the keyboard: the left stick or d-pad rolls and pitches (push to dive, pull to climb). RT fires the cannon, A the selected weapon, X picks a weapon, B a target. RB/LB throttle up and down, LT the air brakes, Y the landing gear, clicking the sticks drops flares (left) and chaff (right). Start pauses. Engine (E), rudder (< >), views (keypad) and Ctrl-K/M/J for keyboard, mouse or joystick flying are on the on-screen keyboard. Escape ends the simulation. The toolkit's design programs (!Shape, !World, !Cockpit) are desktop programs: use the right stick as the mouse.",
   "sources": [
@@ -132,6 +163,10 @@
     {
       "what": "JASPP game pages (genre)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

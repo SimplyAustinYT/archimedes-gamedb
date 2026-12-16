@@ -12,19 +12,45 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Talisman: talisman (1989)(minerva).adf",
+        "format": "adf",
+        "size": 460800,
+        "crc32": "774e5426",
+        "sha1": "3459adef724e2cd6f3681050a9ce47394231b4f9",
+        "source": "MAME",
+        "mame": "talisman",
+        "disc": 1
+      },
+      {
+        "name": "Talisman (alt): talisman (1989)(minerva)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7c8f5e47",
+        "sha1": "d6fc041f97f15bbe4b266de595b7bb0204b87ee6",
+        "source": "MAME",
+        "mame": "talismana",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (talisman)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",
   "xref": {
     "mame": [
-      "talisman"
+      "talisman",
+      "talismana"
     ],
     "mame_works": "yes",
     "launchbox": {

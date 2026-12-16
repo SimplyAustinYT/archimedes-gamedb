@@ -41,13 +41,28 @@
     "disc_apps": [
       "!AMoriaCFS"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Arc Moria: amoria (19xx)(-).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e2765983",
+        "sha1": "670d120249ab6aef67e3b87956637196dbfe9d4f",
+        "source": "MAME",
+        "mame": "amoria",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The dungeon game Moria, packed with CFS. The d-pad walks (keypad 8, 2, 4 and 6), A is Return, B is Escape, Y is Space. Most commands are letters: press Back for the on-screen keyboard and type ? for the list.",
   "sources": [
     {
       "what": "Player report: AMoria (CFS-packed) on the archive",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",
@@ -55,7 +70,10 @@
     "launchbox": {
       "id": 116774,
       "title": "Amoria"
-    }
+    },
+    "mame": [
+      "amoria"
+    ]
   },
   "aliases": [
     "Amoria"

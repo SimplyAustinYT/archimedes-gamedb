@@ -73,13 +73,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "2067 BC (v2.1): 2067bc.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "11383a74",
+        "sha1": "af1441ef677fb02a864f709dd2c74e154f963511",
+        "source": "MAME",
+        "mame": "2067bc",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The player's own layout: the d-pad or left stick moves (Z, X, ' and /), A is Return, B Space, X Ctrl, Y Shift, Start P. The right stick moves the mouse, RT and LT are its left and right buttons, clicking the right stick is the middle button.",
   "sources": [
     {
       "what": "Player's layout, made in Archimedes' Box",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

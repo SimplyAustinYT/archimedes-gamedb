@@ -35,7 +35,28 @@
     "disc_apps": [
       "!Ixion"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Ixion: ixion (1992)(software 42)(disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "731aa8a1",
+        "sha1": "a2336f6cce10384268efd362fce64e8acce5f50f",
+        "source": "MAME",
+        "mame": "ixion",
+        "disc": 1
+      },
+      {
+        "name": "Ixion: ixion (1992)(software 42)(disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "807bf326",
+        "sha1": "5fec9daf4499e5161306be9f66c0795aaa0f75cb",
+        "source": "MAME",
+        "mame": "ixion",
+        "disc": 2
+      }
+    ]
   },
   "notes": "A first-person 3D game from 1992: you are a prisoner in a sector turned into a prison camp, trying to reach the Carmilla star port. It's a desktop program: once it has loaded it puts an icon on the icon bar (bottom right, next to the Acorn), and clicking it starts the game. Move the pointer there with the right stick and press RT. When it asks for disc 2, change discs from the Guide menu. The in-game computers take typed commands (HELP, LOG-ON, REACTOR OFF, DATA); press Back for the on-screen keyboard. The game's movement keys aren't known yet.",
   "sources": [
@@ -50,6 +71,10 @@
     {
       "what": "Player report: click the logo on the right of the icon bar to start",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

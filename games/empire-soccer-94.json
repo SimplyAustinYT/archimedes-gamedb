@@ -46,7 +46,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Empire Soccer 94: Empire Soccer 94 (1995)(Empire).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9fc33348",
+        "sha1": "b67baf3bca0f5d087a3fd9d493c04ab95a1ec06c",
+        "source": "MAME",
+        "mame": "empsoccr94",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the keys: the d-pad or left stick moves your player, A (or RT) is button 1 and B button 2; the cursor keys and A also work the menus. A second controller is player 2 (Q, A, Z, X, Space and 1). Escape (pause and quit) is on no button. The game also reads the A3010's joystick port and the mouse.",
   "sources": [
@@ -65,6 +76,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

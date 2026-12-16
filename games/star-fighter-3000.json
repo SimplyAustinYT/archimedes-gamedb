@@ -64,7 +64,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Star Fighter 3000: Star Fighter 3000 (1994) (Fednet Software) (Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 741791,
+        "crc32": "d78fbf9c",
+        "sha1": "ec21ac734f6ca1d1fd88fd393efcda84a1a7173f",
+        "source": "MAME",
+        "mame": "starf3k",
+        "disc": 1
+      },
+      {
+        "name": "Star Fighter 3000: Star Fighter 3000 (1994) (Fednet Software) (Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 673495,
+        "crc32": "9ad91bac",
+        "sha1": "12e98cbeac31a498012499b576765e2c29ea9b08",
+        "source": "MAME",
+        "mame": "starf3k",
+        "disc": 2
+      },
+      {
+        "name": "Star Fighter 3000 (demo): star fighter 3000 (1994)(fednet).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b894e371",
+        "sha1": "6f2c094fd7d1c7eaebb79e8343d52cf6bfb86d1b",
+        "source": "MAME",
+        "mame": "starf3kd",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Start plays a mission from the title and pilot screens (the game says \"press Escape to play mission\") and leaves one; A toggles the demonstrations there. Up on the pad dives and down climbs, like an aircraft stick. The game can also be flown with the mouse (choose Mouse under Control in the game's menu); the right stick then flies. In release 1 the key redefinition prompts for Climb and Dive are the wrong way round (fixed in release 2). Needs 1344K free for itself (it says \"Application needs at least 1344K to start up\" on a 2MB machine once the desktop is loaded), so it gets the 4MB A5000.",
   "sources": [
@@ -79,6 +110,10 @@
     {
       "what": "The game's own title screen: \"Press Escape to play mission or Space to toggle demonstrations\"",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

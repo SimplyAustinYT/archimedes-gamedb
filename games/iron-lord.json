@@ -43,7 +43,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Iron Lord: iron lord (1990)(ubi soft).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9107f4df",
+        "sha1": "ca8e9a783ef8d55e8b2a2046f76010d6bbb1675b",
+        "source": "MAME",
+        "mame": "ironlord",
+        "disc": 1
+      },
+      {
+        "name": "Iron Lord (alt): iron lord (1990)(ubi soft)[a].adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "1f633149",
+        "sha1": "0ab4fe5316b43ddfd5b9eb48eef685cfab747d63",
+        "source": "MAME",
+        "mame": "ironlorda",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the mouse: the right stick moves the pointer (and the knight around towns), RT or A is the left button, LT or B the right, X or clicking the right stick the middle button. In the archery contest, hold RT and let go at the right moment. The d-pad gives the cursor keys. Comes on 2 discs.",
   "sources": [
@@ -58,6 +79,10 @@
     {
       "what": "Centre for Computing History: Archimedes version by James Byrne, Ubisoft, 1990",
       "url": "https://www.computinghistory.org.uk/det/21467/Iron%20Lord"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

@@ -104,7 +104,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Wolfenstein 3D: Wolfenstein 3D (1994) (Powerslave Software) (Disk 0 of 2).apd",
+        "format": "apd",
+        "size": 403340,
+        "crc32": "1bc46d3e",
+        "sha1": "76cc19e9d87c10e48117fcf629ef67fa85fc08f1",
+        "source": "MAME",
+        "mame": "wolf3d",
+        "disc": 1
+      },
+      {
+        "name": "Wolfenstein 3D: Wolfenstein 3D (1994) (Powerslave Software) (Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 391042,
+        "crc32": "7a4c3859",
+        "sha1": "dbc7903567fe94e994ac08546c16aa3307e9d610",
+        "source": "MAME",
+        "mame": "wolf3d",
+        "disc": 2
+      },
+      {
+        "name": "Wolfenstein 3D: Wolfenstein 3D (1994) (Powerslave Software) (Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 570675,
+        "crc32": "08f54602",
+        "sha1": "8ee98e21229865656fb4f82fde6bc00e35b37a59",
+        "source": "MAME",
+        "mame": "wolf3d",
+        "disc": 3
+      }
+    ]
   },
   "notes": "Wolfenstein 3D runs from a hard disc. The first time, Archimedes' Box opens the installer and the game's own hard disc folder side by side: drag the game's icon into that folder (swap discs from the menu if it asks). From then on it starts straight from the hard disc. Fire with RT (or B), open doors with A, hold LT or LB to strafe, hold RB to run. X is the pistol, Y the machine gun, clicking the right stick the chain gun and the left stick the knife. Start is the menu. Quick save (F1), quick load (F2), pause (P) and the window size (F7/F8) are on the on-screen keyboard. On a 1MB machine choose Low memory in the Options window.",
   "sources": [
@@ -119,6 +150,10 @@
     {
       "what": "Player report: the Archimedes version installs itself to a hard disc by dragging its icon",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

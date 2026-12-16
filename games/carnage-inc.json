@@ -74,7 +74,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Carnage Inc.: Carnage Inc (19xx)(Fourth Dimension)(Disc 1 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f5f98b42",
+        "sha1": "f5e678903a8fd0ce6a86ff2fb54d4d97ef190f2b",
+        "source": "MAME",
+        "mame": "carnagei",
+        "disc": 1
+      },
+      {
+        "name": "Carnage Inc.: Carnage Inc (19xx)(Fourth Dimension)(Disc 2 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f1bfc53f",
+        "sha1": "0744d234ec63c807642a3d6afeceb274b11789d1",
+        "source": "MAME",
+        "mame": "carnagei",
+        "disc": 2
+      },
+      {
+        "name": "Carnage Inc.: Carnage Inc (19xx)(Fourth Dimension)(Disc 3 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c17dcd97",
+        "sha1": "2cff99237837e2291b845eb63977362ad9b4f040",
+        "source": "MAME",
+        "mame": "carnagei",
+        "disc": 3
+      }
+    ]
   },
   "notes": "An isometric game: each d-pad direction is one diagonal (left = up-left, up = up-right, right = down-right, down = down-left, following the manual; if two directions seem swapped, the manual's Z and / may be the wrong way round). A jumps, B or RT does the selected action, X changes the object in use, LB/RB/Y choose the action. Start loads a saved position; saving (F4) and the quick-object keys (F5-F9) are on the on-screen keyboard. Ctrl+F12 quits.",
   "sources": [
@@ -84,6 +115,10 @@
     },
     {
       "what": "MAME Archimedes software list (carnagei)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Bug Hunter & Moon Dash: Bug Hunter and Moon Dash (1990)(Minerva).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fdca6089",
+        "sha1": "2d3e0c5557bfe780353df75ce43026ec1467a334",
+        "source": "MAME",
+        "mame": "bugmoon",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (bugmoon)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

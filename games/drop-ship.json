@@ -62,7 +62,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Drop Ship: Drop Ship (1990) (The Fourth Dimension) (Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 542036,
+        "crc32": "47cbfe48",
+        "sha1": "5b1282ba3eade27cad62b91682da015f90cc1aa3",
+        "source": "MAME",
+        "mame": "dropship",
+        "disc": 1
+      },
+      {
+        "name": "Drop Ship: Drop Ship (1990) (The Fourth Dimension) (Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 182086,
+        "crc32": "27fc305f",
+        "sha1": "5ead8e93cc983398c138c266afa5c7f75b56cb38",
+        "source": "MAME",
+        "mame": "dropship",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Keyboard control, as the manual recommends: the d-pad or left stick rotates the ship, up or A thrusts, B or RT fires, X or RB drops a bomb. Start pauses; fire carries on. Shooting some objects releases spinning credits to collect for the shop. Escape (abort, while paused) is on no button.",
   "sources": [
@@ -72,6 +93,10 @@
     },
     {
       "what": "MAME Archimedes software list (dropship)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

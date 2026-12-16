@@ -44,13 +44,48 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Spheres of Chaos (demo): spheres of chaos (1992)(black, matt - mcleod, iain).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "52b7b1ac",
+        "sha1": "2b8b70a60ee3427c8e3fc3c7577868e120e21fca",
+        "source": "MAME",
+        "mame": "spheres",
+        "disc": 1
+      },
+      {
+        "name": "Spheres of Chaos: spheres of chaos (1993)(black, matt - mcleod, iain).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1490e86a",
+        "sha1": "eadf13055748205061b82fe008e971c7769c999f",
+        "source": "MAME",
+        "mame": "spheresc",
+        "disc": 1
+      },
+      {
+        "name": "Spheres of Chaos (demo, alt): spheres of chaos (1992)(black, matt - mcleod, iain)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e3dd7901",
+        "sha1": "60218e51bc9045906a0ec570d2436b01a26e6a98",
+        "source": "MAME",
+        "mame": "spheresa",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Turn with the left stick, A (or RB) fires, RT fires the engine (hold longer to go faster), LT or B brakes. For hyperspace, flick the left stick up.",
   "sources": [
     {
       "what": "Spheres of Chaos website: Tips (mouse turns, one button fires, one fires the engine, middle button or left Alt brakes, a quick push up is hyperspace)",
       "url": "https://spheresofchaos.com/p/tips.php"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

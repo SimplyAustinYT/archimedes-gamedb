@@ -47,7 +47,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "3D Tanks: 3d tanks (19xx)(-).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "910ec273",
+        "sha1": "b206f4920518206715981ab9203c5474fc0bf060",
+        "source": "MAME",
+        "mame": "3dtanks",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick drives (up forward, down backward, left and right turn), A, RT or Start fires. Runs on the A3010.",
   "sources": [
@@ -62,6 +73,10 @@
     {
       "what": "Player report: runs best on the A3010",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

@@ -48,13 +48,118 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 01 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "b7a2be89",
+        "sha1": "cd9c9fae2ae3133e1e203e24466b5dacb19fb00a",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 1
+      },
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 02 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "0734253a",
+        "sha1": "802f51af7c95ba48c534320b3c743921669c1d27",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 2
+      },
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 03 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "8817d100",
+        "sha1": "c2fa09dca1f5de94c9f72dfa854fd86014fc1e8b",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 3
+      },
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 04 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "bcae058f",
+        "sha1": "a7ca010caa6d3b1d538d0d0bbd4d0c5708c99c9f",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 4
+      },
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 05 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "a973649c",
+        "sha1": "4d80fa5fa2ec081c845f1283d25148bd6db34f72",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 5
+      },
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 06 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "4c28314f",
+        "sha1": "d133c42e2edc0a38e46d47e98601bb7044d4c66f",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 6
+      },
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 07 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "c9f92785",
+        "sha1": "f84a5e4cc825770607f15c5950449e25e32dd8ca",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 7
+      },
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 08 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "826f9c7d",
+        "sha1": "f8b55a545c0c236c9216f44057bde2dd0dbc0715",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 8
+      },
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 09 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "f3e8f03c",
+        "sha1": "59b5706488a5be5dc7774c142b1f01cd61bcb766",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 9
+      },
+      {
+        "name": "Simon the Sorcerer: simon the sorcerer (1994)(gamesware)(disk 10 of 10).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "fdb0c0eb",
+        "sha1": "26160c06c027f0f491bf5807db6843da1800f6ce",
+        "source": "MAME",
+        "mame": "simonsor",
+        "disc": 10
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A clicks (pick a verb such as Walk to or Look at, then click on the scene), B or Start skips a scene. The keys for music, sound and text speed are listed but left off the pad. The manual in the archive is the PC one, so the keys may differ slightly on the Archimedes.",
   "sources": [
     {
       "what": "Simon the Sorcerer manual (Adventure Soft/Gamesware, 1994): Using the mouse and keyboard, Starting to play",
       "url": "https://arcarc.nl/archive/Games/S/Simon%20The%20Sorcerer/Simon%20the%20Sorceror%20-%20Manual%20(1994)(Gamesware).pdf"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

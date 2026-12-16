@@ -72,13 +72,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Zool: zool (1993)(gremlin)(disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f6ce22b4",
+        "sha1": "d74da4860607cef8e9eafd87afc0c953f4e51e64",
+        "source": "MAME",
+        "mame": "zool",
+        "disc": 1
+      },
+      {
+        "name": "Zool: zool (1993)(gremlin)(disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c6848013",
+        "sha1": "d169bde4c9e402a5b864a3d3629066aba4aa8cc7",
+        "source": "MAME",
+        "mame": "zool",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Move with the d-pad or left stick (Z, X, ' and /). A jumps (up), B or RT fires, Start pauses, X switches the sound between none, music and effects. The game also reads an A3010 or RTFM joystick. The original disc asks for a code from the code wheel that came in the box before the game starts: if Zool seems to hang at start-up, that check is what it is waiting for (MAME notes it too).",
   "sources": [
     {
       "what": "The game's readme on disc 1 (The Archimedes Archive): keys and joystick support",
       "url": "https://arcarc.nl/archive/Games/Z/Zool/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

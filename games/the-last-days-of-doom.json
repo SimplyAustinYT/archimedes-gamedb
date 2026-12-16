@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "The Last Days of Doom (includes Hezarin): Last Days of Doom, The + Hezarin (1993)(Topologika).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2476a335",
+        "sha1": "273e57d1455648e085fb95a9ae606fc00ad44bae",
+        "source": "MAME",
+        "mame": "ldaydoom",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
   "sources": [
     {
       "what": "MAME Archimedes software list (ldaydoom)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

@@ -96,7 +96,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Terramex: terramex (1988)(grand slam).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "19a649e0",
+        "sha1": "d41ea1ab6065971a48e82cecd96cb6fb679a07be",
+        "source": "MAME",
+        "mame": "terramex",
+        "disc": 1
+      },
+      {
+        "name": "Terramex (Revised Version, v2.05): terramex.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fe4968a8",
+        "sha1": "5129d423916178428bf6cbcefa44e8b74c950b12",
+        "source": "MAME",
+        "mame": "terramexa",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played in the game's own mouse control (its default). The left stick steers, like E-Type, at full sensitivity. A holds the current position (right mouse button), RT or B jumps, X swaps an item with the nearest bearer, Y thinks, LT or RB moves bearers and objects right, LB moves them left. Start re-selects mouse control (F1). The d-pad gives keyboard movement (Z/X/P/L) after F2 is pressed on the on-screen keyboard. Ctrl+Escape quits to the selection screen.",
   "sources": [
@@ -107,6 +128,10 @@
     {
       "what": "Player testing: left stick steering at sensitivity 10 suits the game's mouse control",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

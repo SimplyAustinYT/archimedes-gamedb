@@ -84,7 +84,48 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chocks Away: chocks away (1990)(fourth dimension)(disk 1 of 3)(game disk).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "18c0c339",
+        "sha1": "fa875db7e19da027d773c1c70e85bbe8932dbbc0",
+        "source": "MAME",
+        "mame": "chokaway",
+        "disc": 1
+      },
+      {
+        "name": "Chocks Away: chocks away (1990)(fourth dimension)(disk 2 of 3)(maps disk).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2d40833e",
+        "sha1": "71603bd55faf1524cb77c66d61fbad5dc78947a3",
+        "source": "MAME",
+        "mame": "chokaway",
+        "disc": 2
+      },
+      {
+        "name": "Chocks Away (alt): chocks away (1990)(fourth dimension)(disk 1 of 3)(game disk)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "82d22b23",
+        "sha1": "47aeae3891a500955cd430d909a212704047e389",
+        "source": "MAME",
+        "mame": "chokawaya",
+        "disc": 1
+      },
+      {
+        "name": "Chocks Away (alt): chocks away (1990)(fourth dimension)(disk 2 of 3)(maps disk)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "077368b7",
+        "sha1": "e0d6cdda9a030c0b07fd8387761b7d68e2ff082d",
+        "source": "MAME",
+        "mame": "chokawaya",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Flown like a joystick: d-pad or left stick up dives and down climbs, left and right roll. A or RT fires. RB opens the throttle (start the engine before take-off), LB closes it. X shows the gun sight, Y the map, Start pauses. The game also has mouse control, which its hints say responds quicker. Reserves 256K of module area at start, which fixes 'Not enough memory in module area'.",
   "sources": [
@@ -99,6 +140,10 @@
     {
       "what": "Player report: 'Not enough memory in module area' on the A3000, A3010 and A5000",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

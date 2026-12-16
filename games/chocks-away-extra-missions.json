@@ -103,7 +103,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chocks Away - Extra Missions: chocks away (1990)(fourth dimension)(mission addon).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "170359d5",
+        "sha1": "3615bcb8a953fbba3d56a956243341a022208101",
+        "source": "MAME",
+        "mame": "chokawym",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Flies like a plane: the left stick (or d-pad) rolls left and right, push forward to dive and pull back to climb. RT fires. RB is more power and LB less power. The right stick looks forward, back, left and right; click it (R3) to switch between the cockpit and the outside view, and L3 zooms the outside view. Y cycles the tracking camera, X the plane views, B resets the view to your plane. A skips ahead between action, LT shows the map, Start pauses. Use the on-screen keyboard (Back) for F4 (lock camera on a plane) and 1-5 (graphics detail). Reserves 256K of module area at start, which fixes 'Not enough memory in module area'.",
   "sources": [
@@ -114,6 +125,10 @@
     {
       "what": "Player report: 'Not enough memory in module area' on the A3000, A3010 and A5000",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

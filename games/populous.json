@@ -33,7 +33,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Populous: Populous (1992)(Krisalis).apd",
+        "format": "apd",
+        "size": 574595,
+        "crc32": "b4a70f0b",
+        "sha1": "9f90ff345a169893745f1c620bf648b3d06161a9",
+        "source": "MAME",
+        "mame": "populous",
+        "disc": 1
+      },
+      {
+        "name": "Populous (cracked): Populous (1989)(Bullfrog).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "85fd411d",
+        "sha1": "00b5723f7838fd4562b6d9c1c39f2ca9b17cecae",
+        "source": "MAME",
+        "mame": "populousc",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A raises land and clicks icons, B lowers land (and gives the second choice on the zoom and Game Balance icons). X is Return, to confirm messages and type the world name. Pause and the divine powers are icons on the panel. There's no Escape button on purpose.",
   "sources": [
@@ -48,6 +69,10 @@
     {
       "what": "Populous manual (Amiga, which the Archimedes version was converted from): mouse buttons and keys",
       "url": "https://discmaster.textfiles.com/file/12460/67.img/POPDOX.ZIP/POPULOUS.WP/POPULOUS.pdf"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

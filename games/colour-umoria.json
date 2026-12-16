@@ -53,13 +53,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Colour UMoria (v5.4.0): colour umoria v5.4.0 (1992)(poor, edouard).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0240b966",
+        "sha1": "02a562035c181025f71e4093a87b4db3a38a9941",
+        "source": "MAME",
+        "mame": "colourum",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The dungeon game Umoria in colour, running in a desktop window. The d-pad walks (keypad 8, 2, 4 and 6). A is Return, B is Escape (leave a building, back out). X is the inventory (I) and Y the equipment list (E). In shops LB purchases (P) and RB sells (S). The right stick moves the mouse with RT and LT as its buttons. Most commands are letters: press Back for the on-screen keyboard.",
   "sources": [
     {
       "what": "The game's own shop menu (player screenshot)",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

@@ -55,13 +55,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Repton 3: Repton 3 (1988)(Superior Software).apd",
+        "format": "apd",
+        "size": 308806,
+        "crc32": "849770ea",
+        "sha1": "87b4616e00c5577fd8e0702c094d11a657ecee62",
+        "source": "MAME",
+        "mame": "repton3",
+        "disc": 1
+      },
+      {
+        "name": "Repton 3 (cracked): Repton 3 (1988)(Superior).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "619c1446",
+        "sha1": "cc6acf8b65204c314b7e2c8dc764482c7fbd9218",
+        "source": "MAME",
+        "mame": "repton3c",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The BBC/Electron Repton 3 uses Z, X, * and ? to move, with M for the map, P for a password and L to load screens. On the Archimedes keyboard those two right-hand keys sit where ' and / are, so this layout uses Z, X, ' and /. Not checked on the Archimedes version: tell us if the keys differ. Escape (kill yourself) is left off the buttons.",
   "sources": [
     {
       "what": "Repton 3 instructions (Electron/BBC)",
       "url": "https://8bs.com/elecgame/repton_3.htm"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

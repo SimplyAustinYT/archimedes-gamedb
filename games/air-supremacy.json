@@ -39,7 +39,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Air Supremacy: air supremecy (19xx)(acornsoft - superior software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b338ef90",
+        "sha1": "cb89723c1f651827aa36ff80465980840e8deb8a",
+        "source": "MAME",
+        "mame": "airsuprm",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Choose mouse control in the game's first menu. The left stick steers (springs back), RT goes forward, A also goes forward, B or RB shoots, LT reverses or stops the tank.",
   "sources": [
@@ -50,6 +61,10 @@
     {
       "what": "Player report: A3010, mouse speed 10",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

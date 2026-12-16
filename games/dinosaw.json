@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "DinoSaw PD (v1.0): dinosaw pd (19xx)(cooper, tom).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e8e5787d",
+        "sha1": "525f37de06025689e8a33dd37dcfa06bb2ace858",
+        "source": "MAME",
+        "mame": "dinosaw",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (dinosaw)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

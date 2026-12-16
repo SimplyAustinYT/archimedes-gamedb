@@ -55,13 +55,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Big Bang: bigbang.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cfcf1278",
+        "sha1": "7ad6e00dc20ab54a5fadd0a71904598074362d1b",
+        "source": "MAME",
+        "mame": "bigbang",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick moves left and right; up or A jumps (up in the bonus stage), down goes down in the bonus stage. B or RT throws a teddy and continues past screens, Start pauses, Y switches mini mode. Escape (exit) is left off the pad.",
   "sources": [
     {
       "what": "The game's own key control screen",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

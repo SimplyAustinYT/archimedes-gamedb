@@ -79,7 +79,48 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Pandora's Box (Risc OS 2): Pandora's Box (1991) (The Fourth Dimension) (RISC OS 2) (Disk 1 of 2).apd",
+        "format": "apd",
+        "size": 529533,
+        "crc32": "fa3d2fbe",
+        "sha1": "de3172906cede08a23b2d113927e8fb3ae1cee32",
+        "source": "MAME",
+        "mame": "pandbox",
+        "disc": 1
+      },
+      {
+        "name": "Pandora's Box (Risc OS 2): Pandora's Box (1991) (The Fourth Dimension) (RISC OS 2) (Disk 2 of 2).apd",
+        "format": "apd",
+        "size": 488987,
+        "crc32": "85065564",
+        "sha1": "489a13bd025bb701e43290b6545dd93da53ba228",
+        "source": "MAME",
+        "mame": "pandbox",
+        "disc": 2
+      },
+      {
+        "name": "Pandora's Box (cracked, Risc OS 3): Pandora's Box (1991)(Fourth Dimension)(Disc 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "10d95572",
+        "sha1": "3d9d3e968d8acc0d868e1d392e2961b30210e944",
+        "source": "MAME",
+        "mame": "pandboxc",
+        "disc": 1
+      },
+      {
+        "name": "Pandora's Box (cracked, Risc OS 3): Pandora's Box (1991)(Fourth Dimension)(Disc 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "436ee7fe",
+        "sha1": "6e95a0c794e21b27a8b14b39ebc1040aa10dada3",
+        "source": "MAME",
+        "mame": "pandboxc",
+        "disc": 2
+      }
+    ]
   },
   "notes": "An isometric game with one key per diagonal. The pad turns them a quarter-turn so they suit a d-pad: left goes up-left, up goes up-right, right goes down-right, down goes down-left. A jumps, B (or RT) uses the item in hand, X picks up, Y drops, LB and RB step through the inventory. These are the default keys: they can be redefined with R on the high-score screen. Ctrl+F12 (end the game) is left off the pad.",
   "sources": [
@@ -90,6 +131,10 @@
     {
       "what": "Everygamegoing: Down cursor drops an item, F1 loads an old position",
       "url": "https://www.everygamegoing.com"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

@@ -12,7 +12,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "ArcPinball: ArcPinball (1990)(Shibumi Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "325f1016",
+        "sha1": "6a990abfaf0d06f9e41023cbd7d8d43d9ae2dff8",
+        "source": "MAME",
+        "mame": "arcpinball",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Moving the mouse bumps (nudges) the table.",
   "sources": [
@@ -22,6 +33,10 @@
     },
     {
       "what": "MAME Archimedes software list (arcpinball)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

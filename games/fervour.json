@@ -37,7 +37,19 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Fervour: fervour (19xx)(-)[b].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "318c6e2a",
+        "sha1": "ff307f7dcd6c65be64931be211d8e1e2541012c8",
+        "source": "MAME",
+        "mame": "fervour",
+        "disc": 1,
+        "status": "baddump"
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
   "sources": [
@@ -48,6 +60,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

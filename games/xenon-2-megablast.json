@@ -57,13 +57,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Xenon 2: Megablast: Xenon 2 (19xx)(Eclipse)(Disc 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3b2f4933",
+        "sha1": "6b6f47be05e7164c1e9088e9de8cb9234293e7dc",
+        "source": "MAME",
+        "mame": "xenon2",
+        "disc": 1
+      },
+      {
+        "name": "Xenon 2: Megablast: Xenon 2 (19xx)(Eclispe)(Disc 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c2ca35cc",
+        "sha1": "45ca34d11569133fe57ddaab2daaea9bd61f1a10",
+        "source": "MAME",
+        "mame": "xenon2",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Hold A (or RT) to fire. In the shop, move with the d-pad and press A to choose; press A twice to buy. The game also supports the Vertical Twist (Serial Port) joystick interface: switch under Controller settings if you prefer.",
   "sources": [
     {
       "what": "Xenon 2 demo disc (Games Ware 1993), Xenon2.!!ReadMe!!: Controls section",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

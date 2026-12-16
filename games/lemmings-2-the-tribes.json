@@ -28,7 +28,48 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Lemmings 2: The Tribes: Lemmings 2 - The Tribes (1994)(Krisalis)(Disk 1 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d2223309",
+        "sha1": "958c20f61e1d2ee635b0aa99c1b4cfac1fa17c34",
+        "source": "MAME",
+        "mame": "lemmings2",
+        "disc": 1
+      },
+      {
+        "name": "Lemmings 2: The Tribes: Lemmings 2 - The Tribes (1994)(Krisalis)(Disk 2 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "731f3902",
+        "sha1": "1bb8d222aa4f85455f04356d1e8878050ad21dcc",
+        "source": "MAME",
+        "mame": "lemmings2",
+        "disc": 2
+      },
+      {
+        "name": "Lemmings 2: The Tribes: Lemmings 2 - The Tribes (1994)(Krisalis)(Disk 3 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "02905b5e",
+        "sha1": "5a5e470d8dca51c53e49a9cfc6910a78d0b58081",
+        "source": "MAME",
+        "mame": "lemmings2",
+        "disc": 3
+      },
+      {
+        "name": "Lemmings 2: The Tribes: Lemmings 2 - The Tribes (1994)(Krisalis)(Intro Disk).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6c84d389",
+        "sha1": "e3e527f4de41989a855bc80b56df0b22cd3dbfeb",
+        "source": "MAME",
+        "mame": "lemmings2",
+        "disc": 4
+      }
+    ]
   },
   "notes": "A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it).",
   "sources": [
@@ -39,6 +80,10 @@
     {
       "what": "Pixelated Arcade: Archimedes version listed; computer versions use the mouse",
       "url": "https://pixelatedarcade.com/games/lemmings-2-the-tribes/techspecs"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

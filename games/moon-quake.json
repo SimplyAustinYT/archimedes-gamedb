@@ -69,7 +69,18 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Moon Quake: moon quake (1992)(taylor, paul)[h].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8a9009bb",
+        "sha1": "2a96d10af75b315a362145cf9c8d4f6404aa8f07",
+        "source": "MAME",
+        "mame": "moonquak",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A Bomberman-style game from the December 1992 Archimedes World cover disc: clear the moonbase's rubble with bombs. The player's own layout: the d-pad or left stick moves (F, C, Z, X), A is G, B Return, X Space, Y H, Start 1. The right stick moves the mouse, RT and LT are its buttons.",
   "sources": [
@@ -80,6 +91,10 @@
     {
       "what": "Acorn Gaming: a Bomberman clone by Paul Taylor, Archimedes World cover disc, December 1992",
       "url": "https://discmaster.textfiles.com/file/20944/AUCD4.iso/web/agamingweb/free/moonq.htm"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

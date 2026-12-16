@@ -29,7 +29,38 @@
   "fast_load": "startup",
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Cannon Fodder: cannon fodder (1993)(gamemodes)(disk 1 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4aebfcc5",
+        "sha1": "ed71cc7f71bb294d0a35d49377e318fdf564d57a",
+        "source": "MAME",
+        "mame": "cfodder",
+        "disc": 1
+      },
+      {
+        "name": "Cannon Fodder: cannon fodder (1993)(gamemodes)(disk 2 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4e10b72d",
+        "sha1": "c30664a1dd5539b08d6afc5b59ad89e10445e6ef",
+        "source": "MAME",
+        "mame": "cfodder",
+        "disc": 2
+      },
+      {
+        "name": "Cannon Fodder: cannon fodder (1993)(gamemodes)(disk 3 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b7d67762",
+        "sha1": "eeba33855512805908e4c2b2bc23ab404dcc707a",
+        "source": "MAME",
+        "mame": "cfodder",
+        "disc": 3
+      }
+    ]
   },
   "notes": "Point and click: the left stick moves the pointer, A moves your squad (hold it to drive a vehicle; the longer you hold, the faster), B fires at the crosshair, Y (or RB) throws a grenade or fires a bazooka. Grenades and bazookas can't be used inside vehicles. Saving: only after a whole mission; when the game asks for the save game disk, press Guide, choose Disc in drive, and pick the Save disc (blank); let the game format it if it offers. Fast loading is set to start-up only so the music and animations between missions play normally.",
   "sources": [
@@ -48,6 +79,10 @@
     {
       "what": "Player report: runs on the A5000",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

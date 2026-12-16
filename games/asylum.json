@@ -39,13 +39,38 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Asylum: asylum (19xx)(digital psychosis)(disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "39cd1bf0",
+        "sha1": "464fb68a465711658bc9b649e39936421598eb32",
+        "source": "MAME",
+        "mame": "asylum",
+        "disc": 1
+      },
+      {
+        "name": "Asylum: asylum (19xx)(digital psychosis)(disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0d2d01c5",
+        "sha1": "20a5a97df606f17c4d94e43f5c93162639db2a2e",
+        "source": "MAME",
+        "mame": "asylum",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Uses the Acorn joystick, so it runs on the A3010. The d-pad moves and A fires. To jump with the controller, pick a mouse button as the jump key in Define Controls - Keyboard (B is the left mouse button). The right stick moves the pointer for the options and the icon bar; RT clicks.",
   "sources": [
     {
       "what": "The game's instructions on disc 1 (The Archimedes Archive): Acorn standard joysticks, mouse button as jump",
       "url": "https://arcarc.nl/archive/Games/A/Asylum/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

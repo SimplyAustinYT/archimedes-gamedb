@@ -46,7 +46,28 @@
     "disc_apps": [
       "!Chess3D"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chess 3D: chess 3d v1.33 (19xx)(micropower).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "dbc0ac1d",
+        "sha1": "a8ed0b17377dea96098b274b9982998bee070d3c",
+        "source": "MAME",
+        "mame": "chess3d",
+        "disc": 1
+      },
+      {
+        "name": "Chess 3D (alt): micropower chess (19xx)(micropower).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ca3f7e51",
+        "sha1": "82ede831b3774834b18baaf7f34cc3766946352e",
+        "source": "MAME",
+        "mame": "chess3da",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A desktop game played with the mouse. The left stick moves the pointer. A or RT is Select (pick up and put down pieces), B or LT is Adjust, X or RB is Menu for the game's menus, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return, Start is Space and R3 is Escape. Press Back for the on-screen keyboard.",
   "sources": [
@@ -57,6 +78,10 @@
     {
       "what": "Player report: a desktop game, needs point and click",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

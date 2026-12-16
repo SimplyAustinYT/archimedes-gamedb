@@ -65,7 +65,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Alien Invasion: alien invasion (1994)(archimedes world).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "05508c13",
+        "sha1": "6c723e1147aa9ad84a88480305c2d04377554ef6",
+        "source": "MAME",
+        "mame": "alieninv",
+        "disc": 1
+      },
+      {
+        "name": "Alien Invasion (alt): alien invasion (1994)(archimedes world)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ed2c59b7",
+        "sha1": "a22e24c6e32d8e3e3db19ab5eac33c32dc30e37e",
+        "source": "MAME",
+        "mame": "alieninva",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick moves left and right, A or RT fires, B is the shield, Start (Space) starts the game, Y pauses. The game first needs a mouse click: move the pointer with the right stick and click with RB or LT. Restart (O) and Exit (Escape) are left off the pad.",
   "sources": [
@@ -76,6 +97,10 @@
     {
       "what": "Player report: Space starts, left, right and fire are all it needs, the mouse starts the game",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

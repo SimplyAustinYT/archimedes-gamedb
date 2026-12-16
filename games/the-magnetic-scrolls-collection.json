@@ -12,12 +12,57 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "The Magnetic Scrolls Collection: Magnetic Scrolls Collection (1991)(Magnetic Scrolls) Disc 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "02909de8",
+        "sha1": "d3e79d8676253c85d00fe9c0dea7475aa9dffabb",
+        "source": "MAME",
+        "mame": "magscrolls",
+        "disc": 1
+      },
+      {
+        "name": "The Magnetic Scrolls Collection: Magnetic Scrolls Collection (1991)(Magnetic Scrolls) Disc 2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "858c5e34",
+        "sha1": "b3c45b460ad197028e1ead9146b7bb7255d37d53",
+        "source": "MAME",
+        "mame": "magscrolls",
+        "disc": 2
+      },
+      {
+        "name": "The Magnetic Scrolls Collection: Magnetic Scrolls Collection (1991)(Magnetic Scrolls) Disc 3.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cc3a70d6",
+        "sha1": "05e3de49a0e317da884abef425ab98c3c4f31202",
+        "source": "MAME",
+        "mame": "magscrolls",
+        "disc": 3
+      },
+      {
+        "name": "The Magnetic Scrolls Collection: Magnetic Scrolls Collection (1991)(Magnetic Scrolls) Disc 4.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a60e8bcf",
+        "sha1": "1c10d44e96f90d48a866e5645dbf6ff73c0332d3",
+        "source": "MAME",
+        "mame": "magscrolls",
+        "disc": 4
+      }
+    ]
   },
   "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. MAME notes: Requires a second floppy drive and RiscOS 2.xx",
   "sources": [
     {
       "what": "MAME Archimedes software list (magscrolls)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

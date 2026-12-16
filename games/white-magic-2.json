@@ -68,13 +68,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "White Magic 2: white magic 2 (1989)(fourth dimension).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8d7799e2",
+        "sha1": "15faf20baad51a439d74a43274500300cffa5090",
+        "source": "MAME",
+        "mame": "whitema2",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Move with the d-pad, A or RT fires, B uses a potion. X, Y, LB and RB change to the Leprechaun, Enchanter, Titan and Warrior. Start pauses. The keys come from the BBC/Electron version of the game; the Archimedes keys haven't been checked yet.",
   "sources": [
     {
       "what": "The 4th Dimension archive: White Magic 2 instructions (BBC/Electron)",
       "url": "https://acornelectron.co.uk/info/electron/4thdimension/White-Magic-2.html"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

@@ -12,19 +12,45 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Fireball II Xtra: fireball ii (1990)(cambridge international).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "97af596d",
+        "sha1": "fe598ce21fa3b54051a2502ae912ea2b912f654f",
+        "source": "MAME",
+        "mame": "firebal2",
+        "disc": 1
+      },
+      {
+        "name": "Fireball II Xtra (alt): fireball ii extra (1990)(cambridge international).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c362f435",
+        "sha1": "b6ec13c90a337af31f0cd13525ae743f55e1680f",
+        "source": "MAME",
+        "mame": "firebal2e",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (firebal2)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",
   "xref": {
     "mame": [
-      "firebal2"
+      "firebal2",
+      "firebal2e"
     ],
     "mame_works": "no",
     "launchbox": {

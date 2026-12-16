@@ -45,13 +45,28 @@
   "fast_load": "startup",
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Creepie Crawlie 1 & 2: creepie crawlie 1 & 2 (19xx)(johnson, mark).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a524587f",
+        "sha1": "68718a2496fe020f916fa59e9c5a78d97d6e8af0",
+        "source": "MAME",
+        "mame": "creepie",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick moves. A or Start starts the game (Space). X pauses and Y unpauses. RB turns the sound back on (S); sound off (Q) is left off the pad. Fast loading is on for start-up only.",
   "sources": [
     {
       "what": "The game's own keys screen (player screenshot)",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

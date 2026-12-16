@@ -8,12 +8,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Master Break: Master Break (19xx)(Superior Software).adf",
+        "format": "adf",
+        "size": 798720,
+        "crc32": "c956b33b",
+        "sha1": "219557031bb57a21891f637eb073120befa493fa",
+        "source": "MAME",
+        "mame": "mastrbrk",
+        "disc": 1,
+        "status": "baddump"
+      }
+    ]
   },
   "sources": [
     {
       "what": "Player report: a point-and-click game",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "pad": {

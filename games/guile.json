@@ -30,12 +30,27 @@
     "disc_apps": [
       "!Guile"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Guile: guile (19xx)(dream software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "94baf4ba",
+        "sha1": "07d171bb3e89ee52f2c88de114a28e239b08ba2a",
+        "source": "MAME",
+        "mame": "guile",
+        "disc": 1
+      }
+    ]
   },
   "sources": [
     {
       "what": "The disc's !Run files (The Archimedes Archive)",
       "url": "https://arcarc.nl/archive/Games/G/Guile/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "boot": {

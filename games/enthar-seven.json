@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Enthar Seven: Enthar7 (Robico).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "701c8e07",
+        "sha1": "621abffd8aad89c79cfaf57ee65a8ee5de2a2e98",
+        "source": "MAME",
+        "mame": "enthar7",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
   "sources": [
     {
       "what": "MAME Archimedes software list (enthar7)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

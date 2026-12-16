@@ -112,7 +112,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Karma: The Flight Trainer: Karma_1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fa96aad8",
+        "sha1": "2766b870f9c1366f3a6457c5294771aa54f171bd",
+        "source": "MAME",
+        "mame": "karmaft",
+        "disc": 1
+      },
+      {
+        "name": "Karma: The Flight Trainer: Karma_2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d3b837b6",
+        "sha1": "b5ba834c4c1d3321ca48b94fc6b668783e23a4f0",
+        "source": "MAME",
+        "mame": "karmaft",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Flown from the keyboard: the left stick or d-pad dives (up), climbs (down) and rolls (left/right). RT is forward thrust, LT reverse; RB and LB thrust up and down. The right stick moves the pointer for the ship's pages and icons: A is Select, B Adjust, X Menu (hold it and move to zoom the scanner). Y restores the view of space after the charts. Start is the flight page, clicking the left stick the root page, the right stick the charts. Sideways thrust (Backspace/Insert), the other pages (F3, F5, F9-F12) and ` (mouse flight) are on the on-screen keyboard. Escape (back to the desktop) is on no button. Uses the release note's key layout, which replaces the manual's.",
   "sources": [
@@ -127,6 +148,10 @@
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

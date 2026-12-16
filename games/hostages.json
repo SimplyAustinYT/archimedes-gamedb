@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Hostages: Hostages (Superior Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f42a6fa3",
+        "sha1": "0c8bce397205bcb3f1d285570086572cd1ca0cc0",
+        "source": "MAME",
+        "mame": "hostages",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Requires RiscOS 2.01 or above",
   "sources": [
     {
       "what": "MAME Archimedes software list (hostages)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

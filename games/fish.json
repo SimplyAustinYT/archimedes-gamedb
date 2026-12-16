@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Fish!: Fish (1990)(Magnetic Scrolls).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "621acc39",
+        "sha1": "a7c01cf53c43c3c8a6ae13bde0edfb774226c9bc",
+        "source": "MAME",
+        "mame": "fish",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
   "sources": [
     {
       "what": "MAME Archimedes software list (fish)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],

@@ -15,13 +15,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Hex Atoms: Hex Atoms (1992)(BitBox).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e08699d2",
+        "sha1": "424462de4806eb36528c84ed88e8020a360479d4",
+        "source": "MAME",
+        "mame": "hexatoms",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "unverified",

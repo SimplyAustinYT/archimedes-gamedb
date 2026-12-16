@@ -67,13 +67,28 @@
     "disc_apps": [
       "!PipeMania"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Pipe Mania: pipe mania (1988)(entertainment international).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "6f935fbd",
+        "sha1": "a2c189d4c336f1114a5161a6b37b3452ac16c429",
+        "source": "MAME",
+        "mame": "pipmania",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Player 1's default keys from the game's own instructions: Z, X, ' and / move the cursor and Return places a pipe. Here the d-pad moves, A or B places, X (or RB) is Fast flooz (Tab), Y toggles sound (Copy), Start pauses (P). LB is Space, which starts from the title screen. Escape quits, so it isn't on a button.",
   "sources": [
     {
       "what": "Archimedes PipeMania instructions (!Help)",
       "url": "https://discmaster.textfiles.com/view/6360/DATAFILE_PDCD2.iso/demos/_pipedemo/!PipeDemo/!Help"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-manual",

@@ -36,7 +36,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "James Pond: james pond (1990)(krisalis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "39adc38b",
+        "sha1": "a35f82587f8141b147c7ff748e4cef427b6cef57",
+        "source": "MAME",
+        "mame": "jpond",
+        "disc": 1
+      },
+      {
+        "name": "James Pond (alt): james pond (1990)(krisalis)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d3b8aa7c",
+        "sha1": "0f4309c5c54a7447c0f1751c835c82e5fea72fd1",
+        "source": "MAME",
+        "mame": "jponda",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Played with the RTFM joystick interface: the d-pad or left stick moves, A or RT fires. Tested: the controls work.",
   "sources": [
@@ -55,6 +76,10 @@
     {
       "what": "Player report: works with the RTFM interface",
       "url": ""
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "tested",

@@ -40,7 +40,18 @@
     "disc_apps": [
       "!Lander"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Lander (demo): lander.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a9444537",
+        "sha1": "a627ab8a527210a491f8c6fac88d5e3f4ee1d83e",
+        "source": "MAME",
+        "mame": "lander",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Flown entirely with the mouse. Fire is the remaining (Adjust) button: the game stores fire, hover and thrust in mouse button bits 0-2, which RISC OS assigns to Adjust, Menu and Select. The stick works like the original mouse: the ship tilts as far as the stick is pushed and levels out when it's let go.",
   "sources": [
@@ -51,6 +62,10 @@
     {
       "what": "Lander source commentary: flying by mouse",
       "url": "https://lander.bbcelite.com/deep_dives/flying_by_mouse.html"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

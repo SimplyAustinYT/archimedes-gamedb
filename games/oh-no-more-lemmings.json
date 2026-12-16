@@ -23,7 +23,28 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Oh, No! More Lemmings!: oh, no more lemmings (1992)(krisalis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "af17d81c",
+        "sha1": "a8539dedd80abb6746df70b6ac590dfea655927c",
+        "source": "MAME",
+        "mame": "morelemm",
+        "disc": 1
+      },
+      {
+        "name": "Oh, No! More Lemmings! (alt): oh, no more lemmings (1992)(krisalis)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f51f6a00",
+        "sha1": "ad0928ba5625962fff1130d66b612a7143004f9a",
+        "source": "MAME",
+        "mame": "morelemma",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Plays exactly like Lemmings: the left stick moves the pointer, A clicks. Pause and nuke are the icons at the bottom of the screen.",
   "sources": [
@@ -34,6 +55,10 @@
     {
       "what": "Pixelated Arcade: gameplay identical to the original game",
       "url": "https://www.pixelatedarcade.com/games/oh-no-more-lemmings"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
   "status": "from-reference",

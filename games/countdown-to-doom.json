@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Countdown to Doom (includes Return to Doom & Philosopher's Quest): Countdown to Doom + Return to Doom + Philosopher's Quest (1991)(Topologika).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d12b6b7c",
+        "sha1": "53f95c169bbe9cfa7252d90d6181ced31086f1a5",
+        "source": "MAME",
+        "mame": "ctodoom",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
   "sources": [
     {
       "what": "MAME Archimedes software list (ctodoom)",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
