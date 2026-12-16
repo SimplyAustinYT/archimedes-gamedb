@@ -6,9 +6,21 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Enter a command",
+      "key": "Return"
+    },
+    {
+      "action": "Next page of text",
+      "key": "Shift"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "a": "Return",
+    "b": "Shift",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -35,7 +47,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "A text adventure: you type what to do (GO NORTH, TAKE KEY) and press Return, so it's best played with a keyboard; on a controller, Back opens the on-screen keyboard. Shift shows the next page of text. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Maddingly Hall",
@@ -44,9 +56,12 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Maddingly Hall's own screens on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 82901,

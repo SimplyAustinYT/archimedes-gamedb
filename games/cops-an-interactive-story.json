@@ -3,12 +3,23 @@
   "title": "Cops - An Interactive Story",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Enter a command",
+      "key": "Return"
+    },
+    {
+      "action": "Pick a word on the screen",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "b": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -48,7 +59,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "A text adventure written with ALPS: type what to do and press Return, or click words on the screen to build a command (the mouse is on the left stick, A clicks). Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Cops - An Interactive Story",
@@ -61,8 +72,11 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Cops' instructions on the disc (ALPS adventure system)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

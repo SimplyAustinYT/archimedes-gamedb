@@ -6,9 +6,54 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Up",
+      "key": "Up"
+    },
+    {
+      "action": "Down",
+      "key": "Down"
+    },
+    {
+      "action": "Left",
+      "key": "Left"
+    },
+    {
+      "action": "Right",
+      "key": "Right"
+    },
+    {
+      "action": "Fire",
+      "key": "Alt"
+    },
+    {
+      "action": "Turbo",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "One player",
+      "key": "1"
+    },
+    {
+      "action": "Two players",
+      "key": "2"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Alt",
+    "b": "Space",
+    "leftshoulder": "P",
+    "start": "1"
   },
   "match": {
     "disc_apps": [],
@@ -48,7 +93,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "The cursor keys move, Alt fires and Space is turbo; P pauses and 1 or 2 on the title screen starts. Escape abandons the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Redshift",
@@ -61,9 +106,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Redshift's game controls screen on the disc (the arrows are drawn in the game's own font)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 82860,
