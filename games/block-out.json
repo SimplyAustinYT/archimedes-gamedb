@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Block Out (1994)(Uffenkamp Computer Systeme).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "49548041",
+        "sha1": "a0992dfb35b738acf9a1b9a59793417fd7202525",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Block Out (1994)(Uffenkamp Computer Systeme).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

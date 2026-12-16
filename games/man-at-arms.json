@@ -84,7 +84,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Man At Arms (1990)(The Fourth Dimension).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a8aff9dc",
+        "sha1": "8d286b081f1ab631d8b82a184f7c0f9e7f21fad7",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "The d-pad or left stick moves; X (or LB) strikes with the sword to the left, B (or RB) to the right, Y makes you invincible for a while. Start pauses, A flips between the main menu and the high scores. Score each castle's target by killing guards and snakes and taking treasure. Escape (kill yourself) and Ctrl-R (end the game) are on no button. The manual's up key didn't survive in the scan; ' is the usual Fourth Dimension key.",
   "sources": [
@@ -99,6 +109,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

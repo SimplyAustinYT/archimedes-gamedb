@@ -15,12 +15,35 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Creator - Arcade Games Designer (1991)(Alpine)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cbd10251",
+        "sha1": "d621f90ca38e183f4e0334c6301f36dccf9a9279",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Creator - Arcade Games Designer (1991)(Alpine)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9ca74468",
+        "sha1": "e7398b0af1e57ae14405a1a1ce612c458429c694",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

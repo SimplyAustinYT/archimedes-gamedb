@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Alpha Blockers ()(Software Services).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3861f346",
+        "sha1": "0cfc2e8afcbdd9a6d29e869b8e18ce910f00b6ae",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Alpha Blockers ()(Software Services).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

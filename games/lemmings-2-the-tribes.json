@@ -113,6 +113,15 @@
         "sha1": "52a821c531322b17f1a167c2bf0dc982667810ac",
         "source": "No-Intro",
         "disc": 1
+      },
+      {
+        "name": "Lemmings 2 - The Tribes (1994)(Krisalis)(Disk 1 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ae03d460",
+        "sha1": "fe0a85a1baa192f7bbfb569c283e10a654b756d8",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -133,6 +142,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

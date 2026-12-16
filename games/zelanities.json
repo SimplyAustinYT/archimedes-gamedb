@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Zelanites (1991)(Micro Power).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0a4b7337",
+        "sha1": "e3c32b8cbd3cd31cbca93e5a45b94e7f8058b8f7",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Zelanites (1991)(Micro Power).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

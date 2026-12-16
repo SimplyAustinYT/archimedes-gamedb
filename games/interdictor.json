@@ -28,13 +28,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Interdictor (1989)(Clares).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0c12c6c8",
+        "sha1": "427c149c46002a89860bfee18b3ff342308c429b",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Flown with the mouse: the left stick steers and springs back to the middle. Tab shows the score while on a runway. The game's analogue Voltmace joystick isn't emulated, so stay with the mouse.",
   "sources": [
     {
       "what": "The game's ReadMe on the disc (The Archimedes Archive): mouse or Voltmace Delta-Cat, Tab for the score",
       "url": "https://arcarc.nl/archive/Games/I/Interdictor/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

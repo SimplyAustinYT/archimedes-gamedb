@@ -72,7 +72,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Silver Ball (1997) (The Fourth Dimension) (Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "25bebed7",
+        "sha1": "ec16d90802c7bdc2b2e14bd1a3c19947aa1cc685",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Silver Ball (1997) (The Fourth Dimension) (Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9174e4dd",
+        "sha1": "b16f21c131997021d40c1bc4f597d1dd643949c7",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Pinball, played with the mouse buttons (the game's default): LT/LB flip the left flippers, RT/RB the right, A (or d-pad down) launches the ball, B nudges the table. Start plays the selected table, X chooses another, Y sets the number of players, d-pad up pauses. Escape (quit the game) and F12 (desktop) are on no button.",
   "sources": [
@@ -87,6 +106,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

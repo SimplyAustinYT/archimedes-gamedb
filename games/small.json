@@ -46,6 +46,15 @@
         "source": "MAME",
         "mame": "small",
         "disc": 1
+      },
+      {
+        "name": "Small (1993)(Virgo)(RISC PC).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "720af0dc",
+        "sha1": "6ed35d633d056343e6ed083a0ba0598bb9930f85",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -62,6 +71,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

@@ -31,6 +31,15 @@
         "sha1": "105b9d7ed9f694c880441095a5ec9eff7fc06d29",
         "source": "No-Intro",
         "disc": 1
+      },
+      {
+        "name": "Serpents (19xx)(Cambridge International Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9f8adde3",
+        "sha1": "c1a896dcac388597aa1f6a25217393d510431af4",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -47,6 +56,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

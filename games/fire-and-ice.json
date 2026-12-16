@@ -74,6 +74,24 @@
         "sha1": "0838b3ea28fde1d2ec44971b4a64d8c65589b5ff",
         "source": "No-Intro",
         "disc": 2
+      },
+      {
+        "name": "Fire & Ice (1995)(Renegade)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d601898b",
+        "sha1": "2e1cb15cde588e22f50518b6ffa47a8df89b14c0",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Fire & Ice (1995)(Renegade)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "731dfbe6",
+        "sha1": "16f3935be9a966b7a6da6dafc5f666fa5000bead",
+        "source": "The Archimedes Archive",
+        "disc": 2
       }
     ]
   },
@@ -98,6 +116,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

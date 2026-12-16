@@ -111,6 +111,78 @@
         "source": "MAME",
         "mame": "dune2",
         "disc": 8
+      },
+      {
+        "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 1 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "55abd444",
+        "sha1": "ee345d1127f128473cd973d98d661f7afa900b80",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 2 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5044f376",
+        "sha1": "3e0aadf81258c7161d6f94128fd6672c2f6f27e0",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      },
+      {
+        "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 3 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "065efc43",
+        "sha1": "36772838144544c474656c58afa9bd0cb8aad68d",
+        "source": "The Archimedes Archive",
+        "disc": 3
+      },
+      {
+        "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 4 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5263f060",
+        "sha1": "03672244691b292d6b4816aa592b312ea6297b22",
+        "source": "The Archimedes Archive",
+        "disc": 4
+      },
+      {
+        "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 5 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "591da805",
+        "sha1": "23cd4845f7e0bf993e566352af3635bbdb90c119",
+        "source": "The Archimedes Archive",
+        "disc": 5
+      },
+      {
+        "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 6 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c52c92d6",
+        "sha1": "9bfa6513c23b614f02147b731f1b40f5974e1b9e",
+        "source": "The Archimedes Archive",
+        "disc": 6
+      },
+      {
+        "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 7 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5eec311b",
+        "sha1": "676d39a6c9c3640742a738742fe40fa6d9b6c377",
+        "source": "The Archimedes Archive",
+        "disc": 7
+      },
+      {
+        "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 8 of 8).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "93baa6af",
+        "sha1": "5eaeade0797b5de6574e21ff104781ba128fd867",
+        "source": "The Archimedes Archive",
+        "disc": 8
       }
     ]
   },
@@ -127,6 +199,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

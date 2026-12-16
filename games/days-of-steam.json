@@ -15,12 +15,35 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Days of Steam (1992)(UK Software)(Disk 1 of 2)(Program Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "39f0e17e",
+        "sha1": "92f85ed48e40c8c8507ffb47ba27a68cbb7a00f1",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Days of Steam (1992)(UK Software)(Disk 2 of 2)(Save Game Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5ae2166c",
+        "sha1": "62a9ddb9800e8dbe06bf2e68a43c8130c44100cc",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

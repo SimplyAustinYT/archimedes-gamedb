@@ -80,6 +80,15 @@
         "sha1": "68c27f6cb1477b71e6e6e0502486e77ca96e7624",
         "source": "TOSEC",
         "disc": 1
+      },
+      {
+        "name": "Populous.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9e2a9cc0",
+        "sha1": "12fff48b6309b5d717f2b6857e7507209836a44c",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -104,6 +113,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

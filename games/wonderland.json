@@ -15,12 +15,53 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Wonderland (1991)(Virgin)(Disk 1 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "709e99ff",
+        "sha1": "c85fd2fe101a07895048dec32d26db5e5475f759",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Wonderland (1991)(Virgin)(Disk 2 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ba6abb2e",
+        "sha1": "7987bd6551c78d7202355ecfc381e404d65c88ee",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      },
+      {
+        "name": "Wonderland (1991)(Virgin)(Disk 3 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3161d084",
+        "sha1": "c3d3cd9e28f5e7499fd70057f820c75219538c69",
+        "source": "The Archimedes Archive",
+        "disc": 3
+      },
+      {
+        "name": "Wonderland (1991)(Virgin)(Disk 4 of 4).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "576046ba",
+        "sha1": "c3cbb63cb5caac6fef4ff47b1cd0e71346186393",
+        "source": "The Archimedes Archive",
+        "disc": 4
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

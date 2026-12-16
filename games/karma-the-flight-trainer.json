@@ -132,6 +132,24 @@
         "source": "MAME",
         "mame": "karmaft",
         "disc": 2
+      },
+      {
+        "name": "Karma - The Flight Trainer (1991)(Periscope Software)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c7ac6354",
+        "sha1": "4f95dc7d8c9838ae616b9d6558beea26f93aea36",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Karma - The Flight Trainer (1991)(Periscope Software)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c6b4d842",
+        "sha1": "d75e15c74167b783d4472f90c33989cb162332e8",
+        "source": "The Archimedes Archive",
+        "disc": 2
       }
     ]
   },
@@ -152,6 +170,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

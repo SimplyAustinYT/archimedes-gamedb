@@ -81,6 +81,15 @@
         "source": "No-Intro",
         "disc": 1,
         "demo": true
+      },
+      {
+        "name": "Last Ninja, The (2005)(Superior Software-ProAction).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "70a2307d",
+        "sha1": "0f51d06fc0f26d65ca5f644e2ea0f3dd6878bf33",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -101,6 +110,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "tested",

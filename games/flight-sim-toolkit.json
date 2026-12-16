@@ -147,6 +147,24 @@
         "source": "MAME",
         "mame": "flsimtkit",
         "disc": 3
+      },
+      {
+        "name": "Flight Sim Toolkit - Examples.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1d5f259f",
+        "sha1": "cd46d5e6a36248848eb3c1d8c59a4f8720dc8f78",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Flight Sim Toolkit - Tools.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c76ecd36",
+        "sha1": "8dee70824037e26cba10c796def4af758ee058c7",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -167,6 +185,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

@@ -48,6 +48,15 @@
         "source": "MAME",
         "mame": "blowpipe",
         "disc": 2
+      },
+      {
+        "name": "Blowpipe (1990)(Eclipse)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cd14eb45",
+        "sha1": "e6e8628fe44ab76cd8ddfe73b980c9a41a1d3dd1",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -60,6 +69,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

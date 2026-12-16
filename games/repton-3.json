@@ -75,6 +75,15 @@
         "source": "MAME",
         "mame": "repton3c",
         "disc": 1
+      },
+      {
+        "name": "Repton 3 - later version (1990)(Superior).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "4b5a405a",
+        "sha1": "a73061cd926440b4de1ccdc0df0a1333a279ac17",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -87,6 +96,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

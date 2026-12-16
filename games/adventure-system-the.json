@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Adventure System, The (1990)(Graham I West).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fafaf663",
+        "sha1": "5bdca704596dbdd39e1de85fbba6baca31a42a86",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Adventure System, The (1990)(Graham I West).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

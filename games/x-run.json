@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "X-Run 1.2 (1990)(H Rogers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "698078ce",
+        "sha1": "ce98e082813b5c3f823d9a0ec3c14ffebfab3125",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: X-Run 1.2 (1990)(H Rogers).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

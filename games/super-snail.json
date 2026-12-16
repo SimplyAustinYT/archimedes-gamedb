@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Super Snail (1998)(The Fourth Dimension)[HD].adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "0c2c15e8",
+        "sha1": "fc2366511114b21d7637ef208bd9b01966028395",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
@@ -23,6 +33,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

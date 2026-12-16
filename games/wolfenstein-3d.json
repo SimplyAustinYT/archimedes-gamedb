@@ -161,6 +161,42 @@
         "sha1": "39318695b6e64c9d7270f2b6d8213a7d4b0b0c43",
         "source": "No-Intro",
         "disc": 3
+      },
+      {
+        "name": "Wolf3D.A3000/Wolfenstein3D~0.a3000.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "92183052",
+        "sha1": "334987358c17d251553137f840fc8e22c64cfda5",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Wolf3D.A3000/Wolfenstein3D~1.a3000.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e083a604",
+        "sha1": "3416fc7d3ec401295b53e07287fd9c75914291ed",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Wolf3D.A3000/Wolfenstein3D~2.a3000.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a8d4d832",
+        "sha1": "22b212369e5a894887505b04129a999ac9495145",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Wolf3D.A3000/Wolfenstein3D~Harddisk.a3000.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "88fe0a76",
+        "sha1": "b982996aa44ac5b180c3e5af41026feb68ec4740",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -185,6 +221,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

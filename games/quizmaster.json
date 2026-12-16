@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Quizmaster (1994)(GamesWare)(Aries Collection Version).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "33661cbf",
+        "sha1": "a016598f6632fd0de1af0484207d458aafc204a6",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Quizmaster (1994)(GamesWare)(Aries Collection Version).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Stunt Racer 2000 - Extra Tracks (1994)(The Fourth Dimension).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "df701f83",
+        "sha1": "e75ee71f98b89df29dd5e0faf06ae3ca1a9bbe7f",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Stunt Racer 2000 - Extra Tracks (1994)(The Fourth Dimension).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

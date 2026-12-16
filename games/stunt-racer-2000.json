@@ -96,6 +96,15 @@
         "sha1": "e72e65babcd3db339fea0391aa6cad3c70ee2f60",
         "source": "TOSEC",
         "disc": 2
+      },
+      {
+        "name": "Stunt Racer 2000 (1994)(Fourth Dimension)(RPC compatible).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "f1684e8f",
+        "sha1": "6ff4a7b46161a55fd86ec6684994737673422383",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -124,6 +133,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

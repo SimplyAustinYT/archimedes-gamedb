@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Descent (1998)(R Comp)(RISC PC)[HD].adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "ab9bd18a",
+        "sha1": "018dd7ac4641e8487c304d44971c3bfb900ef65e",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
   "sources": [
@@ -23,6 +33,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): StrongARM",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

@@ -33,6 +33,24 @@
         "source": "No-Intro",
         "disc": 1,
         "demo": true
+      },
+      {
+        "name": "Warlocks (1993)(Network 23)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "51399854",
+        "sha1": "fe0820a7a234c1448c3e49d6b77697333e8ebe0c",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Warlocks (1993)(Network 23)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "71ed392f",
+        "sha1": "7187a4c876dda25bce244e18f9a8f35a5549c200",
+        "source": "The Archimedes Archive",
+        "disc": 2
       }
     ]
   },
@@ -49,6 +67,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

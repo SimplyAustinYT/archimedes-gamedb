@@ -12,13 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Rekall (1990)(RTFM).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e491d0db",
+        "sha1": "d1a40f2782df3d84f29116646ab627e8a5bbf078",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Rekall",
       "url": "https://gamesdb.launchbox-app.com/games/details/80106-rekall"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

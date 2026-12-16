@@ -98,7 +98,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chocks Away Compendium (2000)(4th Dimension)(RO4 + SA Compatible).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "3590b4e6",
+        "sha1": "115286ab966e600ed6959eda96f2c5f1d0d1b26a",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Flown with the keys: the d-pad or left stick rolls and steers (left/right), dives (up) and climbs (down). RT or A fires, RB opens the throttle and LB closes it. The right stick looks forward, back, left and right; LT looks behind. B switches between the cockpit and outside views, X the cross-hair, Y the map, Start pauses (A goes on). Quitting needs Q and F12 together, so it is on no button. The two-player split-screen keys are listed in the manual; they aren't on a second controller yet.",
   "sources": [
@@ -109,6 +119,10 @@
     {
       "what": "LaunchBox Games Database: Chocks Away Compendium",
       "url": "https://gamesdb.launchbox-app.com/games/details/79775-chocks-away-compendium"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

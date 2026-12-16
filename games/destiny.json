@@ -12,13 +12,81 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Eternal Destiny (1998) (Robert Templeman) (Disk 1 of 6).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "aea6d3a9",
+        "sha1": "036af4ef05077ee5e0742d8465bf9dc00ebda720",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Eternal Destiny (1998) (Robert Templeman) (Disk 2 of 6).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "bad250ac",
+        "sha1": "432712d40c9c121701db4360b759b8a70678b202",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      },
+      {
+        "name": "Eternal Destiny (1998) (Robert Templeman) (Disk 3 of 6).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "1b0bb389",
+        "sha1": "a51f7ac289550fc62408d4f79b8c4888be87d975",
+        "source": "The Archimedes Archive",
+        "disc": 3
+      },
+      {
+        "name": "Eternal Destiny (1998) (Robert Templeman) (Disk 4 of 6).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "403123ad",
+        "sha1": "dbd9782914e5813cfd5b4aea6bc6207953d182eb",
+        "source": "The Archimedes Archive",
+        "disc": 4
+      },
+      {
+        "name": "Eternal Destiny (1998) (Robert Templeman) (Disk 5 of 6).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "3f9386cc",
+        "sha1": "718037a85a258f5819993f0d7945204258b9766a",
+        "source": "The Archimedes Archive",
+        "disc": 5
+      },
+      {
+        "name": "Eternal Destiny (1998) (Robert Templeman) (Disk 6 of 6).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "bfec9f0d",
+        "sha1": "ea75307ee7e1512ecc042f00caa2d783555ae0e5",
+        "source": "The Archimedes Archive",
+        "disc": 6
+      },
+      {
+        "name": "Eternal Destiny (screenshots) (1998) (Robert Templeman).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "6b770c66",
+        "sha1": "4236e188b38b6adf07d3b85a3298bac9c600badd",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Destiny",
       "url": "https://gamesdb.launchbox-app.com/games/details/79790-destiny"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

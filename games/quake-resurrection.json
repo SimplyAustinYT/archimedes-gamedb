@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Quake Resurrection (1999)(R Comp)(RISC PC)[HD].adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "fba6e3fb",
+        "sha1": "75b99303218eef9fdcfd2f2ad49a6da92a7e067d",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Quake Resurrection (1999)(R Comp)(RISC PC)[HD].adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

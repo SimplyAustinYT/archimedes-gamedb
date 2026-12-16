@@ -22,6 +22,15 @@
         "source": "MAME",
         "mame": "arcpinball",
         "disc": 1
+      },
+      {
+        "name": "ArcPinball (1990)(Shibumi Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e63ee644",
+        "sha1": "978b1d25506331a1d2e43fc879cc651d34a3ec8f",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -38,6 +47,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

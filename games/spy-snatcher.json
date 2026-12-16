@@ -35,13 +35,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Spy Snatcher (1992)(Topologika).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7be0aeee",
+        "sha1": "9a18a296011ec8b913b3c0f4bff32038c7a30d42",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A text adventure: press Back (Select) for the on-screen keyboard to type commands, and A for Return. Start (Shift) clears the title screens. When the game asks to 'Insert database disc', ignore it and press Start. Type SAVE to save; don't use the names d, Name or Title for saves. B deletes a letter.",
   "sources": [
     {
       "what": "Topologika: Archimedes Adventure Games, introduction (1992)",
       "url": "https://arcarc.nl/archive/Games/S/Spy%20Snatcher/Spy%20Snatcher%20-%20Archimedes%20Adventure%20Games%20-%20Introduction%20(1992)(Topologika).pdf"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

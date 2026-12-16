@@ -60,7 +60,35 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Enter the Realm (1991)(The Fourth Dimension)(Disk 1 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b33a075b",
+        "sha1": "c3fdaa5a82ef254293b151196e440712c3e71909",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Enter the Realm (1991)(The Fourth Dimension)(Disk 2 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e3c982ee",
+        "sha1": "538e662024b91608d772faa817c82c8e9cb00407",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      },
+      {
+        "name": "Enter the Realm (1991)(The Fourth Dimension)(Disk 3 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7eef2150",
+        "sha1": "e0c7fa3620e395550c0aa7e092c3b8e766e47d7f",
+        "source": "The Archimedes Archive",
+        "disc": 3
+      }
+    ]
   },
   "notes": "The d-pad or left stick runs, jumps (up, or A) and crouches (down). B or RT fires, X enters a building or door. Start pauses; to carry on, press fire (B) and the game stays in keyboard mode. Quitting needs Q and F12 together, so it is on no button. Also playable with the RTFM joystick: press the joystick's fire at the pause to switch.",
   "sources": [
@@ -79,6 +107,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

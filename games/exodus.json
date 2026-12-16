@@ -40,6 +40,33 @@
         "sha1": "c4e6fedcdeb1ea66b97902458fb2b24fce08fbc9",
         "source": "No-Intro",
         "disc": 3
+      },
+      {
+        "name": "Exodus (Disc 1 of 3).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "c5054214",
+        "sha1": "ec667da15057db37168de0e9b665a7cd369a7dc1",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Exodus (Disc 2 of 3).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "4e294427",
+        "sha1": "6634a7f888260c2908cb8092eba50015c072bfe7",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      },
+      {
+        "name": "Exodus (Disc 3 of 3).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "03fa0ef3",
+        "sha1": "c645dd6e7c91139da6a0cd98528557504842857a",
+        "source": "The Archimedes Archive",
+        "disc": 3
       }
     ]
   },
@@ -56,6 +83,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

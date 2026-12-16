@@ -12,7 +12,17 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Sporting Triangles (1990)(CDS).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "572a1300",
+        "sha1": "f95470fbe1384d22ac82f91346a9588603de1d04",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
@@ -23,6 +33,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): ??",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

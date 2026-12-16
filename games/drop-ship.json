@@ -82,6 +82,24 @@
         "source": "MAME",
         "mame": "dropship",
         "disc": 2
+      },
+      {
+        "name": "Drop Ship (1990)(The Fourth Dimension)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d3c13449",
+        "sha1": "3c6ea6c27786c22dbe5224b781f30850d2faf5bd",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Drop Ship (1990)(The Fourth Dimension)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "538f6eaa",
+        "sha1": "ee563801ae5bdc406376ec035b34d2a9663c3cff",
+        "source": "The Archimedes Archive",
+        "disc": 2
       }
     ]
   },
@@ -98,6 +116,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

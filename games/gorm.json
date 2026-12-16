@@ -58,6 +58,15 @@
         "source": "MAME",
         "mame": "gorm",
         "disc": 1
+      },
+      {
+        "name": "Gorm v1.40 (1994)(Archimedes World).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "44054938",
+        "sha1": "380c76f89ae54859f77b452812a2a6d5f237db47",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -70,6 +79,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

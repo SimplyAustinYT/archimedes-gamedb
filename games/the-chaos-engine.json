@@ -12,7 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "The Chaos Engine (2000) (R-Comp) (Game Disc).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "bded3ccf",
+        "sha1": "dd3799c7842b17e144f0067c548613ab479c57f4",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "The Chaos Engine (2000) (R-Comp) (Install Disc).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "c686218e",
+        "sha1": "bc065b9a7ee78857354fa9ee0bfc02b9631508d8",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
@@ -23,6 +42,10 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

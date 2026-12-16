@@ -24,7 +24,35 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Chess 1.02 (1988)(David Pilling).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0aaba744",
+        "sha1": "5345c8e969bb0c9e8fd3b98d5c876cc774ecb52d",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Chess 1.21 (1990)(David Pilling).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d3a29aa6",
+        "sha1": "9d32cda2022f3f9ae8581aca02d278864744769a",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Chess 1.22 (1990)(David Pilling).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "99775d6e",
+        "sha1": "1a227e208560c82ab4497c8115e6e4dba78e7667",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "A RISC OS desktop game played with the mouse: the left stick moves the pointer, A clicks a piece and then the square to move it to, X (Menu) over the board opens the game menu. The icons on the left undo, give hints, switch 2D/3D and choose which side the computer plays. Needs about 600K of memory. Holding Ctrl while starting it runs a demo mode.",
   "sources": [
@@ -34,6 +62,10 @@
     },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

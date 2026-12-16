@@ -21,6 +21,15 @@
         "sha1": "016bf1020f32a37224bc49d26347294fbd89d1a5",
         "source": "No-Intro",
         "disc": 1
+      },
+      {
+        "name": "Acheton + Kingdom of Hamil (1992)(Topologika).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "877897d2",
+        "sha1": "9bd6d2514c04ce02fcf8ef214815229b28be56d8",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -33,6 +42,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

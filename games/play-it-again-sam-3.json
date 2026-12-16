@@ -32,6 +32,15 @@
         "source": "MAME",
         "mame": "pias3",
         "disc": 2
+      },
+      {
+        "name": "Play It Again Sam 3 (1993)(Superior)(Disk 2 of 2)(Letrouve + Top Banana).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fee222b3",
+        "sha1": "b1ee479425a1f6535978d91ae1484cec3876e56f",
+        "source": "The Archimedes Archive",
+        "disc": 2
       }
     ]
   },
@@ -44,6 +53,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

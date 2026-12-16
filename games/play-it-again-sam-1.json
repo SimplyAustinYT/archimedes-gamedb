@@ -32,6 +32,24 @@
         "source": "MAME",
         "mame": "pias1",
         "disc": 2
+      },
+      {
+        "name": "Play it Again Sam 1 (1992)(Superior)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "af2cccb4",
+        "sha1": "2b57696a1a88a9bedfd64e37167d52096745c57b",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Play it Again Sam 1 (1992)(Superior)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "452d842d",
+        "sha1": "4a98181e46977efc65b4f08cf17377162cb0a48b",
+        "source": "The Archimedes Archive",
+        "disc": 2
       }
     ]
   },
@@ -44,6 +62,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

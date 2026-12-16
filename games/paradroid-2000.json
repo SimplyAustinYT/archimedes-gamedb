@@ -75,6 +75,15 @@
         "source": "MAME",
         "mame": "paradr2ka",
         "disc": 1
+      },
+      {
+        "name": "Paradroid 2000.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0c04159d",
+        "sha1": "1be9b30444627710d6a4bf34f0741644590b4282",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -95,6 +104,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "tested",

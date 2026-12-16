@@ -21,6 +21,15 @@
         "sha1": "e6a070200fc9f515922aa201e678f1d5b57748f1",
         "source": "No-Intro",
         "disc": 1
+      },
+      {
+        "name": "Avon + Murdac (1992)(Topologika).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "69b224bf",
+        "sha1": "337f5803660d070ac4c8913860f855750e61f0af",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -33,6 +42,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

@@ -63,6 +63,15 @@
         "sha1": "20e7a4cb7edef7c2d215d1f537dfe75785b9aa4f",
         "source": "No-Intro",
         "disc": 1
+      },
+      {
+        "name": "Jahangir Khan World Championship Squash (1991)(Krisalis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ab295e0a",
+        "sha1": "7a0518f5011e6816af8351f3050284905c22c8aa",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -91,6 +100,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

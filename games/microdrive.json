@@ -58,6 +58,15 @@
         "sha1": "9945604eaa8631f5f97b7afb2ff39057433e0a4b",
         "source": "No-Intro",
         "disc": 2
+      },
+      {
+        "name": "MicroDrive (1990)(CIS).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "50d56f40",
+        "sha1": "bd888fdcaef9aa1759fb28ce12ae112485f28ad4",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -74,6 +83,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

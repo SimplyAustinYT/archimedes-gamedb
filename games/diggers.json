@@ -25,6 +25,33 @@
         "source": "No-Intro",
         "disc": 1,
         "demo": true
+      },
+      {
+        "name": "Diggers (1994)(Millenium)(Disk 1 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b8eea17d",
+        "sha1": "cb3f0194ff933328c82a7cab9128579490799776",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      },
+      {
+        "name": "Diggers (1994)(Millenium)(Disk 2 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c2e1174d",
+        "sha1": "75d89dc7f419bdb86f46d7568d80a449fe86b176",
+        "source": "The Archimedes Archive",
+        "disc": 2
+      },
+      {
+        "name": "Diggers (1994)(Millenium)(Disk 3 of 3).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "576e1b5e",
+        "sha1": "abc701ccd4dd0a8434244a141182d37075f54f72",
+        "source": "The Archimedes Archive",
+        "disc": 3
       }
     ]
   },
@@ -37,6 +64,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

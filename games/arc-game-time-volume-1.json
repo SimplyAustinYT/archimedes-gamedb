@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "ARC 'Game Time' Volume 1 (1992)(Fourth Dimension).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6432d765",
+        "sha1": "1e043b2dc56b1879e6ccc7189a5fe97020bad2c5",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: ARC 'Game Time' Volume 1 (1992)(Fourth Dimension).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

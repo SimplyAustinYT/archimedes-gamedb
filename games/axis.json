@@ -56,6 +56,15 @@
         "source": "MAME",
         "mame": "axis",
         "disc": 2
+      },
+      {
+        "name": "Axis (1993)(TBA)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ff4783f8",
+        "sha1": "eae9236dd75ab2c9e69de814c74731bc02273adb",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -72,6 +81,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

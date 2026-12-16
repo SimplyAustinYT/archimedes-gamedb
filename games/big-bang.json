@@ -65,6 +65,15 @@
         "source": "MAME",
         "mame": "bigbang",
         "disc": 1
+      },
+      {
+        "name": "Big Bang (199x)(Psycore).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b2f166fc",
+        "sha1": "4168bb21f6df0976ce227a20f9fa4eb240289f3b",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -77,6 +86,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

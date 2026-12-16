@@ -67,6 +67,15 @@
         "sha1": "f5892ed264bc1a36467798d8e54ce138bf3ac490",
         "source": "No-Intro",
         "disc": 1
+      },
+      {
+        "name": "Lemmings - Learning Curve Pack (1991)(Krisalis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "19f9721e",
+        "sha1": "81c42b6e54c0914ae6d4d0727e55a13dfcbd104a",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -87,6 +96,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

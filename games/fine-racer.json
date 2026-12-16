@@ -68,6 +68,15 @@
         "sha1": "515ed18e46067e6a3b3750ad08e81efc1977265c",
         "source": "No-Intro",
         "disc": 1
+      },
+      {
+        "name": "Fine Racer ()().adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3360f1ff",
+        "sha1": "93b67127286d861e4df31cac27e78e623a1e852f",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -92,6 +101,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

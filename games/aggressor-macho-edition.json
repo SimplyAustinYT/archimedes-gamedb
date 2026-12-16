@@ -12,12 +12,26 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Aggressor - Macho Edition (1992)(Matt Black).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2d1a6731",
+        "sha1": "86d310eaf7dd2b7c3b398528287569f392e8fb26",
+        "source": "The Archimedes Archive",
+        "disc": 1
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Aggressor - Macho Edition (1992)(Matt Black).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

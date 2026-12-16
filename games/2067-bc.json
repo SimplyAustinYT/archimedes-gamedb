@@ -83,6 +83,15 @@
         "source": "MAME",
         "mame": "2067bc",
         "disc": 1
+      },
+      {
+        "name": "2067BC (1992)(Oregan).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e6f350c5",
+        "sha1": "6e3a8ee1c48c5d0ba7a95c9859ad3889115a00eb",
+        "source": "The Archimedes Archive",
+        "disc": 1
       }
     ]
   },
@@ -95,6 +104,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "tested",
