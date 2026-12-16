@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Dave: left / right",
+      "key": "K / L"
+    },
+    {
+      "action": "Dave: up / down (back / front of the room)",
+      "key": "] / '"
+    },
+    {
+      "action": "Start (title and player screens)",
+      "key": "Space"
+    },
+    {
+      "action": "Harry played by the computer or a second player",
+      "key": "Left Alt (on the player screen)"
+    },
+    {
+      "action": "Dave played by the keyboard or the computer",
+      "key": "Right Alt (on the player screen)"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "K",
+    "dpright": "L",
+    "dpup": "]",
+    "dpdown": "'",
+    "start": "Space",
+    "a": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -26,7 +53,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "You play Dave (the keyboard); Harry is played by the computer unless you switch him on the player screen. The d-pad moves Dave: K and L left and right, ] and ' to the back and the front of the room. Start (or A) is Space, which starts the game from the title and player screens. These keys were found by running the game; the key for picking up and dropping the washing hasn't been found yet, so it's on the on-screen keyboard. The disc's !Boot changes the machine's settings (CMOS) before the game loads.",
   "sources": [
     {
       "what": "MAME Archimedes software list (starch)",
@@ -35,9 +62,13 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Keys found by running the game in Archimedes' Box and watching Dave move (December 2026); player screen shows the Left/Right Alt switches",
+      "url": ""
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "starch"
@@ -48,6 +79,6 @@
       "title": "Starch"
     }
   },
-  "publisher": "Archimedes World",
+  "publisher": "Alien Images",
   "year": 1990
 }

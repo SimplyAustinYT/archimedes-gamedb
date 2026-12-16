@@ -3,12 +3,55 @@
   "title": "Core Wars",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Set up a battle: drag two REDCODE programs to the options window, pick One game or Tournament from the menu",
+      "mouse": "Select, Menu"
+    },
+    {
+      "action": "Next round after a result",
+      "key": "Space"
+    },
+    {
+      "action": "Pause (the options appear; click RESUME to go on)",
+      "key": "Ctrl+P"
+    },
+    {
+      "action": "Faster / slower",
+      "key": "Ctrl + plus / Ctrl + minus"
+    },
+    {
+      "action": "Very slow while held (each instruction shown)",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Step (single-step mode)",
+      "key": "Ctrl+S"
+    },
+    {
+      "action": "Abort the round / the whole tournament",
+      "key": "Ctrl+A / Ctrl+Q"
+    },
+    {
+      "action": "Close-up of the core (Closeup mode): enlarge / disassemble",
+      "mouse": "Select / Adjust"
+    },
+    {
+      "action": "Scroll the close-up",
+      "key": "Ctrl + arrow keys"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Space",
+    "leftshoulder": "Ctrl",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right"
   },
   "match": {
     "disc_apps": [],
@@ -25,8 +68,12 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "A desktop program for REDCODE battles: the left stick moves the pointer, A is Select, B Adjust and X Menu. Start is Space (the next round after a result); LB holds Ctrl, so LB with the d-pad scrolls a close-up, and LB alone slows the battle right down. Ctrl+P (pause), Ctrl+A/Ctrl+Q (abort) and Ctrl with + or - (speed) are on the on-screen keyboard. The disc also holds !CoreDebug (a debugger), !CoreInfo (the guide) and !CoreProgs (sample warriors); Archimedes' Box starts !CoreWars.",
   "sources": [
+    {
+      "what": "Corewars 1.17 guide on the disc (!CoreInfo, Info.!Corewars): options, battle controls",
+      "url": ""
+    },
     {
       "what": "MAME Archimedes software list (corewars)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
@@ -36,7 +83,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "corewars"
@@ -47,5 +94,9 @@
       "title": "Corewars"
     }
   },
-  "year": 1990
+  "year": 1990,
+  "aliases": [
+    "Core Wars (Archimedes)",
+    "Corewars"
+  ]
 }

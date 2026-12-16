@@ -5,34 +5,74 @@
   "publisher": "Oregan Developments",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": [
-      "a3010",
+      "acorn",
       "rtfm"
     ]
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Bank left / right",
+      "key": "Z / X (keyboard set A)",
+      "mouse": "Move left / right",
+      "joystick": "Left / right"
     },
     {
-      "action": "Fire",
+      "action": "Nose up / down",
+      "key": ". / ; (keyboard set A)",
+      "mouse": "Move up / down",
+      "joystick": "Up / down"
+    },
+    {
+      "action": "Thrust",
+      "key": "Space",
+      "mouse": "Select",
+      "joystick": "Space"
+    },
+    {
+      "action": "Lasers",
+      "key": "Return",
+      "mouse": "Adjust",
       "joystick": "Fire"
+    },
+    {
+      "action": "Missile (hold to aim, fires on lock)",
+      "key": "Shift",
+      "mouse": "Menu",
+      "joystick": "Shift"
+    },
+    {
+      "action": "Pause (Space or Select resumes)",
+      "key": "F1"
+    },
+    {
+      "action": "Camera nearer / further",
+      "key": "Up / Down"
+    },
+    {
+      "action": "Options (title screen): choose with the arrow keys",
+      "key": "Space"
+    },
+    {
+      "action": "Keyboard set B",
+      "key": "< > bank, X / S nose, Space thrust, A lasers, / missile"
     }
   ],
   "pad": {
-    "mode": "rtfm",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": ".",
+    "dpdown": ";",
+    "a": "Space",
+    "righttrigger": "Return",
+    "b": "Return",
+    "lefttrigger": "Shift",
+    "x": "Shift",
+    "start": "F1",
+    "leftshoulder": "Up",
+    "rightshoulder": "Down"
   },
   "match": {
     "disc_apps": [],
@@ -49,8 +89,12 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Opens the disc's folder so you can start the game yourself: on its own the launcher picked the instructions document.",
+  "notes": "Uses the game's keyboard set A (the default; choose it under Controls in the options if it was changed). The d-pad banks (left/right) and pitches the nose (up/down), A thrusts, RT (or B) fires the lasers, LT (or X) holds the missile sight until it locks on. Start pauses (F1), LB and RB move the camera nearer and further. The game can also be flown with the mouse or an Acorn or RTFM joystick (Controls in the options). Escape ends a game, so it is on no button. The demo has 4 levels and stops after 2 minutes.",
   "sources": [
+    {
+      "what": "Magnetoids demo help file on the disc (!MagHelp, Oregan Software Developments 1994): controls table",
+      "url": ""
+    },
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
@@ -64,7 +108,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "boot": {
     "commands": [
       "Filer_OpenDir adfs::0.$"

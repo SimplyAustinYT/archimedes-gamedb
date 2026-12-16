@@ -3,12 +3,53 @@
   "title": "Car Wars",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left / right / up / down",
+      "key": "A / S / R / D"
+    },
+    {
+      "action": "Player 1: fire",
+      "key": "T"
+    },
+    {
+      "action": "Player 2: left / right / up / down",
+      "key": "1 / 2 / 6 / 3"
+    },
+    {
+      "action": "Player 2: fire",
+      "key": "+"
+    },
+    {
+      "action": "Title page: redefine keys / options (players) / back to the desktop",
+      "key": "2 / 1 / 3"
+    },
+    {
+      "action": "Volume (title screen)",
+      "key": "Arrow keys"
+    },
+    {
+      "action": "Pause (back to the desktop; click the car icon to go on)",
+      "mouse": "Any button"
+    },
+    {
+      "action": "Quit the race to the title screen",
+      "mouse": "All three buttons together"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "A",
+    "dpright": "S",
+    "dpup": "R",
+    "dpdown": "D",
+    "a": "T",
+    "righttrigger": "T",
+    "x": "1",
+    "y": "2"
   },
   "match": {
     "disc_apps": [],
@@ -24,8 +65,12 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "A head-to-head car combat game by Ben Mansell (Archimedes World cover disc, 1993). The d-pad drives, A or RT fires. X and Y are the title page's 1 (options) and 2 (redefine keys). A second controller plays player 2 on 1, 2, 6, 3 and + (the help file doesn't say whether these are the keypad or the main keys; + suggests the keypad, so the layout uses the keypad). A mouse click pauses the game back to the desktop: click the car icon on the icon bar to go on.",
   "sources": [
+    {
+      "what": "Car Wars !Help file on the game disc (Ben Mansell): controls",
+      "url": ""
+    },
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Car Wars",
       "url": "https://datomatic.no-intro.org/"
@@ -35,7 +80,15 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
-  "publisher": "Archimedes World"
+  "publisher": "Archimedes World",
+  "pad2": {
+    "dpleft": "Keypad 1",
+    "dpright": "Keypad 2",
+    "dpup": "Keypad 6",
+    "dpdown": "Keypad 3",
+    "a": "Keypad +",
+    "righttrigger": "Keypad +"
+  }
 }
