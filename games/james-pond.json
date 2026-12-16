@@ -123,6 +123,32 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "James Pond (1990)(Krisalis).zip",
+        "format": "zip",
+        "size": 679980,
+        "crc32": "1a05681f",
+        "sha1": "1e006d3d4a1079ad97265f5d182ff332593e04f7",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "James Pond (1991)(Krisalis Software)(1994 Buzz re-release).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "bba13679",
+        "sha1": "9e2e393ce95bb5c4da053f2012ca0ec1480d245b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -151,6 +177,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "tested",

@@ -29,6 +29,21 @@
           "demo",
           "unlisted"
         ]
+      },
+      {
+        "name": "ArcQuake (FR) 1.07-1.01 (1999)(Peter Teichmann et al)(Requires demo or full Quake data files).zip",
+        "format": "zip",
+        "size": 494061,
+        "crc32": "b2fb9b58",
+        "sha1": "c55531fca322a044fc0676635fc5361a1d407dc8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -36,6 +51,10 @@
   "sources": [
     {
       "what": "Archimedes Archive game list: ArcQuake (FR) 1.00-1.01 (1997)(Peter Teichmann et al)(Requires demo or full Quake data files).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

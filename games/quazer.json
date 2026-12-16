@@ -31,6 +31,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Quazer (1988)(Impact).zip",
+        "format": "zip",
+        "size": 84015,
+        "crc32": "bd5bc26a",
+        "sha1": "b235a8b57680afe6a0e8bc3ef857f353d013620d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -43,6 +56,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

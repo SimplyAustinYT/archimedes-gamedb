@@ -32,6 +32,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Plague Planet (1988)(Philip Hawthorne & Alpine Software).zip",
+        "format": "zip",
+        "size": 90882,
+        "crc32": "9d55e702",
+        "sha1": "41cc3aa69e6cad7bf8bb84e6ae5ca48d9fbc6a6c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -44,6 +57,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

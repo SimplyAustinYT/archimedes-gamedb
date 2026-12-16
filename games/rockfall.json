@@ -55,6 +55,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Rockfall ()(Eterna).zip",
+        "format": "zip",
+        "size": 220614,
+        "crc32": "ec9ab4c1",
+        "sha1": "9c256beae7ee73d7c37afe96b0c9c6ed3aa1f131",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -75,6 +88,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

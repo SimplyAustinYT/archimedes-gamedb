@@ -1,0 +1,66 @@
+{
+  "id": "glquake2",
+  "title": "GLQuake2",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!GLQuake2"
+    ],
+    "dumps": [
+      {
+        "name": "GLQiake2 (FR) (2007)(Dave Brown et al)(Iyonix only).zip",
+        "format": "zip",
+        "size": 1228271,
+        "crc32": "e815575a",
+        "sha1": "bfbb662fb731dc055f8326b70197f4ab170d38b5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "GLQiake2 (FR) - Source Code (2007)(Dave Brown et al)(Iyonix only).zip",
+        "format": "zip",
+        "size": 1322109,
+        "crc32": "5537bc60",
+        "sha1": "bbfa4cdad80fe62408f5bdeb26d174c2eecabb79",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: GLQiake2 (FR) (2007)(Dave Brown et al)(Iyonix only).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "year": 2007,
+  "publisher": "Dave Brown et al",
+  "tags": [
+    "freeware"
+  ]
+}

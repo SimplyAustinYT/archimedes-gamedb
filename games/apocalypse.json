@@ -136,6 +136,19 @@
           "alternate",
           "good"
         ]
+      },
+      {
+        "name": "Apocalypse (1990)(Fourth Dimension).zip",
+        "format": "zip",
+        "size": 293711,
+        "crc32": "b9ce7afa",
+        "sha1": "a3ae6f3faeef97ecc4f15c591468822140bb1001",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -160,6 +173,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

@@ -78,6 +78,34 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "CoreWars (FR) 1.05 (1990)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 17092,
+        "crc32": "9e431600",
+        "sha1": "ad57b3a2b611d25528e254da8dfc499454d127ca",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "CoreWars (FR) 1.05 (2006)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 19321,
+        "crc32": "0626e8cd",
+        "sha1": "d769325c1c263d75932d135a0075ad666f5ac9c6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -94,6 +122,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

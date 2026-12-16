@@ -36,7 +36,75 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Phaethon (19xx) (-).zip",
+        "format": "zip",
+        "size": 1428961,
+        "crc32": "2da773e2",
+        "sha1": "b6877a2a68136cc70fe9f6cd054f1cadfc494efa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Phaethon - Risc PC Patch ()().zip",
+        "format": "zip",
+        "size": 661798,
+        "crc32": "63bf3881",
+        "sha1": "f41d993fb6b16553cc5a3cc57c304ea818f3af31",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Phaethon - Sound Track ()()(mp3).zip",
+        "format": "zip",
+        "size": 61238886,
+        "crc32": "9d4cd67e",
+        "sha1": "390d30c61013ad7fd0916e9261201aef52831c96",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Phaethon 7.3b (1993) (Sinusoidal Tendencies) (Disk 1 of 2).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "75606e56",
+        "sha1": "60430bb143516660f8e7d40d69a59d2acd7480ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Phaethon 7.3b (1993) (Sinusoidal Tendencies) (Disk 2 of 2).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "30db9f17",
+        "sha1": "1969586bd9e83459aa0810058805525748451836",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      }
+    ]
   },
   "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
   "sources": [
@@ -47,6 +115,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

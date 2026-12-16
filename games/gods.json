@@ -187,6 +187,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Gods (19xx)(Krisalis).zip",
+        "format": "zip",
+        "size": 1123675,
+        "crc32": "0ec6115e",
+        "sha1": "0d5ee28d4870aeb927230cc9d4646482c87d81a8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -207,6 +220,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

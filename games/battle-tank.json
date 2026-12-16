@@ -32,6 +32,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Battle Tank.zip",
+        "format": "zip",
+        "size": 329085,
+        "crc32": "8f629585",
+        "sha1": "280961e4fc4f69632898d5a5b09d31182d574fb9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -48,6 +61,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

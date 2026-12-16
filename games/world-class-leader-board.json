@@ -34,6 +34,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "World Class Leader Board (1993)(Krisalis Software).hfe",
+        "format": "hfe",
+        "size": 2063360,
+        "crc32": "50c33ecf",
+        "sha1": "94551bf7aa289446e51ab32ff0dd1bc18145b5d3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -46,6 +59,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

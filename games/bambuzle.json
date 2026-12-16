@@ -34,6 +34,19 @@
           "demo",
           "good"
         ]
+      },
+      {
+        "name": "Bambuzle.zip",
+        "format": "zip",
+        "size": 467890,
+        "crc32": "1b407974",
+        "sha1": "c9787d79c21888c67ab493a31f22d6dce4255a57",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -50,6 +63,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

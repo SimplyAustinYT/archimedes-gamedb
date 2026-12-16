@@ -97,6 +97,19 @@
           "bad",
           "modified"
         ]
+      },
+      {
+        "name": "Cycloids (19xx)(Tom Cooper).zip",
+        "format": "zip",
+        "size": 617942,
+        "crc32": "3be050a9",
+        "sha1": "c1fa7d56842e378d41e2ce7db92b9bcb0fd1e93a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -117,6 +130,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

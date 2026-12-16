@@ -35,6 +35,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Memory Magic ()(Cambridge International Software).zip",
+        "format": "zip",
+        "size": 46751,
+        "crc32": "7ed9504e",
+        "sha1": "78b83eed7d8bc63fb69941a04362907cecdaedaf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -51,6 +64,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

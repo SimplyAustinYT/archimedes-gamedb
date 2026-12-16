@@ -102,6 +102,46 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Star Fighter (FR) ()(W Westley & C Westley).zip",
+        "format": "zip",
+        "size": 52303,
+        "crc32": "96e81ec2",
+        "sha1": "eec873fea53b2713da07b5515950b0679a1176e5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Star Fighter 3000 2.00 (2000)(Fednet).zip",
+        "format": "zip",
+        "size": 1020689,
+        "crc32": "a07a6310",
+        "sha1": "fca0a991650ef33ba831cb6b5b9246400f8abbc9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Star Fighter 3000 3.21 (2020)(Fednet + Chris Bazley).zip",
+        "format": "zip",
+        "size": 1226740,
+        "crc32": "07ea62d8",
+        "sha1": "04ea27c49f38cd46782bdf5c12d30d01aae0588b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -126,6 +166,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "tested",

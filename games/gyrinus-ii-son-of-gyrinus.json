@@ -166,6 +166,20 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Gyrinus II - Son of Gyrinus (FR) 3.5 (1993)(Tom Cooper).zip",
+        "format": "zip",
+        "size": 611069,
+        "crc32": "bfa1ea6a",
+        "sha1": "f7b9f7c0f61cff340ca3a21ebbc9116d91aa8237",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -178,6 +192,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

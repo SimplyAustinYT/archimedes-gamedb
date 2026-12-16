@@ -126,6 +126,103 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Darkwood (19xx)(Tom Cooper).zip",
+        "format": "zip",
+        "size": 2015276,
+        "crc32": "9b25efb4",
+        "sha1": "e4974eaaedb262cf8014011ca9fb9f434b13a82c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Darkwood 0.63 (1995)(Tom Cooper)(Disk 1 of 6).hfe",
+        "format": "hfe",
+        "size": 2109440,
+        "crc32": "d7bf75da",
+        "sha1": "ee93f29e3176a70d87508c3fcc5e2d5a659ae161",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Darkwood 0.63 (1995)(Tom Cooper)(Disk 2 of 6).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "3d0f487d",
+        "sha1": "d446ebafd823260049f5575e749c913bd8c1212e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      },
+      {
+        "name": "Darkwood 0.63 (1995)(Tom Cooper)(Disk 3 of 6).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "3fb07b89",
+        "sha1": "232b02c2fbd2e0747e02707925780b3667cac0e8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 3
+      },
+      {
+        "name": "Darkwood 0.63 (1995)(Tom Cooper)(Disk 4 of 6).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "cea0e42f",
+        "sha1": "1440e8ce54671861808c462400f4e2922d80916e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 4
+      },
+      {
+        "name": "Darkwood 0.63 (1995)(Tom Cooper)(Disk 5 of 6).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "f82a3e82",
+        "sha1": "7d9e229583d58220ab585e9b80dcd00913260245",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 5
+      },
+      {
+        "name": "Darkwood 0.63 (1995)(Tom Cooper)(Disk 6 of 6).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "b7fc1526",
+        "sha1": "59a8bcbb2826c175917d9cd69943a7a9ae26ac17",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 6
       }
     ]
   },
@@ -138,6 +235,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

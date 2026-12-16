@@ -1,0 +1,61 @@
+{
+  "id": "game-on",
+  "title": "Game On",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!GameOn!"
+    ],
+    "dumps": [
+      {
+        "name": "Game On 1.00a (1994)(The ARM Club).zip",
+        "format": "zip",
+        "size": 103576,
+        "crc32": "4642bc2a",
+        "sha1": "b137a913997080fbf7bd1ace2af85d4396628c77",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Game On.zip",
+        "format": "zip",
+        "size": 114510,
+        "crc32": "120bb30e",
+        "sha1": "2a4f677870af60d60da776643db8836257dd0a6d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Game On 1.00a (1994)(The ARM Club).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "year": 1994,
+  "publisher": "The ARM Club"
+}

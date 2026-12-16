@@ -85,6 +85,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Powerband.zip",
+        "format": "zip",
+        "size": 554588,
+        "crc32": "80a927ad",
+        "sha1": "5b9a85e573c3dd78e9c4dfb2a56bfa20675f34a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -97,6 +110,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

@@ -1,0 +1,51 @@
+{
+  "id": "the-krisalis-games-cd",
+  "title": "The Krisalis Games CD",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Krisalis Games CD, The ()(2001).iso.zip: Krisalis Games CD, The ()(2001).iso",
+        "format": "iso",
+        "size": 59191296,
+        "crc32": "84a9cbc1",
+        "sha1": "05903f3a74b0bc48dd1e2d69fc979bf7b6c5bdab",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "A collection of several games on one CD-ROM: Archimedes' Box opens it on the desktop, and you choose a game from its window. Its games are also listed on their own where the database knows them.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Krisalis Games CD, The ()(2001).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "year": 2001,
+  "tags": [
+    "compilation",
+    "cd-rom"
+  ]
+}

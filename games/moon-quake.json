@@ -93,6 +93,20 @@
           "good",
           "hacked"
         ]
+      },
+      {
+        "name": "Moon Quake (FR) (1992)(Paul Taylor).zip",
+        "format": "zip",
+        "size": 86657,
+        "crc32": "4c9451f8",
+        "sha1": "8bed0905c0cb3dd6279f397b57859c49a9f5859d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -109,6 +123,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "tested",

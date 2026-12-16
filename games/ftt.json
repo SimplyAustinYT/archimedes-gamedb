@@ -50,6 +50,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "FTT 1.01 (1994)(TBA Software).zip",
+        "format": "zip",
+        "size": 434164,
+        "crc32": "04a95cf0",
+        "sha1": "0e3cd233cb780460ff4db404fffd8de167f1c484",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -62,6 +75,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

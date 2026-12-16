@@ -110,6 +110,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Swiv (1992)(Krisalis).zip",
+        "format": "zip",
+        "size": 388736,
+        "crc32": "7ecd0702",
+        "sha1": "016cf69adee946a13d6b8a09158302db71728d11",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -138,6 +151,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

@@ -36,6 +36,20 @@
           "good",
           "public-domain"
         ]
+      },
+      {
+        "name": "DinoSaw(19xx)(Tom Cooper) [Full version].zip",
+        "format": "zip",
+        "size": 267221,
+        "crc32": "6b230074",
+        "sha1": "6bcc2f0d71e66edfb5f60bdb440747b900149b17",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "fixed",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -48,6 +62,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

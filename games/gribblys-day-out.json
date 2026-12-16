@@ -55,6 +55,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "GRIBBLY.zip",
+        "format": "zip",
+        "size": 386353,
+        "crc32": "caabea8f",
+        "sha1": "41719a8520d676220a845501c5c106db194e6f0b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -71,6 +84,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

@@ -35,6 +35,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Missile Control (1988)(Minerva).zip",
+        "format": "zip",
+        "size": 68396,
+        "crc32": "4273e9ba",
+        "sha1": "693ef99b0b0cb8d193a505432278afaa0e0b1e5f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -51,6 +64,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

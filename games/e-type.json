@@ -121,6 +121,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "E-Type (1989)(4th Dimension).zip",
+        "format": "zip",
+        "size": 361911,
+        "crc32": "5745b1cd",
+        "sha1": "5d36459e1e71cb4bef8ebe00c0549ba816f904ed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -137,6 +150,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

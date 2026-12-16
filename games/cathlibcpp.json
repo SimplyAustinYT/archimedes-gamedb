@@ -1,0 +1,154 @@
+{
+  "id": "cathlibcpp",
+  "title": "CathLibCPP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "cathlibcpp-32bit.zip",
+        "format": "zip",
+        "size": 156483,
+        "crc32": "ed498bed",
+        "sha1": "f298ee56d120797d60f907dc5fef33ea27a4c4fc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cathlibcpp-core.zip",
+        "format": "zip",
+        "size": 307749,
+        "crc32": "1abedfb7",
+        "sha1": "2b486b38628454044c92d0271d9b40410d0ebdd8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cathlibcpp-docs.zip",
+        "format": "zip",
+        "size": 55691,
+        "crc32": "e05afcc1",
+        "sha1": "f471455caa12bda571356d83d03639fc0df8d257",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cathlibcpp-inst.zip",
+        "format": "zip",
+        "size": 385484,
+        "crc32": "edd3515a",
+        "sha1": "63d0e64eec41ddec5bdc69ee027eb9380f3ed62e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cathlibcpp-object.zip",
+        "format": "zip",
+        "size": 89569,
+        "crc32": "51de4dc0",
+        "sha1": "cf5886ea9093cdd63e81c435b4b5bfddb69deb13",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cathlibcpp-test1.zip",
+        "format": "zip",
+        "size": 258472,
+        "crc32": "4c61ed6d",
+        "sha1": "fe7aa1c76db5388b94a73ebf4694314d8604b611",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cathlibcpp-test2.zip",
+        "format": "zip",
+        "size": 238229,
+        "crc32": "44b1cd14",
+        "sha1": "e8ee65f10805a737502186a9d06fb3c690a43c22",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cathlibcpp-test3.zip",
+        "format": "zip",
+        "size": 439163,
+        "crc32": "2bd78ae7",
+        "sha1": "ee33da9444d087e50a21066229752c5a57b57b82",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "cathlibcpp-tools.zip",
+        "format": "zip",
+        "size": 67402,
+        "crc32": "c75e071e",
+        "sha1": "898026fadbe6a279098be8f24755480382342191",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a program to play: files for programmers (a C++ library for games), opened on the desktop.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: cathlibcpp-32bit.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "tags": [
+    "source-code",
+    "programming",
+    "freeware"
+  ]
+}

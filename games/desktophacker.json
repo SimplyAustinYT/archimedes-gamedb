@@ -36,6 +36,32 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Desktop Hacker 1.05 (1994)(DoggySoft).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a33630fd",
+        "sha1": "493228ce45a817bc9048f9dfff35a14ad308c4c1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Desktop Hacker 1.20 (1998)(DoggySoft).zip",
+        "format": "zip",
+        "size": 387522,
+        "crc32": "39653b15",
+        "sha1": "00e04924aa9ee2eef17a2ac96c7b4fb4300a9d25",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -52,6 +78,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

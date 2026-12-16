@@ -172,6 +172,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Mig 29 Fulcrum (1991)(Domark-Krisalis).zip",
+        "format": "zip",
+        "size": 682534,
+        "crc32": "89b3073a",
+        "sha1": "3f14d57c0fa8244e6ba62ba2852b880b9cdf22c8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -188,6 +201,10 @@
     {
       "what": "The Archimedes disc (The Archimedes Archive): !MiG29 with joystick calibration files",
       "url": "https://arcarc.nl/archive/Games/M/Mig%2029%20Fulcrum/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

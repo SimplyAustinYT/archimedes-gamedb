@@ -109,6 +109,32 @@
           "alternate",
           "good"
         ]
+      },
+      {
+        "name": "Twinworld (1990)(UBI Soft).hfe",
+        "format": "hfe",
+        "size": 2068480,
+        "crc32": "87674edc",
+        "sha1": "b1c6b01f8aad5940a1f0ec9a55e316e535e6dd00",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Twinworld (1991)(Ubi Soft).zip",
+        "format": "zip",
+        "size": 553688,
+        "crc32": "70db6495",
+        "sha1": "d24bd21dcfc452279a43ec42502f0900d1ea1377",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -121,6 +147,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

@@ -1,0 +1,50 @@
+{
+  "id": "apdl-shoot-up-games-collection",
+  "title": "APDL Shoot-Up Games Collection",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "APDL Shoot-Up Games Collection.iso.zip: APDL Shoot-Up Games Collection.iso",
+        "format": "iso",
+        "size": 11497472,
+        "crc32": "8ca52802",
+        "sha1": "09be503d06ec18b419ce46e7504a012d03e7396f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "A collection of several games on one CD-ROM: Archimedes' Box opens it on the desktop, and you choose a game from its window. Its games are also listed on their own where the database knows them.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: APDL Shoot-Up Games Collection.iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "tags": [
+    "compilation",
+    "cd-rom"
+  ]
+}

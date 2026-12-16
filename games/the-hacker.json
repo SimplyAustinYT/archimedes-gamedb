@@ -76,6 +76,19 @@
           "alternate",
           "good"
         ]
+      },
+      {
+        "name": "Hacker, The 3.09i (1993)(DoggySoft).zip",
+        "format": "zip",
+        "size": 79023,
+        "crc32": "0a536d13",
+        "sha1": "2269e76a3fbc7dda716a6bbb0ad74b75306455d2",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -91,6 +104,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "pad": {

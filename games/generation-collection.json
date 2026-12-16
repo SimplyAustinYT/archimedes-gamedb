@@ -1,0 +1,52 @@
+{
+  "id": "generation-collection",
+  "title": "Generation Collection",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Generation Collection (1997)(ProAction).iso.zip: Generation Collection (1997)(ProAction).iso",
+        "format": "iso",
+        "size": 8937472,
+        "crc32": "6ff27e57",
+        "sha1": "84ec964ebb75af9ab2263278cbf30a157471f8f4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "A collection of several games on one CD-ROM: Archimedes' Box opens it on the desktop, and you choose a game from its window. Its games are also listed on their own where the database knows them.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Generation Collection (1997)(ProAction).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "year": 1997,
+  "publisher": "ProAction",
+  "tags": [
+    "compilation",
+    "cd-rom"
+  ]
+}

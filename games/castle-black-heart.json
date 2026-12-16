@@ -33,6 +33,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Castle Black Heart (1991)(James Watson).zip",
+        "format": "zip",
+        "size": 39863,
+        "crc32": "bfb7563a",
+        "sha1": "362b416b7fda89f5434ec5ae546d1e176d32eaed",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -44,6 +57,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "controls": [

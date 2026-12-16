@@ -159,6 +159,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Chuck Rock (1991)(Krisalis).zip",
+        "format": "zip",
+        "size": 1315168,
+        "crc32": "ded2ce2c",
+        "sha1": "a5300769438b58a5aa61d1a7a7c29b500bbea78b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -175,6 +188,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

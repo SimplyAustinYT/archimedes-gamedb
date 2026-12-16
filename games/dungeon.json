@@ -1,0 +1,52 @@
+{
+  "id": "dungeon",
+  "title": "Dungeon",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Dungeon"
+    ],
+    "dumps": [
+      {
+        "name": "Dungeon (FR) V1 (1991)(Infocom & Micheal Foot).zip",
+        "format": "zip",
+        "size": 202137,
+        "crc32": "e9e9dd10",
+        "sha1": "83776d245f56eb4a3007668bef47b0294237d487",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Dungeon (FR) V1 (1991)(Infocom & Micheal Foot).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "year": 1991,
+  "publisher": "Infocom & Micheal Foot",
+  "tags": [
+    "freeware"
+  ]
+}

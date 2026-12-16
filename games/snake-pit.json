@@ -27,6 +27,20 @@
         "flags": [
           "unlisted"
         ]
+      },
+      {
+        "name": "SnakePit (FR) 2.10 (1999)(Darren Salt).zip",
+        "format": "zip",
+        "size": 34029,
+        "crc32": "62a6a33a",
+        "sha1": "b6a444ece420485b0334dbd69b4826395ca979d4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,6 +48,10 @@
   "sources": [
     {
       "what": "Archimedes Archive game list: SnakePit (FR) 2.00 (1995)(Darren Salt).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

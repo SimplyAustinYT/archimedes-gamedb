@@ -74,6 +74,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Premier Manager (Gremlin)().zip",
+        "format": "zip",
+        "size": 712851,
+        "crc32": "2f47a335",
+        "sha1": "3d3fc0a3bb5725d9ca5bf47d968906a59f6297cf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -94,6 +107,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

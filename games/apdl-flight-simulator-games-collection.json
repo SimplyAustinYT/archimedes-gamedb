@@ -1,0 +1,50 @@
+{
+  "id": "apdl-flight-simulator-games-collection",
+  "title": "APDL Flight Simulator Games Collection",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "APDL Flight Simulator Games Collection.zip: APDL Flight Simulator Games Collection.iso",
+        "format": "iso",
+        "size": 17983488,
+        "crc32": "9b79eaed",
+        "sha1": "1a7822c29d4fb54ebb9e01096c49aec1d0e23afa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "A collection of several games on one CD-ROM: Archimedes' Box opens it on the desktop, and you choose a game from its window. Its games are also listed on their own where the database knows them.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: APDL Flight Simulator Games Collection.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "tags": [
+    "compilation",
+    "cd-rom"
+  ]
+}

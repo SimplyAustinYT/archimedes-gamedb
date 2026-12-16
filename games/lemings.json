@@ -56,6 +56,20 @@
           "fixed",
           "good"
         ]
+      },
+      {
+        "name": "Lemings (FR)()(Tom Cooper).zip",
+        "format": "zip",
+        "size": 446504,
+        "crc32": "270eb064",
+        "sha1": "b66f1009b19d96ae718a7def359b92fa4baa52f8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -76,6 +90,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

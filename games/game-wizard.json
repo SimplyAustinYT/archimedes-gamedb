@@ -1,0 +1,49 @@
+{
+  "id": "game-wizard",
+  "title": "Game Wizard",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Games Wizard 1.70 (1993) (Leading Edge).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e20dd8f0",
+        "sha1": "ce90cbf4b4800ba6adb6e84e19f939bf65bf86a1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Games Wizard 1.70 (1993) (Leading Edge).adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 1993,
+  "tags": [
+    "game-tool"
+  ]
+}

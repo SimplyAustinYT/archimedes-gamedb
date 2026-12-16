@@ -57,6 +57,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Hero Quest (1993)(Krisalis).hfe",
+        "format": "hfe",
+        "size": 2107392,
+        "crc32": "f98dea52",
+        "sha1": "15904c39f19a2ba6c3fa41ce5efa624c2a227f15",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -77,6 +90,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

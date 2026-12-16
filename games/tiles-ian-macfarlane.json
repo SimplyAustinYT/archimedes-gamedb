@@ -15,12 +15,43 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Tiles 3.5 (1999)(Ian Macfarlane)(Requires ArcFS).zip",
+        "format": "zip",
+        "size": 550682,
+        "crc32": "30aad998",
+        "sha1": "850db579c0efd88e74fe87828b4a65a848656314",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Tiles 3.72 (2004)(Ian Macfarlane)(Requires ArcFS).zip",
+        "format": "zip",
+        "size": 248503,
+        "crc32": "ae4a7db5",
+        "sha1": "6bba2137d9b09b429701a326c690e311de6d077d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
   },
   "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

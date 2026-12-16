@@ -31,6 +31,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Great Gianna Sisters, The (19xx)().zip",
+        "format": "zip",
+        "size": 65168,
+        "crc32": "2fe010c5",
+        "sha1": "f55a86491d5e0597217ff0a2bee3c7a0f5dc2111",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -43,6 +56,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

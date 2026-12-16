@@ -1,0 +1,66 @@
+{
+  "id": "nodisc",
+  "title": "NoDisc",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!NoDisc"
+    ],
+    "dumps": [
+      {
+        "name": "NoDisc 0.06 (1999)(Wag Software).zip",
+        "format": "zip",
+        "size": 13508,
+        "crc32": "89a4fe77",
+        "sha1": "b29ebc27b2d505306260896b7a71f894e123b8e1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "NoDisc x.xx (199x)(Wag Software).zip",
+        "format": "zip",
+        "size": 2660,
+        "crc32": "dde880b5",
+        "sha1": "46b463cc63d585964b4de3e9ac6f676270ef4520",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: NoDisc 0.06 (1999)(Wag Software).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 1999,
+  "publisher": "Wag Software",
+  "tags": [
+    "game-tool",
+    "freeware"
+  ]
+}

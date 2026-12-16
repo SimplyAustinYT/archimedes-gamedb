@@ -90,6 +90,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Conqueror ()(Superior Software).zip",
+        "format": "zip",
+        "size": 125458,
+        "crc32": "0956b27a",
+        "sha1": "534d737bbf1d366457e272d6073769b81b82a741",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -118,6 +131,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

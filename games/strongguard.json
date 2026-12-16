@@ -1,0 +1,91 @@
+{
+  "id": "strongguard",
+  "title": "StrongGuard",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!StrngGrd!"
+    ],
+    "dumps": [
+      {
+        "name": "StrongGuard 3.00 (1996)(ARM Club).zip",
+        "format": "zip",
+        "size": 144905,
+        "crc32": "273f00de",
+        "sha1": "fee77fc437eede28bdaa0873db0d30c3135bef59",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongGuard 3.10 (1997)(ARM Club).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "1d17a09c",
+        "sha1": "bc1a746140911f436d8ad9760d1bb98c6fb286c1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongGuard 3.20 (1999)(ARM Club) alternate.zip",
+        "format": "zip",
+        "size": 647730,
+        "crc32": "f1cc447b",
+        "sha1": "7bf322285866faf607859d6ec55ffcfe38c373a3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "StrongGuard 3.20 (1999)(ARM Club).zip",
+        "format": "zip",
+        "size": 1150766,
+        "crc32": "f68326be",
+        "sha1": "667a3bc360cbb8dfa486c75393e4e86b2f93db9d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: StrongGuard 3.00 (1996)(ARM Club).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 1996,
+  "publisher": "ARM Club",
+  "tags": [
+    "game-tool"
+  ]
+}

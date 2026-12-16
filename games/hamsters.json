@@ -56,6 +56,32 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Hamsters (1994)(GamesWare)(Aries Collection Version).hfe",
+        "format": "hfe",
+        "size": 2049024,
+        "crc32": "30796608",
+        "sha1": "b45d9e3458eb2cf5eae1bf386f0e2d9b670e7237",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Hamsters (19xx)(Tom Cooper).zip",
+        "format": "zip",
+        "size": 463197,
+        "crc32": "3f90446f",
+        "sha1": "e03b27260462e88cdb1b21ca174291ebfd65e223",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -72,6 +98,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

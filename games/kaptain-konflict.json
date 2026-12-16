@@ -31,6 +31,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Kaptain Konflikt.zip",
+        "format": "zip",
+        "size": 530527,
+        "crc32": "458eda4b",
+        "sha1": "c28c7e31fba219c74fe61b5ead21edf0f6ff277e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -43,6 +56,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

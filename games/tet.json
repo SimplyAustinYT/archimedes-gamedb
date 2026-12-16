@@ -27,6 +27,20 @@
         "flags": [
           "unlisted"
         ]
+      },
+      {
+        "name": "Tet (FR) 2.00 ()().zip",
+        "format": "zip",
+        "size": 61480,
+        "crc32": "b162b9a0",
+        "sha1": "347c6a06eac34c922927c8877a5160afe54517f0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,6 +48,10 @@
   "sources": [
     {
       "what": "Archimedes Archive game list: Tet (FR) 1.00 ()().zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

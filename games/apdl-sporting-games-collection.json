@@ -1,0 +1,50 @@
+{
+  "id": "apdl-sporting-games-collection",
+  "title": "APDL Sporting Games Collection",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "APDL Sporting Games Collection.iso.zip: APDL Sporting Games Collection.iso",
+        "format": "iso",
+        "size": 10305536,
+        "crc32": "e04c5db1",
+        "sha1": "10ade6047f279d767604010dec262a7e281f6df4",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "A collection of several games on one CD-ROM: Archimedes' Box opens it on the desktop, and you choose a game from its window. Its games are also listed on their own where the database knows them.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: APDL Sporting Games Collection.iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "tags": [
+    "compilation",
+    "cd-rom"
+  ]
+}

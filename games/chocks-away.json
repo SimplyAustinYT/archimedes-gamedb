@@ -178,6 +178,45 @@
           "alternate",
           "good"
         ]
+      },
+      {
+        "name": "Chocks Away (Risc PC Compatible).zip",
+        "format": "zip",
+        "size": 401014,
+        "crc32": "127b501f",
+        "sha1": "4b1d24cccdf8d55ce27884ea8c4e81722a21b9c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Chocks Away Extra Missions - Disassembly 1 (2018)(Christopher Bazley).zip",
+        "format": "zip",
+        "size": 92226,
+        "crc32": "107cfd4e",
+        "sha1": "c895fcd8feae7f6457db7156835400507664ff1d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Chocks Away Extra Missions - Patch 2 (2020)(Christopher Bazley).zip",
+        "format": "zip",
+        "size": 3349,
+        "crc32": "31e09b72",
+        "sha1": "729fce6e5965ade87074c6e90fb13442e8e9ffae",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -198,6 +237,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

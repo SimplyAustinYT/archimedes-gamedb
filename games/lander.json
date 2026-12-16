@@ -61,6 +61,20 @@
           "demo",
           "good"
         ]
+      },
+      {
+        "name": "Lander (Zarch Demo) (1988)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 32061,
+        "crc32": "aec1e836",
+        "sha1": "641dffa4d63d5146e364d474f500d69bb14b7172",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -77,6 +91,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

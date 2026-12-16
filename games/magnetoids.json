@@ -98,6 +98,20 @@
           "demo",
           "good"
         ]
+      },
+      {
+        "name": "Magnetoids - Demo (Oregan).zip",
+        "format": "zip",
+        "size": 219124,
+        "crc32": "cd09e0b9",
+        "sha1": "aff6d4e7eeaef5d5eca6710a7cf48321073a3d88",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -118,6 +132,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

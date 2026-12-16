@@ -27,6 +27,34 @@
         "flags": [
           "unlisted"
         ]
+      },
+      {
+        "name": "Mars Quake (FR) 1.01 (1998)(Paul Taylor).zip",
+        "format": "zip",
+        "size": 598261,
+        "crc32": "dd77d930",
+        "sha1": "9ef56c93920adb33a28602ca2153a78a1dd11b9c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Mars Quake (FR) 1.10 (1998)(Paul Taylor).zip",
+        "format": "zip",
+        "size": 625589,
+        "crc32": "01f90833",
+        "sha1": "d1aee119e17cfb3645830d09932c42eb56e0581e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,6 +62,10 @@
   "sources": [
     {
       "what": "Archimedes Archive game list: Mars Quake (FR) 1.00 (1993)(Paul Taylor).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -85,6 +85,73 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Asylum 1.00 (1993)(Andy Southgate).zip",
+        "format": "zip",
+        "size": 483569,
+        "crc32": "9eb66b86",
+        "sha1": "1af255fcb36362a81ec8f173d55d6382786ad77d",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Asylum 2.00 ()(Andy Southgate).zip",
+        "format": "zip",
+        "size": 375408,
+        "crc32": "5ee63470",
+        "sha1": "156bdb4053e097524aa5c4da13bb274d8045bb93",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Asylum 2.01 (2002)(Andy Southgate).zip",
+        "format": "zip",
+        "size": 375453,
+        "crc32": "7ac2a8d3",
+        "sha1": "8746247d95007e788e06e424f36cfd277a4edd1e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Asylum 2.02 (2002)(Andy Southgate).zip",
+        "format": "zip",
+        "size": 383731,
+        "crc32": "22f7db01",
+        "sha1": "6d7482991cf384c119dd8cb0eaa80e3fadc9ca11",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Asylum Demo (FR) 1.00 (1993)(Andy Southgate).zip",
+        "format": "zip",
+        "size": 357642,
+        "crc32": "93188fb5",
+        "sha1": "962a26131ba507301e46a71cdc33129af6f578a9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -97,6 +164,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

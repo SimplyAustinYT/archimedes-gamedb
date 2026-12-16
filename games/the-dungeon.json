@@ -69,6 +69,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Dungeon, The (Fourth Dimension)(1993).zip",
+        "format": "zip",
+        "size": 1089055,
+        "crc32": "15d8c7da",
+        "sha1": "a6e13693ad9302a4f2c415662137dd2c07aede31",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -81,6 +94,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

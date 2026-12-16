@@ -27,6 +27,20 @@
         "flags": [
           "unlisted"
         ]
+      },
+      {
+        "name": "Hopper (FR) 1.00 (1996)(Simon Foster).zip",
+        "format": "zip",
+        "size": 440492,
+        "crc32": "091daa2a",
+        "sha1": "cb8df524106550ce29971417befcd1e56b4f5074",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,6 +48,10 @@
   "sources": [
     {
       "what": "Archimedes Archive game list: Hopper (FR) 0.83b (1996)(Simon Foster).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

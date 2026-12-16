@@ -55,6 +55,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Fish ()().zip",
+        "format": "zip",
+        "size": 717434,
+        "crc32": "c7775b90",
+        "sha1": "6e6a91a25ac58f96c0bdd48215b52b41dfbf9dcc",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -75,6 +88,10 @@
     {
       "what": "Magnetic Scrolls game list (lysator.liu.se): Fish!, bitmap graphics",
       "url": "https://www.lysator.liu.se/adventure/Magnetic_Scrolls.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

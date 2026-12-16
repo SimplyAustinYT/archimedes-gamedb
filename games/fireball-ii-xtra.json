@@ -79,6 +79,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Fireball II (1990)(Cambridge International).zip",
+        "format": "zip",
+        "size": 351699,
+        "crc32": "a7cf3f32",
+        "sha1": "29529fe3961e9c1434c233c318fa11d2ce7cadc6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -95,6 +108,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

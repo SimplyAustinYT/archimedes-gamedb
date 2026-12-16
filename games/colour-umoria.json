@@ -76,6 +76,34 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Colour Umoria (FR) 5.4.0 (1992)(Edouard Poor).zip",
+        "format": "zip",
+        "size": 246103,
+        "crc32": "6e72b856",
+        "sha1": "2a5995486f35db096fc2e2112ffa49588b58772b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Colour Umoria (FR) 5.5.0 (1992)(Edouard Poor).zip",
+        "format": "zip",
+        "size": 279325,
+        "crc32": "e1eb90e7",
+        "sha1": "7c5975c11bc471a887a96e835638afef3fa92704",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -88,6 +116,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

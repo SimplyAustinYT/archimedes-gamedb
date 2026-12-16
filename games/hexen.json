@@ -93,6 +93,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Hexen 1.00 (1999)(R-Comp Interactive).zip",
+        "format": "zip",
+        "size": 9555977,
+        "crc32": "7858e975",
+        "sha1": "b803b8b82a84022e0b6764903a6f025df77e7e90",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -105,6 +118,10 @@
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
       "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

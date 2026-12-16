@@ -27,6 +27,20 @@
         "flags": [
           "unlisted"
         ]
+      },
+      {
+        "name": "Blocks (FR) 0.13 (1995)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 11693,
+        "crc32": "8bfb03a1",
+        "sha1": "bc2ca26fade8c4324a5525ee6cb74b55130a68de",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,6 +48,10 @@
   "sources": [
     {
       "what": "Archimedes Archive game list: Blocks (FR) (1991)(Acorn Computers).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

@@ -113,6 +113,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Chess 3D 1.30 (1991)(Micropower).zip",
+        "format": "zip",
+        "size": 35181,
+        "crc32": "e72c5390",
+        "sha1": "6d545c4ecf50b8d1e8b8cb760ccc4d0807389a2f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -133,6 +146,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "tested",

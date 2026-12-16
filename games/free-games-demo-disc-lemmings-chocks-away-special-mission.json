@@ -1,0 +1,45 @@
+{
+  "id": "free-games-demo-disc-lemmings-chocks-away-special-mission",
+  "title": "Free Games Demo Disc (Lemmings & Chocks Away Special Mission)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Free Games Demo Disc - Lemmings & Chocks Away Special Mission ()().adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5535606b",
+        "sha1": "04f588f87facd507e043b06f512e9bdb6fe996c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Free Games Demo Disc - Lemmings & Chocks Away Special Mission ()().adf",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "game-demo"
+}

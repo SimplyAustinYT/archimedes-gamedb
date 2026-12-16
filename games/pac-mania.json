@@ -88,6 +88,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Pacmania (1991)(Krisalis).zip",
+        "format": "zip",
+        "size": 261858,
+        "crc32": "14d2c0c4",
+        "sha1": "510eac4ec893df09d598a56ec24c7bbc92890596",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -108,6 +121,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "tested",

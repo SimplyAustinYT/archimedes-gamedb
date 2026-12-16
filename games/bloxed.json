@@ -34,6 +34,20 @@
           "good",
           "hacked"
         ]
+      },
+      {
+        "name": "Bloxed (FR) 1.11 (1996)(Steven Singer).zip",
+        "format": "zip",
+        "size": 451138,
+        "crc32": "74a50f87",
+        "sha1": "8b4a61e1cb1861188b4de93e8e1121e3134ba6db",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -46,6 +60,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

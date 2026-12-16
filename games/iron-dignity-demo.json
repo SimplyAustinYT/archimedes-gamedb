@@ -29,6 +29,36 @@
           "demo",
           "unlisted"
         ]
+      },
+      {
+        "name": "Iron Dignity Demo (FR) (1998)(Artex Software).zip",
+        "format": "zip",
+        "size": 5747769,
+        "crc32": "8650c9b8",
+        "sha1": "ad38c6b510128482247463a878bcd5da64cc08e5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Iron Dignity Demo (FR) - Alternate version (1998)(Artex Software).zip",
+        "format": "zip",
+        "size": 5011567,
+        "crc32": "9fd29997",
+        "sha1": "ffebde5c823f89e5eeea66c73d0c9c6323fabb1f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -36,6 +66,10 @@
   "sources": [
     {
       "what": "Archimedes Archive game list: Iron Dignity Demo (FR) (1997)(Jared).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

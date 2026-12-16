@@ -1,0 +1,53 @@
+{
+  "id": "scanmod",
+  "title": "ScanMod",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!ScanMod"
+    ],
+    "dumps": [
+      {
+        "name": "ScanMod (FR) 1.11f (2008)(Paul Vigay).zip",
+        "format": "zip",
+        "size": 518752,
+        "crc32": "a416110c",
+        "sha1": "014e504941e488dce7814d90fb35d2039ffa999b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: ScanMod (FR) 1.11f (2008)(Paul Vigay).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "utility",
+  "year": 2008,
+  "publisher": "Paul Vigay",
+  "tags": [
+    "freeware"
+  ]
+}

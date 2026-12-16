@@ -176,6 +176,19 @@
         "flags": [
           "bad"
         ]
+      },
+      {
+        "name": "Terramex (1988)(Grand Slam).zip",
+        "format": "zip",
+        "size": 133490,
+        "crc32": "c1853f2b",
+        "sha1": "7c4e9887571c5c2da9b393e20ca3547ac9d9d904",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -196,6 +209,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

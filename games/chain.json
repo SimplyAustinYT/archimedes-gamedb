@@ -27,6 +27,20 @@
         "flags": [
           "unlisted"
         ]
+      },
+      {
+        "name": "Chain+ (FR) 0.01 (1991)(Steve Bosman)(Requires Memalloc).zip",
+        "format": "zip",
+        "size": 19032,
+        "crc32": "04beeaf9",
+        "sha1": "0651c357c8bdf6dc4175ef7fd3df297f1dc6cba8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,6 +48,10 @@
   "sources": [
     {
       "what": "Archimedes Archive game list: Chain (FR) 0.01 ()(Steve Bosman).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

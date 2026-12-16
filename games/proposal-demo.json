@@ -1,0 +1,49 @@
+{
+  "id": "proposal-demo",
+  "title": "Proposal (Demo)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!PropDemo"
+    ],
+    "dumps": [
+      {
+        "name": "Proposal (Demo) (1995)(Peter E Ottermann).zip",
+        "format": "zip",
+        "size": 184359,
+        "crc32": "238ebc58",
+        "sha1": "dead04d9e7dff8135157b862d3ab7759dbdb6633",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Proposal (Demo) (1995)(Peter E Ottermann).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "game-demo",
+  "year": 1995,
+  "publisher": "Peter E Ottermann"
+}

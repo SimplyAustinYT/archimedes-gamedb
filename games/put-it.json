@@ -12,13 +12,32 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "PutIt (FR) ()(Sven Carstensen).zip",
+        "format": "zip",
+        "size": 104862,
+        "crc32": "6507cdce",
+        "sha1": "49e0ac33426701c6876b5081f2354eb0db64f8f3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
   },
   "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Put it!",
       "url": "https://gamesdb.launchbox-app.com/games/details/80102-put-it"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

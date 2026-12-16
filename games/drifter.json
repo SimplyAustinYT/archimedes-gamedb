@@ -145,6 +145,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Drifter ()(Fourth Dimension).zip",
+        "format": "zip",
+        "size": 524280,
+        "crc32": "0ff89b6f",
+        "sha1": "a26b9edb803fef09fe9450372afe386b744fad34",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -169,6 +182,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

@@ -170,6 +170,32 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Interdictor 2 (1989)(Clares Microsupplies).zip",
+        "format": "zip",
+        "size": 257715,
+        "crc32": "3b1b959a",
+        "sha1": "0a49268d0f375d4fc3ea4f3e45ef19468f700586",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Interdictor 2 (1990)(Clares Micro Supplies).hfe",
+        "format": "hfe",
+        "size": 2107392,
+        "crc32": "d6489b3f",
+        "sha1": "85ba6f7ab4cb46cf0b4c9f5f6da7df070d7e8c4a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -190,6 +216,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",

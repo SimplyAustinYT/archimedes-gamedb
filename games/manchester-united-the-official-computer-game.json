@@ -75,6 +75,34 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Manchester United - The Official Computer Game 3.01 (1990)(Krisalis Software)(Disk 1 of 2)(Champions).hfe",
+        "format": "hfe",
+        "size": 2063360,
+        "crc32": "9b1fb442",
+        "sha1": "d9f1c8ed39143d6562a978e69d777dc1629590d6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "Manchester United - The Official Computer Game 3.01 (1990)(Krisalis Software)(Disk 2 of 2)(Champions).hfe",
+        "format": "hfe",
+        "size": 2060800,
+        "crc32": "eb30a232",
+        "sha1": "dc6753b0cb56300cac8719760078f1f089d97c6c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
       }
     ]
   },
@@ -95,6 +123,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

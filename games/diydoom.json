@@ -1,0 +1,107 @@
+{
+  "id": "diydoom",
+  "title": "DIYDoom",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Doom"
+    ],
+    "dumps": [
+      {
+        "name": "DIYDoom (FR) - Frontend 1.15 (2003)(Andreas Dehmel).zip",
+        "format": "zip",
+        "size": 8843,
+        "crc32": "2b672be6",
+        "sha1": "9c1710ab5b44ee2d7440b9625b1cbba90047646b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "DIYDoom (FR) 4.4.2 - Source Code (2003)(Andreas Dehmel et al).zip",
+        "format": "zip",
+        "size": 759197,
+        "crc32": "48865591",
+        "sha1": "193628d44d15d06372ba7e95ef074546104887ac",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "armdeu.zip",
+        "format": "zip",
+        "size": 54707,
+        "crc32": "698ca606",
+        "sha1": "f9e287265b0e48b6782d171fabbf8ee086ceaabf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "wadptr - WAD Compressor (FR) ()(Simon Howard et al).zip",
+        "format": "zip",
+        "size": 20551,
+        "crc32": "a84ddbca",
+        "sha1": "5287875d0f877a0f1c2c8bdd86f4d69e024cd19e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      },
+      {
+        "name": "warm - WAD Auxillary Resource Manipulator (FR) ()(Robert Fenske Jr et al) .zip",
+        "format": "zip",
+        "size": 95936,
+        "crc32": "6fc4aa14",
+        "sha1": "a0fb5657c227a680faf84e0172f8448592085487",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: DIYDoom (FR) - Frontend 1.15 (2003)(Andreas Dehmel).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "year": 2003,
+  "publisher": "Andreas Dehmel",
+  "tags": [
+    "freeware"
+  ]
+}

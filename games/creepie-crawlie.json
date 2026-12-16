@@ -68,6 +68,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Creepie Crawlie ()(Mark Johnson).zip",
+        "format": "zip",
+        "size": 63726,
+        "crc32": "f491957f",
+        "sha1": "b8272cfb31d1ad4a942c866fa0adc15b6ce26aaf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -80,6 +93,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-manual",
