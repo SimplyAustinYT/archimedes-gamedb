@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command",
+      "key": "letters (Back on the pad: on-screen keyboard)"
+    },
+    {
+      "action": "Enter the command",
+      "key": "Return"
+    },
+    {
+      "action": "Rub out a letter",
+      "key": "Backspace"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Return",
+    "b": "Backspace",
+    "x": "Space",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -39,7 +61,7 @@
       }
     ]
   },
-  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
+  "notes": "A Magnetic Scrolls text adventure, played by typing commands (GO NORTH, TAKE LAMP, EXAMINE...). Press Back on the pad for the on-screen keyboard to type; A or Start is Return to enter the command, B rubs out a letter (Backspace), X a space, and the d-pad is the cursor keys. With a PC keyboard, just type.",
   "sources": [
     {
       "what": "MAME Archimedes software list (corrupt)",
@@ -48,9 +70,17 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Wikipedia, Magnetic Scrolls: Corruption (1988) is played by talking to characters and gathering evidence against the clock",
+      "url": "https://en.wikipedia.org/wiki/Magnetic_Scrolls"
+    },
+    {
+      "what": "Magnetic Scrolls game list (lysator.liu.se): Corruption, bitmap graphics, music and text input",
+      "url": "https://www.lysator.liu.se/adventure/Magnetic_Scrolls.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "corrupt"

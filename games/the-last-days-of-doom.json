@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command",
+      "key": "letters (Back on the pad: on-screen keyboard)"
+    },
+    {
+      "action": "Enter the command",
+      "key": "Return"
+    },
+    {
+      "action": "Rub out a letter",
+      "key": "Backspace"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Return",
+    "b": "Backspace",
+    "x": "Space",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -54,7 +76,7 @@
       }
     ]
   },
-  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
+  "notes": "A Topologika text adventure, played by typing commands (GO NORTH, TAKE LAMP, EXAMINE...). Press Back on the pad for the on-screen keyboard to type; A or Start is Return to enter the command, B rubs out a letter (Backspace), X a space, and the d-pad is the cursor keys. With a PC keyboard, just type.",
   "sources": [
     {
       "what": "MAME Archimedes software list (ldaydoom)",
@@ -71,9 +93,17 @@
     {
       "what": "Archimedes Archive game list: Last Days of Doom, The + Hezarin (1993)(Topologika).adf",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Topologika's adventures (lysator.liu.se): the Doom adventures, text only",
+      "url": "https://www.lysator.liu.se/adventure/Topologika_Ltd.html"
+    },
+    {
+      "what": "Topologika's guide to playing their adventures (typed commands)",
+      "url": "https://mocagh.org/acornsoft/topologika-guide.pdf"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "ldaydoom"

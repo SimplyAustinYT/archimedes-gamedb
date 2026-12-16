@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command",
+      "key": "letters (Back on the pad: on-screen keyboard)"
+    },
+    {
+      "action": "Enter the command",
+      "key": "Return"
+    },
+    {
+      "action": "Rub out a letter",
+      "key": "Backspace"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Return",
+    "b": "Backspace",
+    "x": "Space",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -49,7 +71,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "A Topologika text adventure, played by typing commands (GO NORTH, TAKE LAMP, EXAMINE...). Press Back on the pad for the on-screen keyboard to type; A or Start is Return to enter the command, B rubs out a letter (Backspace), X a space, and the d-pad is the cursor keys. With a PC keyboard, just type.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Acheton + Kingdom of Hamil (1992)(Topologika).adf",
@@ -62,9 +84,21 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Topologika's adventures (lysator.liu.se): Acheton and Kingdom of Hamil, text-only mainframe adventures",
+      "url": "https://www.lysator.liu.se/adventure/Topologika_Ltd.html"
+    },
+    {
+      "what": "Centre for Computing History: Acheton for the Archimedes (Topologika 1989), with Kingdom of Hamil",
+      "url": "https://www.computinghistory.org.uk/det/20599/Acheton/"
+    },
+    {
+      "what": "Topologika's guide to playing their adventures (typed commands)",
+      "url": "https://mocagh.org/acornsoft/topologika-guide.pdf"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1992,
   "publisher": "Topologika",
   "aliases": [
