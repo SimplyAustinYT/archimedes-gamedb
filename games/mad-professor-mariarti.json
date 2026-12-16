@@ -12,31 +12,38 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "key": "Cursor keys",
-      "joystick": "Stick"
+      "action": "Walk left",
+      "key": "Z"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Walk right",
+      "key": "X"
     },
     {
-      "action": "Switch the joystick on (in a level)",
-      "key": "Ctrl+D, then M"
+      "action": "Jump (at the middle of a door to go through it)",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Start (title screen)",
+      "key": "Return"
     }
   ],
   "pad": {
-    "mode": "rtfm",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "'",
+    "b": "Return",
+    "righttrigger": "Return",
+    "x": "Space",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -134,8 +141,11 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: in a level press CTRL-D, then M. This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Without the joystick switched on, the game uses the cursor keys. Not checked yet.",
+  "notes": "Played with the keyboard: the game only reads a joystick after Ctrl+D and M in a level, so the pad sends its keys instead. The d-pad or left stick is Z, X, ' and / (left, right, jump, down) and A jumps; Start (Return) begins from the title screen. B or RT is Return and X is Space, for firing; which of them the game uses wasn't checked.",
   "sources": [
+    {
+      "what": "Played in Archimedes' Box: title screen and the first room, walking with Z and X and jumping with '; the cursor keys do nothing"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -165,7 +175,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "tested",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "mariarti",
