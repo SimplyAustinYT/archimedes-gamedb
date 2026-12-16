@@ -1,0 +1,52 @@
+{
+  "id": "artworks-clip-art-cd1",
+  "title": "Artworks Clip Art CD1",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Artworks Clip Art CD1 (1993)(Computer Concepts).iso.zip: Artworks Clip Art CD1 (1993)(Computer Concepts).iso",
+        "format": "iso",
+        "size": 472137728,
+        "crc32": "183fcde7",
+        "sha1": "f1511e328a522a59c2bf1bd7b8593ad540995f03",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Artworks Clip Art CD1 (1993)(Computer Concepts).iso.zip",
+      "url": "https://arcarc.nl/clipart.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1993,
+  "publisher": "Computer Concepts",
+  "tags": [
+    "clip-art",
+    "cd-rom"
+  ]
+}

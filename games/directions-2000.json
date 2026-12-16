@@ -1,0 +1,49 @@
+{
+  "id": "directions-2000",
+  "title": "Directions 2000",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Directions 2000 1.0 ()(Interactive Learning Productions).iso.zip: Directions 2000 1.0 ()(Interactive Learning Productions).iso",
+        "format": "iso",
+        "size": 580620288,
+        "crc32": "f0a162eb",
+        "sha1": "97b62c367c45e50701480f6a6e519b34591cb894",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Directions 2000 1.0 ()(Interactive Learning Productions).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ]
+}

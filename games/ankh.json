@@ -233,6 +233,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Ankh 1.0 (1998)(Artex Software).bincue.zip",
+        "format": "zip",
+        "size": 634754275,
+        "crc32": "b8819042",
+        "sha1": "d363fd7de0bb904ea4c06d599f012a1f3f896fcf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -253,6 +266,10 @@
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
       "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

@@ -1,0 +1,51 @@
+{
+  "id": "eureka-an-encyclopedia-of-discoveries-and-inventions",
+  "title": "Eureka! An Encyclopedia of Discoveries and Inventions",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Eureka! An Encyclopedia of Discoveries and Inventions 1.0 (1996)(Anglia Multimedia).iso.zip: Eureka! An Encyclopedia of Discoveries and Inventions 1.0 (1996)(Anglia Multimedia).iso",
+        "format": "iso",
+        "size": 654467072,
+        "crc32": "9e2e6b8b",
+        "sha1": "f910aa8361cca0350da599687f44f063543ca28c",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Eureka! An Encyclopedia of Discoveries and Inventions 1.0 (1996)(Anglia Multimedia).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1996,
+  "publisher": "Anglia Multimedia",
+  "tags": [
+    "cd-rom"
+  ]
+}

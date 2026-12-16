@@ -52,6 +52,20 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "British Countrysides 1.0 (1997)(Anglia Multimedia).iso.zip: British Countrysides 1.0 (1997)(Anglia Multimedia).iso",
+        "format": "iso",
+        "size": 444422144,
+        "crc32": "7a6f75fb",
+        "sha1": "398c892048846a9046e5716fdf6883ec8b1f1704",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
       }
     ]
   },
@@ -60,6 +74,10 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",

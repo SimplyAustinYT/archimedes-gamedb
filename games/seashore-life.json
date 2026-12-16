@@ -52,6 +52,20 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Seashore Life 1.0 (1995)(Anglia Multimedia).iso.zip: Seashore Life 1.0 (1995)(Anglia Multimedia).iso",
+        "format": "iso",
+        "size": 640548864,
+        "crc32": "c201abe0",
+        "sha1": "bc81afabf22bf91a498421c54b5f4b0ff1c568ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
       }
     ]
   },
@@ -60,6 +74,10 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

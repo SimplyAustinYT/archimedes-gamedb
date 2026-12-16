@@ -1,0 +1,51 @@
+{
+  "id": "art-store-looking-at-animals",
+  "title": "Art Store (Looking at Animals)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Art Store - Looking at Animals 1.0 (1995)(Anglia Multimedia).iso.zip: Art Store - Looking at Animals 1.0 (1995)(Anglia Multimedia).iso",
+        "format": "iso",
+        "size": 460992512,
+        "crc32": "0cd123e7",
+        "sha1": "7020e444199984f246bffe2771ab2b6c7e93ad65",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Art Store - Looking at Animals 1.0 (1995)(Anglia Multimedia).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1995,
+  "publisher": "Anglia Multimedia",
+  "tags": [
+    "cd-rom"
+  ]
+}

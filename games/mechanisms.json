@@ -1,0 +1,49 @@
+{
+  "id": "mechanisms",
+  "title": "Mechanisms",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Mechanisms 1.10 ()(Creative Curriculum Software).iso.zip: Mechanisms 1.10 ()(Creative Curriculum Software).iso",
+        "format": "iso",
+        "size": 469762048,
+        "crc32": "b42785ce",
+        "sha1": "25e33019e9880de8083e875313ccf974a3a8bbc0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Mechanisms 1.10 ()(Creative Curriculum Software).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ]
+}

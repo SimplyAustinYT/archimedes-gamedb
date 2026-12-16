@@ -1,0 +1,53 @@
+{
+  "id": "typography-2500",
+  "title": "Typography 2500",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Typo2500/Utils/!FntCatlog/!Boot"
+    ],
+    "dumps": [
+      {
+        "name": "Typography 2500 (FR) 1.41 (2015)(3QD Developments)(Requires CD).zip",
+        "format": "zip",
+        "size": 107509076,
+        "crc32": "73d7438d",
+        "sha1": "a6480432a67a5a459888e6a8ae8754228c6e33c1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Freeware. Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Typography 2500 (FR) 1.41 (2015)(3QD Developments)(Requires CD).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 2015,
+  "publisher": "3QD Developments",
+  "tags": [
+    "freeware"
+  ]
+}

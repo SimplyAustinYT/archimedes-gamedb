@@ -1,0 +1,47 @@
+{
+  "id": "cumana-photo-album-volume-1",
+  "title": "Cumana Photo Album Volume 1",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Cumana Photo Album Volume 1 (1994)(Cumana).zip",
+        "format": "zip",
+        "size": 411272689,
+        "crc32": "b5a71a58",
+        "sha1": "e1beec6e41a4a92e23d19ca1e427ff820b02eca5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Cumana Photo Album Volume 1 (1994)(Cumana).zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Cumana"
+}

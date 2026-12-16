@@ -1,0 +1,49 @@
+{
+  "id": "bitfolio",
+  "title": "BitFolio",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "BitFolio - Edition7 ()(Management Graphics)..iso.zip: BitFolio - Edition7 ()(Management Graphics).iso",
+        "format": "iso",
+        "size": 332087296,
+        "crc32": "1af459aa",
+        "sha1": "b1996a6280a7d46d9570e4649003bf25dc30ac67",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: BitFolio - Edition7 ()(Management Graphics)..iso.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "cd-rom"
+  ]
+}

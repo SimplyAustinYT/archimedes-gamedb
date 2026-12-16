@@ -1,0 +1,65 @@
+{
+  "id": "acorn-developer-cdrom",
+  "title": "Acorn Developer CDROM",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Developer CDROM 1 (1997)(Acorn Computers).iso.zip: Acorn Developer CDROM 1 (1997)(Acorn Computers).iso",
+        "format": "iso",
+        "size": 341641216,
+        "crc32": "6f3a7612",
+        "sha1": "568ae345350bc0ed040d175aa7ed4b2f6e19d360",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      },
+      {
+        "name": "Acorn Developer CDROM 2 (1998)(Acorn Computers).iso.zip: Acorn Developer CDROM 2 (1998)(Acorn Computers).iso",
+        "format": "iso",
+        "size": 349667328,
+        "crc32": "4e27fbe7",
+        "sha1": "5fe8dd20324c636853969bedd91b2983377a5d81",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Acorn Developer CDROM 1 (1997)(Acorn Computers).iso.zip",
+      "url": "https://arcarc.nl/apps.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Acorn Computers",
+  "tags": [
+    "cd-rom"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "topicartcd1",
+  "title": "TopicArtCD1",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TopicArtCD1 (1995)(Desktop Projects).iso.zip: TopicArtCD1 (1995)(Desktop Projects).iso",
+        "format": "iso",
+        "size": 261670912,
+        "crc32": "1c04592e",
+        "sha1": "ecdbf8cbdb9dc6c8631753eec637e68ade60b015",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: TopicArtCD1 (1995)(Desktop Projects).iso.zip",
+      "url": "https://arcarc.nl/clipart.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1995,
+  "publisher": "Desktop Projects",
+  "tags": [
+    "clip-art",
+    "cd-rom"
+  ]
+}

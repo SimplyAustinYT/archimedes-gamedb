@@ -1,0 +1,51 @@
+{
+  "id": "science-2-materials",
+  "title": "Science 2 (Materials)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Science 2 - Materials 1.00 (1994)(Interactive Learning Productions).iso.zip: Science 2 - Materials 1.00 (1994)(Interactive Learning Productions).iso",
+        "format": "iso",
+        "size": 447016960,
+        "crc32": "599b8f3e",
+        "sha1": "a96e4eb3134d6e3b56b9831a9e9d7f91dd044274",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Science 2 - Materials 1.00 (1994)(Interactive Learning Productions).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "Interactive Learning Productions",
+  "tags": [
+    "cd-rom"
+  ]
+}

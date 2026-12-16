@@ -52,6 +52,20 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Vikings! (1995)(Anglia Multimeida & Eesox).iso.zip: Vikings! (1995)(Anglia Multimeida & Eesox).iso",
+        "format": "iso",
+        "size": 593602560,
+        "crc32": "9c30be26",
+        "sha1": "eeca10631de49c12a784bc59dd184b11f943f053",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
       }
     ]
   },
@@ -60,6 +74,10 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

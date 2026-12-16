@@ -1,0 +1,51 @@
+{
+  "id": "all-fonts-cd-rom-vol-1",
+  "title": "All Fonts CD ROM Vol. 1",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "All Fonts CD ROM Vol. 1 (1996)(All Distribution).iso",
+        "format": "iso",
+        "size": 358944768,
+        "crc32": "77237ed6",
+        "sha1": "628704eb4174f3d61e5d940d8f076b8055a906e8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: All Fonts CD ROM Vol. 1 (1996)(All Distribution).iso",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 1996,
+  "publisher": "All Distribution",
+  "tags": [
+    "fonts"
+  ]
+}

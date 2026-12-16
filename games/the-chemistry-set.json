@@ -1,0 +1,51 @@
+{
+  "id": "the-chemistry-set",
+  "title": "The Chemistry Set",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Chemistry Set, The 1.34 (1995)(University of Nottingham & New Media).iso.zip: Chemistry Set, The 1.34 (1995)(University of Nottingham & New Media).iso",
+        "format": "iso",
+        "size": 524619776,
+        "crc32": "43051f9f",
+        "sha1": "53a218bc51b59d0483ee1f9a036e96421ef5d08f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Chemistry Set, The 1.34 (1995)(University of Nottingham & New Media).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1995,
+  "publisher": "University of Nottingham & New Media",
+  "tags": [
+    "cd-rom"
+  ]
+}

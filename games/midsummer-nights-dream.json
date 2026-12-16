@@ -1,0 +1,50 @@
+{
+  "id": "midsummer-nights-dream",
+  "title": "Midsummer Nights Dream",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Midsummer Nights Dream (1993)(Animated Pixels Production).iso.zip",
+        "format": "zip",
+        "size": 129196653,
+        "crc32": "8a189717",
+        "sha1": "564f82bf54bcb2e7ae2cf5412dd20fe0bf49973a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Midsummer Nights Dream (1993)(Animated Pixels Production).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Animated Pixels Production",
+  "tags": [
+    "cd-rom"
+  ]
+}

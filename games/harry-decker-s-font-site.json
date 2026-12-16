@@ -1,0 +1,50 @@
+{
+  "id": "harry-decker-s-font-site",
+  "title": "Harry Decker's Font Site",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Harry Decker's Font Site (2002)(Harry Decker).zip",
+        "format": "zip",
+        "size": 352178808,
+        "crc32": "367b88fb",
+        "sha1": "963564f2eef66cd9ef0258f3ad23c66b650a3582",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Harry Decker's Font Site (2002)(Harry Decker).zip",
+      "url": "https://arcarc.nl/fonts.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "data",
+  "year": 2002,
+  "publisher": "Harry Decker",
+  "tags": [
+    "fonts"
+  ]
+}

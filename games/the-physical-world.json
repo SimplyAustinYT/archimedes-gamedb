@@ -1,0 +1,51 @@
+{
+  "id": "the-physical-world",
+  "title": "The Physical World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Physical Word. The - Geographical Reference 1.00 (1994)(Interative Learning Publications & Nelson Multimedia).iso.zip: Physical Word. The - Geographical Reference 1.00 (1994)(Interative Learning Publications & Nelson Multimedia).iso",
+        "format": "iso",
+        "size": 580923392,
+        "crc32": "b92ba865",
+        "sha1": "9ebeee9c1c4eb75a15d2595d8919fc3cf3d6f06e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Physical Word. The - Geographical Reference 1.00 (1994)(Interative Learning Publications & Nelson Multimedia).iso.zip",
+      "url": "https://arcarc.nl/educational.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "Interative Learning Publications & Nelson Multimedia",
+  "tags": [
+    "cd-rom"
+  ]
+}

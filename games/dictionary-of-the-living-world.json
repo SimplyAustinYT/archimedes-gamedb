@@ -52,6 +52,20 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Dictionary of the Living World (1992)(Media Designs Interactive).iso",
+        "format": "iso",
+        "size": 370925568,
+        "crc32": "804e8bcb",
+        "sha1": "6b106094e333bcf7ed6c8e9253f4da2509a1fe41",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
       }
     ]
   },
@@ -60,6 +74,10 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified"

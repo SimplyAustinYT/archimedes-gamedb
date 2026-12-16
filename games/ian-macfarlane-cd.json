@@ -1,0 +1,52 @@
+{
+  "id": "ian-macfarlane-cd",
+  "title": "Ian Macfarlane CD",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Ian Macfarlane CD (2005)(Ian Macfarlane).iso.zip: Ian Macfarlane CD (2005)(Ian Macfarlane).iso",
+        "format": "iso",
+        "size": 248360960,
+        "crc32": "e77a24ad",
+        "sha1": "d6d7ea78a602ac2a17d52e570a7647f0080b85f6",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "Not a game: it starts on the desktop like any program.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: Ian Macfarlane CD (2005)(Ian Macfarlane).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "year": 2005,
+  "publisher": "Ian Macfarlane",
+  "tags": [
+    "compilation",
+    "cd-rom"
+  ]
+}
