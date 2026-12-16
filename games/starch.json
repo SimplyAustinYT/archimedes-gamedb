@@ -16,8 +16,12 @@
       "key": "] / '"
     },
     {
-      "action": "Start (title and player screens)",
+      "action": "Pick up / drop the washing; start (title and player screens)",
       "key": "Space"
+    },
+    {
+      "action": "Pause / carry on",
+      "key": "P / O"
     },
     {
       "action": "Harry played by the computer or a second player",
@@ -34,8 +38,9 @@
     "dpright": "L",
     "dpup": "]",
     "dpdown": "'",
-    "start": "Space",
-    "a": "Space"
+    "a": "Space",
+    "start": "P",
+    "b": "O"
   },
   "match": {
     "disc_apps": [],
@@ -66,7 +71,7 @@
       }
     ]
   },
-  "notes": "You play Dave (the keyboard); Harry is played by the computer unless you switch him on the player screen. The d-pad moves Dave: K and L left and right, ] and ' to the back and the front of the room. Start (or A) is Space, which starts the game from the title and player screens. These keys were found by running the game; the key for picking up and dropping the washing hasn't been found yet, so it's on the on-screen keyboard. The disc's !Boot changes the machine's settings (CMOS) before the game loads.",
+  "notes": "You play Dave (the keyboard); Harry is played by the computer unless you switch him on the player screen. The d-pad moves Dave: K and L left and right, ] and ' to the back and the front of the room. A is Space, which picks up and drops the washing and starts the game from the title and player screens. Start pauses (P) and B carries on (O): while paused the game only listens for O. These keys were found by running the game and logging which keys it reads (Space, K, L, ], ', P; O while paused; F11 and F12 are left off the pad). The disc's !Boot changes the machine's settings (CMOS) before the game loads.",
   "sources": [
     {
       "what": "MAME Archimedes software list (starch)",
@@ -77,7 +82,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     },
     {
-      "what": "Keys found by running the game in Archimedes' Box and watching Dave move (December 2026); player screen shows the Left/Right Alt switches",
+      "what": "Keys found by running the game in Archimedes' Box: watching Dave move, and logging the keys the game reads with OS_Byte 129 in play and while paused (December 2026); player screen shows the Left/Right Alt switches",
       "url": ""
     }
   ],

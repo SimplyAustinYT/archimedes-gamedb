@@ -16,12 +16,8 @@
       "key": "'"
     },
     {
-      "action": "Down",
-      "key": "/ (not yet confirmed)"
-    },
-    {
-      "action": "Enter (doorways)",
-      "key": "Return (not yet confirmed)"
+      "action": "Enter (doorways) or down: the game's fourth key",
+      "key": "Space (read by the game in play; which of the two isn't confirmed)"
     },
     {
       "action": "Title: define keys / start / tutorial",
@@ -33,9 +29,9 @@
     "dpleft": "Z",
     "dpright": "X",
     "dpup": "'",
-    "dpdown": "/",
+    "dpdown": "Space",
     "a": "'",
-    "b": "Return",
+    "b": "Space",
     "start": "2",
     "x": "3",
     "y": "1"
@@ -112,10 +108,10 @@
       }
     ]
   },
-  "notes": "Z and X walk and ' jumps (checked by running the game). The game's own key list is Up or Jump, Down, Left, Right and Enter; down (/) and Enter (Return) follow the usual Archimedes keys but haven't been confirmed yet, and the title screen's 1 lets you set all five yourself. On the pad: d-pad moves, A jumps, B is Enter, Start starts a game (2), X is the tutorial (3), Y defines keys (1). Use the TOSEC or No-Intro copy: the [a] copy's !Run looks for a missing Icon file.",
+  "notes": "Z and X walk and ' jumps (checked by running the game). Logging the keys the game reads while playing shows only Z, X, ' and Space (plus Escape, 1, 2 and 3), so Space is its fourth key, for Enter or Down; / and Return, which were guessed before, aren't read at all. The title screen's 1 lets you set all five keys yourself (Up or Jump, Down, Left, Right, Enter). On the pad: d-pad moves (down is Space), A jumps, B is Space, Start starts a game (2), X is the tutorial (3), Y defines keys (1). Use the TOSEC or No-Intro copy: the [a] copy's !Run looks for a missing Icon file.",
   "sources": [
     {
-      "what": "Talisman (Minerva 1989) run in Archimedes' Box: title menu, define-keys screen, Z/X/' tried in game (December 2026)",
+      "what": "Talisman (Minerva 1989) run in Archimedes' Box: title menu, define-keys screen, Z/X/' tried in game, and the keys the game reads logged (OS_Byte 129) on the title and in play (December 2026)",
       "url": ""
     },
     {
