@@ -6,9 +6,49 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Bug Hunter: left (clockwise)",
+      "key": "Z"
+    },
+    {
+      "action": "Bug Hunter: right (anticlockwise)",
+      "key": "X"
+    },
+    {
+      "action": "Bug Hunter: jump, pick up, drop",
+      "key": "Shift"
+    },
+    {
+      "action": "Lose a life when stuck",
+      "key": "K"
+    },
+    {
+      "action": "Pause",
+      "key": "Copy"
+    },
+    {
+      "action": "Carry on",
+      "key": "Delete"
+    },
+    {
+      "action": "Sound off",
+      "key": "Q"
+    },
+    {
+      "action": "Sound on",
+      "key": "S"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Shift",
+    "y": "K",
+    "leftshoulder": "Copy",
+    "rightshoulder": "Delete",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -57,7 +97,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Two games on one disc. The layout is for Bug Hunter: Z and X move round, Shift jumps, picks up and drops, K loses a life when you're stuck, LB pauses and RB carries on. Moon Dash's keys are set on its own Define/View keys screen (2 on its menu). Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "MAME Archimedes software list (bugmoon)",
@@ -70,9 +110,12 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Bug Hunter's instructions screen on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "bugmoon"

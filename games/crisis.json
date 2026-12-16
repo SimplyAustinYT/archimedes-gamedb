@@ -6,9 +6,53 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left",
+      "key": "Z"
+    },
+    {
+      "action": "Player 1: right",
+      "key": "X"
+    },
+    {
+      "action": "Player 1: up",
+      "key": "'"
+    },
+    {
+      "action": "Player 1: down",
+      "key": "/"
+    },
+    {
+      "action": "Player 1: fire",
+      "key": "Return"
+    },
+    {
+      "action": "One player",
+      "key": "1"
+    },
+    {
+      "action": "Two players",
+      "key": "2"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Sound on/off",
+      "key": "S"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "leftshoulder": "P",
+    "start": "1"
   },
   "match": {
     "disc_apps": [],
@@ -35,7 +79,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Z, X, ' and / move and Return fires; 1 or 2 on the title screen starts a one- or two-player game. Player 2 uses 1, 2, 6, 3 and + (on the on-screen keyboard). Q quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Crisis",
@@ -44,8 +88,11 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Crisis' title screen on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

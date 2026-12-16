@@ -2,13 +2,28 @@
   "id": "bambuzle",
   "title": "Bambuzle",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Fire a ball out of the pocket",
+      "mouse": "Select"
+    },
+    {
+      "action": "Turn the pocket a quarter turn",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Give up the level",
+      "key": "Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "x": "Q",
+    "y": "none"
   },
   "match": {
     "disc_apps": [],
@@ -50,7 +65,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Played with the mouse: Select fires a ball out of the pocket under the pointer and Adjust turns the pocket. Q gives up the level. On the pad the left stick moves the pointer, A is Select, B is Adjust and X gives up the level. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Bambuzle",
@@ -67,9 +82,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Bambuzle's instructions on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 79855,

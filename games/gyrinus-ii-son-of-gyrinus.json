@@ -6,9 +6,45 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Fire (after collecting a weapon)",
+      "key": "Return"
+    },
+    {
+      "action": "Jump",
+      "key": "Shift"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    },
+    {
+      "action": "Speaker on/off",
+      "key": "S"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Shift",
+    "a": "Shift",
+    "b": "Return",
+    "leftshoulder": "P",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -183,7 +219,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Z and X walk, Shift jumps and Return fires once you have a weapon; jump into ? blocks from below for bonuses. Escape quits the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "MAME Archimedes software list (gyrinus2)",
@@ -196,9 +232,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Son of Gyrinus' instructions on disc 1 (version 3.5)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "gyrinus2",

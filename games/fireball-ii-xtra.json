@@ -3,12 +3,50 @@
   "title": "Fireball II",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the bat left",
+      "key": "Z"
+    },
+    {
+      "action": "Move the bat right",
+      "key": "X"
+    },
+    {
+      "action": "Move the ball left on the bat",
+      "key": "B"
+    },
+    {
+      "action": "Move the ball right on the bat",
+      "key": "N"
+    },
+    {
+      "action": "Launch the ball",
+      "key": "V"
+    },
+    {
+      "action": "Pause on",
+      "key": "P"
+    },
+    {
+      "action": "Pause off",
+      "key": "O"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "V",
+    "x": "B",
+    "b": "N",
+    "leftshoulder": "P",
+    "rightshoulder": "O",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -95,7 +133,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "A bat-and-ball game played with the mouse or keys: Z and X move the bat, and V, B and N do what the three mouse buttons do. P pauses and O carries on. The right stick moves the mouse for those who prefer it. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "MAME Archimedes software list (firebal2)",
@@ -112,9 +150,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Fireball II's instructions on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "firebal2",

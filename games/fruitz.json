@@ -3,12 +3,32 @@
   "title": "Fruitz",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Title: move through the options",
+      "key": "Up"
+    },
+    {
+      "action": "Title: choose",
+      "key": "Return"
+    },
+    {
+      "action": "Play: hold, start, stick, twist",
+      "mouse": "Select"
+    },
+    {
+      "action": "Hold a reel",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -38,7 +58,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "A fruit machine: on the title screen the cursor keys move and Return chooses; in play click Select on the buttons (START, HIGHER, LOWER, STICK, TWIST) and Adjust holds reels. F12 goes back to the title screen. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "MAME Archimedes software list (fruitz)",
@@ -47,9 +67,12 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Fruitz's instructions on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "fruitz"

@@ -6,9 +6,68 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Run west",
+      "key": "Z"
+    },
+    {
+      "action": "Run east",
+      "key": "X"
+    },
+    {
+      "action": "Run north",
+      "key": "'"
+    },
+    {
+      "action": "Run south",
+      "key": "/"
+    },
+    {
+      "action": "Fire the weapon",
+      "key": "Return"
+    },
+    {
+      "action": "Use a potion",
+      "key": "P"
+    },
+    {
+      "action": "Leprechaun",
+      "key": "1"
+    },
+    {
+      "action": "Enchanter",
+      "key": "2"
+    },
+    {
+      "action": "Titan",
+      "key": "3"
+    },
+    {
+      "action": "Warrior",
+      "key": "4"
+    },
+    {
+      "action": "Pause",
+      "key": "Copy"
+    },
+    {
+      "action": "Restart",
+      "key": "Delete"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "P",
+    "x": "1",
+    "y": "2",
+    "leftshoulder": "Copy",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -38,7 +97,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Z, X, ' and / run, Return fires and P uses a potion; 1 to 4 pick the Leprechaun, Enchanter, Titan or Warrior (X and Y on the pad give 1 and 2; 3 and 4 are on the on-screen keyboard). Copy pauses. E with Escape quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "MAME Archimedes software list (whitemag)",
@@ -47,9 +106,12 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "White Magic's control keys screen on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "whitemag"

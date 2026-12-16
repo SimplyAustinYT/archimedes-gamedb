@@ -8,10 +8,22 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Aim and swing, buttons",
+      "mouse": "Select"
+    },
+    {
+      "action": "Cycle the club and view",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Cycle the club and view",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -42,7 +54,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: Select does everything on the control panel and the swing, while Menu and Adjust cycle through choices. Names are typed with the keyboard. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -51,9 +63,12 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Superior Golf's instructions on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "suprgolf"

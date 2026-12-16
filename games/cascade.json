@@ -6,9 +6,50 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Drop a block",
+      "key": "Return"
+    },
+    {
+      "action": "Give up the level",
+      "key": "Q"
+    },
+    {
+      "action": "Title: play",
+      "key": "1"
+    },
+    {
+      "action": "Title: enter a password",
+      "key": "2"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "x": "2",
+    "y": "Q",
+    "start": "1"
   },
   "match": {
     "disc_apps": [],
@@ -35,7 +76,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Z, X, ' and / move, Return drops a block and Q gives up the level. On the title screen 1 plays and 2 asks for a password (X on the pad); 3 leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Cascade",
@@ -44,8 +85,11 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Cascade's instructions on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

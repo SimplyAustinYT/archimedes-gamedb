@@ -2,13 +2,28 @@
   "id": "enigma",
   "title": "Enigma",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Push the block under the pointer left",
+      "mouse": "Select"
+    },
+    {
+      "action": "Push the block under the pointer right",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Pause menu",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Space",
+    "leftshoulder": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -83,7 +98,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Played with the mouse: point at a block and press Select to push it left or Adjust to push it right. Space pauses and offers to carry on, retry the level or give up. On the pad the left stick moves the pointer, A is Select and B is Adjust. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "MAME Archimedes software list (enigma)",
@@ -96,9 +111,12 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Enigma's instructions on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "enigma",

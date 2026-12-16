@@ -8,10 +8,49 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up, jump",
+      "key": "'"
+    },
+    {
+      "action": "Down, pick up, drop down",
+      "key": "/"
+    },
+    {
+      "action": "Fire, press, drop forward",
+      "key": "Return"
+    },
+    {
+      "action": "Dynamite",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "F1"
+    }
+  ],
   "machine": "a5000",
   "pad": {
-    "template": "point-and-click",
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "'",
+    "b": "Return",
+    "x": "Space",
+    "y": "/",
+    "leftshoulder": "F1",
     "start": "Return"
   },
   "match": {
@@ -121,7 +160,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Needs more memory than the A3000 has, so it runs on the A5000 (4MB). Not checked yet.",
+  "notes": "A platform game: Z and X walk, ' jumps, / picks up and drops, Return fires and Space lights dynamite. Pausing and moving the mouse opens the Preferences screen. Escape is 'suicide/leave', so it isn't on the pad. The keys can be changed in the game's choices file. Needs more memory than the A3000 has, so it runs on the A5000 (4MB). Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -138,9 +177,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Emotions' choices file on the installation disc (default keys)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "cpu": "risc-pc"
   },

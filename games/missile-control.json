@@ -8,10 +8,25 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Fire from the left base",
+      "mouse": "Select"
+    },
+    {
+      "action": "Fire from the middle base",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Fire from the right base",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
-    "start": "Return"
+    "x": "Mouse Menu",
+    "y": "none",
+    "start": "Mouse Select"
   },
   "match": {
     "disc_apps": [],
@@ -51,7 +66,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Move the sight with the mouse; each mouse button fires a missile from its own base (Select the left, Menu the middle, Adjust the right). On the pad the left stick moves the sight and A, X and B fire. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -68,9 +83,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Missile Control's instructions on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "2"
   },

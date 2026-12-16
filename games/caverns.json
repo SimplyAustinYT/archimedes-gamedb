@@ -6,9 +6,52 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left",
+      "key": "Z"
+    },
+    {
+      "action": "Turn right",
+      "key": "X"
+    },
+    {
+      "action": "Thrust",
+      "key": "Shift"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Pick up or drop an object, rope or pipe",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "Delete"
+    },
+    {
+      "action": "Carry on",
+      "key": "Copy"
+    },
+    {
+      "action": "Map",
+      "key": "M"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Shift",
+    "a": "Return",
+    "b": "Shift",
+    "x": "Space",
+    "y": "M",
+    "leftshoulder": "Delete",
+    "rightshoulder": "Copy",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -67,7 +110,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "A cave-flying game: Z and X turn, Shift thrusts, Return fires and Space picks up or drops things. On the pad left and right turn, up or B thrusts, A fires, X picks up, Y shows the map, LB pauses and RB carries on. Shift+Ctrl+Q quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "MAME Archimedes software list (caverns)",
@@ -84,9 +127,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Caverns' instructions screen on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "caverns"

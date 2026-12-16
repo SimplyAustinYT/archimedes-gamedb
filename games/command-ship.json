@@ -3,12 +3,36 @@
   "title": "Command Ship",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Tractor beam, give an order",
+      "mouse": "Select"
+    },
+    {
+      "action": "Thrust",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Show orders, zoom",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "righttrigger": "Mouse Menu",
+    "y": "Space",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -35,7 +59,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Flown with the mouse: Select is the tractor beam and gives orders, Menu thrusts, Adjust fires and Space shows the orders. On the pad the left stick moves the pointer, A is Select, B fires, X (or RT) thrusts and Y is Space. F12 leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Command Ship",
@@ -48,9 +72,12 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Command Ship's instructions on the disc (version 1.01)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 79779,

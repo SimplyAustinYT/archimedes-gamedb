@@ -3,12 +3,54 @@
   "title": "Mirror Image and Merp",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose, turn a mirror",
+      "mouse": "Select"
+    },
+    {
+      "action": "Go back, turn a mirror the other way",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Camera",
+      "key": "Up"
+    },
+    {
+      "action": "Zoom in",
+      "key": "PageUp"
+    },
+    {
+      "action": "Zoom out",
+      "key": "PageDown"
+    },
+    {
+      "action": "Give up the level (hold)",
+      "key": "Q"
+    },
+    {
+      "action": "Pause",
+      "key": "F10"
+    },
+    {
+      "action": "Carry on",
+      "key": "F11"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "x": "Q",
+    "leftshoulder": "F10",
+    "rightshoulder": "F11",
+    "rightstickup": "PageUp",
+    "rightstickdown": "PageDown"
   },
   "match": {
     "disc_apps": [],
@@ -55,7 +97,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Mirror Image is played with the mouse: move the pointer and turn mirrors with Select and Adjust; Adjust also goes back in menus. The d-pad changes the camera, the right stick zooms, hold X to give up a level, LB pauses and RB carries on. Ctrl+Escape leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Mirror Image and Merp",
@@ -64,8 +106,11 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Mirror Image and Merp's instructions on disc 1"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

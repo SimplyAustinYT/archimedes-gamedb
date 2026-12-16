@@ -6,9 +6,27 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left",
+      "key": "Z"
+    },
+    {
+      "action": "Player 1: right",
+      "key": "X"
+    },
+    {
+      "action": "Player 1: flap",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "dpup": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -55,7 +73,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Z and X steer and Return flaps. Player 2 shares Z and X and flaps with the left Alt; a third player uses keypad 4 and 6. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Flying High",
@@ -64,9 +82,12 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Flying High's settings file on the disc (default keys)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 79817,
@@ -74,5 +95,10 @@
     }
   },
   "year": 1997,
-  "category": "game"
+  "category": "game",
+  "pad2": {
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Alt"
+  }
 }

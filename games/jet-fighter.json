@@ -3,12 +3,44 @@
   "title": "Jet Fighter",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Thrust",
+      "mouse": "Select"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Hint where the fuel is",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Restart",
+      "key": "O"
+    },
+    {
+      "action": "Freeze the instructions",
+      "key": "Shift"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "leftshoulder": "P",
+    "rightshoulder": "O",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -72,7 +104,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Jet-Man is flown with the mouse: Select thrusts, Adjust fires and Menu gives a hint where the fuel is (at the cost of some time). On the pad the left stick is the mouse, A thrusts, B fires, LB pauses and RB restarts. Escape abandons the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "MAME Archimedes software list (jetfight)",
@@ -89,9 +121,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Jet-Fighter's instructions screen on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "jetfight"

@@ -3,12 +3,23 @@
   "title": "PD Lemings",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Give the job to the leming under the pointer",
+      "mouse": "Select"
+    },
+    {
+      "action": "Back to the main menu",
+      "key": "Shift"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "x": "Shift",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -73,7 +84,7 @@
       }
     ]
   },
-  "notes": "Freeware by Tom Cooper, not Krisalis's Lemmings. Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Freeware by Tom Cooper, not Krisalis's Lemmings. Played with the mouse like Lemmings: pick a job and click on a leming. Any key but Escape starts the first level; Shift goes back to the main menu (X on the pad). Escape quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "MAME Archimedes software list (lemings)",
@@ -94,9 +105,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "PD Lemings' !Help on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "lemings"

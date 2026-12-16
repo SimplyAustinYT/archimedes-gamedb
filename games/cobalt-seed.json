@@ -6,9 +6,46 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Fire (hold to charge the beam)",
+      "key": "Return"
+    },
+    {
+      "action": "Smart bomb",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "F10"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "Space",
+    "leftshoulder": "F10",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -35,7 +72,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "A scrolling shoot-'em-up with keyboard controls 1 (F1): Z, X, ' and / move, Return fires (hold it to charge the beam) and Space drops a smart bomb. F3 switches to a joystick. Ctrl+Escape quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Cobalt Seed",
@@ -48,9 +85,12 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Cobalt Seed's instructions on the disc (version 1.02)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 79778,

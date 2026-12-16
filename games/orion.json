@@ -6,9 +6,61 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Up",
+      "key": "A"
+    },
+    {
+      "action": "Down",
+      "key": "Z"
+    },
+    {
+      "action": "Thrust",
+      "key": "Shift"
+    },
+    {
+      "action": "Reverse",
+      "key": "Space"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Smart bomb",
+      "key": "Tab"
+    },
+    {
+      "action": "Hyperspace",
+      "key": "H"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Sound off",
+      "key": "F1"
+    },
+    {
+      "action": "Sound on",
+      "key": "F2"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "A",
+    "dpdown": "Z",
+    "dpright": "Shift",
+    "dpleft": "Space",
+    "a": "Return",
+    "b": "Shift",
+    "x": "Tab",
+    "y": "H",
+    "rightshoulder": "Space",
+    "leftshoulder": "P",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -48,7 +100,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "A Defender-style game: A and Z move up and down, Shift thrusts, Space turns round, Return fires, Tab drops a smart bomb and H is hyperspace. On the pad A fires, B thrusts, RB turns round, X is a smart bomb, Y hyperspace and LB pauses. F3 on the title screen changes the keys. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Orion",
@@ -65,9 +117,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Orion's default controls screen on the disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 81479,

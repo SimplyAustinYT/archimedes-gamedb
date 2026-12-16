@@ -13,12 +13,32 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Up",
+      "key": "Up"
+    },
+    {
+      "action": "Down",
+      "key": "Down"
+    },
+    {
+      "action": "Left",
+      "key": "Left"
+    },
+    {
+      "action": "Right",
+      "key": "Right"
     },
     {
       "action": "Fire",
-      "joystick": "Fire"
+      "key": "Right Ctrl"
+    },
+    {
+      "action": "Pause and restart",
+      "key": "F8"
+    },
+    {
+      "action": "Back to the management screens",
+      "key": "Escape"
     }
   ],
   "pad": {
@@ -32,7 +52,10 @@
     "righttrigger": "Joy Fire 1",
     "b": "Joy Fire 2",
     "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "rightshoulder": "Mouse Adjust",
+    "leftshoulder": "F8",
+    "x": "Escape",
+    "start": "Joy Fire 1"
   },
   "match": {
     "disc_apps": [],
@@ -82,7 +105,7 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: click ? and switch player 1 to Serial Port or RTFM. This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
+  "notes": "In a match the cursor keys move and Right Ctrl fires (passes and shoots); F8 pauses and Escape goes back to the management screens. Player 2 uses S, X, Z, C and the left Ctrl. Ctrl+Escape leaves the game, so it isn't on the pad. With an RTFM interface the d-pad or left stick moves and A fires; to switch the joystick on in the game click ? and set player 1 to Serial Port or RTFM. The game reads the Krisalis JoyMod/RTFM module. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -103,9 +126,12 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Manchester United Europe's instructions on the disc (version 2.1)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "manchutd"
@@ -116,5 +142,12 @@
       "title": "Manchester United Europe"
     }
   },
-  "category": "game"
+  "category": "game",
+  "pad2": {
+    "dpup": "S",
+    "dpdown": "X",
+    "dpleft": "Z",
+    "dpright": "C",
+    "a": "Ctrl"
+  }
 }

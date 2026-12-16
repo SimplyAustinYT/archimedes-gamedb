@@ -6,9 +6,45 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: up",
+      "key": "G"
+    },
+    {
+      "action": "Player 1: down",
+      "key": "V"
+    },
+    {
+      "action": "Player 1: left",
+      "key": "Z"
+    },
+    {
+      "action": "Player 1: right",
+      "key": "X"
+    },
+    {
+      "action": "Player 1: fire",
+      "key": "H"
+    },
+    {
+      "action": "Mega bomb",
+      "key": "Space"
+    },
+    {
+      "action": "Quick start",
+      "key": "F8"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "G",
+    "dpdown": "V",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "H",
+    "b": "Space",
+    "start": "F8"
   },
   "match": {
     "disc_apps": [],
@@ -37,7 +73,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "G, V, Z and X move, H fires and Space drops a mega bomb; F8 on the Quark logo starts with the last ships chosen (Start on the pad). Player 2 uses the cursor keys and Right Ctrl. F11 and F12 leave or end the game, so they aren't on the pad. Controls from the game's own instructions; not played through yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Quark",
@@ -50,9 +86,12 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "Quark's instructions on the demo disc"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 79698,
@@ -64,5 +103,12 @@
   "requires": {
     "riscos": "2+"
   },
-  "category": "game"
+  "category": "game",
+  "pad2": {
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Right Ctrl"
+  }
 }
