@@ -3,13 +3,13 @@
   "title": "Gags",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
   "controls": [],
-  "pad": {},
-  "boot": {
-    "run": "Gags"
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -34,7 +34,7 @@
       }
     ]
   },
-  "notes": "The disc holds a single program called Gags with no application around it; Archimedes' Box runs it directly.",
+  "notes": "Not a game: about 30 desktop toys (bouncing bars, a kaleidoscope, eyes that follow the pointer...) in a Spark archive, the only file on the disc. Archimedes' Box unpacks it onto the hard disc and opens its folder; double-click a toy to start it.",
   "sources": [
     {
       "what": "Player report: the disc opens as a folder holding Gags",
@@ -46,5 +46,9 @@
     }
   ],
   "status": "unverified",
-  "category": "game"
+  "category": "application",
+  "tags": [
+    "compilation",
+    "novelty"
+  ]
 }
