@@ -30,8 +30,7 @@
     "lefttrigger": "Mouse Adjust",
     "rightshoulder": "Mouse Menu",
     "leftshoulder": "Return",
-    "start": "Space",
-    "rightstick": "Escape"
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -47,7 +46,7 @@
       }
     ]
   },
-  "notes": "Desktop software for Aleph One's 386/486 PC card, a hardware card that ran MS-DOS and Windows 3.1 PC software in a RISC OS window. Archimedes' Box fits the emulated card automatically. To actually run a PC it needs a DOS partition and MS-DOS (not supplied), set up with the software's !PCConfig as the Aleph One manual describes. The left stick moves the pointer. A is Select, B is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return, Start is Space and R3 is Escape. Press Back for the on-screen keyboard.",
+  "notes": "Desktop software for Aleph One's 386/486 PC card, a hardware card that ran MS-DOS and Windows 3.1 PC software in a RISC OS window. Archimedes' Box fits the emulated card automatically. To actually run a PC it needs a DOS partition and MS-DOS (not supplied), set up with the software's !PCConfig as the Aleph One manual describes. The left stick moves the pointer. A is Select, B is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return, Start is Space. Press Back for the on-screen keyboard.",
   "sources": [
     {
       "what": "Player report: Aleph One PC Software v1.00, a desktop program",

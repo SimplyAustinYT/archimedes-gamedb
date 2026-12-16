@@ -53,6 +53,31 @@ def pad_problems(pad):
     return p
 
 
+# Keys that leave a game (back to the desktop or the command line) are never
+# put on a button: Break resets, F12 drops to the command line. Escape is
+# allowed only where the game's controls name its in-game job and that job
+# doesn't leave the game (Moria's "back out", Wolfenstein's menu).
+NEVER_ON_A_BUTTON = {"Break", "F12"}
+LEAVES_GAME = re.compile(r"\b(quit|quits|exit|exits|desktop|abort|aborts|end the game|ends the game|reset)\b", re.I)
+
+
+def hard_escape_problems(entry):
+    p = []
+    escape_jobs = [c.get("action", "") for c in entry.get("controls", [])
+                   if isinstance(c, dict) and re.search(r"\bEscape\b", str(c.get("key", "")))]
+    for name in ("pad", "pad2"):
+        pad = entry.get(name) or {}
+        for k, v in pad.items():
+            if v in NEVER_ON_A_BUTTON:
+                p.append("%s %s: %s leaves the game, so it can't be on a button" % (name, k, v))
+            elif v == "Escape":
+                if not escape_jobs:
+                    p.append("%s %s: Escape on a button needs its in-game job in controls (and it mustn't quit)" % (name, k))
+                elif any(LEAVES_GAME.search(j) for j in escape_jobs):
+                    p.append("%s %s: Escape quits this game, so it can't be on a button" % (name, k))
+    return p
+
+
 def entry_problems(entry, filename=None):
     p = []
     required = {"id", "title", "input", "controls", "pad", "match", "sources", "status"}
@@ -89,6 +114,7 @@ def entry_problems(entry, filename=None):
     if entry.get("status") not in STATUS:
         p.append("status must be one of " + ", ".join(sorted(STATUS)))
     p += pad_problems(entry.get("pad", {}))
+    p += hard_escape_problems(entry)
     if "pad2" in entry:
         pad2 = entry["pad2"]
         if not isinstance(pad2, dict) or not pad2:
@@ -141,6 +167,9 @@ def shared_layout_problems(layout):
     if gid is not None and (not isinstance(gid, str) or not ID_RE.fullmatch(gid) or len(gid) > 64):
         p.append("game_id must be a database id")
     p += pad_problems(layout.get("pad"))
+    for k, v in (layout.get("pad") or {}).items():
+        if v in NEVER_ON_A_BUTTON or v == "Escape":
+            p.append("pad %s: %s can leave the game, so a shared layout can't put it on a button" % (k, v))
     if isinstance(layout.get("pad"), dict) and not (set(layout["pad"]) & PAD_BUTTONS):
         p.append("the layout has no buttons")
     return p

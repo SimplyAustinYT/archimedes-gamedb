@@ -36,8 +36,7 @@
     "lefttrigger": "Mouse Adjust",
     "rightshoulder": "Mouse Menu",
     "leftshoulder": "Return",
-    "start": "Space",
-    "rightstick": "Escape"
+    "start": "Space"
   },
   "boot": {
     "run": "!Chess3D"
@@ -78,7 +77,7 @@
       }
     ]
   },
-  "notes": "A desktop game played with the mouse. The left stick moves the pointer. A or RT is Select (pick up and put down pieces), B or LT is Adjust, X or RB is Menu for the game's menus, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return, Start is Space and R3 is Escape. Press Back for the on-screen keyboard.",
+  "notes": "A desktop game played with the mouse. The left stick moves the pointer. A or RT is Select (pick up and put down pieces), B or LT is Adjust, X or RB is Menu for the game's menus, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return, Start is Space. Press Back for the on-screen keyboard.",
   "sources": [
     {
       "what": "Tested in Archimedes' Box",
