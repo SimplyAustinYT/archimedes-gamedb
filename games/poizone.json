@@ -16,8 +16,13 @@
       "joystick": "Stick"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Fire (and carry on from the instructions)",
+      "joystick": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Start a game (title screen)",
+      "key": "F1"
     }
   ],
   "pad": {
@@ -31,7 +36,8 @@
     "righttrigger": "Joy Fire 1",
     "b": "Joy Fire 2",
     "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "rightshoulder": "Mouse Adjust",
+    "start": "F1"
   },
   "match": {
     "disc_apps": [],
@@ -81,8 +87,11 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Starts the game directly: its own start-up box ('All data will be lost. Close all applications.') is skipped, since nothing else is running. Logging the keys it reads in play shows Z, X, O, K and Space, and keypad 0, 1, 2, 6 and minus (likely a second set); which key does what is still to be checked.",
+  "notes": "Played with the RTFM joystick interface, which the game reads straight away: the d-pad or left stick moves the penguin, A (or RT) fires and B is a second fire button. Start (F1) begins a game from the title screen; press A to carry on from the instructions. Starts the game directly: its own start-up box ('All data will be lost. Close all applications.') is skipped, since nothing else is running.",
   "sources": [
+    {
+      "what": "Played in Archimedes' Box with a controller: F1 from the title screen, fire past the instructions, moving the penguin; the game reads the RTFM port in play"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -108,7 +117,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "poizone"
