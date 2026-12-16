@@ -13,16 +13,28 @@
   },
   "controls": [
     {
-      "action": "Move the player",
-      "joystick": "Stick"
+      "action": "Move the player (up, down, left, right)",
+      "key": "Q, A, Z, X"
     },
     {
-      "action": "Play a shot: hold Fire and push left (left bias), right (right bias), up (power) or down (drop)",
-      "joystick": "Fire + direction"
+      "action": "Fire: play a shot (hold it and push left or right for a bias shot, up for a power shot, down for a drop shot), serve, pick on the menus",
+      "key": "Tab"
     },
     {
-      "action": "Serve: hold the direction (forward = power, back = lob) and press Fire",
-      "joystick": "Fire"
+      "action": "Player 2: up, down, left, right, fire",
+      "key": "\", ?, <, >, Return"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Helpline on / off",
+      "key": "H"
+    },
+    {
+      "action": "Fade speed",
+      "key": "F9"
     },
     {
       "action": "Back to the competition screen (from the Club or Championship menus)",
@@ -30,17 +42,17 @@
     }
   ],
   "pad": {
-    "mode": "rtfm",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "Q",
+    "dpdown": "A",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Tab",
+    "righttrigger": "Tab",
+    "start": "Tab",
+    "x": "P",
+    "y": "H"
   },
   "match": {
     "disc_apps": [],
@@ -113,8 +125,11 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface: the d-pad or left stick moves your player. To hit the ball, hold A (fire) and push a direction: left or right for a bias shot, up for a power shot, down for a drop shot. To serve, hold forward (power) or back (lob) and press A. In the player settings a human player can be set to Easy (automatic shots, serves always good). The manual covers several computers and gives no Archimedes key list, so only the joystick controls are from it. Not checked on the Archimedes yet.",
+  "notes": "Played with the keyboard, which the game reads unless you change a player's control method: the d-pad or left stick is Q, A, Z and X and A, RT or Start is Tab, the fire button. To hit the ball hold A and push a direction: left or right for a bias shot, up for a power shot, down for a drop shot; to serve hold forward (power) or back (lob) and press A. X pauses (P) and Y turns the helpline on and off (H). A second controller is player 2 (\" ? < > and Return). In the player settings a human player can be set to Easy (automatic shots, serves always good).",
   "sources": [
+    {
+      "what": "Played in Archimedes' Box with a controller from the credits into a match; the disc's own instructions (Keyboard Controls)"
+    },
     {
       "what": "Jahangir Khan's World Championship Squash manual (Krisalis, 1991; covers several computers): how to play",
       "url": "https://arcarc.nl/archive/Games/J/Jahangir%20Khan%20World%20Championship%20Squash/Jahangir%20Khan%20World%20Championship%20Squash%20-%20Manual%20%28%29%28Krisalis%29.pdf"
@@ -126,10 +141,6 @@
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
-    },
-    {
-      "what": "JASPP: Joystick Support (the interfaces each game reads)",
-      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     },
     {
       "what": "MAME's Archimedes software list: disc image checksums",
@@ -144,7 +155,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80030,
@@ -154,5 +165,13 @@
       "jksquash"
     ]
   },
-  "category": "game"
+  "category": "game",
+  "pad2": {
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": ",",
+    "dpright": ".",
+    "a": "Return",
+    "righttrigger": "Return"
+  }
 }
