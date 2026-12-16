@@ -1,0 +1,30 @@
+{
+  "id": "repton-1-pro-action",
+  "title": "Repton 1 (Pro Action)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive game list: Repton 1 (1997) (ProAction-RCI).zip",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "year": 1997,
+  "publisher": "ProAction-RCI",
+  "aliases": [
+    "Repton 1"
+  ]
+}

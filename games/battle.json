@@ -1,0 +1,27 @@
+{
+  "id": "battle",
+  "title": "Battle",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc.",
+  "sources": [
+    {
+      "what": "Archimedes Archive game list: Battle (FR) (1990)(Mike Williams)(Requires MemAlloc).zip",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "year": 1990,
+  "publisher": "Mike Williams"
+}

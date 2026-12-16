@@ -1,0 +1,27 @@
+{
+  "id": "deadend",
+  "title": "DeadEnd",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive game list: DeadEnd (1989)(Minerva Software).zip",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "year": 1989,
+  "publisher": "Minerva Software"
+}

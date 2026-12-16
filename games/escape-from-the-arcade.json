@@ -1,0 +1,27 @@
+{
+  "id": "escape-from-the-arcade",
+  "title": "Escape from the Arcade",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive game list: Escape from the Arcade - 1.01 (2019)(AMCOG).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "year": 2019,
+  "publisher": "AMCOG"
+}

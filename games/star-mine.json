@@ -1,0 +1,27 @@
+{
+  "id": "star-mine",
+  "title": "Star Mine",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive game list: Star Mine - 1.00 (2019)(AMCOG).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "year": 2019,
+  "publisher": "AMCOG"
+}

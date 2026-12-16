@@ -1,0 +1,27 @@
+{
+  "id": "high-risc-racing-demo",
+  "title": "High Risc Racing Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A demo. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive game list: High Risc Racing Demo 1.00d (1995)(Modus Software).zip",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "year": 1995,
+  "publisher": "Modus Software"
+}

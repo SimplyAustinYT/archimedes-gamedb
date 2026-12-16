@@ -1,0 +1,26 @@
+{
+  "id": "wolfenstein-3d-demo",
+  "title": "Wolfenstein 3D Demo",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive game list: Wolfenstein 3D Demo (FR) ()(Powerslave).zip",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "publisher": "Powerslave"
+}

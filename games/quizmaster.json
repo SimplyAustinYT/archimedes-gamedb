@@ -1,0 +1,27 @@
+{
+  "id": "quizmaster",
+  "title": "Quizmaster",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "Archimedes Archive game list: Quizmaster (1994)(GamesWare)(Aries Collection Version).adf",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "year": 1994,
+  "publisher": "GamesWare"
+}
