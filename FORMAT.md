@@ -28,8 +28,11 @@ are often renamed or zipped, so a game is recognised in this order:
    (Spark, ArcFS or a RISC OS zip holding `!Game` rather than a disc image)
    is identified by the archive file itself; its `format` is `spark`,
    `arcfs` or `zip`. Checksums come from published reference
-   lists (TOSEC, No-Intro, MAME, the Archimedes Archive) wherever one
-   exists. A game no list covers yet may carry one taken from the
+   lists (TOSEC, No-Intro, MAME, Redump) wherever one exists. The
+   Archimedes Archive (arcarc.nl) publishes no checksums, so for its files
+   they were worked out from the files themselves, with `source`
+   "Archimedes Archive"; they are marked `unlisted` because no published
+   list holds them. A game no list covers yet may carry one taken from the
    maintainer's own copy, with `source` "Maintainer's checked copy", so every
    game has a starting point. Checksums sent in by anyone else are only
    added once they match a published list, so a mistaken or deliberately
@@ -85,7 +88,7 @@ is the main naming scheme for them, but entries don't depend on any one.
 | `id` | Lower-case words joined by hyphens; also the file name. |
 | `title`, `aliases` | Names used for matching and display. The title is the LaunchBox Games Database name where LaunchBox lists it; otherwise No-Intro's, then TOSEC's, then MAME's name, written the way LaunchBox writes names ("The Pawn", "Title: Subtitle"); otherwise the file's own name in that style. Earlier names stay in `aliases`. |
 | `category` | What it is: `game`, `game-demo` (a playable demo or preview), `demo` (a demoscene or show production that plays by itself), `application`, `utility`, `educational`, `magazine` (cover discs), `collection` (a disc of assorted programs), `operating-system`, `data` (fonts, clip art, pictures, catalogues), `blank` or `unknown`. Missing means `game`. |
-| `tags` | Extra labels (optional), lower-case words joined by hyphens: `compilation`, `cd-rom`, `public-domain`, `magazine`, `programming`, `game-maker`, `rom-chip`. |
+| `tags` | Extra labels (optional), lower-case words joined by hyphens: `compilation`, `cd-rom`, `public-domain`, `magazine`, `programming`, `game-maker`, `game-tool` (cheats, trainers, no-disc patches, virus guards for games), `source-code`, `freeware`, `novelty`, `desktop-theme`, `rom-chip`. |
 | `input` | What the original game supports. `joystick` lists interfaces: `a3010`, `rtfm`, `serial_port`, `gamespad`, `acorn` (the RISC OS Joystick module). |
 | `controls` | The game's own controls, for people: `action`, and `key` and/or `mouse` (and `joystick`). |
 | `pad` | The suggested controller layout (below). |
@@ -93,7 +96,7 @@ is the main naming scheme for them, but entries don't depend on any one.
 | `pad2` | Second player's buttons for a keyboard game (optional): button name to key, keys only. The second controller then plays player 2 and the others player 1. |
 | `boot.commands` | Start-up lines run from the desktop instead (optional), for games that wait for a click on their icon bar icon: what the icon would do. Only `Set`/`SetEval` of the game's own variables (a `$Path` must point into the floppy, `adfs::0.$.`), and `Run`, `Filer_Run` or `Filer_Boot` of something on the floppy, and `Dir` of a folder on it (a game's !Run often sets the current folder before loading its files). Older copies of Archimedes' Box don't know `Dir` and use their usual start instead. The emulator checks every line and ignores the list if one isn't allowed. |
 | `match.disc_apps` | Names that must be in the disc's root directory. |
-| `match.dumps` | Known disc images. Hashes are of the image itself, lower-case hex. `source` is where the checksum comes from (MAME, No-Intro, TOSEC); `disc` is the disc number in a multi-disc set (1 if missing); `demo: true` marks a demo of the game kept with the full game's entry (it shares its controls); `mame` names MAME's set; `track` is a CD track number and `cdrom: true` marks a CD-ROM image or file. Each dump also says how it can be told apart (below). |
+| `match.dumps` | Known disc images. Hashes are of the image itself, lower-case hex. `source` is where the checksum comes from (MAME, No-Intro, TOSEC, Redump, Archimedes Archive); `disc` is the disc number in a multi-disc set (1 if missing); `demo: true` marks a demo of the game kept with the full game's entry (it shares its controls); `mame` names MAME's set; `track` is a CD track number and `cdrom: true` marks a CD-ROM image or file. Each dump also says how it can be told apart (below). |
 | `notes` | Tips shown to the player. |
 | `sources` | Where the information came from. At least one is required. |
 | `status` | `tested` (played with this layout), `from-manual`, `from-reference` (a review, wiki or the game's code), or `unverified`. |
