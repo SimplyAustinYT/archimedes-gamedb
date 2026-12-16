@@ -20,6 +20,38 @@
         "crc32": "a5cf2343",
         "sha1": "0d78934cad023a19e430068eef054fe45652f787",
         "source": "Archimedes Archive"
+      },
+      {
+        "name": "Installation disc: Hexen (1999)(R-Comp Interactive)(GB)(Acorn Installation Disc).scp",
+        "format": "scp",
+        "size": 127341574,
+        "crc32": "7ffab455",
+        "sha1": "d4678d1dbd0c66ede96f7b67aef31be83badb4fc",
+        "source": "TOSEC"
+      },
+      {
+        "name": "Installation disc: Hexen (1999)(R-Comp Interactive)(GB)[Acorn Installation Disc].adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "31d34377",
+        "sha1": "939312872eb8e96fe3b25bde5784ead63d6e4a33",
+        "source": "TOSEC"
+      },
+      {
+        "name": "Deathkings of the Dark Citadel add-on: Hexen - Deathkings of the Dark Citadel (1999)(R-Comp Interactive)(GB).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "8f85afea",
+        "sha1": "2446dabd512fc45736cd6cc982336e1f8455d3d2",
+        "source": "TOSEC"
+      },
+      {
+        "name": "Deathkings of the Dark Citadel add-on: Hexen - Deathkings of the Dark Citadel (1999)(R-Comp Interactive)(GB).scp",
+        "format": "scp",
+        "size": 125791044,
+        "crc32": "b6f44920",
+        "sha1": "76c9ffa00c00ce0b055861d427d2ef6662e42e77",
+        "source": "TOSEC"
       }
     ]
   },
@@ -28,6 +60,10 @@
     {
       "what": "Archimedes Archive game list: Hexen (1999) (RCI).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
     }
   ],
   "status": "unverified",

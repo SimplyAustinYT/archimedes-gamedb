@@ -22,6 +22,22 @@
         "crc32": "b80077e4",
         "sha1": "e931e0381d8520217e34203b0c82f578fcc5ea5d",
         "source": "Archimedes Archive"
+      },
+      {
+        "name": "Installation disc: Heretic - Shadow of the Serpent Riders (1999)(R-Comp Interactive)(GB)[Acorn Installation Disc].adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "a25a56c8",
+        "sha1": "e586a1b74c8e0646f09d0b59dee76dc940653f8c",
+        "source": "TOSEC"
+      },
+      {
+        "name": "Installation disc: Heretic - Shadow of the Serpent Riders (1999)(R-Comp Interactive)(GB)[Acorn Installation Disc].scp",
+        "format": "scp",
+        "size": 132365648,
+        "crc32": "8f66e33e",
+        "sha1": "fd7d78d7f432580c0720b22f7ba1beb16bdfbba7",
+        "source": "TOSEC"
       }
     ]
   },
@@ -30,6 +46,10 @@
     {
       "what": "Archimedes Archive game list: Heretic 1.3 (1999)(R-Comp Interactive).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
     }
   ],
   "status": "unverified",

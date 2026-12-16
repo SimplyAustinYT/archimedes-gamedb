@@ -1,0 +1,43 @@
+{
+  "id": "skyfall-k06-pd-games",
+  "title": "Skyfall PD Games: Poker, Daleks and Quartet",
+  "publisher": "SkyFall",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall PD Disc K06 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[PD Games - !Poker, !Daleks, !Quartet].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d818c9cf",
+        "sha1": "708d933f6e2900f632e6bd0063f6d9daa7933c1f",
+        "source": "TOSEC"
+      },
+      {
+        "name": "Skyfall PD Disc K06 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[PD Games - !Poker, !Daleks, !Quartet].scp",
+        "format": "scp",
+        "size": 68865020,
+        "crc32": "6e3801d3",
+        "sha1": "c7aa668c51b6da7a5d3a08063986f9adbf628f48",
+        "source": "TOSEC"
+      }
+    ]
+  },
+  "notes": "It is a compilation of several games on one disc. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

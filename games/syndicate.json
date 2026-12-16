@@ -34,6 +34,22 @@
         "source": "The Archimedes Archive",
         "disc": 1,
         "cdrom": true
+      },
+      {
+        "name": "R-Comp release: Syndicate+ (1998)(R-Comp Interactive)(GB).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "63a1e3a0",
+        "sha1": "6a9063c1573e4efdc33f9d007db816a74b7af2dc",
+        "source": "TOSEC"
+      },
+      {
+        "name": "R-Comp release: Syndicate+ (1998)(R-Comp Interactive)(GB).scp",
+        "format": "scp",
+        "size": 126405144,
+        "crc32": "3e1c8f7d",
+        "sha1": "21a32c7a0a4a5dd65d6e7265968a649e5d56c9ef",
+        "source": "TOSEC"
       }
     ]
   },
@@ -46,6 +62,10 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
     }
   ],
   "status": "unverified",

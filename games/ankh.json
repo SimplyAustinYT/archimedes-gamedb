@@ -34,6 +34,22 @@
         "sha1": "5401756986a0b15b866d96e4b8d3002da00381f0",
         "source": "Redump",
         "cdrom": true
+      },
+      {
+        "name": "CD update disc: Ankh - The Tales of Mystery (1998)(R-Comp Interactive)(GB)(CD Update Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b014a55b",
+        "sha1": "47a3443189a7a293081bc6eb08268582610d99b5",
+        "source": "TOSEC"
+      },
+      {
+        "name": "CD update disc: Ankh - The Tales of Mystery (1998)(R-Comp Interactive)(GB)(CD Update Disc).scp",
+        "format": "scp",
+        "size": 55406474,
+        "crc32": "33bbec74",
+        "sha1": "fa2516df3472073c7ad2f35b035f02fe3c2ebc9e",
+        "source": "TOSEC"
       }
     ]
   },
@@ -50,6 +66,10 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
     }
   ],
   "status": "unverified",
