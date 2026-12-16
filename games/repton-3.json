@@ -26,32 +26,40 @@
       "key": "/"
     },
     {
-      "action": "Map",
+      "action": "Map (screens A to E)",
       "key": "M"
     },
     {
-      "action": "Password",
+      "action": "Lose a life when trapped",
+      "key": "Escape"
+    },
+    {
+      "action": "Play",
+      "key": "Space"
+    },
+    {
+      "action": "Enter a password",
       "key": "P"
     },
     {
-      "action": "Load screens",
-      "key": "L"
+      "action": "Sound on",
+      "key": "S"
     },
     {
-      "action": "Select (menus)",
-      "key": "Return"
+      "action": "Sound off",
+      "key": "Q"
     }
   ],
   "pad": {
     "mode": "keys",
-    "dpup": "'",
-    "dpdown": "/",
     "dpleft": "Z",
     "dpright": "X",
-    "a": "Return",
-    "b": "M",
-    "y": "P",
-    "x": "L"
+    "dpup": "'",
+    "dpdown": "/",
+    "y": "M",
+    "x": "Escape",
+    "b": "P",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -127,7 +135,7 @@
       }
     ]
   },
-  "notes": "The BBC/Electron Repton 3 uses Z, X, * and ? to move, with M for the map, P for a password and L to load screens. On the Archimedes keyboard those two right-hand keys sit where ' and / are, so this layout uses Z, X, ' and /. Not checked on the Archimedes version: tell us if the keys differ. Escape (kill yourself) is left off the buttons.",
+  "notes": "Z, X, ' and / move Repton (the Archimedes' keys for the BBC version's Z, X, * and ?), M shows the map and Escape loses a life when you're trapped. Space plays from the 'story so far' screen; P asks for a screen's password. On the pad the d-pad moves, Y is the map, X loses a life and B enters a password. Keys checked by logging what the game reads in play; the jobs are from the Repton 3 instructions.",
   "sources": [
     {
       "what": "Repton 3 instructions (Electron/BBC)",
@@ -140,9 +148,16 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Repton 3 instructions (Superior Software), Game Controls: Z, X, *, ?, M map, Escape to lose a life, Shift-R restart, P password, S/Q sound",
+      "url": "https://acornelectron.co.uk/info/electron/superior/Repton-3.html"
+    },
+    {
+      "what": "Keys read by the Archimedes version in play, logged in Archimedes' Box (ABOX_LOG_KEYS): Z, X, ', /, M, Escape, R, P, S, Q, Space, Copy, Tab"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "repton3",
