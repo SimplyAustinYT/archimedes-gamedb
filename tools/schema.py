@@ -53,12 +53,13 @@ def pad_problems(pad):
     return p
 
 
-# Keys that leave a game (back to the desktop or the command line) are never
-# put on a button: Break resets, F12 drops to the command line. Escape is
-# allowed only where the game's controls name its in-game job and that job
-# doesn't leave the game (Moria's "back out", Wolfenstein's menu).
+# Nothing that leaves the game program goes on a button: Break resets, F12
+# drops to the command line. Escape is allowed where the game's controls
+# name its job and that job stays inside the game (back to the game's menu,
+# back out of a screen: Moria, Wolfenstein 3D); if it quits the program
+# (to the desktop or the command line), it stays off the pad.
 NEVER_ON_A_BUTTON = {"Break", "F12"}
-LEAVES_GAME = re.compile(r"\b(quit|quits|exit|exits|desktop|abort|aborts|end the game|ends the game|reset)\b", re.I)
+LEAVES_GAME = re.compile(r"desktop|command line|\bRISC OS\b|\breset|\b(quit|quits|exit|exits|leave|leaves)( the)? (game|program)\b|\b(quit|quits|exit|exits)$", re.I)
 
 
 def hard_escape_problems(entry):

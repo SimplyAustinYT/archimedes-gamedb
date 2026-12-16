@@ -189,11 +189,14 @@ can do surprising things). Back/Select and Guide are kept by the emulator
 **Start** should be whatever begins play from the title screen (often
 `Space` or `Return`): it's the first button most people press.
 
-**Nothing that leaves the game goes on a button.** `Break` and `F12` are
-refused outright. `Escape` is allowed only where `controls` names its job
-in the game and that job doesn't quit (Moria's "back out", Wolfenstein 3D's
-menu); if Escape quits or aborts the game, leave it off the pad (it's still
-on the on-screen keyboard). Shared layouts can't use Escape at all.
+**Nothing that leaves the game program goes on a button.** Going back
+inside the game is fine (back to the game's menu or title screen, back out
+of a screen); quitting the game to the desktop or the command line is not.
+`Break` and `F12` are refused outright. `Escape` is allowed only where
+`controls` names its job in the game and that job stays inside the game
+(Moria's "back out", Wolfenstein 3D's menu); if Escape quits the program,
+leave it off the pad (it's still on the on-screen keyboard). Shared layouts
+can't name jobs, so they can't use Escape at all.
 `tools/build.py --check` enforces this.
 
 Name each key's job in `controls` (matching `key`, or `mouse`: `Select`,
