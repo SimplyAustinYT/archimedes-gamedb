@@ -11,7 +11,10 @@
     "mode": "keys"
   },
   "match": {
-    "disc_apps": [],
+    "disc_apps": [
+      "!WaveDemo",
+      "!ArcFS"
+    ],
     "dumps": []
   },
   "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
@@ -23,5 +26,8 @@
   ],
   "status": "unverified",
   "year": 1995,
-  "publisher": "GamesWare"
+  "publisher": "GamesWare",
+  "boot": {
+    "run": "!WaveDemo.WaveLength.!WaveLgth1"
+  }
 }

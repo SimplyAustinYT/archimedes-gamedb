@@ -37,7 +37,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Starts the game directly: its own start-up box ('All data will be lost. Close all applications.') is skipped, since nothing else is running.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -50,6 +50,10 @@
     {
       "what": "JASPP: Joystick Support (the interfaces each game reads)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
+    },
+    {
+      "what": "The disc's own !Run (warning box, then !RUN3) and a test start in Archimedes' Box",
+      "url": ""
     }
   ],
   "status": "unverified",
@@ -62,5 +66,11 @@
       "id": 80096,
       "title": "Poizone"
     }
+  },
+  "boot": {
+    "commands": [
+      "Dir adfs::0.$.!Poizone",
+      "Run adfs::0.$.!Poizone.!RUN3"
+    ]
   }
 }

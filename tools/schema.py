@@ -107,8 +107,8 @@ def entry_problems(entry, filename=None):
             p.append("boot.commands must be a list of lines")
         else:
             for c in cmds:
-                if not re.fullmatch(r"(Set|SetEval|Run|Filer_Run|Filer_Boot|Filer_OpenDir) [A-Za-z0-9 $:._!<>/-]+", c):
-                    p.append("boot.commands line not allowed: %r (Set, SetEval, Run, Filer_Run, Filer_Boot or Filer_OpenDir of the floppy only)" % c)
+                if not re.fullmatch(r"(Set|SetEval|Run|Filer_Run|Filer_Boot|Filer_OpenDir|Dir) [A-Za-z0-9 $:._!<>/-]+", c):
+                    p.append("boot.commands line not allowed: %r (Set, SetEval, Run, Filer_Run, Filer_Boot, Filer_OpenDir or Dir of the floppy only)" % c)
             if len("\n".join(cmds)) > 1000:
                 p.append("boot.commands too long")
     for d in entry.get("match", {}).get("dumps", []):
