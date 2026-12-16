@@ -11,12 +11,16 @@
   },
   "controls": [
     {
-      "action": "Move the squad to the pointer",
+      "action": "Move the squad leader to the pointer; board or leave a vehicle; hold to drive",
       "mouse": "Select"
     },
     {
-      "action": "Fire",
+      "action": "Shoot at the crosshair",
       "mouse": "Adjust"
+    },
+    {
+      "action": "Throw a grenade or fire a bazooka (hold Adjust, press Select)",
+      "mouse": "Select+Adjust"
     }
   ],
   "pad": {
@@ -27,8 +31,12 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Point and click: the left stick moves the pointer, A moves your squad, B fires, Y (or RB) throws a grenade or fires a rocket (both buttons). Saving: when the game asks for the save game disk, press Guide, choose Disc in drive, and pick the Save disc (blank); let the game format it if it offers. Fast loading is set to start-up only so the music and animations between missions play normally.",
+  "notes": "Point and click: the left stick moves the pointer, A moves your squad (hold it to drive a vehicle; the longer you hold, the faster), B fires at the crosshair, Y (or RB) throws a grenade or fires a bazooka. Grenades and bazookas can't be used inside vehicles. Saving: only after a whole mission; when the game asks for the save game disk, press Guide, choose Disc in drive, and pick the Save disc (blank); let the game format it if it offers. Fast loading is set to start-up only so the music and animations between missions play normally.",
   "sources": [
+    {
+      "what": "Cannon Fodder manual (Krisalis/Gamemodes, 1993): troops, weapons and vehicles",
+      "url": "https://arcarc.nl/archive/Games/C/Cannon%20Fodder/Cannon%20Fodder%20-%20Manual%20%281993%29%28Gamemodes%29.pdf"
+    },
     {
       "what": "MobyGames: left click moves, right shoots, both buttons for grenades and rockets",
       "url": "https://www.mobygames.com/game/210?s=platform"
@@ -42,7 +50,7 @@
       "url": ""
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "machine": "a5000",
   "xref": {
     "mame": [

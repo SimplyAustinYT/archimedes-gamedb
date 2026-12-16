@@ -8,17 +8,128 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pitch and yaw (steer the craft)",
+      "mouse": "Move"
+    },
+    {
+      "action": "Fire the selected weapon",
+      "mouse": "Select"
+    },
+    {
+      "action": "Thrust forwards (from the rear)",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Thrust backwards (from the front)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Roll",
+      "key": ","
+    },
+    {
+      "action": "Roll the other way",
+      "key": "."
+    },
+    {
+      "action": "Short anti drive (brake while held)",
+      "key": "Space"
+    },
+    {
+      "action": "String Tie anti drive on/off",
+      "key": "F4"
+    },
+    {
+      "action": "Drives",
+      "key": "F1"
+    },
+    {
+      "action": "Fusion drive",
+      "key": "F2"
+    },
+    {
+      "action": "Super String drive",
+      "key": "F3"
+    },
+    {
+      "action": "Main view",
+      "key": "F5"
+    },
+    {
+      "action": "Star map",
+      "key": "F6"
+    },
+    {
+      "action": "Select weapon bank 1-6",
+      "key": "1"
+    },
+    {
+      "action": "Thrust lock (with a thrust button; alone releases)",
+      "key": "T"
+    },
+    {
+      "action": "Lateral thrusters",
+      "key": "Keypad 8"
+    },
+    {
+      "action": "Rotate 90 degrees left / right, 180 degrees",
+      "key": "Left"
+    },
+    {
+      "action": "Weapon energy level (stun / kill)",
+      "key": "W"
+    },
+    {
+      "action": "Reserve energy to shields / weapons",
+      "key": "X"
+    },
+    {
+      "action": "Tractor beam engage / disengage / feed",
+      "key": "E"
+    },
+    {
+      "action": "Time Slip",
+      "key": "Backspace"
+    },
+    {
+      "action": "Jettison",
+      "key": "J"
+    },
+    {
+      "action": "Back to the desktop (pause, save in a green zone)",
+      "key": "Escape"
+    }
+  ],
   "machine": "a5000",
   "pad": {
-    "template": "mouse-steering"
+    "template": "mouse-steering",
+    "righttrigger": "Mouse Select",
+    "a": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu",
+    "b": "Space",
+    "leftshoulder": ",",
+    "rightshoulder": ".",
+    "x": "F4",
+    "y": "T",
+    "dpup": "F5",
+    "dpdown": "F6",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "start": "F5",
+    "rightstick": "Down"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Flown with the mouse: the left stick steers (pitch and yaw) and springs back to the middle. RT fires, A thrusts forwards, LT thrusts backwards, B brakes while held, LB/RB roll. X is the String Tie anti drive, Y the thrust lock. D-pad up is the main view, down the star map, left/right turn 90 degrees, clicking the right stick turns round. Weapon banks 1-6, the drives F1-F3 and the other keys are on the on-screen keyboard. Escape (back to the desktop, where you save) is on no button. Runs on the A5000: with 2MB or more the game uses its enhanced mode. Disc 1 is the key disc.",
   "sources": [
+    {
+      "what": "Black Angel game player's manual (The Fourth Dimension, 1992): flight controls, weapons and keys",
+      "url": "https://arcarc.nl/archive/Games/B/Black%20Angel/Black%20Angel%20-%20Manual%20%281992%29%28The%20Fourth%20Dimension%29.pdf"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -28,7 +139,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "2+"
   },

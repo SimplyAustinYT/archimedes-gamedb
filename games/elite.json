@@ -3,25 +3,156 @@
   "title": "Elite",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Roll (left / right), climb (pull) and dive (push)",
+      "mouse": "Move"
+    },
+    {
+      "action": "Fire laser",
+      "mouse": "Select",
+      "key": "A"
+    },
+    {
+      "action": "Accelerate",
+      "mouse": "Adjust",
+      "key": "Space"
+    },
+    {
+      "action": "Decelerate",
+      "mouse": "Menu",
+      "key": "/"
+    },
+    {
+      "action": "Launch / front view",
+      "key": "F1"
+    },
+    {
+      "action": "Rear view",
+      "key": "F2"
+    },
+    {
+      "action": "Left view",
+      "key": "F3"
+    },
+    {
+      "action": "Right view",
+      "key": "F4"
+    },
+    {
+      "action": "Galactic chart",
+      "key": "F5"
+    },
+    {
+      "action": "Local chart",
+      "key": "F6"
+    },
+    {
+      "action": "Data on system",
+      "key": "F7"
+    },
+    {
+      "action": "Status",
+      "key": "F8"
+    },
+    {
+      "action": "Interspace jump",
+      "key": "J"
+    },
+    {
+      "action": "Hyperspace",
+      "key": "H"
+    },
+    {
+      "action": "Target missile",
+      "key": "T"
+    },
+    {
+      "action": "Fire missile",
+      "key": "M"
+    },
+    {
+      "action": "Untarget missile",
+      "key": "U"
+    },
+    {
+      "action": "ECM",
+      "key": "E"
+    },
+    {
+      "action": "Energy bomb",
+      "key": "Tab"
+    },
+    {
+      "action": "Docking computer on",
+      "key": "C"
+    },
+    {
+      "action": "Docking computer off",
+      "key": "D"
+    },
+    {
+      "action": "Jettison cargo canister",
+      "key": "Delete"
+    },
+    {
+      "action": "Damping on / off",
+      "key": "CapsLock"
+    },
+    {
+      "action": "Yaw (if boosters fitted)",
+      "key": "Left"
+    },
+    {
+      "action": "Quick-save the commander (docked)",
+      "key": "Home"
+    },
+    {
+      "action": "Back to the desktop",
+      "key": "F12"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "mouse-steering",
+    "righttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu",
+    "a": "M",
+    "b": "T",
+    "x": "E",
+    "y": "J",
+    "leftshoulder": "C",
+    "leftstick": "U",
+    "rightstick": "H",
+    "dpup": "F1",
+    "dpdown": "F2",
+    "dpleft": "F3",
+    "dpright": "F4",
+    "start": "F1"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Protection requires manual",
+  "notes": "Flown with the mouse, as the manual recommends: the left stick rolls (left/right) and climbs or dives (pull/push), and springs back to the middle. RT fires the laser, RB accelerates, LT slows down. A fires a missile, B targets one, X is ECM, Y the interspace jump, LB the docking computer, clicking the right stick hyperspaces, the left stick untargets. The d-pad and Start are F1-F4: launch and the front, rear, left and right views. Charts (F5-F7), status (F8) and the rest are on the on-screen keyboard. F12 (back to the desktop) is on no button. Mouse sensitivity (1-9) is in Elite's Preferences. The copy check asks for a word from the manual.",
   "sources": [
+    {
+      "what": "Archimedes Elite User Guide (Hybrid Technology, 1991): desktop, preferences, saving",
+      "url": "https://arcarc.nl/archive/Games/E/Elite/Elite%20User%20Guide.pdf"
+    },
+    {
+      "what": "Archimedes Elite Flight Training Manual (Hybrid Technology, 1991): flight controls and keys",
+      "url": "https://arcarc.nl/archive/Games/E/Elite/Elite%20Flight%20Training%20Manual.pdf"
+    },
     {
       "what": "MAME Archimedes software list (elite)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "elite"

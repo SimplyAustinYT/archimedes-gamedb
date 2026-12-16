@@ -8,32 +8,123 @@
   },
   "controls": [
     {
-      "action": "Steer with the mouse",
-      "mouse": "Move"
+      "action": "Roll left / right",
+      "key": "Left"
+    },
+    {
+      "action": "Pitch down (nose down)",
+      "key": "Up"
+    },
+    {
+      "action": "Pitch up (nose up)",
+      "key": "Down"
+    },
+    {
+      "action": "Fire cannon",
+      "key": "Delete",
+      "mouse": "Select",
+      "joystick": "Button 1"
+    },
+    {
+      "action": "Fire weapon",
+      "key": "Space",
+      "mouse": "Adjust",
+      "joystick": "Button 2"
+    },
+    {
+      "action": "Select weapon",
+      "key": "Backspace"
+    },
+    {
+      "action": "Select target",
+      "key": "Return"
+    },
+    {
+      "action": "Throttle up",
+      "key": "="
+    },
+    {
+      "action": "Throttle down",
+      "key": "-"
+    },
+    {
+      "action": "Engine on/off",
+      "key": "E"
+    },
+    {
+      "action": "Landing gear",
+      "key": "L"
+    },
+    {
+      "action": "Wheel brakes",
+      "key": "W"
+    },
+    {
+      "action": "Air brakes",
+      "key": "B"
+    },
+    {
+      "action": "Flares",
+      "key": "F"
+    },
+    {
+      "action": "Chaff",
+      "key": "C"
+    },
+    {
+      "action": "Autostab",
+      "key": "A"
+    },
+    {
+      "action": "Rudder",
+      "key": ","
+    },
+    {
+      "action": "Rudder the other way",
+      "key": "."
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Keyboard / mouse / joystick flying",
+      "key": "Ctrl"
+    },
+    {
+      "action": "End simulation",
+      "key": "Escape"
     }
   ],
   "pad": {
     "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "steer",
+    "mouse_stick": "right",
     "dpup": "Up",
     "dpdown": "Down",
     "dpleft": "Left",
     "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "righttrigger": "Delete",
+    "a": "Space",
+    "b": "Return",
+    "x": "Backspace",
+    "rightshoulder": "=",
+    "leftshoulder": "-",
+    "lefttrigger": "B",
+    "y": "L",
+    "leftstick": "F",
+    "rightstick": "C",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Baseline layout from the kind of game (mouse-flown or mouse-driven): the left stick steers through the mouse, RT and LT are the mouse buttons, X is Menu. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "For the simulations made with the toolkit, flown from the keyboard: the left stick or d-pad rolls and pitches (push to dive, pull to climb). RT fires the cannon, A the selected weapon, X picks a weapon, B a target. RB/LB throttle up and down, LT the air brakes, Y the landing gear, clicking the sticks drops flares (left) and chaff (right). Start pauses. Engine (E), rudder (< >), views (keypad) and Ctrl-K/M/J for keyboard, mouse or joystick flying are on the on-screen keyboard. Escape ends the simulation. The toolkit's design programs (!Shape, !World, !Cockpit) are desktop programs: use the right stick as the mouse.",
   "sources": [
+    {
+      "what": "Flight Sim Toolkit manual (Simis): Section 3, Aircraft Controls",
+      "url": "https://arcarc.nl/archive/Games/F/Flight%20Sim%20Toolkit/Flight%20Sim%20Toolkit%20-%20Manual%20%28%29%28%29.pdf"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -43,7 +134,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "flsimtkit"
@@ -54,5 +145,6 @@
       "title": "Flight Sim Toolkit"
     }
   },
-  "year": 1991
+  "year": 1991,
+  "publisher": "Simis"
 }

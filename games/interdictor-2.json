@@ -8,17 +8,153 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Fly: push to dive, pull to climb, left/right to roll",
+      "mouse": "Move"
+    },
+    {
+      "action": "More power",
+      "mouse": "Select"
+    },
+    {
+      "action": "Less power",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Fire the selected weapon",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Rudder left",
+      "key": "Left"
+    },
+    {
+      "action": "Rudder right",
+      "key": "Right"
+    },
+    {
+      "action": "Gun (cannon)",
+      "key": "G"
+    },
+    {
+      "action": "Sidewinder",
+      "key": "S"
+    },
+    {
+      "action": "Rockets",
+      "key": "R"
+    },
+    {
+      "action": "Flares",
+      "key": "F"
+    },
+    {
+      "action": "Chaff",
+      "key": "C"
+    },
+    {
+      "action": "Autostab on/off",
+      "key": "A"
+    },
+    {
+      "action": "Wheel brakes on/off",
+      "key": "B"
+    },
+    {
+      "action": "Air brake on/off",
+      "key": "D"
+    },
+    {
+      "action": "Engine on/off",
+      "key": "E"
+    },
+    {
+      "action": "Landing gear up/down",
+      "key": "L"
+    },
+    {
+      "action": "Increase / decrease throttle",
+      "key": "="
+    },
+    {
+      "action": "Decrease throttle",
+      "key": "-"
+    },
+    {
+      "action": "Mouse control power (low, normal, high)",
+      "key": "1"
+    },
+    {
+      "action": "Pitch trim up / down, reset",
+      "key": "Keypad +"
+    },
+    {
+      "action": "HUD on/off",
+      "key": "H"
+    },
+    {
+      "action": "Radar range",
+      "key": "\\"
+    },
+    {
+      "action": "Next waypoint",
+      "key": ";"
+    },
+    {
+      "action": "Left / right display mode",
+      "key": "["
+    },
+    {
+      "action": "Map page",
+      "key": "#"
+    },
+    {
+      "action": "Save state (map page)",
+      "key": "Copy"
+    },
+    {
+      "action": "Load state (map page)",
+      "key": "Home"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "machine": "a5000",
   "pad": {
-    "template": "mouse-steering"
+    "template": "mouse-steering",
+    "righttrigger": "Mouse Adjust",
+    "a": "Mouse Adjust",
+    "rightshoulder": "Mouse Select",
+    "leftshoulder": "Mouse Menu",
+    "b": "G",
+    "x": "S",
+    "y": "R",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "F",
+    "dpdown": "C",
+    "lefttrigger": "D",
+    "leftstick": "A",
+    "rightstick": "B",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet. The original disc is copy-protected: a plain .adf copy stops at the title screen. Use a .jfd or .apd copy, which keeps the protection, or a copy with the protection removed.",
+  "notes": "Flown with the mouse, which the game treats as the aircraft's joystick: the left stick flies (push to dive, pull to climb, left/right to roll) and springs back to the middle. RT or A fires, RB adds power and LB takes it off. B picks the gun, X sidewinders, Y rockets. The d-pad's left and right are the rudder, up drops flares, down chaff. LT is the air brake, clicking the left stick the autostab, the right stick the wheel brakes (release them before take-off). Start pauses. Gear (L), engine (E), trim (keypad + and -), the map (keypad #) and the rest are on the on-screen keyboard; Escape (quit) is on no button. Runs on the faster A5000 for a smoother picture. The original disc is copy-protected: a plain .adf copy stops at the title screen. Use a .jfd or .apd copy, which keeps the protection, or a copy with the protection removed.",
   "sources": [
+    {
+      "what": "Interdictor II manual (Clares): controls and control summary",
+      "url": "https://arcarc.nl/archive/Games/I/Interdictor%202/Interdictor%202%20-%20Manual.pdf"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -28,7 +164,7 @@
       "url": ""
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "protection": "colour-codes"
   },

@@ -15,8 +15,16 @@
   },
   "controls": [
     {
-      "action": "Build, pick tools and menus",
+      "action": "Pick tools and icons, build",
       "mouse": "Select"
+    },
+    {
+      "action": "The icon's other choice (nuclear plant, growth map); scroll at the window edge",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Menu"
     }
   ],
   "pad": {
@@ -26,8 +34,12 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "A mouse game: the left stick moves the pointer, A clicks, B is the right button.",
+  "notes": "A RISC OS desktop game played with the mouse: the left stick moves the pointer, A is Select (build, pick tools), B is Adjust (an icon's second choice, such as the nuclear rather than coal power plant; held near the edge of the city or map it scrolls), X is Menu. Pause and the speeds are in the game's own menu. F12 (the command line) is on no button.",
   "sources": [
+    {
+      "what": "Sim City manual (Krisalis, 1993)",
+      "url": "https://arcarc.nl/archive/Games/S/Sim%20City/Sim%20City%20-%20Manual%20%281993%29%28Krisalis%20Software%29.pdf"
+    },
     {
       "what": "Centre for Computing History: Archimedes version by Krisalis",
       "url": "https://www.computinghistory.org.uk/det/21494/Sim%20City%20-%20The%20City%20Simulator"
@@ -37,7 +49,7 @@
       "url": "https://pixelatedarcade.com/games/simcity/techspecs"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "simcity"

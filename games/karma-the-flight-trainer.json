@@ -8,23 +8,128 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Dive",
+      "key": "Up"
+    },
+    {
+      "action": "Climb",
+      "key": "Down"
+    },
+    {
+      "action": "Roll clockwise",
+      "key": "Left"
+    },
+    {
+      "action": "Roll anticlockwise",
+      "key": "Right"
+    },
+    {
+      "action": "Forward thrust",
+      "key": "PageUp"
+    },
+    {
+      "action": "Reverse thrust",
+      "key": "PageDown"
+    },
+    {
+      "action": "Thrust up",
+      "key": "Home"
+    },
+    {
+      "action": "Thrust down",
+      "key": "Copy"
+    },
+    {
+      "action": "Thrust left",
+      "key": "Backspace"
+    },
+    {
+      "action": "Thrust right",
+      "key": "Insert"
+    },
+    {
+      "action": "Restore the view of space",
+      "key": "Keypad Enter"
+    },
+    {
+      "action": "Root page",
+      "key": "F1"
+    },
+    {
+      "action": "Flight page",
+      "key": "F2"
+    },
+    {
+      "action": "Autopilot",
+      "key": "F3"
+    },
+    {
+      "action": "Charts",
+      "key": "F4"
+    },
+    {
+      "action": "Targets",
+      "key": "F5"
+    },
+    {
+      "action": "Mouse / keyboard flight",
+      "key": "`"
+    },
+    {
+      "action": "Pages, icons and targets",
+      "mouse": "Select"
+    },
+    {
+      "action": "Zoom the scanner (hold and move up/down)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Back to the desktop",
+      "key": "Escape"
+    }
+  ],
   "machine": "a5000",
   "pad": {
-    "template": "mouse-steering"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "righttrigger": "PageUp",
+    "lefttrigger": "PageDown",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "rightshoulder": "Home",
+    "leftshoulder": "Copy",
+    "y": "Keypad Enter",
+    "start": "F2",
+    "leftstick": "F1",
+    "rightstick": "F4"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Flown from the keyboard: the left stick or d-pad dives (up), climbs (down) and rolls (left/right). RT is forward thrust, LT reverse; RB and LB thrust up and down. The right stick moves the pointer for the ship's pages and icons: A is Select, B Adjust, X Menu (hold it and move to zoom the scanner). Y restores the view of space after the charts. Start is the flight page, clicking the left stick the root page, the right stick the charts. Sideways thrust (Backspace/Insert), the other pages (F3, F5, F9-F12) and ` (mouse flight) are on the on-screen keyboard. Escape (back to the desktop) is on no button. Uses the release note's key layout, which replaces the manual's.",
   "sources": [
+    {
+      "what": "Karma - The Flight Trainer manual (Periscope, 1991)",
+      "url": "https://arcarc.nl/archive/Games/K/Karma%20-%20The%20Flight%20Trainer/Karma%20-%20The%20Flight%20Trainer%20-%20Manual%20%281991%29%28Periscope%20Software%29.pdf"
+    },
+    {
+      "what": "Karma - The Flight Trainer release note (Periscope, 1991): up-to-date key layout",
+      "url": "https://arcarc.nl/archive/Games/K/Karma%20-%20The%20Flight%20Trainer/Karma%20-%20The%20Flight%20Trainer%20-%20Release%20Note%20%281991%29%28Periscope%20Software%29.pdf.pdf"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "karmaft"

@@ -13,12 +13,20 @@
   },
   "controls": [
     {
-      "action": "Move",
+      "action": "Move the player",
       "joystick": "Stick"
     },
     {
-      "action": "Fire",
+      "action": "Play a shot: hold Fire and push left (left bias), right (right bias), up (power) or down (drop)",
+      "joystick": "Fire + direction"
+    },
+    {
+      "action": "Serve: hold the direction (forward = power, back = lob) and press Fire",
       "joystick": "Fire"
+    },
+    {
+      "action": "Back to the competition screen (from the Club or Championship menus)",
+      "key": "Escape"
     }
   ],
   "pad": {
@@ -38,8 +46,12 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). This game reads the Krisalis JoyMod/RTFM module, which works with the RTFM interface (confirmed with James Pond). Not checked yet.",
+  "notes": "Played with the RTFM joystick interface: the d-pad or left stick moves your player. To hit the ball, hold A (fire) and push a direction: left or right for a bias shot, up for a power shot, down for a drop shot. To serve, hold forward (power) or back (lob) and press A. In the player settings a human player can be set to Easy (automatic shots, serves always good). The manual covers several computers and gives no Archimedes key list, so only the joystick controls are from it. Not checked on the Archimedes yet.",
   "sources": [
+    {
+      "what": "Jahangir Khan's World Championship Squash manual (Krisalis, 1991; covers several computers): how to play",
+      "url": "https://arcarc.nl/archive/Games/J/Jahangir%20Khan%20World%20Championship%20Squash/Jahangir%20Khan%20World%20Championship%20Squash%20-%20Manual%20%28%29%28Krisalis%29.pdf"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -53,7 +65,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80030,

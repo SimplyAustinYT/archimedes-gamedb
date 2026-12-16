@@ -8,7 +8,16 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick up a piece, then click the square to move to",
+      "mouse": "Select"
+    },
+    {
+      "action": "Game menu (new game, force move, save)",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -17,12 +26,16 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "A RISC OS desktop game played with the mouse: the left stick moves the pointer, A clicks a piece and then the square to move it to, X (Menu) over the board opens the game menu. The icons on the left undo, give hints, switch 2D/3D and choose which side the computer plays. Needs about 600K of memory. Holding Ctrl while starting it runs a demo mode.",
   "sources": [
+    {
+      "what": "Chess II manual (David Pilling, 1994)",
+      "url": "https://arcarc.nl/archive/Games/C/Chess/Chess%20II%20-%20Manual%20%281994%29%28David%20Pilling%29.pdf"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified"
+  "status": "from-manual"
 }
