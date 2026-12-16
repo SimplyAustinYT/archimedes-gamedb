@@ -6,9 +6,63 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left track forward",
+      "key": "H"
+    },
+    {
+      "action": "Left track reverse",
+      "key": "N"
+    },
+    {
+      "action": "Right track forward",
+      "key": "K"
+    },
+    {
+      "action": "Right track reverse",
+      "key": "M"
+    },
+    {
+      "action": "Turn the turret clockwise",
+      "key": "L"
+    },
+    {
+      "action": "Turn the turret anticlockwise",
+      "key": "G"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Title: play",
+      "key": "P"
+    },
+    {
+      "action": "Title: story",
+      "key": "I"
+    },
+    {
+      "action": "Title: change the keys",
+      "key": "K"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "H",
+    "dpdown": "N",
+    "dpleft": "G",
+    "dpright": "L",
+    "rightstickup": "K",
+    "rightstickdown": "M",
+    "rightstickleft": "G",
+    "rightstickright": "L",
+    "a": "Space",
+    "righttrigger": "Space",
+    "leftshoulder": "G",
+    "rightshoulder": "L",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
@@ -48,7 +102,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Driven like a real tank, one track on each stick: push the left stick up or down to drive the left track (H and N), and the right stick for the right track (K and M). Both up drives forwards; one up and one down spins on the spot. Left and right on either stick (or LB and RB) turn the turret, and A or RT fires. Start plays from the title screen. Keys can be changed with K on the title screen; these are the defaults.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Battle Tank",
@@ -65,9 +119,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Battle Tank's own Key Definitions screen (K on the title screen), read in Archimedes' Box"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80316,

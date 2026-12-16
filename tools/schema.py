@@ -57,6 +57,8 @@ def pad_problems(pad):
             p.append("unknown pad button '%s'" % k)
         elif not isinstance(v, str) or (v not in KEYS and v not in ACTIONS and v != "none"):
             p.append("unknown key or action %r for %s" % (v, k))
+        elif v.startswith("Joy ") and pad.get("mode", "keys") == "keys":
+            p.append("%s is %r, a joystick action, but the layout's mode is keys" % (k, v))
     return p
 
 

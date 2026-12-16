@@ -33,15 +33,15 @@
     }
   ],
   "pad": {
-    "mode": "keys",
+    "mode": "a3010",
     "mouse_stick": "none",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Return",
-    "righttrigger": "Return",
-    "b": "Right Shift",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "b": "Joy Fire 2",
     "start": "Return"
   },
   "match": {
@@ -88,8 +88,11 @@
       }
     ]
   },
-  "notes": "Played with the keys: the d-pad or left stick moves your player, A (or RT) is button 1 and B button 2; the cursor keys and A also work the menus. A second controller is player 2 (Q, A, Z, X, Space and 1). Escape (pause and quit) is on no button. The game also reads the A3010's joystick port and the mouse.",
+  "notes": "Played as a joystick on the A3010's joystick port, which is what the game expects: before each match it sets player 1 to \"Joy 1\", and with that setting it ignores the keyboard, so the coin toss never finishes. The d-pad or left stick is the joystick and works the menus too, A (or RT) is fire and B the second button. At the coin toss, left or right calls it and fire confirms; the winner then picks kick-off or ends with up or down and fire. To play with the keyboard instead, change \"Joy 1\" on the match screen to \"Key 1\" (' / Z X and Space) or \"Key 2\" (the cursor keys). A second controller is player 2 on the keyboard (Q, A, Z, X, Space and 1). Escape (pause and quit) is on no button.",
   "sources": [
+    {
+      "what": "Played through in Archimedes' Box: menus, coin toss and a match with the controller as the A3010 joystick; the game's own Device Setup screen (Keyboard 1: ' / Z X Space; Standard Acorn Joystick Driver)"
+    },
     {
       "what": "Empire Soccer '94 manual, from JASPP's full archive of the game (Material folder)",
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=293"
@@ -115,7 +118,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "empsoccr94"
@@ -138,5 +141,6 @@
   "category": "game",
   "aliases": [
     "Empire Soccer '94"
-  ]
+  ],
+  "machine": "a3010"
 }
