@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Stunt Drivers - 1.03 (2018)(AMCOG).iso",
+        "format": "iso",
+        "size": 37617664,
+        "crc32": "72056a94",
+        "sha1": "6b8f732be9fe81c8fd3da0fcca53b9361b3abaf9",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Stunt Drivers - 1.03 (2018)(AMCOG).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

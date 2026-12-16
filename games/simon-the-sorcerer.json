@@ -148,6 +148,16 @@
         "source": "MAME",
         "mame": "simonsor",
         "disc": 10
+      },
+      {
+        "name": "Simon The Sorcerer (1995)(Gamesware)).iso",
+        "format": "iso",
+        "size": 262471680,
+        "crc32": "a79cd492",
+        "sha1": "7d0b2117472738f0cc39de1429a7fc2079d70c19",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true
       }
     ]
   },
@@ -160,6 +170,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

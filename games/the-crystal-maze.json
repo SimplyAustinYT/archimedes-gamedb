@@ -57,6 +57,16 @@
         "source": "No-Intro",
         "disc": 1,
         "demo": true
+      },
+      {
+        "name": "Crystal Maze, The ()().iso",
+        "format": "iso",
+        "size": 6748160,
+        "crc32": "b2fb1cf3",
+        "sha1": "51cf57b4b085ebf7cbc9d58b8dfc1efa1478eaec",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true
       }
     ]
   },
@@ -81,6 +91,10 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "from-reference",

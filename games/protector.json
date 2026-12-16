@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Protector - 1.18 (2018)(AMCOG).iso",
+        "format": "iso",
+        "size": 39714816,
+        "crc32": "45a8456a",
+        "sha1": "e53b64cf6eaff39dd500982fd68f623012fe0562",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Protector - 1.18 (2018)(AMCOG).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

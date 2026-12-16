@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "TEK 1608 (2002)(Artex Software & R-Comp Interactive).iso",
+        "format": "iso",
+        "size": 38328320,
+        "crc32": "e170f3e9",
+        "sha1": "972df8bc7161ec5f1b6ba6c6637f3c9358a32aea",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: TEK 1608 (19xx) (Artex).zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

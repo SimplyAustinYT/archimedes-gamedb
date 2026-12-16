@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Star Mine - 1.00 (2019)(AMCOG).iso",
+        "format": "iso",
+        "size": 32178176,
+        "crc32": "9ef5e634",
+        "sha1": "83d6497a65edc1ab416a9d3a76b23ab7257e50c0",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Star Mine - 1.00 (2019)(AMCOG).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

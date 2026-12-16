@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Legends of Magic - 1.12 (2015)(AMCOG).iso",
+        "format": "iso",
+        "size": 24903680,
+        "crc32": "6e1766b0",
+        "sha1": "f3d0de3009fc122653a1416ec54f04dbd37f95fd",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Legends of Magic - 1.12 (2015)(AMCOG).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

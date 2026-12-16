@@ -12,12 +12,27 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Wizard Apprentice (1997)(Fantasia).iso",
+        "format": "iso",
+        "size": 190466048,
+        "crc32": "9c1a375f",
+        "sha1": "c9f7ef008b8f12ad80b0852d3dd5382e6bd34533",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true
+      }
+    ]
   },
   "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Wizard Apprentice (1997)(Fantasia).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
     }
   ],

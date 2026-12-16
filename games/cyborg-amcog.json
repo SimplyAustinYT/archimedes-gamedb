@@ -1,0 +1,44 @@
+{
+  "id": "cyborg-amcog",
+  "title": "Cyborg (AMCOG)",
+  "aliases": [
+    "Cyborg"
+  ],
+  "year": 2017,
+  "publisher": "AMCOG",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Cyborg - 2.20 (2017)(AMCOG).iso",
+        "format": "iso",
+        "size": 36241408,
+        "crc32": "fa2921c3",
+        "sha1": "779c53f17c55ca7cdeb4687a95fed258a4660172",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true
+      }
+    ]
+  },
+  "features": [
+    "cdrom"
+  ],
+  "notes": "AMCOG's 2017 game, not Alpine Software's 1993 Cyborg. It comes as a CD-ROM image, which Archimedes' Box can't play yet. Uses the standard layout until its own keys are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive: Cyborg - 2.20 (2017)(AMCOG).iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified"
+}
