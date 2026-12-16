@@ -42,20 +42,17 @@
     }
   ],
   "pad": {
-    "mode": "rtfm",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust",
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Right Ctrl",
+    "righttrigger": "Right Ctrl",
+    "start": "Right Ctrl",
     "leftshoulder": "F8",
-    "x": "Escape",
-    "start": "Joy Fire 1"
+    "x": "Escape"
   },
   "match": {
     "disc_apps": [],
@@ -105,8 +102,11 @@
       }
     ]
   },
-  "notes": "In a match the cursor keys move and Right Ctrl fires (passes and shoots); F8 pauses and Escape goes back to the management screens. Player 2 uses S, X, Z, C and the left Ctrl. Ctrl+Escape leaves the game, so it isn't on the pad. With an RTFM interface the d-pad or left stick moves and A fires; to switch the joystick on in the game click ? and set player 1 to Serial Port or RTFM. The game reads the Krisalis JoyMod/RTFM module. Controls from the game's own instructions; not played through yet.",
+  "notes": "Played with the keyboard, which is what the game reads unless you switch a joystick on in its ? screen: the d-pad or left stick is the cursor keys and A (or RT, or Start) is Right Ctrl, which picks things in the menus, starts the match from the team line-up screen and passes and shoots. LB is F8 (pause and restart) and X is Escape (back to the management screens). Player 2 uses S, X, Z, C and the left Ctrl. Ctrl+Escape leaves the game, so it isn't on the pad. The game also reads the Krisalis JoyMod/RTFM module if you set player 1 to Serial Port or RTFM in its ? screen.",
   "sources": [
+    {
+      "what": "Played through in Archimedes' Box with a controller: language, cup and management menus, the line-up screen and a match"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -131,7 +131,7 @@
       "what": "Manchester United Europe's instructions on the disc (version 2.1)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "manchutd"
