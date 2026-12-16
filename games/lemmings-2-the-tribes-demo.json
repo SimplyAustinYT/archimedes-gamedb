@@ -2,26 +2,44 @@
   "id": "lemmings-2-the-tribes-demo",
   "title": "Lemmings 2 - The Tribes Demo",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose skills and lemmings, the fan and the other icons",
+      "mouse": "Select"
+    },
+    {
+      "action": "Restart the level",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "none",
+    "leftshoulder": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Lemmings 2: The Tribes, with the full game's keys. A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Lemmings 2 - The Tribes Demo (FR) (1993)(Krisalis).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Same keys as the full game's entry (lemmings-2-the-tribes), whose layout came from its manual or reference",
+      "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/lemmings-2-the-tribes.json"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1993,
-  "publisher": "Krisalis"
+  "publisher": "Krisalis",
+  "requires": {
+    "ram_kb": 2048
+  }
 }

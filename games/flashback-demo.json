@@ -4,23 +4,93 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": []
+    "joystick": [
+      "acorn"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "A"
+    },
+    {
+      "action": "Right",
+      "key": "S"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Action: run, jump, pick up",
+      "key": "Shift"
+    },
+    {
+      "action": "Use: activate objects",
+      "key": "Return"
+    },
+    {
+      "action": "Draw and holster the gun",
+      "key": "Space"
+    },
+    {
+      "action": "Inventory",
+      "key": "Tab"
+    },
+    {
+      "action": "Options screen",
+      "key": "Escape"
+    },
+    {
+      "action": "Cut-scene settings",
+      "key": "F1"
+    },
+    {
+      "action": "Sound effects volume",
+      "key": "F5"
+    },
+    {
+      "action": "Music volume",
+      "key": "F7"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "A",
+    "dpright": "S",
+    "a": "Shift",
+    "b": "Return",
+    "x": "Space",
+    "y": "Tab",
+    "righttrigger": "Shift",
+    "rightshoulder": "Space",
+    "start": "Escape"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Flashback, with the full game's keys. Keyboard controls from the data card, so it works on any machine. The d-pad or left stick moves Conrad and the cursor in menus. A (or RT) is Action: run, jump and pick up, held with a direction. B is Use, X (or RB) draws and holsters the gun, Y opens the inventory. Start opens the game's options screen (Escape here only opens options). On low-density discs the game comes on 5 discs. It needs about 720K of free memory.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Flashback Demo 1.00 ()(Krisalis).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Same keys as the full game's entry (flashback), whose layout came from its manual or reference",
+      "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/flashback.json"
     }
   ],
-  "status": "unverified",
-  "publisher": "Krisalis"
+  "status": "from-reference",
+  "publisher": "Krisalis",
+  "requires": {
+    "protection": "manual"
+  }
 }

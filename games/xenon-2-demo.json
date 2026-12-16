@@ -4,23 +4,66 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": []
+    "joystick": [
+      "serial_port"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Fire (and buy in the shop)",
+      "key": "Return"
+    },
+    {
+      "action": "Pause on/off",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "Return",
+    "righttrigger": "Return",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Xenon 2: Megablast, with the full game's keys. Hold A (or RT) to fire. In the shop, move with the d-pad and press A to choose; press A twice to buy. The game also supports the Vertical Twist (Serial Port) joystick interface: switch under Controller settings if you prefer.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Xenon 2 Demo (FR) ()(Eclipse).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Same keys as the full game's entry (xenon-2-megablast), whose layout came from its manual or reference",
+      "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/xenon-2-megablast.json"
     }
   ],
-  "status": "unverified",
-  "publisher": "Eclipse"
+  "status": "from-reference",
+  "publisher": "Eclipse",
+  "requires": {
+    "drives": 2
+  }
 }

@@ -3,25 +3,44 @@
   "title": "Dune II Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose units, buildings and orders",
+      "mouse": "Select"
+    },
+    {
+      "action": "Choose the monitor type (icon bar menu)",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Dune II, with the full game's keys. Comes on 8 discs, and installing to the hard disc is highly recommended: run !INSTALL, drag the DUNE II icon into the hard disc folder and click INSTALL. Before playing, click X (the middle button, Menu) on the Dune II icon on the icon bar and choose the monitor type, then A (Select) on the icon to start. Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. Needs 4MB, so it runs on the A5000.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Dune II Demo (FR) 1.06 (1995)(Eclipse & Virgin & Westwood studios).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Same keys as the full game's entry (dune-ii), whose layout came from its manual or reference",
+      "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/dune-ii.json"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1995,
-  "publisher": "Eclipse & Virgin & Westwood studios"
+  "publisher": "Eclipse & Virgin & Westwood studios",
+  "requires": {
+    "protection": "manual",
+    "monitor": "vga"
+  },
+  "machine": "a5000"
 }

@@ -3,25 +3,78 @@
   "title": "Star Fighter 3000 Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Roll left",
+      "key": "Z",
+      "mouse": "Move left"
+    },
+    {
+      "action": "Roll right",
+      "key": "X",
+      "mouse": "Move right"
+    },
+    {
+      "action": "Dive",
+      "key": "'",
+      "mouse": "Move up"
+    },
+    {
+      "action": "Climb",
+      "key": "/",
+      "mouse": "Move down"
+    },
+    {
+      "action": "Fire selected weapon",
+      "key": "Return",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Thrust",
+      "key": "Space",
+      "mouse": "Select"
+    },
+    {
+      "action": "Play a mission / leave it (title and pilot screens)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Space",
+    "b": "Return",
+    "start": "Escape",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Star Fighter 3000, with the full game's keys. Start plays a mission from the title and pilot screens (the game says \"press Escape to play mission\") and leaves one; A toggles the demonstrations there. Up on the pad dives and down climbs, like an aircraft stick. The game can also be flown with the mouse (choose Mouse under Control in the game's menu); the right stick then flies. In release 1 the key redefinition prompts for Climb and Dive are the wrong way round (fixed in release 2). Needs 1344K free for itself (it says \"Application needs at least 1344K to start up\" on a 2MB machine once the desktop is loaded), so it gets the 4MB A5000.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Star Fighter 3000 Demo (FR) 1.00 (1994)(Fednet).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Same keys as the full game's entry (star-fighter-3000), whose layout came from its testing",
+      "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/star-fighter-3000.json"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1994,
-  "publisher": "Fednet"
+  "publisher": "Fednet",
+  "requires": {
+    "ram_kb": 2048
+  },
+  "machine": "a5000"
 }

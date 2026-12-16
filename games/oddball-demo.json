@@ -3,25 +3,69 @@
   "title": "Oddball Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the bat",
+      "mouse": "Move"
+    },
+    {
+      "action": "Use the highlighted goody",
+      "mouse": "Select"
+    },
+    {
+      "action": "Choose a goody",
+      "mouse": "Menu (middle button)"
+    },
+    {
+      "action": "Game menu",
+      "key": "Right"
+    },
+    {
+      "action": "Menus: move, choose",
+      "key": "Up/Down, Right; or a number key"
+    },
+    {
+      "action": "Save: confirm / cancel",
+      "key": "Return / Escape or Left"
+    },
+    {
+      "action": "Menu shortcuts in play (2 then Return quick-saves, 4 options)",
+      "key": "1-9"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "righttrigger": "Mouse Select",
+    "a": "Mouse Select",
+    "lefttrigger": "Mouse Menu",
+    "x": "Mouse Menu",
+    "start": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "b": "Return"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Oddball, with the full game's keys. Starts straight into the game (no icon bar click). The left stick moves the bat. Goodies: LT or X steps through them (the middle mouse button), RT or A uses the highlighted one (the left button). Start opens the game menu (right arrow); the d-pad moves through menus, right chooses, B is Return.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Oddball Demo (FR) 1.02 (1995)(Digital Psychosis).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Same keys as the full game's entry (oddball), whose layout came from its manual or reference",
+      "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/oddball.json"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1995,
   "publisher": "Digital Psychosis"
 }
