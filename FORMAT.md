@@ -170,8 +170,10 @@ stick is the mouse and springs back). The built database has full pads.
 **Expansion card:** `"card": "pccard"` fits one of Arculator's expansion
 cards (podules) when the game starts: `pccard` (Aleph One PC card), `aka10`
 (Acorn I/O podule), `morley_uap`, `aka12`, `aka16`, `midimax`, `lark`,
-`ultimatecdrom`, `aka31`, `oak_scsi`, `aeh50`, `aeh54`, `aka05`,
-`designit_e200`. Almost every game needs none. Players can change it.
+`ultimatecdrom`, `aka31`, `aka32`, `oak_scsi`, `aeh50`, `aeh54`, `aka05`,
+`e200` (each card's own name, as Arculator knows it). Almost every game
+needs none. Players can change it. A CD-ROM image always gets a CD-ROM
+card (`aka32`, `oak_scsi` or `ultimatecdrom`, whichever is installed).
 
 **Module area:** `"rma_kb": 256` reserves that much module area (RMA)
 before the game starts. Games that run outside the desktop own all free
