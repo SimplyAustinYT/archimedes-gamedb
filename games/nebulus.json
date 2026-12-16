@@ -18,17 +18,22 @@
     {
       "action": "Fire",
       "joystick": "Fire"
+    },
+    {
+      "action": "Start a game (title screen)",
+      "key": "Space"
     }
   ],
   "pad": {
-    "mode": "rtfm",
+    "mode": "a3010",
     "mouse_stick": "none",
     "dpup": "Joy Up",
     "dpdown": "Joy Down",
     "dpleft": "Joy Left",
     "dpright": "Joy Right",
     "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1"
+    "righttrigger": "Joy Fire 1",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -78,8 +83,11 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick: Nebulus loads its own RTFM joystick driver when it starts. The d-pad or left stick moves Pogo, A or RT fires.",
+  "notes": "Played with the A3010's joystick port, the Acorn joystick interface the game reads (it never reads the RTFM interface): the d-pad or left stick moves Pogo, up goes through doors and into lifts, and A or RT fires. Start (Space) begins a game from the title screen; F1/F2 there pick one or two players and F7 redefines the keys.",
   "sources": [
+    {
+      "what": "Checked in Archimedes' Box: the game reads the A3010 joystick port during play (and never the RTFM interface)"
+    },
     {
       "what": "The game's !Run on the disc loads the RTFM joystick module (The Archimedes Archive)",
       "url": "https://arcarc.nl/archive/Games/N/Nebulus/"
@@ -95,9 +103,13 @@
     {
       "what": "No-Intro (2023-10-29) and TOSEC (2021) Archimedes disc lists: disc image checksums",
       "url": "https://github.com/videogame-archive/dat-catalog"
+    },
+    {
+      "what": "JASPP: Joystick Support (the interfaces each game reads)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "nebulus"
@@ -108,5 +120,6 @@
       "title": "Nebulus"
     }
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a3010"
 }
