@@ -41,22 +41,17 @@
     }
   ],
   "pad": {
-    "mode": "keys",
+    "mode": "rtfm",
     "mouse_stick": "right",
-    "dpleft": "Z",
-    "dpright": "X",
-    "dpup": "'",
-    "dpdown": "/",
-    "righttrigger": "'",
-    "lefttrigger": "/",
-    "a": "'",
-    "b": "/",
-    "x": "Return",
-    "y": "Space",
-    "rightshoulder": "Return",
-    "leftshoulder": "Space",
-    "start": "Return",
-    "rightstick": "Mouse Select"
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "b": "Joy Fire 2",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [
@@ -64,7 +59,7 @@
     ],
     "dumps": []
   },
-  "notes": "Driven with the keys: the d-pad or left stick steers, RT (or A) accelerates, LT (or B) brakes. X or RB fires the nitrous oxide, Y or LB the megaboost. The menus use the mouse: the right stick moves the pointer and clicking it is the left button. A second controller plays player 2 in split screen (A, Z, X, C, V and Space). The game also reads the Acorn (A3010) and RTFM joysticks and the mouse, but the megaboost always needs the keyboard. Starts !Sr2000 from the disc (the disc also holds Drivers and Recorder folders).",
+  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Starts !Sr2000 from the disc (the disc also holds Drivers and Recorder folders).",
   "sources": [
     {
       "what": "Stunt Racer 2000 manual, from JASPP's full archive of the game (Material folder)",
@@ -83,7 +78,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "from-manual",
+  "status": "unverified",
   "boot": {
     "run": "!Sr2000"
   },
@@ -97,16 +92,5 @@
       "id": 80433,
       "title": "Stunt Racer 2000"
     }
-  },
-  "pad2": {
-    "righttrigger": "A",
-    "a": "A",
-    "lefttrigger": "Z",
-    "b": "Z",
-    "dpleft": "X",
-    "dpright": "C",
-    "x": "V",
-    "rightshoulder": "V",
-    "y": "Space"
   }
 }
