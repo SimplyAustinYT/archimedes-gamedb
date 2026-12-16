@@ -1,0 +1,36 @@
+{
+  "id": "top-model-version-2",
+  "title": "Top Model version 2",
+  "category": "application",
+  "aliases": [
+    "Top Model"
+  ],
+  "publisher": "Sincronia",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A 3D modelling program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Top Model version 2",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80491"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80491,
+      "title": "Top Model version 2"
+    }
+  }
+}

@@ -75,7 +75,20 @@
         "sha1": "38590ffdbcaea9dc5fcac7b88eecfb675da16704",
         "source": "MAME",
         "mame": "cataclys",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Cataclysm (1991)(Fourth Dimension, The)(GB)(Disk 1 of 2)",
+          "MAME": "Cataclysm (cataclys)",
+          "No-Intro": "Cataclysm (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cataclysm: Cataclysm (1991)(Fourth Dimension)(Disk 2 of 2).adf",
@@ -85,7 +98,20 @@
         "sha1": "73ff11bd4279ba7505ff99b3a3f454e748ae8081",
         "source": "MAME",
         "mame": "cataclys",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Cataclysm (1991)(Fourth Dimension, The)(GB)(Disk 2 of 2)",
+          "MAME": "Cataclysm (cataclys)",
+          "No-Intro": "Cataclysm (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -113,5 +139,6 @@
       "id": 73775,
       "title": "Cataclysm"
     }
-  }
+  },
+  "category": "game"
 }

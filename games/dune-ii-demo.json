@@ -32,7 +32,13 @@
         "crc32": "63c8aa2a",
         "sha1": "ea22e2deb2e999455a077d264728a8ebaa69f195",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -54,5 +60,6 @@
     "protection": "manual",
     "monitor": "vga"
   },
-  "machine": "a5000"
+  "machine": "a5000",
+  "category": "game-demo"
 }

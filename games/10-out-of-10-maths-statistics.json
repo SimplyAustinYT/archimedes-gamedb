@@ -1,0 +1,71 @@
+{
+  "id": "10-out-of-10-maths-statistics",
+  "title": "10 out of 10: Maths: Statistics",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Maths - Statistics: 10 out of 10 - maths - statistics (disk 1) (1993).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "074816d6",
+        "sha1": "38c25831ed9dc5ddf99761a2a6013fca630d50e2",
+        "source": "MAME",
+        "mame": "mathstat",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Maths - Statistics (mathstat)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "10 out of 10 - Maths - Statistics: 10 out of 10 - maths - statistics (disk 2) (1993).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "935346d3",
+        "sha1": "c80f98ef7385924a3b0ad070de05a21afd86f970",
+        "source": "MAME",
+        "mame": "mathstat",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Maths - Statistics (mathstat)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "mathstat"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "creepy-crawlies",
+  "title": "Creepy Crawlies",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Creepy Crawlies (UK).cue",
+        "format": "cue",
+        "size": 109,
+        "crc32": "6b5ef68e",
+        "sha1": "dc47894fda46193c729a1f13c6d0f0a46257a7f8",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Creepy Crawlies (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Creepy Crawlies (UK).bin",
+        "format": "bin",
+        "size": 425977776,
+        "crc32": "2447868e",
+        "sha1": "8785d927f127718a2700c3b64d10fd42ac3620bd",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Creepy Crawlies (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -20,7 +20,18 @@
         "crc32": "8f4e2c99",
         "sha1": "8111458e823b41fbc5545fff8d547df028d3a679",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Plague Planet v2.1 (1988)(Alpine Software)(GB)[F1041001]",
+          "No-Intro": "Plague Planet (United Kingdom) (v2.1)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -37,5 +48,6 @@
   ],
   "status": "unverified",
   "year": 1988,
-  "publisher": "Philip Hawthorne & Alpine Software"
+  "publisher": "Philip Hawthorne & Alpine Software",
+  "category": "game"
 }

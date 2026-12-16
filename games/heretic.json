@@ -21,7 +21,12 @@
         "size": 7048146,
         "crc32": "b80077e4",
         "sha1": "e931e0381d8520217e34203b0c82f578fcc5ea5d",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Installation disc: Heretic - Shadow of the Serpent Riders (1999)(R-Comp Interactive)(GB)[Acorn Installation Disc].adf",
@@ -29,7 +34,16 @@
         "size": 1638400,
         "crc32": "a25a56c8",
         "sha1": "e586a1b74c8e0646f09d0b59dee76dc940653f8c",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Heretic - Shadow of the Serpent Riders (1999)(R-Comp Interactive)(GB)[Acorn Installation Disc]"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Installation disc: Heretic - Shadow of the Serpent Riders (1999)(R-Comp Interactive)(GB)[Acorn Installation Disc].scp",
@@ -37,7 +51,16 @@
         "size": 132365648,
         "crc32": "8f66e33e",
         "sha1": "fd7d78d7f432580c0720b22f7ba1beb16bdfbba7",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Heretic - Shadow of the Serpent Riders (1999)(R-Comp Interactive)(GB)[Acorn Installation Disc]"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -57,5 +80,6 @@
   "publisher": "R-Comp Interactive",
   "requires": {
     "cpu": "risc-pc"
-  }
+  },
+  "category": "game"
 }

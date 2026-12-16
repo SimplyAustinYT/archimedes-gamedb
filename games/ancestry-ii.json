@@ -1,0 +1,52 @@
+{
+  "id": "ancestry-ii",
+  "title": "Ancestry II",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Minerva",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Ancestry II: Ancestry 2(1994)(Minerva).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8ec714fe",
+        "sha1": "8a6d280a1dace3f751c47b45ecd2c6b636380d96",
+        "source": "MAME",
+        "mame": "ancesty2",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Ancestry II (ancesty2)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "ancesty2"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "archimedes-world-april-1993",
+  "title": "Archimedes World April 1993",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1993,
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Archimedes World April 1993: AW_Apr93.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4bd1f3fd",
+        "sha1": "adb69f5be4f4a5aad01ab29efda9159a70cb982c",
+        "source": "MAME",
+        "mame": "aw_apr93",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Archimedes World April 1993 (aw_apr93)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "aw_apr93"
+    ]
+  }
+}

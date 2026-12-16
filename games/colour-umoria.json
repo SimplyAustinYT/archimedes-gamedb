@@ -62,7 +62,20 @@
         "sha1": "02a562035c181025f71e4093a87b4db3a38a9941",
         "source": "MAME",
         "mame": "colourum",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Colour UMoria v5.4.0 (1992-02-13)(Poor, Edouard)(NZ)",
+          "MAME": "Colour UMoria (v5.4.0) (colourum)",
+          "No-Intro": "Colour Umoria (Europe) (v5.4.0)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -90,5 +103,6 @@
   },
   "aliases": [
     "Umoria"
-  ]
+  ],
+  "category": "game"
 }

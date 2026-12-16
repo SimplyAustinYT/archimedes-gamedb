@@ -20,7 +20,12 @@
         "crc32": "abea8d2d",
         "sha1": "04ef627bb3af120cda1cb4c7ccf2ca70b66adbe8",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -49,5 +54,6 @@
   "publisher": "Superior Software",
   "requires": {
     "riscos": "2+"
-  }
+  },
+  "category": "game"
 }

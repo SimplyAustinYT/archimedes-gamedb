@@ -21,7 +21,12 @@
         "size": 445029,
         "crc32": "3e75cb86",
         "sha1": "4358be28f6b776b81ba81838c718abca708732dc",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -37,5 +42,6 @@
   "publisher": "Ben Harrison & Kevin Bracey et al",
   "aliases": [
     "Angband"
-  ]
+  ],
+  "category": "game"
 }

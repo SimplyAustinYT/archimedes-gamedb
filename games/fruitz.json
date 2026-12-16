@@ -21,7 +21,20 @@
         "sha1": "386af18d06bdd1c8cecfc34a94c241c3c1ee9907",
         "source": "MAME",
         "mame": "fruitz",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Fruitz (19xx)(Digital Fantasy)",
+          "MAME": "Fruitz (fruitz)",
+          "No-Intro": "Fruitz (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -48,5 +61,6 @@
     }
   },
   "publisher": "Digital Fantasy",
-  "year": 1997
+  "year": 1997,
+  "category": "game"
 }

@@ -48,7 +48,20 @@
         "sha1": "464fb68a465711658bc9b649e39936421598eb32",
         "source": "MAME",
         "mame": "asylum",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Asylum (19xx)(Digital Psychosis)(Disk 1 of 2)",
+          "MAME": "Asylum (asylum)",
+          "No-Intro": "Asylum (Europe) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Asylum: asylum (19xx)(digital psychosis)(disk 2 of 2).adf",
@@ -58,7 +71,20 @@
         "sha1": "20a5a97df606f17c4d94e43f5c93162639db2a2e",
         "source": "MAME",
         "mame": "asylum",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Asylum (19xx)(Digital Psychosis)(Disk 2 of 2)",
+          "MAME": "Asylum (asylum)",
+          "No-Intro": "Asylum (Europe) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -86,5 +112,6 @@
       "id": 80632,
       "title": "Asylum"
     }
-  }
+  },
+  "category": "game"
 }

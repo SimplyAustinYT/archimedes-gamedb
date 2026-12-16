@@ -1,0 +1,44 @@
+{
+  "id": "aun-level-4-fileserver-release-2",
+  "title": "AUN: Level 4 Fileserver Release 2",
+  "category": "utility",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "AUN - Level 4 Fileserver Release 2 (19xx)(-)(AUN Software Disc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f429d4be",
+        "sha1": "546d7f32d16095ecdd01afc001cbc10b661c48aa",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "AUN - Level 4 Fileserver Release 2 (19xx)(-)(AUN Software Disc)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

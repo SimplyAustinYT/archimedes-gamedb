@@ -83,7 +83,16 @@
         "sha1": "f5e678903a8fd0ce6a86ff2fb54d4d97ef190f2b",
         "source": "MAME",
         "mame": "carnagei",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Carnage Inc. (carnagei)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Carnage Inc.: Carnage Inc (19xx)(Fourth Dimension)(Disc 2 of 3).adf",
@@ -93,7 +102,16 @@
         "sha1": "0744d234ec63c807642a3d6afeceb274b11789d1",
         "source": "MAME",
         "mame": "carnagei",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Carnage Inc. (carnagei)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Carnage Inc.: Carnage Inc (19xx)(Fourth Dimension)(Disc 3 of 3).adf",
@@ -103,7 +121,16 @@
         "sha1": "2cff99237837e2291b845eb63977362ad9b4f040",
         "source": "MAME",
         "mame": "carnagei",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Carnage Inc. (carnagei)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -134,5 +161,6 @@
     }
   },
   "publisher": "Fourth Dimension",
-  "year": 1993
+  "year": 1993,
+  "category": "game"
 }

@@ -1,6 +1,6 @@
 {
   "id": "manchester-united-the-official-computer-game",
-  "title": "Manchester United - The Official Computer Game",
+  "title": "Manchester United: The Official Computer Game",
   "year": 1990,
   "publisher": "Krisalis Software",
   "input": {
@@ -43,7 +43,18 @@
         "crc32": "be1484d0",
         "sha1": "ff9e8a87768787e43a8629f67652b5cbc36077a4",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Manchester United (1990)(Krisalis Software)(GB)(Disk 1 of 2)[F1024201]",
+          "No-Intro": "Manchester United (United Kingdom) (Disk 1) (F1024201)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Manchester United (United Kingdom) (v2.01) (Disk 2).jfd",
@@ -52,7 +63,18 @@
         "crc32": "1e8f99df",
         "sha1": "4cb9018e0b7691f7f9d4cd9db7115ead5dfbefdc",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Manchester United (1990)(Krisalis Software)(GB)(Disk 2 of 2)[F1024202]",
+          "No-Intro": "Manchester United (United Kingdom) (Disk 2) (F1024202)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -83,6 +105,8 @@
     }
   },
   "aliases": [
-    "Manchester United"
-  ]
+    "Manchester United",
+    "Manchester United - The Official Computer Game"
+  ],
+  "category": "game"
 }

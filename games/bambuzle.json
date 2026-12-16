@@ -21,7 +21,19 @@
         "sha1": "829a018623c88d237c43c5ea83e68dd87f9e5071",
         "source": "No-Intro",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Bambuzle (demo-playable) (1992)(Arxe Systems)(GB)",
+          "No-Intro": "Bambuzle (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -51,5 +63,6 @@
   "year": 1991,
   "requires": {
     "riscos": "2"
-  }
+  },
+  "category": "game"
 }

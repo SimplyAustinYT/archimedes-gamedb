@@ -22,7 +22,34 @@
         "crc32": "cc8ce67e",
         "sha1": "be5ae61dc865c4c7bece838a960ad73954946b38",
         "source": "Redump",
-        "cdrom": true
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "!ogic Mania (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "!ogic Mania (UK).cue",
+        "format": "cue",
+        "size": 82,
+        "crc32": "576c183a",
+        "sha1": "d3d75ac49b691d7617cb682e3c2a4141f8507339",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "!ogic Mania (UK)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -33,5 +60,9 @@
       "url": "http://redump.org/discs/system/arch/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

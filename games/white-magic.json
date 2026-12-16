@@ -21,7 +21,20 @@
         "sha1": "f90701252647f770f63882dabd61823fc7c59635",
         "source": "MAME",
         "mame": "whitemag",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "White Magic (1989)(Fourth Dimension, The)(GB)",
+          "MAME": "White Magic (whitemag)",
+          "No-Intro": "White Magic (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -48,5 +61,6 @@
     }
   },
   "publisher": "Fourth Dimension",
-  "year": 1989
+  "year": 1989,
+  "category": "game"
 }

@@ -1,0 +1,52 @@
+{
+  "id": "1st-word-plus-release-2",
+  "title": "1st Word Plus (Release 2)",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "1st Word Plus (Release 2): 1stWordPlus (Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "13ed6a6f",
+        "sha1": "615e540dd4586bf633cad597a6e9b09c4011cc40",
+        "source": "MAME",
+        "mame": "1stwordp",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "1st Word Plus (Release 2) (1stwordp)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "1stwordp"
+    ]
+  }
+}

@@ -24,7 +24,16 @@
         "sha1": "48eb438d99480814258cfbcfae4b7bf52c6b0dbe",
         "source": "MAME",
         "mame": "wcleaderb",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "World Class Leaderboard (wcleaderb)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -49,5 +58,6 @@
       "id": 422862,
       "title": "World Class Leader Board"
     }
-  }
+  },
+  "category": "game"
 }

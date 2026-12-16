@@ -1,6 +1,6 @@
 {
   "id": "startrader",
-  "title": "StarTrader",
+  "title": "Startrader",
   "year": 1988,
   "publisher": "Gem Electronics",
   "input": {
@@ -25,7 +25,16 @@
         "source": "MAME",
         "mame": "startrdr",
         "disc": 1,
-        "status": "baddump"
+        "status": "baddump",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "StarTrader (startrdr)"
+        },
+        "flags": [
+          "bad"
+        ]
       }
     ]
   },
@@ -54,5 +63,9 @@
       "id": 80430,
       "title": "Startrader"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "StarTrader"
+  ]
 }

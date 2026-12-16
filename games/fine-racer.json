@@ -67,7 +67,18 @@
         "crc32": "146e4da9",
         "sha1": "515ed18e46067e6a3b3750ad08e81efc1977265c",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Fine Racer (1991)(Eterna)(FR)(en)[F1015301]",
+          "No-Intro": "Fine Racer (France) (F1015301)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Fine Racer ()().adf",
@@ -76,7 +87,12 @@
         "crc32": "3360f1ff",
         "sha1": "93b67127286d861e4df31cac27e78e623a1e852f",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -116,5 +132,6 @@
       "id": 79803,
       "title": "Fine Racer"
     }
-  }
+  },
+  "category": "game"
 }

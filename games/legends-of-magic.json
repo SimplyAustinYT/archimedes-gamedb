@@ -21,7 +21,12 @@
         "sha1": "f3d0de3009fc122653a1416ec54f04dbd37f95fd",
         "source": "The Archimedes Archive",
         "disc": 1,
-        "cdrom": true
+        "cdrom": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -38,5 +43,6 @@
   ],
   "status": "unverified",
   "year": 2015,
-  "publisher": "AMCOG"
+  "publisher": "AMCOG",
+  "category": "game"
 }

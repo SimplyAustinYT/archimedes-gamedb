@@ -20,7 +20,13 @@
         "crc32": "c78b98de",
         "sha1": "c4954b7cfbdd82f3dc6db2f40fbd07dc5f5e8c37",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +39,6 @@
   ],
   "status": "unverified",
   "year": 1998,
-  "publisher": "Fantasia"
+  "publisher": "Fantasia",
+  "category": "game-demo"
 }

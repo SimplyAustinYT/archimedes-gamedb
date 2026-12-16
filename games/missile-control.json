@@ -23,7 +23,18 @@
         "crc32": "8acc6759",
         "sha1": "3a6094a6c90a302076eae1cc2b159aac650437a7",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Missile Control (1988)(Minerva)(GB)[F1025301]",
+          "No-Intro": "Missile Control (United Kingdom) (F1025301)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -51,5 +62,6 @@
       "id": 80078,
       "title": "Missile Control"
     }
-  }
+  },
+  "category": "game"
 }

@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-dinosaurs",
+  "title": "10 out of 10: Dinosaurs",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Dinosaurs: 10 out of 10 - dinosaurs (1993).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "440a6294",
+        "sha1": "b4894f321bbc2bdfddc727207f150b5847f4e046",
+        "source": "MAME",
+        "mame": "dinosaur",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Dinosaurs (dinosaur)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "dinosaur"
+    ]
+  }
+}

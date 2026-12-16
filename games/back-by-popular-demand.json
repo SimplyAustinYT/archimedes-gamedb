@@ -21,7 +21,16 @@
         "size": 1215660,
         "crc32": "31c3aba0",
         "sha1": "a47076b407067fa341744e1a1ddbcc20d6f41e15",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Back by Popular Demand (2020-06-20)(Bitshifters - Torment)(MIT)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +41,6 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "demo"
 }

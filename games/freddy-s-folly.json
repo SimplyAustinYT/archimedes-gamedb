@@ -21,7 +21,16 @@
         "sha1": "63ed769df8b83ee4b97ab05a3121bdf8966c2d68",
         "source": "MAME",
         "mame": "fredfolly",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Freddy's Folly (fredfolly)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Freddy's Folly (United Kingdom).jfd",
@@ -30,7 +39,18 @@
         "crc32": "20ab018a",
         "sha1": "c51a42f511a710c4d20c2398eaffb5bae8dc9c78",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Freddy's Folly (1988)(Minerva)[F1016701]",
+          "No-Intro": "Freddy's Folly (Europe) (F1016701)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -61,5 +81,6 @@
     }
   },
   "publisher": "Minerva",
-  "year": 1988
+  "year": 1988,
+  "category": "game"
 }

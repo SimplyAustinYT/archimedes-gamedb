@@ -1,0 +1,71 @@
+{
+  "id": "proartisan",
+  "title": "ProArtisan",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Clares Micro Supplies",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ProArtisan: ProArtisan(1988)(Clares).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "436eff15",
+        "sha1": "28f266e675baef1d55084ccb48d943b6a0d64d23",
+        "source": "MAME",
+        "mame": "partisan",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ProArtisan (partisan)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ProArtisan: ProArtisan Resource Disc(1988)(Clares).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9c754d23",
+        "sha1": "b5371dd0b5ee9eea8fe0b731d2e5716bd5c1d2ce",
+        "source": "MAME",
+        "mame": "partisan",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ProArtisan (partisan)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "partisan"
+    ]
+  }
+}

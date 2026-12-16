@@ -21,7 +21,16 @@
         "sha1": "b212e07cfbe6a5f3f17748be9a4fc473aed86574",
         "source": "MAME",
         "mame": "bughunt2",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Bug Hunter in Space (bughunt2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Bug Hunter in Space (United Kingdom) (v1.10).jfd",
@@ -30,7 +39,18 @@
         "crc32": "6398832f",
         "sha1": "62e2174ef45fe59e281bcf834c0dd77ebbd142b5",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Bug Hunter in Space (1990)(Minerva)(GB)[F1006001]",
+          "No-Intro": "Bug Hunter in Space (United Kingdom) (F1006001)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -61,5 +81,6 @@
     }
   },
   "publisher": "Minerva",
-  "year": 1990
+  "year": 1990,
+  "category": "game"
 }

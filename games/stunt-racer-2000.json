@@ -66,7 +66,16 @@
         "sha1": "46416a6dbf8c129a3ba198e9af74eae874cfc13f",
         "source": "MAME",
         "mame": "stuntr2k",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Stunt Racer 2000 (stuntr2k)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Stunt Racer 2000: Stunt Racer 2000 (1993) (The Fourth Dimension) (Disk 2 of 2).adf",
@@ -76,7 +85,16 @@
         "sha1": "f346798a42b348790604b37d4273c3b6ffcc0bf2",
         "source": "MAME",
         "mame": "stuntr2k",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Stunt Racer 2000 (stuntr2k)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Stunt Racer 2000 - Extra Tracks: Stunt Racer 2000 - Extra Tracks (1994) (The Fourth Dimension).apd",
@@ -86,7 +104,16 @@
         "sha1": "d21917545a1713b7652572638c6e7ef2d76da2fd",
         "source": "MAME",
         "mame": "stuntr2kx",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Stunt Racer 2000 - Extra Tracks (stuntr2kx)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Stunt Racer (19xx)(-)(Disk 2 of 2).adf",
@@ -95,7 +122,16 @@
         "crc32": "5434dea2",
         "sha1": "e72e65babcd3db339fea0391aa6cad3c70ee2f60",
         "source": "TOSEC",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Stunt Racer (19xx)(-)(Disk 2 of 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Stunt Racer 2000 (1994)(Fourth Dimension)(RPC compatible).adf",
@@ -104,7 +140,12 @@
         "crc32": "f1684e8f",
         "sha1": "6ff4a7b46161a55fd86ec6684994737673422383",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -156,5 +197,6 @@
   },
   "aliases": [
     "Stunt Racer"
-  ]
+  ],
+  "category": "game"
 }

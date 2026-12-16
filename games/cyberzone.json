@@ -1,6 +1,6 @@
 {
   "id": "cyberzone",
-  "title": "CyberZone",
+  "title": "Cyber Zone",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -21,7 +21,16 @@
         "sha1": "fac09467abbdfc541634f5881f2474206cb37b45",
         "source": "MAME",
         "mame": "cyberzone",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "CyberZone (cyberzone)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -48,5 +57,9 @@
     }
   },
   "publisher": "Bytepool",
-  "year": 1992
+  "year": 1992,
+  "category": "game",
+  "aliases": [
+    "CyberZone"
+  ]
 }

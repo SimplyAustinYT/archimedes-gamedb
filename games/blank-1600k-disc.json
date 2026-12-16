@@ -1,0 +1,44 @@
+{
+  "id": "blank-1600k-disc",
+  "title": "Blank 1600K Disc",
+  "category": "blank",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Blank 1600K Disc (19xx)(-).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "1e9fe695",
+        "sha1": "d316eb617e3752c764d7973d450ecca633a97cb8",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Blank 1600K Disc (19xx)(-)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A blank formatted disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

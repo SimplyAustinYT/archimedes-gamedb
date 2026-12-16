@@ -1,0 +1,66 @@
+{
+  "id": "technology-and-design-for-my-world-2",
+  "title": "Technology and Design for My World 2",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Technology and Design for My World 2 (UK).cue",
+        "format": "cue",
+        "size": 107,
+        "crc32": "96ef23cc",
+        "sha1": "6da037ea059a7dc4a41dc05f9a55f15f37c83e39",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Technology and Design for My World 2 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Technology and Design for My World 2 (UK).bin",
+        "format": "bin",
+        "size": 361295424,
+        "crc32": "262cae77",
+        "sha1": "c89fe2bfa4f58d20cef676d71b7113790db14a88",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Technology and Design for My World 2 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

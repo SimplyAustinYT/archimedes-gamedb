@@ -61,7 +61,16 @@
         "crc32": "9665e9d0",
         "sha1": "37bb879b964ba9358dc25b2faf797263aee2c47c",
         "source": "TOSEC",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Car Wars (1993)(Archimedes World)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -90,5 +99,6 @@
     "dpdown": "Keypad 3",
     "a": "Keypad +",
     "righttrigger": "Keypad +"
-  }
+  },
+  "category": "game"
 }

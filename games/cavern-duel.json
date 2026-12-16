@@ -20,7 +20,13 @@
         "crc32": "cab893c5",
         "sha1": "ae9b6871f576ab6c21dfb7bb559baf725e8feea3",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +39,6 @@
   ],
   "status": "unverified",
   "year": 1997,
-  "publisher": "Graeme Scott & Stephen Scott"
+  "publisher": "Graeme Scott & Stephen Scott",
+  "category": "game"
 }

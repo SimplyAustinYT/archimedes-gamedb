@@ -1,6 +1,6 @@
 {
   "id": "gyrinus-ii-son-of-gyrinus",
-  "title": "Gyrinus II - Son of Gyrinus",
+  "title": "Son of Gyrinus",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -21,7 +21,20 @@
         "sha1": "f3170fd9e5177b30689301acdfa6fd326c33c918",
         "source": "MAME",
         "mame": "gyrinus2",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Gyrinus II - Son of Gyrinus (19xx)(Cooper, Tom)(Disk 1 of 2)",
+          "MAME": "Gyrinus II - Son of Gyrinus (v3.5) (gyrinus2)",
+          "No-Intro": "Gyrinus II - Son of Gyrinus (Europe) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gyrinus II - Son of Gyrinus (v3.5): gyrinus ii - son of gyrinus (19xx)(cooper. tom)(disk 2 of 2).adf",
@@ -31,7 +44,20 @@
         "sha1": "b17934cbdecbac5ec8144015c4073aa7dcb8af64",
         "source": "MAME",
         "mame": "gyrinus2",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Gyrinus II - Son of Gyrinus (19xx)(Cooper. Tom)(Disk 2 of 2)",
+          "MAME": "Gyrinus II - Son of Gyrinus (v3.5) (gyrinus2)",
+          "No-Intro": "Gyrinus II - Son of Gyrinus (Europe) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gyrinus II - Son of Gyrinus (v3.5, alt): son of gyrinus (19xx)(cooper, tom)(disk 1 of 2).adf",
@@ -41,7 +67,20 @@
         "sha1": "6cb046751a4c7048f3f8a093c58b5d6ffb62af93",
         "source": "MAME",
         "mame": "gyrinus",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Son of Gyrinus (19xx)(Cooper, Tom)(Disk 1 of 2)",
+          "MAME": "Gyrinus II - Son of Gyrinus (v3.5, alt) (gyrinus)",
+          "No-Intro": "Son of Gyrinus (Europe) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gyrinus II - Son of Gyrinus (v3.5, alt): son of gyrinus (19xx)(cooper, tom)(disk 2 of 2).adf",
@@ -51,7 +90,20 @@
         "sha1": "6d4bddda0941f21c8e93bd5d138cf492f84239e4",
         "source": "MAME",
         "mame": "gyrinus",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Son of Gyrinus (19xx)(Cooper, Tom)(Disk 2 of 2)",
+          "MAME": "Gyrinus II - Son of Gyrinus (v3.5, alt) (gyrinus)",
+          "No-Intro": "Son of Gyrinus (Europe) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gyrinus II - Son of Gyrinus (v3.5, alt 2): son of gyrinus (19xx)(cooper, tom)(disk 1 of 2)[a].adf",
@@ -61,7 +113,21 @@
         "sha1": "8fe8175b18062566e50bce0c49d019d3940f655f",
         "source": "MAME",
         "mame": "gyrinusa",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Son of Gyrinus (19xx)(Cooper, Tom)(Disk 1 of 2)[a]",
+          "MAME": "Gyrinus II - Son of Gyrinus (v3.5, alt 2) (gyrinusa)",
+          "No-Intro": "Son of Gyrinus (Europe) (Disk 1) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Skyfall PD discs K29-K30: Skyfall K29 - Gyrinus2_1.adf",
@@ -71,7 +137,16 @@
         "sha1": "e7eb579c5b8963860168f903464fb52188641a08",
         "source": "MAME",
         "mame": "sfk29",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Skyfall Disc K29: PD Games - Gyrinus (sfk29)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Skyfall PD discs K29-K30: Skyfall K30 - Gyrinus2_2.adf",
@@ -81,7 +156,16 @@
         "sha1": "486278712f02fb0182b1e25c8f837cc23986e195",
         "source": "MAME",
         "mame": "sfk29",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Skyfall Disc K29: PD Games - Gyrinus (sfk29)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -110,6 +194,7 @@
     }
   },
   "aliases": [
-    "Son of Gyrinus"
-  ]
+    "Gyrinus II - Son of Gyrinus"
+  ],
+  "category": "game"
 }

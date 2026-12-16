@@ -1,6 +1,6 @@
 {
   "id": "burn-out",
-  "title": "Burn Out",
+  "title": "Burn 'Out",
   "year": 1995,
   "publisher": "Oregan Developments",
   "input": {
@@ -43,7 +43,12 @@
         "size": 2240257,
         "crc32": "ca574213",
         "sha1": "c9ddf62772bd1d7e6dbda096eefd2833a1ef1d24",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -71,5 +76,9 @@
       "id": 79768,
       "title": "Burn 'Out"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Burn Out"
+  ]
 }

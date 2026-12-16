@@ -51,7 +51,20 @@
         "sha1": "750bc0a919f155d20ed090478dee29dbce7bd908",
         "source": "MAME",
         "mame": "apocalyp",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Apocalypse (1990)(Fourth Dimension, The)(GB)(Disk 1 of 2)",
+          "MAME": "Apocalypse (apocalyp)",
+          "No-Intro": "Apocalypse (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Apocalypse: Apocalypse (1990)(Fourth Dimension)(Disk 2 of 2).adf",
@@ -61,7 +74,20 @@
         "sha1": "cf2ba51a077ace7fee78ddeda02623aa2aa19a96",
         "source": "MAME",
         "mame": "apocalyp",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Apocalypse (1990)(Fourth Dimension, The)(GB)(Disk 2 of 2)",
+          "MAME": "Apocalypse (apocalyp)",
+          "No-Intro": "Apocalypse (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Apocalypse (alt): apocalypse (1990)(fourth dimension)(disk 1 of 2)[a].adf",
@@ -71,7 +97,21 @@
         "sha1": "6ee5518fac9991e17c5655fe4585d33a39d83eed",
         "source": "MAME",
         "mame": "apocalypa",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Apocalypse (1990)(Fourth Dimension, The)(GB)(Disk 1 of 2)[a]",
+          "MAME": "Apocalypse (alt) (apocalypa)",
+          "No-Intro": "Apocalypse (United Kingdom) (Disk 1) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Apocalypse (alt): apocalypse (1990)(fourth dimension)(disk 2 of 2)[a].adf",
@@ -81,7 +121,21 @@
         "sha1": "3aeba194617bf22730ed308f5ce122e7b7d5a78d",
         "source": "MAME",
         "mame": "apocalypa",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Apocalypse (1990)(Fourth Dimension, The)(GB)(Disk 2 of 2)[a]",
+          "MAME": "Apocalypse (alt) (apocalypa)",
+          "No-Intro": "Apocalypse (United Kingdom) (Disk 2) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -119,5 +173,6 @@
       "id": 74594,
       "title": "Apocalypse"
     }
-  }
+  },
+  "category": "game"
 }

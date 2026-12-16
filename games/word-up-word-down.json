@@ -21,7 +21,16 @@
         "sha1": "2a65460f752df69979dc10b6929176bdf6462f36",
         "source": "MAME",
         "mame": "wordupdn",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Word Up Word Down (wordupdn)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -51,5 +60,6 @@
   "year": 1988,
   "requires": {
     "riscos": "2"
-  }
+  },
+  "category": "game"
 }

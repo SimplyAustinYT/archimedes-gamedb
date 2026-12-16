@@ -20,7 +20,12 @@
         "crc32": "4389f363",
         "sha1": "3b790cf81dfda284adb505a3fd76d545c3fbf47e",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -40,5 +45,6 @@
   "publisher": "Audiogenic Software",
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

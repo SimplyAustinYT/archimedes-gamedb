@@ -1,10 +1,10 @@
 {
   "id": "star-fighter-3000",
-  "title": "Star Fighter 3000",
+  "title": "Starfighter 3000",
   "aliases": [
     "StarFighter 3000",
-    "Starfighter 3000",
-    "Star Fighter"
+    "Star Fighter",
+    "Star Fighter 3000"
   ],
   "year": 1994,
   "publisher": "FEDNET",
@@ -73,7 +73,16 @@
         "sha1": "ec21ac734f6ca1d1fd88fd393efcda84a1a7173f",
         "source": "MAME",
         "mame": "starf3k",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Star Fighter 3000 (starf3k)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Star Fighter 3000: Star Fighter 3000 (1994) (Fednet Software) (Disk 2 of 2).apd",
@@ -83,7 +92,16 @@
         "sha1": "12e98cbeac31a498012499b576765e2c29ea9b08",
         "source": "MAME",
         "mame": "starf3k",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Star Fighter 3000 (starf3k)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -125,5 +143,6 @@
       "title": "Starfighter 3000"
     }
   },
-  "machine": "a5000"
+  "machine": "a5000",
+  "category": "game"
 }

@@ -1,0 +1,52 @@
+{
+  "id": "font-directory",
+  "title": "Font Directory",
+  "category": "data",
+  "year": 1994,
+  "publisher": "Look Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Font Directory: Font Directory(LookSystems).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "245b5003",
+        "sha1": "1f0f118378d2bd259895145b696e2697c8137eb8",
+        "source": "MAME",
+        "mame": "fontdir",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Font Directory (fontdir)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "fontdir"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "acorn-user-issue-165-feb-1996",
+  "title": "Acorn User Issue 165 (Feb 1996)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1996,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User Issue 165 (Feb 1996): AU_Feb96.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "bb7b9ac5",
+        "sha1": "6fa96deb91eeb928fa324ecdff6e03f1b8808a9a",
+        "source": "MAME",
+        "mame": "au_feb96",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn User Issue 165 (Feb 1996) (au_feb96)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "au_feb96"
+    ]
+  }
+}

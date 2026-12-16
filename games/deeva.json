@@ -19,7 +19,18 @@
         "sha1": "932e529a7782f8c4288220f9918a1150826fce18",
         "source": "MAME",
         "mame": "deeva",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Deeva (1990)(Calderglen Computers)",
+          "MAME": "Deeva (deeva)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -41,5 +52,6 @@
       "deeva"
     ],
     "mame_works": "partial"
-  }
+  },
+  "category": "game"
 }

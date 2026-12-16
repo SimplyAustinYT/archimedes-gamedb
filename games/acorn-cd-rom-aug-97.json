@@ -1,0 +1,619 @@
+{
+  "id": "acorn-cd-rom-aug-97",
+  "title": "Acorn CD-ROM Aug 97",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK).cue",
+        "format": "cue",
+        "size": 3575,
+        "crc32": "02033080",
+        "sha1": "bd1770679c08e5a925bd269524b03b8c67c67549",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 01).bin",
+        "format": "bin",
+        "size": 392370048,
+        "crc32": "9d00b317",
+        "sha1": "0d3c9340d267af12dad8d3acb7880e753ce7c534",
+        "source": "Redump",
+        "track": 1,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 02).bin",
+        "format": "bin",
+        "size": 7399392,
+        "crc32": "c966ff43",
+        "sha1": "78d2583d50f3accb5b9fed8a70b8e3e73841039b",
+        "source": "Redump",
+        "track": 2,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 03).bin",
+        "format": "bin",
+        "size": 6778464,
+        "crc32": "fa784982",
+        "sha1": "7c8f0667051383a9e7b25bbb2fe9c92335600696",
+        "source": "Redump",
+        "track": 3,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 04).bin",
+        "format": "bin",
+        "size": 9189264,
+        "crc32": "b1a756dd",
+        "sha1": "56aba80a11e46ed6f89810c01be10154d4520b0e",
+        "source": "Redump",
+        "track": 4,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 05).bin",
+        "format": "bin",
+        "size": 8808240,
+        "crc32": "f27fab02",
+        "sha1": "991fa347083cf52da45e05c9ab20d4d13a06e4ef",
+        "source": "Redump",
+        "track": 5,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 06).bin",
+        "format": "bin",
+        "size": 5854128,
+        "crc32": "d7ca8b68",
+        "sha1": "1e65ef634653116f4a7f9f8f3fd5ac35dc896362",
+        "source": "Redump",
+        "track": 6,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 07).bin",
+        "format": "bin",
+        "size": 2584848,
+        "crc32": "03f70a49",
+        "sha1": "61c7fe688b3fbb71c42574067eee7b59f9b12e5c",
+        "source": "Redump",
+        "track": 7,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 08).bin",
+        "format": "bin",
+        "size": 9099888,
+        "crc32": "3b9c5693",
+        "sha1": "e77008129ecec94fb064d8f7120e637a12c0978a",
+        "source": "Redump",
+        "track": 8,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 09).bin",
+        "format": "bin",
+        "size": 7653408,
+        "crc32": "0c5e8355",
+        "sha1": "183c90d54409ac69d506e98738ddd1e2da701b03",
+        "source": "Redump",
+        "track": 9,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 10).bin",
+        "format": "bin",
+        "size": 3798480,
+        "crc32": "66947fce",
+        "sha1": "4581f30e6170659f1ad0311fb983f83fbfb1ab1d",
+        "source": "Redump",
+        "track": 10,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 11).bin",
+        "format": "bin",
+        "size": 9205728,
+        "crc32": "c981d681",
+        "sha1": "28e89756c43c7fccdc3a4dfc58c7a1d2d541c56e",
+        "source": "Redump",
+        "track": 11,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 12).bin",
+        "format": "bin",
+        "size": 6152832,
+        "crc32": "40da12aa",
+        "sha1": "76b4d8b42e9c6ae0149554bb26e93984a6074c66",
+        "source": "Redump",
+        "track": 12,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 13).bin",
+        "format": "bin",
+        "size": 6305712,
+        "crc32": "2c41c184",
+        "sha1": "46ef2ca8a2b7a123e6469671b9977cc15596719f",
+        "source": "Redump",
+        "track": 13,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 14).bin",
+        "format": "bin",
+        "size": 16104144,
+        "crc32": "63cb3c1e",
+        "sha1": "e37535ac62c2dbd34ddc7a2a9ee1ccb9bb3d57eb",
+        "source": "Redump",
+        "track": 14,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 15).bin",
+        "format": "bin",
+        "size": 9342144,
+        "crc32": "ca5a2e97",
+        "sha1": "ea4bfb7c2e7d241ec376a8357b801bb1dbe8030d",
+        "source": "Redump",
+        "track": 15,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 16).bin",
+        "format": "bin",
+        "size": 5844720,
+        "crc32": "fef64f7f",
+        "sha1": "2897d0048a5d5f7f9719ab08b8ab0414491a1f44",
+        "source": "Redump",
+        "track": 16,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 17).bin",
+        "format": "bin",
+        "size": 6157536,
+        "crc32": "dece51c7",
+        "sha1": "b912a511b882115b6b06870153393ee8614cff30",
+        "source": "Redump",
+        "track": 17,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 18).bin",
+        "format": "bin",
+        "size": 5463696,
+        "crc32": "d2de54b2",
+        "sha1": "8b6ff1984a900e4ff501f472cb6d6afd387631a3",
+        "source": "Redump",
+        "track": 18,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 19).bin",
+        "format": "bin",
+        "size": 7594608,
+        "crc32": "90f3d1d5",
+        "sha1": "cde8008d3c6bd6ab5d2c7f6bd1b21723e73464ab",
+        "source": "Redump",
+        "track": 19,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 20).bin",
+        "format": "bin",
+        "size": 4713408,
+        "crc32": "8bea6d4c",
+        "sha1": "fbb55091f2ae401bc09267c70daa6449fe2266d2",
+        "source": "Redump",
+        "track": 20,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 21).bin",
+        "format": "bin",
+        "size": 12032832,
+        "crc32": "3e828220",
+        "sha1": "5ae46fb8ba147e65c28d422a66dbe315388cdc14",
+        "source": "Redump",
+        "track": 21,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 22).bin",
+        "format": "bin",
+        "size": 6595008,
+        "crc32": "261a37a0",
+        "sha1": "79cc8b3c39a0ebea13b647e09198cb08fdc7a52e",
+        "source": "Redump",
+        "track": 22,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 23).bin",
+        "format": "bin",
+        "size": 32017776,
+        "crc32": "af5c995f",
+        "sha1": "2d4c3c96f1e5fd3a1b323cad7381a66d6945605b",
+        "source": "Redump",
+        "track": 23,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 24).bin",
+        "format": "bin",
+        "size": 10692192,
+        "crc32": "2f5d045c",
+        "sha1": "92c1f62aa5920a6ebc47b4d05ed54f56d0fa829a",
+        "source": "Redump",
+        "track": 24,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 25).bin",
+        "format": "bin",
+        "size": 22908480,
+        "crc32": "fc4c6b95",
+        "sha1": "6f42a1fb8f97b0cd126fc01ec46466683668a76e",
+        "source": "Redump",
+        "track": 25,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 26).bin",
+        "format": "bin",
+        "size": 15549072,
+        "crc32": "9b6cdadf",
+        "sha1": "dc4151f70d4640600f5f45ac7936951b66b28e0f",
+        "source": "Redump",
+        "track": 26,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 27).bin",
+        "format": "bin",
+        "size": 10546368,
+        "crc32": "0546c8c1",
+        "sha1": "2f0dbfe144f693d4d6524e813b60f2ac12d4444b",
+        "source": "Redump",
+        "track": 27,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 28).bin",
+        "format": "bin",
+        "size": 18110400,
+        "crc32": "3094f709",
+        "sha1": "a0c9525e48608480a3e31fbb12e38aa194f0f641",
+        "source": "Redump",
+        "track": 28,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 29).bin",
+        "format": "bin",
+        "size": 22710912,
+        "crc32": "8292e6be",
+        "sha1": "a5386bea47c30a91e5f1cfe64c7c37232b06181f",
+        "source": "Redump",
+        "track": 29,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn CD-ROM Aug 97 (UK) (Track 30).bin",
+        "format": "bin",
+        "size": 13528704,
+        "crc32": "5d8cdede",
+        "sha1": "83876bfe6420c35f33d74f963aef5c5ed223f2e4",
+        "source": "Redump",
+        "track": 30,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn CD-ROM Aug 97 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

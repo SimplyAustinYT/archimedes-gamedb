@@ -1,0 +1,67 @@
+{
+  "id": "apdl-education-resources-cd",
+  "title": "APDL Education Resources CD",
+  "category": "educational",
+  "tags": [
+    "cd-rom",
+    "public-domain"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "APDL Education Resources CD (UK).cue",
+        "format": "cue",
+        "size": 113,
+        "crc32": "c121401d",
+        "sha1": "c8c6f7b379289843b7f4b393989adcf233af58fa",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "APDL Education Resources CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "APDL Education Resources CD (UK).bin",
+        "format": "bin",
+        "size": 746651808,
+        "crc32": "c1a23ec7",
+        "sha1": "0f1274e3171d19a22c38196edbe16c9bb9a21800",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "APDL Education Resources CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

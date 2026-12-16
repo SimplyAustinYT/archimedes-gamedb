@@ -1,0 +1,242 @@
+{
+  "id": "hyperbook-library",
+  "title": "Hyperbook Library",
+  "category": "educational",
+  "year": 1989,
+  "publisher": "Longman Logotron",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Hyperbook Library: 20th Century History Sourcebook.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6d296b55",
+        "sha1": "dcc471164346f0821c9f66af4d7044de697e9926",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: Economics Issues 1988.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1cab712e",
+        "sha1": "f7a86093fba211646ed51681b05664cc2873ba91",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: The Gospels.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "952fa10d",
+        "sha1": "ef035dbcece43b5deb0d919e63bce33532b60fb3",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: Geographical Issues No1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cac34eb5",
+        "sha1": "96df92565736390abd1559830260cd0d0f3edda6",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: Geographical Issues No2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "65f22250",
+        "sha1": "39d11a8df39faaa06c558c05497985024a1c3c4a",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: Hamlet.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d74609eb",
+        "sha1": "0168814421c4536bca217406cc5d96dc6a090766",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: The Pollution File.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d574dc22",
+        "sha1": "c6e725e091a7b346c6de0f301a7343bf795ce510",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 7,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: Science and Technology Issues 1988 No1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "64b7c6d8",
+        "sha1": "29d996435f19db8d3b9159ae4e558449bf47beb2",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 8,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: Science and Technology Issues 1988 No2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3e19a22d",
+        "sha1": "eb6dc5929728e21b7d8b7ccd328e48f2cd57d62f",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 9,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: Social Issues 1988 No1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "472a5b97",
+        "sha1": "8961d38527c554430d6a4aaf7af64770c7942866",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 10,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Hyperbook Library: Social Issues 1988 No2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "65c85705",
+        "sha1": "c26f0633d06badb323f81f764378ed6ce50e2112",
+        "source": "MAME",
+        "mame": "hypbooklb",
+        "disc": 11,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hyperbook Library (hypbooklb)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "hypbooklb"
+    ]
+  }
+}

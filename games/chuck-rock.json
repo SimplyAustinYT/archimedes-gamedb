@@ -62,7 +62,20 @@
         "sha1": "827c1cf0c18e2c5c58379ac8230b570ab3680fe6",
         "source": "MAME",
         "mame": "chuckrck",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Chuck Rock (1991)(Krisalis)(Disk 1 of 2)",
+          "MAME": "Chuck Rock (chuckrck)",
+          "No-Intro": "Chuck Rock (Europe) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Chuck Rock: chuck rock (1991)(krisalis)(disk 2 of 2).adf",
@@ -72,7 +85,20 @@
         "sha1": "61b6da4dda85f65fad13067082b9e67dabfee566",
         "source": "MAME",
         "mame": "chuckrck",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Chuck Rock (1991)(Krisalis)(Disk 2 of 2)",
+          "MAME": "Chuck Rock (chuckrck)",
+          "No-Intro": "Chuck Rock (Europe) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Chuck Rock (United Kingdom) (Disk 1).jfd",
@@ -81,7 +107,18 @@
         "crc32": "2f22a5ca",
         "sha1": "38d10e49d23f72fba616ece8ed22b00d8866c44e",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Chuck Rock (1991)(Krisalis Software)(GB)(Disk 1 of 2)[F1008101]",
+          "No-Intro": "Chuck Rock (United Kingdom) (Disk 1) (F1008101)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Chuck Rock (United Kingdom) (Disk 2).jfd",
@@ -90,7 +127,18 @@
         "crc32": "57c64367",
         "sha1": "ad7f3b864feaf2ad714fec5bea8cf28f480ae479",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Chuck Rock (1991)(Krisalis Software)(GB)(Disk 2 of 2)[F1008102]",
+          "No-Intro": "Chuck Rock (United Kingdom) (Disk 2) (F1008102)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Chuck Rock (United Kingdom) (SA Version).jfd",
@@ -99,7 +147,18 @@
         "crc32": "664639c4",
         "sha1": "871bc5d66230edd6a92a81e8050e41f200cf286f",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Chuck Rock (2001)(R-Comp Interactive)(GB)[F1060201 - RPC-SA-Kinetic-RO4 Compatible Version]",
+          "No-Intro": "Chuck Rock (United Kingdom) (RPC-SA-Kinetic-RO4 Compatible Version) (F1060201)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -128,5 +187,6 @@
       "id": 73739,
       "title": "Chuck Rock"
     }
-  }
+  },
+  "category": "game"
 }

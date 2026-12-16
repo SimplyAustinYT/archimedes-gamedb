@@ -1,0 +1,46 @@
+{
+  "id": "bet-you-didnt-c-that-coming",
+  "title": "Bet You Didn't C That Coming",
+  "category": "demo",
+  "year": 2024,
+  "publisher": "Slipstream",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Bet You Didn't C That Coming (2024-06)(Slipstream).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d15065f6",
+        "sha1": "ab31fc0ecc99e4d1700098505cfbefafe8c41ac7",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Bet You Didn't C That Coming (2024-06)(Slipstream)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

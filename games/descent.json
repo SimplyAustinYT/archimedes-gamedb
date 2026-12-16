@@ -20,7 +20,12 @@
         "crc32": "ab9bd18a",
         "sha1": "018dd7ac4641e8487c304d44971c3bfb900ef65e",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -49,5 +54,6 @@
   "publisher": "R-Comp Interactive",
   "requires": {
     "cpu": "strongarm"
-  }
+  },
+  "category": "game"
 }

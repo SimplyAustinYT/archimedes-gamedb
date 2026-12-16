@@ -1,0 +1,32 @@
+{
+  "id": "leisure",
+  "title": "Leisure",
+  "category": "unknown",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox with no details. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Leisure",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80037"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80037,
+      "title": "Leisure"
+    }
+  }
+}

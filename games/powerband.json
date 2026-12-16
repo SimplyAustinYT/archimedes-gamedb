@@ -56,7 +56,16 @@
         "sha1": "721b4141714f66e3740f104837ca991dc506e8a1",
         "source": "MAME",
         "mame": "powrband",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Powerband (powrband)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Powerband: Powerband (1990) (The Fourth Dimension) (Disk 2 of 2).apd",
@@ -66,7 +75,16 @@
         "sha1": "720de679e59eb417c9f3bf64aba7f73a02aac326",
         "source": "MAME",
         "mame": "powrband",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Powerband (powrband)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -91,5 +109,6 @@
       "id": 80098,
       "title": "Powerband"
     }
-  }
+  },
+  "category": "game"
 }

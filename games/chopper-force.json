@@ -120,7 +120,16 @@
         "sha1": "ed67c1877b8ea41723443dce469ee61cde44b504",
         "source": "MAME",
         "mame": "chopperf",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Chopper Force (chopperf)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Chopper Force: Chopper Force (19xx)(Fourth Dimension)(Disc 2 of 2).adf",
@@ -130,7 +139,16 @@
         "sha1": "edd21d9c21a1cfe4d9fb4648eaecfc0f36da13cd",
         "source": "MAME",
         "mame": "chopperf",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Chopper Force (chopperf)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -155,5 +173,6 @@
       "id": 79776,
       "title": "Chopper Force"
     }
-  }
+  },
+  "category": "game"
 }

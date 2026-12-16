@@ -1,0 +1,66 @@
+{
+  "id": "how-we-used-to-live-early-victorians",
+  "title": "How We Used to Live: Early Victorians",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "How We Used to Live - Early Victorians (UK).cue",
+        "format": "cue",
+        "size": 132,
+        "crc32": "8c1429b1",
+        "sha1": "5c361d973d7d6e5d7d3701b6463da437ff2d7fed",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "How We Used to Live - Early Victorians (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "How We Used to Live - Early Victorians (UK).bin",
+        "format": "bin",
+        "size": 587261472,
+        "crc32": "f0985ac6",
+        "sha1": "86a29e90528470c94459ece0c679d36f89c2d0a7",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "How We Used to Live - Early Victorians (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "audio-demo",
+  "title": "Audio Demo",
+  "category": "demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Audio Demo (19xx)(-)[b].adf",
+        "format": "adf",
+        "size": 42712,
+        "crc32": "ded3524a",
+        "sha1": "3eb085fae640d5b78b34a1a877ac1d6eb9dc1c05",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Audio Demo (19xx)(-)[b]"
+        },
+        "flags": [
+          "bad"
+        ],
+        "status": "bad"
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

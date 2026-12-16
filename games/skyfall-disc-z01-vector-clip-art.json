@@ -1,0 +1,54 @@
+{
+  "id": "skyfall-disc-z01-vector-clip-art",
+  "title": "Skyfall Disc Z01: Vector Clip Art",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "SkyFall",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall Disc Z01: Vector Clip Art: Skyfall Z01 - Clip Art.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d09e917c",
+        "sha1": "ace9918bff9ad8f61539f6fc09dba7bad3bda226",
+        "source": "MAME",
+        "mame": "sfz01",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Skyfall Disc Z01: Vector Clip Art (sfz01)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "sfz01"
+    ]
+  }
+}

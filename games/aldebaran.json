@@ -21,7 +21,16 @@
         "sha1": "aad078dafe44d989682bf27ddab4d89cf7eda5c3",
         "source": "MAME",
         "mame": "aldebaran",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Aldebaran (aldebaran)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Aldebaran (1994)(Evolution).adf",
@@ -30,7 +39,12 @@
         "crc32": "b3682283",
         "sha1": "b9a707f5c6122fd66cddc9eb31275d67e623b6c0",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -61,5 +75,6 @@
     }
   },
   "publisher": "Evolution Trading",
-  "year": 1991
+  "year": 1991,
+  "category": "game"
 }

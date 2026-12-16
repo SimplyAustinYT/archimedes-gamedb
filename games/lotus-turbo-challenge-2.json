@@ -81,7 +81,16 @@
         "sha1": "31616b848e20fbac948509cdfdbcc1c54e8f96da",
         "source": "MAME",
         "mame": "lotustc2",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Lotus Turbo Challenge 2 (lotustc2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Lotus Turbo Challenge 2: Lotus Turbo Challenge 2 (19xx)(Krisalis)(Disc 2 of 2).adf",
@@ -91,7 +100,16 @@
         "sha1": "76080c2f5ccc6161b196cf42d90b035735249c1c",
         "source": "MAME",
         "mame": "lotustc2",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Lotus Turbo Challenge 2 (lotustc2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Lotus Turbo Challenge 2 (United Kingdom) (Disk 1).jfd",
@@ -100,7 +118,18 @@
         "crc32": "f6f1729a",
         "sha1": "4dfeb0c185f6342e1c3725c92b55b97f9a46718c",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Lotus Turbo Challenge II (1992)(Krisalis Software)(GB)(Disk 1 of 2)[F1023201]",
+          "No-Intro": "Lotus Turbo Challenge II (United Kingdom) (Disk 1) (F1023201)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Lotus Turbo Challenge 2 (United Kingdom) (Disk 2).jfd",
@@ -109,7 +138,18 @@
         "crc32": "3e78eaf4",
         "sha1": "ad07b4a9ab494153e3246476372b02b1d3701a17",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Lotus Turbo Challenge II (1992)(Krisalis Software)(GB)(Disk 2 of 2)[F1023202]",
+          "No-Intro": "Lotus Turbo Challenge II (United Kingdom) (Disk 2) (F1023201)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -146,5 +186,6 @@
       "id": 80495,
       "title": "Lotus Turbo Challenge 2"
     }
-  }
+  },
+  "category": "game"
 }

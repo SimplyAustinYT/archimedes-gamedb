@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-junior-essentials",
+  "title": "10 out of 10: Junior Essentials",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Junior Essentials: 10 out of 10 - junior essentials (1993).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a4d50204",
+        "sha1": "a1bc1b416aa1b1079e819557ed25de3e3a241a25",
+        "source": "MAME",
+        "mame": "jnress",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Junior Essentials (jnress)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "jnress"
+    ]
+  }
+}

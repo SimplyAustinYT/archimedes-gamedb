@@ -1,10 +1,10 @@
 {
   "id": "simcity",
-  "title": "SimCity",
+  "title": "Sim City: The City Simulator",
   "aliases": [
     "Sim City",
     "Sim City - The City Simulator",
-    "Sim City: The City Simulator"
+    "SimCity"
   ],
   "year": 1993,
   "publisher": "Krisalis Software",
@@ -41,7 +41,20 @@
         "sha1": "62baf7ffd2162b58ec7e8b2b611dea830d449caa",
         "source": "MAME",
         "mame": "simcity",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Sim City (1993)(Krisalis)",
+          "MAME": "Sim City (simcity)",
+          "No-Intro": "Sim City (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "SimCity (United Kingdom).jfd",
@@ -50,7 +63,18 @@
         "crc32": "d344ca24",
         "sha1": "ab3913373eb32004da6854c457c95af128c8e574",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "SimCity v1.0 (1993)(Krisalis Software)(GB)[F1033001]",
+          "No-Intro": "SimCity (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -87,5 +111,6 @@
       "id": 80452,
       "title": "Sim City: The City Simulator"
     }
-  }
+  },
+  "category": "game"
 }

@@ -1,0 +1,70 @@
+{
+  "id": "draw-help",
+  "title": "!Draw_Help",
+  "category": "utility",
+  "publisher": "Sherston Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "!Draw_Help: Draw Help 1(Sherston).adf",
+        "format": "adf",
+        "size": 409600,
+        "crc32": "7797fcda",
+        "sha1": "7ea03aa25457f0850df9a08782c7da01ca216758",
+        "source": "MAME",
+        "mame": "drawhelp",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "!Draw_Help (drawhelp)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "!Draw_Help: Draw Help 2(Sherston).adf",
+        "format": "adf",
+        "size": 409600,
+        "crc32": "b5431aee",
+        "sha1": "f167c7487247cb4b0feb3a5b56cb8c90c1cd4cb4",
+        "source": "MAME",
+        "mame": "drawhelp",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "!Draw_Help (drawhelp)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "drawhelp"
+    ]
+  }
+}

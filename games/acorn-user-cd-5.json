@@ -1,0 +1,67 @@
+{
+  "id": "acorn-user-cd-5",
+  "title": "Acorn User CD 5",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User CD 5 (UK).cue",
+        "format": "cue",
+        "size": 86,
+        "crc32": "450bde36",
+        "sha1": "86e0772a23f2c62975c3b0da24eec2234f056dcc",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User CD 5 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User CD 5 (UK).bin",
+        "format": "bin",
+        "size": 225331008,
+        "crc32": "0850dbdc",
+        "sha1": "4aa040bce22101ce4960484165a8696d52c866d6",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User CD 5 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

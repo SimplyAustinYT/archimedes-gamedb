@@ -24,7 +24,20 @@
         "sha1": "f8cc7192eee3acc74950971d7dd6d4032414dcd7",
         "source": "MAME",
         "mame": "worldbox",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "World Championship Boxing Manager v3.0 (1991)(Krisalis)",
+          "MAME": "World Championship Boxing Manager (worldbox)",
+          "No-Intro": "World Championship Boxing Manager (Europe) (v3.0)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -49,5 +62,6 @@
       "id": 127427,
       "title": "World Championship Boxing Manager"
     }
-  }
+  },
+  "category": "game"
 }

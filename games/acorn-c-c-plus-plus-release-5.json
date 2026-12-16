@@ -1,0 +1,150 @@
+{
+  "id": "acorn-c-c-plus-plus-release-5",
+  "title": "Acorn C/C++ (Release 5)",
+  "category": "application",
+  "tags": [
+    "programming"
+  ],
+  "year": 1995,
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn C/C++ (Release 5): Acorn C Release 5 - Disc 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ec608570",
+        "sha1": "1b558ad616440ec4a2b174a5d03e197c83b62c10",
+        "source": "MAME",
+        "mame": "acppr5",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn C/C++ (Release 5) (acppr5)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn C/C++ (Release 5): Acorn C Release 5 - Disc 2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e55d7876",
+        "sha1": "3f0b212584247895c844c3c9935c7cba2e58f3c7",
+        "source": "MAME",
+        "mame": "acppr5",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn C/C++ (Release 5) (acppr5)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn C/C++ (Release 5): Acorn C Release 5 - Disc 3.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a9099124",
+        "sha1": "27d1a9d83b02b3a7b974cf585a48ff5b0b2a7a9d",
+        "source": "MAME",
+        "mame": "acppr5",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn C/C++ (Release 5) (acppr5)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn C/C++ (Release 5): Acorn C Release 5 - Disc 4.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a761b3be",
+        "sha1": "14e98c427c8b88a29d12a2efc3a95f737c39d536",
+        "source": "MAME",
+        "mame": "acppr5",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn C/C++ (Release 5) (acppr5)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn C/C++ (Release 5): Acorn C Release 5 - Disc 5.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1d76482e",
+        "sha1": "1c3711a4ef8557ae0331c3015b75e7a11d028b7a",
+        "source": "MAME",
+        "mame": "acppr5",
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn C/C++ (Release 5) (acppr5)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn C/C++ (Release 5): Acorn C Release 5 - Disc 6.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e81d8f6e",
+        "sha1": "aff94384df5216df51aa7f942b7fb8523cb75dfa",
+        "source": "MAME",
+        "mame": "acppr5",
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn C/C++ (Release 5) (acppr5)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "acppr5"
+    ]
+  }
+}

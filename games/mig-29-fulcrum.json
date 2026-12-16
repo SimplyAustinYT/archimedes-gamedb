@@ -158,7 +158,20 @@
         "size": 819200,
         "crc32": "951a1eb9",
         "sha1": "edc7727d5e1828b2877d9191fddabf54696da035",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Mig 29 Fulcrum (1991)(Domark - Krisalis)",
+          "MAME": "Mig 29 Fulcrum (mig29)",
+          "No-Intro": "Mig 29 Fulcrum (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -187,5 +200,6 @@
       "id": 75029,
       "title": "MiG-29 Fulcrum"
     }
-  }
+  },
+  "category": "game"
 }

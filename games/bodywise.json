@@ -1,0 +1,33 @@
+{
+  "id": "bodywise",
+  "title": "Bodywise",
+  "category": "educational",
+  "publisher": "Sherston Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Bodywise",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79759"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79759,
+      "title": "Bodywise"
+    }
+  }
+}

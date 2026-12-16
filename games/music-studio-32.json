@@ -1,0 +1,71 @@
+{
+  "id": "music-studio-32",
+  "title": "Music Studio 32",
+  "category": "application",
+  "year": 1997,
+  "publisher": "Longman Logotron",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Music Studio 32: Music Studio 32 disc 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "156736c0",
+        "sha1": "35af749e77f6a68e29cbd95e6995d1fd37c7f781",
+        "source": "MAME",
+        "mame": "mstudio32",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Music Studio 32 (mstudio32)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Music Studio 32: Music Studio 32 disc 2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "92eb8b86",
+        "sha1": "51933c43156fed083f92f195933fb62833314dd5",
+        "source": "MAME",
+        "mame": "mstudio32",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Music Studio 32 (mstudio32)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "mstudio32"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "id": "kaptain-konflict",
-  "title": "Kaptain Konflict",
+  "title": "Kaptain Konflikt",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -21,7 +21,16 @@
         "sha1": "b5423e587b8560b67120cf4e666a3c9c5c7655a4",
         "source": "MAME",
         "mame": "kaptkonf",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Kaptain Konflict (kaptkonf)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -50,6 +59,7 @@
   "publisher": "Calderglen Computers",
   "year": 1990,
   "aliases": [
-    "Kaptain Konflikt"
-  ]
+    "Kaptain Konflict"
+  ],
+  "category": "game"
 }

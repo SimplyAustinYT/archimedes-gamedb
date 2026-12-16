@@ -20,7 +20,18 @@
         "crc32": "be045fbe",
         "sha1": "93fb012bb50d5d4558666714f337ee2b392f1ecd",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Giant Killer (1990)(Topologika)(GB)[F1043101]",
+          "No-Intro": "Giant Killer (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -42,5 +53,6 @@
       "title": "Giant Killer"
     }
   },
-  "year": 1989
+  "year": 1989,
+  "category": "game"
 }

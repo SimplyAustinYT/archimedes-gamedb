@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-maths-number",
+  "title": "10 out of 10: Maths: Number",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Maths - Number: 10 out of 10 - maths - number (1994).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6e207aa0",
+        "sha1": "ea313d85d29787d5547a4f2052721817b0937fc2",
+        "source": "MAME",
+        "mame": "mathnumb",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Maths - Number (mathnumb)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "mathnumb"
+    ]
+  }
+}

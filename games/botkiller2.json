@@ -1,6 +1,6 @@
 {
   "id": "botkiller2",
-  "title": "Botkiller2",
+  "title": "Botkiller 2",
   "year": 1999,
   "publisher": "Artex Software",
   "input": {
@@ -44,7 +44,18 @@
         "crc32": "4a371ff6",
         "sha1": "182b329f76df2c36d70d6ee228432f25bec79def",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Botkiller2 v0.72 (2000)(Artex Software)(GB)[F1005500]",
+          "No-Intro": "Botkiller 2 (United Kingdom) (v0.72)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -69,5 +80,9 @@
       "id": 81595,
       "title": "Botkiller 2"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Botkiller2"
+  ]
 }

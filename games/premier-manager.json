@@ -24,7 +24,16 @@
         "sha1": "610090dc0a65ee968275122af545f48015fa4bb4",
         "source": "MAME",
         "mame": "premmngr",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Premier Manager (premmngr)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Premier Manager (United Kingdom) (v1.06).jfd",
@@ -33,7 +42,18 @@
         "crc32": "94eb87a2",
         "sha1": "431f9781a9ea013dc04465f0cfafd5afd27d93dc",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Premier Manager v1.06 (1994)(Gremlin Graphics)(GB)[F1028701]",
+          "No-Intro": "Premier Manager (United Kingdom) (v1.06)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Premier Manager (United Kingdom) (v1.08) (SA Version).jfd",
@@ -42,7 +62,18 @@
         "crc32": "9ca21d4f",
         "sha1": "2b70617df5bee6509dcb9bd355666377a17d93bd",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Premier Manager v1.08 (2000)(R-Comp Interactive)(GB)[F1058701]",
+          "No-Intro": "Premier Manager (United Kingdom) (v1.08) (SA Version)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -80,5 +111,6 @@
       "id": 80099,
       "title": "Premier Manager"
     }
-  }
+  },
+  "category": "game"
 }

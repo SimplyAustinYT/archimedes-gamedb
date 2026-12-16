@@ -1,0 +1,75 @@
+{
+  "id": "riscdream",
+  "title": "RiscDream",
+  "category": "demo",
+  "year": 1991,
+  "publisher": "Armaxess",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RiscDream (1991)(Armaxess).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "46921c12",
+        "sha1": "bfbace4678fbc09ff9731a02cbc06ce4dc59f604",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "RiscDream (1991)(Armaxess)",
+          "MAME": "RiscDream (riscdrm)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "RiscDream (1991)(Armaxess)[b].adf",
+        "format": "adf",
+        "size": 281890,
+        "crc32": "0372e7de",
+        "sha1": "afb5c2c8c6ebaa43523e97b4e9e6633b3a4e2eec",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RiscDream (1991)(Armaxess)[b]"
+        },
+        "flags": [
+          "bad"
+        ],
+        "status": "bad"
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "riscdrm"
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "arcomnibus",
+  "title": "ArcOmnibus",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ],
+  "publisher": "Beebug",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ArcOmnibus (Europe) (v1.03).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f3914af5",
+        "sha1": "7c0870b1bb8bf974f7beaa4959dbbe4c1ed8642d",
+        "source": "No-Intro",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "ArcOmnibus v1.03 (19xx)(Beebug)",
+          "MAME": "ArcOmnibus (v1.03) (arcomni)",
+          "No-Intro": "ArcOmnibus (Europe) (v1.03)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ArcOmnibus (Europe) (v1.03) (Alt).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8a55c57f",
+        "sha1": "b53c9a0a659078f1783db00c2975e2ba5b641f87",
+        "source": "No-Intro",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "ArcOmnibus v1.03 (19xx)(Beebug)[a]",
+          "MAME": "ArcOmnibus (v1.03, alt) (arcomnia)",
+          "No-Intro": "ArcOmnibus (Europe) (v1.03) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "No-Intro Acorn Archimedes and RISC OS lists (2022-2023): disc image checksums",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "arcomni",
+      "arcomnia"
+    ]
+  }
+}

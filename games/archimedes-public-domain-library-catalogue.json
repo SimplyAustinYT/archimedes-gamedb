@@ -1,0 +1,48 @@
+{
+  "id": "archimedes-public-domain-library-catalogue",
+  "title": "Archimedes Public Domain Library Catalogue",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Archimedes Public Domain Library Catalogue (199x)(A.P.D.L.)(GB)(PD).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b40367f0",
+        "sha1": "9038c3fac370596b7efcf5f0d88607673a5dd159",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Archimedes Public Domain Library Catalogue (199x)(A.P.D.L.)(GB)(PD)"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

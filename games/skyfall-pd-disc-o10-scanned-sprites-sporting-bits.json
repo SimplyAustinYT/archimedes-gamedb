@@ -1,0 +1,67 @@
+{
+  "id": "skyfall-pd-disc-o10-scanned-sprites-sporting-bits",
+  "title": "Skyfall PD Disc O10: Scanned Sprites: Sporting Bits",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "Skyfall Archimedes Public Domain",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall PD Disc O10 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Sporting Bits].scp",
+        "format": "scp",
+        "size": 70176002,
+        "crc32": "36f78dcd",
+        "sha1": "1d5657b06e539099f8992a4e028d02a53f93eeee",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc O10 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Sporting Bits]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "Skyfall PD Disc O10 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Sporting Bits].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6c6b2583",
+        "sha1": "86e615d1dc8556b52814bd675a8fbea03b990543",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc O10 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Sporting Bits]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

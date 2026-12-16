@@ -20,7 +20,12 @@
         "crc32": "0c2c15e8",
         "sha1": "fc2366511114b21d7637ef208bd9b01966028395",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -50,5 +55,6 @@
   "year": 1998,
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

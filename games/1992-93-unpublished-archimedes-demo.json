@@ -1,0 +1,44 @@
+{
+  "id": "1992-93-unpublished-archimedes-demo",
+  "title": "1992-93 Unpublished Archimedes Demo",
+  "category": "demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "1992-93 Unpublished Archimedes Demo (199x)(Tardy, Xavier).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4a8e5ed9",
+        "sha1": "7b215e41783c2cde2832f9efb66c357b556c9589",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "1992-93 Unpublished Archimedes Demo (199x)(Tardy, Xavier)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

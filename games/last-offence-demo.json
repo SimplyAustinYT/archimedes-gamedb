@@ -20,7 +20,13 @@
         "crc32": "48c68108",
         "sha1": "b8ac74874f4501a61846d7cc894bab3d979bd0c3",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +39,6 @@
   ],
   "status": "unverified",
   "year": 1997,
-  "publisher": "Modus Software"
+  "publisher": "Modus Software",
+  "category": "game-demo"
 }

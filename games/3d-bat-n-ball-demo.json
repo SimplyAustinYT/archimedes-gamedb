@@ -22,7 +22,13 @@
         "crc32": "7a0622be",
         "sha1": "14c19c7b4aa3eef432766566363852814100527d",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1990,
-  "publisher": "Peter van der Ploeg"
+  "publisher": "Peter van der Ploeg",
+  "category": "game-demo"
 }

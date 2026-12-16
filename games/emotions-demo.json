@@ -22,7 +22,13 @@
         "crc32": "43be2ce1",
         "sha1": "73ce03ad4b1828fd3e15ebbb5fddc4e67cca308e",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1997,
-  "publisher": "The Datafile & GEK"
+  "publisher": "The Datafile & GEK",
+  "category": "game-demo"
 }

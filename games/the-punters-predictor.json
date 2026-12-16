@@ -41,7 +41,20 @@
         "sha1": "03bf4c37413af1381cfc1e9c4ec9b421200cf24f",
         "source": "MAME",
         "mame": "puntpred",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Punters Predictor, The (19xx)(-)",
+          "MAME": "The Punters Predictor (puntpred)",
+          "No-Intro": "Punters Predictor, The (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -66,5 +79,6 @@
       "puntpred"
     ],
     "mame_works": "partial"
-  }
+  },
+  "category": "game"
 }

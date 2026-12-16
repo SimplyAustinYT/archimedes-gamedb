@@ -1,0 +1,32 @@
+{
+  "id": "the-complete-animator",
+  "title": "The Complete Animator",
+  "category": "application",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "An animation program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: The Complete Animator",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80442"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80442,
+      "title": "The Complete Animator"
+    }
+  }
+}

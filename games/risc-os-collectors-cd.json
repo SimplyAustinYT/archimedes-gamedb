@@ -1,0 +1,66 @@
+{
+  "id": "risc-os-collectors-cd",
+  "title": "RISC OS Collector's CD",
+  "category": "operating-system",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISC OS Collector's CD (UK).cue",
+        "format": "cue",
+        "size": 93,
+        "crc32": "9158188a",
+        "sha1": "ba5945f009ac04b39ba8f52bab261a4fe34ce393",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "RISC OS Collector's CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "RISC OS Collector's CD (UK).bin",
+        "format": "bin",
+        "size": 299788272,
+        "crc32": "d45b1e66",
+        "sha1": "4c33ead969d7eded8e404efa6d184f1d7b2cd60d",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "RISC OS Collector's CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A system disc from Acorn or a RISC OS distribution. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

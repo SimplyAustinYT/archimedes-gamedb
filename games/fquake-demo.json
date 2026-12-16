@@ -22,7 +22,13 @@
         "crc32": "61bf896c",
         "sha1": "01f1c8b7b528d74287c555ed46a6b898bd616c14",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1997,
-  "publisher": "Jan Vlietinck"
+  "publisher": "Jan Vlietinck",
+  "category": "game-demo"
 }

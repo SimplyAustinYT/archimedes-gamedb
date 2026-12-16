@@ -1,6 +1,6 @@
 {
   "id": "chocks-away-extra-missions",
-  "title": "Chocks Away Extra Missions",
+  "title": "Chocks Away: Extra Missions",
   "year": 1991,
   "publisher": "Fourth Dimension",
   "input": {
@@ -112,7 +112,20 @@
         "sha1": "3615bcb8a953fbba3d56a956243341a022208101",
         "source": "MAME",
         "mame": "chokawym",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Chocks Away (1990)(Fourth Dimension, The)(GB)(Disk 3 of 3)(Mission Addon)",
+          "MAME": "Chocks Away - Extra Missions (chokawym)",
+          "No-Intro": "Chocks Away (United Kingdom) (Disk 3, Misson Addon)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Chocks Away - Extra Missions (United Kingdom) (Demo) (BBC User Exclusive).adf",
@@ -122,7 +135,19 @@
         "sha1": "9da357d456122fbfc78dff53165e828526815216",
         "source": "No-Intro",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Chocks Away Extra Missions (demo-playable) (1991)(Fourth Dimension, The)(GB)[BBC User exclusive]",
+          "No-Intro": "Chocks Away - Extra Missions (United Kingdom) (Demo) (BBC User Exclusive)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -159,5 +184,9 @@
       "id": 79861,
       "title": "Chocks Away: Extra Missions"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Chocks Away Extra Missions"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "emotions",
-  "title": "Emotions",
+  "title": "Emotions: Search For Humanity",
   "year": 1997,
   "publisher": "GEK Programs & The Datafile",
   "input": {
@@ -24,7 +24,18 @@
         "crc32": "b5144cb3",
         "sha1": "39f705de252c3a6321c26cf1ce3c99504a8c13c1",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Emotions - Search for Humanity v1.11 (1997)(The Datafile)(GB)(Disk 1 of 3)(Installation Disc One)[F1013101]",
+          "No-Intro": "Emotions - Search for Humanity (United Kingdom) (v1.11) (Disk 1 - Installation Disc One)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Emotions - Search for Humanity (United Kingdom) (v1.11) (Disk 2 - Installation Disc Two).jfd",
@@ -33,7 +44,18 @@
         "crc32": "3acf0c45",
         "sha1": "7ee9bd2f2ed0330e97e2d98bb4c189e24541ed43",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Emotions - Search for Humanity v1.11 (1997)(The Datafile)(GB)(Disk 2 of 3)(Installation Disc Two)[F1013102]",
+          "No-Intro": "Emotions - Search for Humanity (United Kingdom) (v1.11) (Disk 2 - Installation Disc Two)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Emotions - Search for Humanity (United Kingdom) (v1.11) (Disk 3 - Installation Disc Three).jfd",
@@ -42,7 +64,18 @@
         "crc32": "502263a4",
         "sha1": "b72a59a6bb62f92948fcf6c4a62663e78d0be926",
         "source": "No-Intro",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Emotions - Search for Humanity v1.11 (1997)(The Datafile)(GB)(Disk 3 of 3)(Installation Disc Three)[F1013103]",
+          "No-Intro": "Emotions - Search for Humanity (United Kingdom) (v1.11) (Disk 3 - Installation Disc Three)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Emotions - Search for Humanity - Installation Disc 1 (1997)(GEK Progams & The Datafile).adf",
@@ -51,7 +84,12 @@
         "crc32": "28184d3b",
         "sha1": "60e830d23ffc53487e0db16befe28b5937f82abd",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Emotions - Search for Humanity - Installation Disc 2 (1997)(GEK Progams & The Datafile).adf",
@@ -60,7 +98,12 @@
         "crc32": "a96cc33c",
         "sha1": "52822fedfa9329e91e45bbbb73a7ecda4b2cc188",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Emotions - Search for Humanity - Installation Disc 3 (1997)(GEK Progams & The Datafile).adf",
@@ -69,7 +112,12 @@
         "crc32": "baa54ec5",
         "sha1": "e3719e1d9ef326f14c5374ed8eafeb14380c7165",
         "source": "The Archimedes Archive",
-        "disc": 3
+        "disc": 3,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -103,6 +151,7 @@
     }
   },
   "aliases": [
-    "Emotions: Search For Humanity"
-  ]
+    "Emotions"
+  ],
+  "category": "game"
 }

@@ -21,7 +21,20 @@
         "sha1": "9651d10b2fea745ef9d9e404ee799c351d55239d",
         "source": "MAME",
         "mame": "enigma",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Enigma (1993)(Archimedes World)",
+          "MAME": "Enigma (enigma)",
+          "No-Intro": "Enigma (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Enigma (alt): enigma (1993)(archimedes world)[a].adf",
@@ -31,7 +44,21 @@
         "sha1": "2bdd2d1f53ee5f359f12adb8b20e915d12978de0",
         "source": "MAME",
         "mame": "enigmaa",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Enigma (1993)(Archimedes World)[a]",
+          "MAME": "Enigma (alt) (enigmaa)",
+          "No-Intro": "Enigma (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Enigma (Europe) (Alt 2).adf",
@@ -40,7 +67,19 @@
         "crc32": "979f5998",
         "sha1": "9228630e3858caed9f108b1a35036957d4efa720",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Enigma (1993)(Archimedes World)[a2]",
+          "No-Intro": "Enigma (Europe) (Alt 2)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -72,5 +111,6 @@
     }
   },
   "publisher": "Archimedes World",
-  "year": 1993
+  "year": 1993,
+  "category": "game"
 }

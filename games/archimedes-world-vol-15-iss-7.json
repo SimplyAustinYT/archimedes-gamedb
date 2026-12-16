@@ -1,0 +1,54 @@
+{
+  "id": "archimedes-world-vol-15-iss-7",
+  "title": "Archimedes World Vol.15 Iss.7",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Archimedes World Vol.15 Iss.7: AW_Vol15_Issue7.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "52a58327",
+        "sha1": "61d06f2a857d592b0d556ccc58b4ee593360c4c5",
+        "source": "MAME",
+        "mame": "aw_v15i7",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Archimedes World Vol.15 Iss.7 (aw_v15i7)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "aw_v15i7"
+    ]
+  }
+}

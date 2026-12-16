@@ -67,7 +67,16 @@
         "sha1": "3a4f443d5744fe58109aa5ae1378439f736aa84f",
         "source": "MAME",
         "mame": "losttmpl",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Legend of the Lost Temple (losttmpl)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Legend of the Lost Temple: legendlosttemple2.adf",
@@ -77,7 +86,16 @@
         "sha1": "5fc29d8003260736b2fdca470299e3ce14ae18d8",
         "source": "MAME",
         "mame": "losttmpl",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Legend of the Lost Temple (losttmpl)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Legend of the Lost Temple, The (United Kingdom) (Disk 1).jfd",
@@ -86,7 +104,18 @@
         "crc32": "bd949a26",
         "sha1": "bf90273d2487499709ec49092942d0a2a09807b3",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Legend of the Lost Temple, The (1992)(Eterna)(Disc 1 of 2)[F1022501]",
+          "No-Intro": "Legend of the Lost Temple, The (Europe) (Disk 1) (F1022501)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Legend of the Lost Temple, The (United Kingdom) (Disk 2).jfd",
@@ -95,7 +124,18 @@
         "crc32": "4afc64ea",
         "sha1": "362e9ad37d7db7ee544b62573351b5a227e3706b",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Legend of the Lost Temple, The (1992)(Eterna)(Disc 2 of 2)[F1022502]",
+          "No-Intro": "Legend of the Lost Temple, The (Europe) (Disk 2) (F1022502)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -132,5 +172,6 @@
       "id": 76877,
       "title": "The Legend of the Lost Temple"
     }
-  }
+  },
+  "category": "game"
 }

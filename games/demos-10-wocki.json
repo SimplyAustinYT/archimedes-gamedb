@@ -1,0 +1,50 @@
+{
+  "id": "demos-10-wocki",
+  "title": "Demos 10 (Wocki)",
+  "category": "demo",
+  "tags": [
+    "compilation",
+    "public-domain"
+  ],
+  "year": 2003,
+  "publisher": "Wocki",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Demos 10 (2003)(Wocki)(DE).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "ae3e3df2",
+        "sha1": "cb2d56974cc19ee3b45d7e2ec9fd3041cfe7eb6d",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Demos 10 (2003)(Wocki)(DE)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

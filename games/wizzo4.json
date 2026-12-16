@@ -1,0 +1,74 @@
+{
+  "id": "wizzo4",
+  "title": "Wizzo4",
+  "category": "utility",
+  "tags": [
+    "rom-chip"
+  ],
+  "year": 1994,
+  "publisher": "Ian Copestake Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Wizzo4 3.12: ICS94_Wizzo4_3v12.bin",
+        "format": "bin",
+        "size": 32768,
+        "crc32": "76bf3345",
+        "sha1": "04b44be233351ae49d020dcb4d0bf494b9459a4c",
+        "source": "MAME",
+        "mame": "wizzo4_312",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Wizzo4 3.12 (wizzo4_312)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Wizzo4 3.22: BE-APDL95_Wizzo4_3v22.bin",
+        "format": "bin",
+        "size": 65536,
+        "crc32": "7b37e63b",
+        "sha1": "ba9d256b122a6c570ba56f9fe674ef36bccc6efd",
+        "source": "MAME",
+        "mame": "wizzo4",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Wizzo4 3.22 (wizzo4)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "wizzo4",
+      "wizzo4_312"
+    ]
+  }
+}

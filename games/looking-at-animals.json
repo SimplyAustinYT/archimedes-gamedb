@@ -1,0 +1,66 @@
+{
+  "id": "looking-at-animals",
+  "title": "Looking at Animals",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Looking at Animals (UK).cue",
+        "format": "cue",
+        "size": 112,
+        "crc32": "6fa8c591",
+        "sha1": "621e28c79bcae2cf074f21b684ee7c58af112559",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Looking at Animals (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Looking at Animals (UK).bin",
+        "format": "bin",
+        "size": 529421088,
+        "crc32": "0f990c72",
+        "sha1": "ec8adc6e7784a689fc4e7dc40bc7bb2923a5b390",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Looking at Animals (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

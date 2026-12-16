@@ -20,7 +20,13 @@
         "crc32": "218aef69",
         "sha1": "ef08f295a0790c888e26848b1395f3e22cf89a52",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +39,6 @@
   ],
   "status": "unverified",
   "year": 1998,
-  "publisher": "Artex Software"
+  "publisher": "Artex Software",
+  "category": "game-demo"
 }

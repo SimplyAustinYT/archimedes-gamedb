@@ -24,7 +24,16 @@
         "sha1": "424462de4806eb36528c84ed88e8020a360479d4",
         "source": "MAME",
         "mame": "hexatoms",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hex Atoms (hexatoms)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -45,5 +54,6 @@
       "hexatoms"
     ],
     "mame_works": "yes"
-  }
+  },
+  "category": "game"
 }

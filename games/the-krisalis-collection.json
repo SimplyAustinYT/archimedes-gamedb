@@ -20,7 +20,18 @@
         "crc32": "0e37e124",
         "sha1": "58982cfa228aa5df4efc0a6b58592d70e98d9a2b",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Krisalis Collection, The (1993)(Krisalis)(GB)(Disk 1 of 4)(Mad Professor Mariarti - BUZZ Version)[F1048401]",
+          "No-Intro": "Krisalis Collection, The (United Kingdom) (Disk 1 - Mad Professor Mariarti - BUZZ Version)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Krisalis Collection, The (United Kingdom) (Disk 2 - Pipe Mania).jfd",
@@ -29,7 +40,18 @@
         "crc32": "1bf33501",
         "sha1": "7479c965527621cd470291d4813d8b0ef133002f",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Krisalis Collection, The (1993)(Krisalis)(GB)(Disk 2 of 4)(Pipe Mania)[F1048402]",
+          "No-Intro": "Krisalis Collection, The (United Kingdom) (Disk 2 - Pipe Mania)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Krisalis Collection, The (United Kingdom) (Disk 3 - Revelation! - BUZZ Version).jfd",
@@ -38,7 +60,18 @@
         "crc32": "92f309aa",
         "sha1": "d39632935e54acec840878de56bc4326f9148da5",
         "source": "No-Intro",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Krisalis Collection, The (1993)(Krisalis)(GB)(Disk 3 of 4)(Revelation! - BUZZ Version)[F1048403]",
+          "No-Intro": "Krisalis Collection, The (United Kingdom) (Disk 3 - Revelation! - BUZZ Version)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Krisalis Collection, The (United Kingdom) (Disk 4 - Terramex).jfd",
@@ -47,7 +80,18 @@
         "crc32": "8877b886",
         "sha1": "973a4ca8041b56bc2ed8cf24bc73640765271720",
         "source": "No-Intro",
-        "disc": 4
+        "disc": 4,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Krisalis Collection, The (1993)(Krisalis)(GB)(Disk 4 of 4)(Terramex)",
+          "No-Intro": "Krisalis Collection, The (United Kingdom) (Disk 4 - Terramex)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -69,5 +113,9 @@
       "title": "The Krisalis Collection"
     }
   },
-  "year": 1992
+  "year": 1992,
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

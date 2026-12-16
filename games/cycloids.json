@@ -47,7 +47,17 @@
         "sha1": "576e191c85b53cbefe18b08d353f8c4d6b377e08",
         "source": "MAME",
         "mame": "cycloids",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Cycloids (cycloids)"
+        },
+        "flags": [
+          "good",
+          "modified"
+        ]
       },
       {
         "name": "Cycloids (1993) (Software 42) F1010301.jfd",
@@ -56,7 +66,16 @@
         "crc32": "1dbf73c7",
         "sha1": "7bd1646eab3ad790778264c109c90ea51d6122c0",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "Cycloids (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cycloids (United Kingdom) [b].adf",
@@ -65,7 +84,19 @@
         "crc32": "9a2f4f1c",
         "sha1": "0d3b6ad35293671ced8dce40aac185a6f5967f84",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cycloids (1993)(Gamesware)(GB)[m highscores]",
+          "No-Intro": "Cycloids (United Kingdom) [b]"
+        },
+        "flags": [
+          "bad",
+          "modified"
+        ]
       }
     ]
   },
@@ -98,5 +129,6 @@
       "id": 79787,
       "title": "Cycloids"
     }
-  }
+  },
+  "category": "game"
 }

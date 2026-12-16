@@ -1,0 +1,67 @@
+{
+  "id": "skyfall-pd-disc-i17-draw-art-clips-5",
+  "title": "Skyfall PD Disc I17: Draw Art Clips 5",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "Skyfall Archimedes Public Domain",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall PD Disc I17 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 5].scp",
+        "format": "scp",
+        "size": 68626754,
+        "crc32": "57641925",
+        "sha1": "a8bd7b02aea3aa0373c99b69b8b2decfe6135b43",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc I17 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 5]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "Skyfall PD Disc I17 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 5].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "75801029",
+        "sha1": "53fa778496c851528dbef1342032f2742556cae6",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc I17 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 5]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

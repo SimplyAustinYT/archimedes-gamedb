@@ -21,7 +21,16 @@
         "sha1": "3e6038572e567e4fc27e060f28639bfef570f325",
         "source": "MAME",
         "mame": "ggianas",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Great Giana Sisters (ggianas)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -45,5 +54,6 @@
   },
   "aliases": [
     "Great Gianna Sisters, The"
-  ]
+  ],
+  "category": "game"
 }

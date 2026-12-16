@@ -1,0 +1,66 @@
+{
+  "id": "dictionary-of-the-living-world",
+  "title": "Dictionary of the Living World",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Dictionary of the Living World (UK).cue",
+        "format": "cue",
+        "size": 124,
+        "crc32": "1ae5dee6",
+        "sha1": "5a953075d95207128f1e2e378843bf54d9bcdac6",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Dictionary of the Living World (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Dictionary of the Living World (UK).bin",
+        "format": "bin",
+        "size": 425984832,
+        "crc32": "103ee938",
+        "sha1": "74fc237e25021c8996abb351deed657f3b3beade",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Dictionary of the Living World (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

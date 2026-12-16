@@ -67,7 +67,16 @@
         "sha1": "d2209bc3cf1c8e7d887da4f6a7c37e2712628cae",
         "source": "MAME",
         "mame": "heimdall",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Heimdall (heimdall)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Heimdall: Heimdall (1993)(Krisalis)(Disk 1 of 4).adf",
@@ -77,7 +86,16 @@
         "sha1": "d20cf25ed9f08ff08ad017d8f037296a884e7f6b",
         "source": "MAME",
         "mame": "heimdall",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Heimdall (heimdall)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Heimdall: Heimdall (1993)(Krisalis)(Disk 2 of 4).adf",
@@ -87,7 +105,16 @@
         "sha1": "a1e80b5fd38d124f2bfa04754731a6dbc01ade1a",
         "source": "MAME",
         "mame": "heimdall",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Heimdall (heimdall)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Heimdall: Heimdall (1993)(Krisalis)(Disk 3 of 4).adf",
@@ -97,7 +124,16 @@
         "sha1": "4e6c7d4bd4a0d406e53b557bcf1e75a801110670",
         "source": "MAME",
         "mame": "heimdall",
-        "disc": 4
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Heimdall (heimdall)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Heimdall: Heimdall (1993)(Krisalis)(Disk 4 of 4).adf",
@@ -107,7 +143,16 @@
         "sha1": "8e2ed146ad713d65ead1a34f05a022af5f45b3ce",
         "source": "MAME",
         "mame": "heimdall",
-        "disc": 5
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Heimdall (heimdall)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Heimdall (United Kingdom) (Disk 1).jfd",
@@ -116,7 +161,18 @@
         "crc32": "4a2cf04f",
         "sha1": "5757ca6129520bd0b8aa520f0d7ce1f9eeb20ceb",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Heimdall (1993)(Krisalis Software)(GB)(Disk 1 of 5)(Disk 0)[F1018801]",
+          "No-Intro": "Heimdall (United Kingdom) (Disk 1) (F1018801)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Heimdall (United Kingdom) (Disk 2).jfd",
@@ -125,7 +181,18 @@
         "crc32": "4c7cab24",
         "sha1": "4a5dbdb4c0cf5025b77f3bacd7d6535b27d5b407",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Heimdall (1993)(Krisalis Software)(GB)(Disk 2 of 5)(Disk 1)[F1018802]",
+          "No-Intro": "Heimdall (United Kingdom) (Disk 2) (F1018802)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Heimdall (United Kingdom) (Disk 3).jfd",
@@ -134,7 +201,18 @@
         "crc32": "28b29d43",
         "sha1": "f81c86175a70fd0518b0e4496a27c275aede3f34",
         "source": "No-Intro",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Heimdall (1993)(Krisalis Software)(GB)(Disk 3 of 5)(Disk 2)[F1018803]",
+          "No-Intro": "Heimdall (United Kingdom) (Disk 3) (F1018803)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Heimdall (United Kingdom) (Disk 4).jfd",
@@ -143,7 +221,18 @@
         "crc32": "52670a56",
         "sha1": "f8228733cd6972a1b79a48be66bbbb0bc8cf91f7",
         "source": "No-Intro",
-        "disc": 4
+        "disc": 4,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Heimdall (1993)(Krisalis Software)(GB)(Disk 4 of 5)(Disk 3)[F1018801]",
+          "No-Intro": "Heimdall (United Kingdom) (Disk 4) (F1018804)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Heimdall (United Kingdom) (Disk 5).jfd",
@@ -152,7 +241,18 @@
         "crc32": "7bc8e698",
         "sha1": "218520d8f19a974f0b223f5dc21929975c004284",
         "source": "No-Intro",
-        "disc": 5
+        "disc": 5,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Heimdall (1993)(Krisalis Software)(GB)(Disk 5 of 5)(Disk 4)[F1018801]",
+          "No-Intro": "Heimdall (United Kingdom) (Disk 5) (F1018805)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -181,5 +281,6 @@
       "id": 80014,
       "title": "Heimdall"
     }
-  }
+  },
+  "category": "game"
 }

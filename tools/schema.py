@@ -23,6 +23,13 @@ FAST_LOAD = {"always", "startup", "off"}
 CARDS = {"pccard", "aka10", "morley_uap", "aka12", "aka16", "midimax", "lark", "ultimatecdrom",
          "aka31", "oak_scsi", "aeh50", "aeh54", "aka05", "designit_e200"}
 MACHINES = {"a3000", "a3010", "a5000", "a5000-8mb", "a3000-ro2", "a310-arthur"}
+CATEGORIES = {"game", "game-demo", "demo", "application", "utility", "educational", "magazine",
+              "collection", "operating-system", "data", "blank", "unknown"}
+LISTS = ["TOSEC", "No-Intro", "MAME", "Redump"]
+DUMP_FLAGS = {"good", "verified", "bad", "alternate", "cracked", "hacked", "trained", "fixed", "modified",
+              "pirated", "overdump", "underdump", "virus", "demo", "preview", "beta", "prototype",
+              "public-domain", "freeware", "unlicensed", "unlisted", "maintainer-copy"}
+TAG_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 ID_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 TITLE_RE = re.compile(r"[A-Za-z0-9 '!&:.,()+-]{1,80}")
 
@@ -138,7 +145,18 @@ def entry_problems(entry, filename=None):
                     p.append("boot.commands line not allowed: %r (Set, SetEval, Run, Filer_Run, Filer_Boot, Filer_OpenDir or Dir of the floppy only)" % c)
             if len("\n".join(cmds)) > 1000:
                 p.append("boot.commands too long")
+    if entry.get("category", "game") not in CATEGORIES:
+        p.append("category must be one of " + ", ".join(sorted(CATEGORIES)))
+    tags = entry.get("tags", [])
+    if not isinstance(tags, list) or not all(isinstance(t, str) and TAG_RE.fullmatch(t) for t in tags):
+        p.append("tags must be a list of lower-case words joined by hyphens")
     for d in entry.get("match", {}).get("dumps", []):
+        if not set(d.get("lists", [])) <= set(LISTS):
+            p.append("dump lists may only name " + ", ".join(LISTS))
+        if not set(d.get("flags", [])) <= DUMP_FLAGS:
+            p.append("unknown dump flag in " + ", ".join(sorted(set(d.get("flags", [])) - DUMP_FLAGS)))
+        if not isinstance(d.get("listed_as", {}), dict) or not set(d.get("listed_as", {})) <= set(d.get("lists", [])):
+            p.append("listed_as must give names only for the lists in lists")
         if "sha1" in d and not re.fullmatch(r"[0-9a-f]{40}", d["sha1"]):
             p.append("sha1 must be 40 lower-case hex digits")
         if "crc32" in d and not re.fullmatch(r"[0-9a-f]{8}", d["crc32"]):

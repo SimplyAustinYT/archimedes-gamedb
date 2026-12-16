@@ -1,0 +1,55 @@
+{
+  "id": "acorn-computing-megadisk-vol-12-no-5",
+  "title": "Acorn Computing MegaDisk: Vol.12 No.5",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1994,
+  "publisher": "Acorn Computing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Computing MegaDisk: Vol.12 No.5: AC_Jul94.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4f6f25a4",
+        "sha1": "c4824b386219621b3d6365cc68d1c7268855b76a",
+        "source": "MAME",
+        "mame": "ac_jul94",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn Computing MegaDisk: Vol.12 No.5 (ac_jul94)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "ac_jul94"
+    ]
+  }
+}

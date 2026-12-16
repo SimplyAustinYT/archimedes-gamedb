@@ -68,7 +68,12 @@
         "crc32": "b33a075b",
         "sha1": "c3fdaa5a82ef254293b151196e440712c3e71909",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Enter the Realm (1991)(The Fourth Dimension)(Disk 2 of 3).adf",
@@ -77,7 +82,12 @@
         "crc32": "e3c982ee",
         "sha1": "538e662024b91608d772faa817c82c8e9cb00407",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Enter the Realm (1991)(The Fourth Dimension)(Disk 3 of 3).adf",
@@ -86,7 +96,12 @@
         "crc32": "7eef2150",
         "sha1": "e0c7fa3620e395550c0aa7e092c3b8e766e47d7f",
         "source": "The Archimedes Archive",
-        "disc": 3
+        "disc": 3,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -122,5 +137,6 @@
       "id": 75025,
       "title": "Enter the Realm"
     }
-  }
+  },
+  "category": "game"
 }

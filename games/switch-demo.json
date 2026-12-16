@@ -20,7 +20,13 @@
         "crc32": "c7a41e13",
         "sha1": "8902b16c0f16d8073b7d046494146ee46c87b807",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +39,6 @@
   ],
   "status": "unverified",
   "year": 1993,
-  "publisher": "Soft Rock Software"
+  "publisher": "Soft Rock Software",
+  "category": "game-demo"
 }

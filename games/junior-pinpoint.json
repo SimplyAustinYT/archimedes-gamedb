@@ -1,0 +1,52 @@
+{
+  "id": "junior-pinpoint",
+  "title": "Junior PinPoint",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Logotron",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Junior PinPoint: Junior PinPoint(Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "70e6fe77",
+        "sha1": "0c35d09dcd7185e28678701d3880fbf07a6253fd",
+        "source": "MAME",
+        "mame": "pinpntjr",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Junior PinPoint (pinpntjr)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "pinpntjr"
+    ]
+  }
+}

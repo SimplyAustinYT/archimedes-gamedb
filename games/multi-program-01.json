@@ -1,0 +1,76 @@
+{
+  "id": "multi-program-01",
+  "title": "Multi-Program 01",
+  "category": "collection",
+  "tags": [
+    "compilation"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Multi-Program 01 (19xx)(-).adf",
+        "format": "adf",
+        "size": 808960,
+        "crc32": "41ac9ba8",
+        "sha1": "249f1515257d864d22787aa7d94686f2508802e9",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Multi-Program 01 (19xx)(-)",
+          "MAME": "Multi-Program 01 (mprg01)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Multi-Program 01 (19xx)(-)[a].adf",
+        "format": "adf",
+        "size": 808960,
+        "crc32": "64d7b15b",
+        "sha1": "5c6fff2812f3c5657fac111f0d3b61cd52ac50bc",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Multi-Program 01 (19xx)(-)[a]"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of assorted programs. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "mprg01"
+    ]
+  }
+}

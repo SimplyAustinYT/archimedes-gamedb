@@ -21,7 +21,18 @@
         "crc32": "df8fe606",
         "sha1": "47e22ef17aae82d8b57a98b23d8dd7216a131d14",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Exodus (1997)(Artex Software)(Disk 1 of 3)[F1014501]",
+          "No-Intro": "Exodus (Europe) (Disk 1) (F1014501)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Exodus (United Kingdom) (Disk 2).jfd",
@@ -30,7 +41,18 @@
         "crc32": "497a2ee9",
         "sha1": "ad6cbb402bd3143d00d98c271d2b66a0766a3a7c",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Exodus (1997)(Artex Software)(Disk 2 of 3)[F1014502]",
+          "No-Intro": "Exodus (Europe) (Disk 2) (F1014502)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Exodus (United Kingdom) (Disk 3).jfd",
@@ -39,7 +61,18 @@
         "crc32": "15f67f78",
         "sha1": "c4e6fedcdeb1ea66b97902458fb2b24fce08fbc9",
         "source": "No-Intro",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Exodus (1997)(Artex Software)(Disk 3 of 3)[F1014503]",
+          "No-Intro": "Exodus (Europe) (Disk 3) (F1014503)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Exodus (Disc 1 of 3).adf",
@@ -48,7 +81,12 @@
         "crc32": "c5054214",
         "sha1": "ec667da15057db37168de0e9b665a7cd369a7dc1",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Exodus (Disc 2 of 3).adf",
@@ -57,7 +95,12 @@
         "crc32": "4e294427",
         "sha1": "6634a7f888260c2908cb8092eba50015c072bfe7",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Exodus (Disc 3 of 3).adf",
@@ -66,7 +109,12 @@
         "crc32": "03fa0ef3",
         "sha1": "c645dd6e7c91139da6a0cd98528557504842857a",
         "source": "The Archimedes Archive",
-        "disc": 3
+        "disc": 3,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -98,5 +146,6 @@
       "id": 423275,
       "title": "Exodus"
     }
-  }
+  },
+  "category": "game"
 }

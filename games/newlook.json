@@ -1,0 +1,98 @@
+{
+  "id": "newlook",
+  "title": "Newlook",
+  "category": "utility",
+  "year": 1993,
+  "publisher": "Acorn Computers - TDK",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Newlook (Europe).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9d13affa",
+        "sha1": "ca2edab7a9708ebf8cba80abc97b245de1fa20f4",
+        "source": "No-Intro",
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "NewLook (1993)(Acorn Computers - TDK)(GB)",
+          "No-Intro": "Newlook (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "RISC OS !New Look: NewLook (1993)(Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "128273d8",
+        "sha1": "88339dd8d4eb87a6ece9f0b8de864a0766dde77e",
+        "source": "MAME",
+        "mame": "newlook",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "RISC OS !New Look (newlook)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "RISC OS !New Look (TDK): NewLookTDK (1993)(Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d6bed3ce",
+        "sha1": "9f02adbfb30f4376ab1b2fc5b7281d24eb1d0a42",
+        "source": "MAME",
+        "mame": "newlookt",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "RISC OS !New Look (TDK) (newlookt)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "No-Intro Acorn Archimedes and RISC OS lists (2022-2023): disc image checksums",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "newlook",
+      "newlookt"
+    ]
+  }
+}

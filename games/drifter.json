@@ -97,7 +97,18 @@
         "crc32": "13f7cab3",
         "sha1": "e0010e47c05813931a8ba85c9d69e2e28d1b675b",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Drifter (2000)(The Fourth Dimension)(GB)[F1060801][SA version]",
+          "No-Intro": "Drifter (United Kingdom) (SA Version)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Drifter (United Kingdom) (Disk 1).jfd",
@@ -106,7 +117,16 @@
         "crc32": "f32885da",
         "sha1": "0d017091792d84613991b19acbe74973b5de9ecc",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "Drifter (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Drifter (United Kingdom) (Disk 2).jfd",
@@ -115,7 +135,16 @@
         "crc32": "0ae42dbd",
         "sha1": "685255d45cbc38dbaf9fa3fc8b3922d5b4ea3c74",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "Drifter (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -151,5 +180,6 @@
       "id": 79795,
       "title": "Drifter"
     }
-  }
+  },
+  "category": "game"
 }

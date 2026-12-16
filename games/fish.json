@@ -21,7 +21,18 @@
         "sha1": "a7c01cf53c43c3c8a6ae13bde0edfb774226c9bc",
         "source": "MAME",
         "mame": "fish",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Fish (1990)(Magnetic Scrolls)",
+          "MAME": "Fish! (fish)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -51,5 +62,6 @@
   "year": 1990,
   "aliases": [
     "Fish - Topologika"
-  ]
+  ],
+  "category": "game"
 }

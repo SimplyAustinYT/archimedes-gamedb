@@ -55,7 +55,19 @@
         "sha1": "4bd9c317df89246b38b398beddab365b82ca7cc8",
         "source": "MAME",
         "mame": "bluethndr",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Blue Thunder v1.2 (1997)(Birch, D.)(PD)",
+          "MAME": "Blue Thunder (v1.2) (bluethndr)"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
       }
     ]
   },
@@ -76,5 +88,6 @@
       "bluethndr"
     ],
     "mame_works": "partial"
-  }
+  },
+  "category": "game"
 }

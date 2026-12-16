@@ -1,0 +1,74 @@
+{
+  "id": "acorn-computing-megadisk-vol-11-no-11-special",
+  "title": "Acorn Computing MegaDisk: Vol.11 No.11 Special",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1993,
+  "publisher": "Acorn Computing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Computing MegaDisk: Vol.11 No.11 Special: AC_Special93_1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a851b5ae",
+        "sha1": "7fd69e0a29c8161592e8a323414f5c7794b66aa0",
+        "source": "MAME",
+        "mame": "ac_spec93",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn Computing MegaDisk: Vol.11 No.11 Special (ac_spec93)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Computing MegaDisk: Vol.11 No.11 Special: AC_Special93_2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4356f46d",
+        "sha1": "b429f70583d0d073fbee8946c977ee20f3b96c69",
+        "source": "MAME",
+        "mame": "ac_spec93",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn Computing MegaDisk: Vol.11 No.11 Special (ac_spec93)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "ac_spec93"
+    ]
+  }
+}

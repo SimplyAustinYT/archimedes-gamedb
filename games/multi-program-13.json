@@ -1,0 +1,79 @@
+{
+  "id": "multi-program-13",
+  "title": "Multi-Program 13",
+  "category": "collection",
+  "tags": [
+    "compilation"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Multi-Program 13 (19xx)(-).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1389c485",
+        "sha1": "5c777725ef67d9467eabc30f66a551117ad85d3c",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Multi-Program 13 (19xx)(-)",
+          "MAME": "Multi-Program 13 (mprg13)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Multi-Program 13 (19xx)(-)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4099b2ef",
+        "sha1": "384fff5a749e9df0e0351ae7c3996ae72b3c80ab",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Multi-Program 13 (19xx)(-)[a]",
+          "MAME": "Multi-Program 13 (alt) (mprg13a)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of assorted programs. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "mprg13",
+      "mprg13a"
+    ]
+  }
+}

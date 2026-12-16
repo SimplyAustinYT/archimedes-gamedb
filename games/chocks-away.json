@@ -93,7 +93,20 @@
         "sha1": "fa875db7e19da027d773c1c70e85bbe8932dbbc0",
         "source": "MAME",
         "mame": "chokaway",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Chocks Away (1990)(Fourth Dimension, The)(GB)(Disk 1 of 3)(Game Disk)",
+          "MAME": "Chocks Away (chokaway)",
+          "No-Intro": "Chocks Away (United Kingdom) (Disk 1, Game Disk)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Chocks Away: chocks away (1990)(fourth dimension)(disk 2 of 3)(maps disk).adf",
@@ -103,7 +116,20 @@
         "sha1": "71603bd55faf1524cb77c66d61fbad5dc78947a3",
         "source": "MAME",
         "mame": "chokaway",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Chocks Away (1990)(Fourth Dimension, The)(GB)(Disk 2 of 3)(Maps Disk)",
+          "MAME": "Chocks Away (chokaway)",
+          "No-Intro": "Chocks Away (United Kingdom) (Disk 2, Maps Disk)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Chocks Away (alt): chocks away (1990)(fourth dimension)(disk 1 of 3)(game disk)[a].adf",
@@ -113,7 +139,21 @@
         "sha1": "47aeae3891a500955cd430d909a212704047e389",
         "source": "MAME",
         "mame": "chokawaya",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Chocks Away (1990)(Fourth Dimension, The)(GB)(Disk 1 of 3)(Game Disk)[a]",
+          "MAME": "Chocks Away (alt) (chokawaya)",
+          "No-Intro": "Chocks Away (United Kingdom) (Disk 1, Game Disk) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Chocks Away (alt): chocks away (1990)(fourth dimension)(disk 2 of 3)(maps disk)[a].adf",
@@ -123,7 +163,21 @@
         "sha1": "e0d6cdda9a030c0b07fd8387761b7d68e2ff082d",
         "source": "MAME",
         "mame": "chokawaya",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Chocks Away (1990)(Fourth Dimension, The)(GB)(Disk 2 of 3)(Maps Disk)[a]",
+          "MAME": "Chocks Away (alt) (chokawaya)",
+          "No-Intro": "Chocks Away (United Kingdom) (Disk 2, Maps Disk) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -158,5 +212,6 @@
       "id": 32283,
       "title": "Chocks Away"
     }
-  }
+  },
+  "category": "game"
 }

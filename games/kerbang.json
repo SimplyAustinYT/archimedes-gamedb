@@ -40,7 +40,18 @@
         "crc32": "04eccf76",
         "sha1": "de5f294201e9be3d47d2895650729337884de8a3",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "KerBang! v1.00 (1991)(Eterna)(GB)[F1022001]",
+          "No-Intro": "KerBang! (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -74,5 +85,6 @@
   "year": 1991,
   "requires": {
     "riscos": "2"
-  }
+  },
+  "category": "game"
 }

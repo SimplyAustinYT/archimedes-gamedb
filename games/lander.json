@@ -50,7 +50,17 @@
         "source": "MAME",
         "mame": "lander",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Lander (demo) (lander)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -75,5 +85,6 @@
       "lander"
     ],
     "mame_works": "yes"
-  }
+  },
+  "category": "game"
 }

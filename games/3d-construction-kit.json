@@ -24,7 +24,16 @@
         "sha1": "521452f5101b2f1c85ba08c9add9826e6679de63",
         "source": "MAME",
         "mame": "3dconkit",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "3D Construction Kit (3dconkit)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -49,5 +58,9 @@
       "id": 79748,
       "title": "3D Construction Kit"
     }
-  }
+  },
+  "category": "application",
+  "tags": [
+    "game-maker"
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "cartoon-line-part-one",
-  "title": "Cartoon Line part one",
+  "title": "Cartoon Line: Part One",
   "year": 1993,
   "publisher": "Uffenkamp Computer Systeme",
   "input": {
@@ -47,7 +47,18 @@
         "crc32": "fe279232",
         "sha1": "a1d4503aa8140434ce7de54b023e2f462f1d65a9",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cartoon Line Part One (1991)(Eterna)(FR)(en)(Disk 1 of 3)[F1019501]",
+          "No-Intro": "Cartoon Line Part One (France) (France) (En) (Disk 1) (F1019501)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cartoon Line Part One (France) (Disk 2).jfd",
@@ -56,7 +67,18 @@
         "crc32": "9a9b788b",
         "sha1": "d90d63eafd1360321d6c6205f65054b82e6406c6",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cartoon Line Part One (1991)(Eterna)(FR)(en)(Disk 2 of 3)[F1019502]",
+          "No-Intro": "Cartoon Line Part One (France) (En) (Disk 2) (F1019502)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cartoon Line Part One (France) (Disk 3).jfd",
@@ -65,7 +87,18 @@
         "crc32": "3a416522",
         "sha1": "c744e0634ec69c273ab83db588732c26930c68f7",
         "source": "No-Intro",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cartoon Line Part One (1991)(Eterna)(FR)(en)(Disk 3 of 3)[F1019503]",
+          "No-Intro": "Cartoon Line Part One (France) (En) (Disk 3) (F1019503)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -94,5 +127,9 @@
       "id": 79770,
       "title": "Cartoon Line: Part One"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Cartoon Line part one"
+  ]
 }

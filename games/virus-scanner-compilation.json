@@ -1,0 +1,57 @@
+{
+  "id": "virus-scanner-compilation",
+  "title": "Virus Scanner Compilation",
+  "category": "utility",
+  "year": 1995,
+  "publisher": "Applied Software Solutions",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Virus Scanner Compilation (199x)(-).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "9ff9c3d9",
+        "sha1": "be20fbad0de22405dafce0aa5cc5d15af1b49b21",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Virus Scanner Compilation (199x)(-)",
+          "MAME": "Eradicate (virusscn)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "virusscn"
+    ]
+  }
+}

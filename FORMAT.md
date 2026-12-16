@@ -1,8 +1,9 @@
 # The Archimedes game database
 
-The Archimedes game database describes Acorn Archimedes games: how to
-recognise a disc, the game's original controls, a suggested game-controller
-layout and how to start it. Archimedes' Box uses it to set up controls and
+The Archimedes game database describes Acorn Archimedes software, games
+first but also demos, applications, educational titles, magazine cover discs
+and system discs: how to recognise a disc, what it is, the game's original
+controls, a suggested game-controller layout and how to start it. Archimedes' Box uses it to set up controls and
 auto-start automatically, but it is plain JSON under **CC0** (public domain)
 so any emulator, front end or website can use it.
 
@@ -82,7 +83,9 @@ is the main naming scheme for them, but entries don't depend on any one.
 | Field | Meaning |
 |---|---|
 | `id` | Lower-case words joined by hyphens; also the file name. |
-| `title`, `aliases` | Names used for matching and display. |
+| `title`, `aliases` | Names used for matching and display. The title is the LaunchBox Games Database name where LaunchBox lists it; otherwise No-Intro's, then TOSEC's, then MAME's name, written the way LaunchBox writes names ("The Pawn", "Title: Subtitle"); otherwise the file's own name in that style. Earlier names stay in `aliases`. |
+| `category` | What it is: `game`, `game-demo` (a playable demo or preview), `demo` (a demoscene or show production that plays by itself), `application`, `utility`, `educational`, `magazine` (cover discs), `collection` (a disc of assorted programs), `operating-system`, `data` (fonts, clip art, pictures, catalogues), `blank` or `unknown`. Missing means `game`. |
+| `tags` | Extra labels (optional), lower-case words joined by hyphens: `compilation`, `cd-rom`, `public-domain`, `magazine`, `programming`, `game-maker`, `rom-chip`. |
 | `input` | What the original game supports. `joystick` lists interfaces: `a3010`, `rtfm`, `serial_port`, `gamespad`, `acorn` (the RISC OS Joystick module). |
 | `controls` | The game's own controls, for people: `action`, and `key` and/or `mouse` (and `joystick`). |
 | `pad` | The suggested controller layout (below). |
@@ -90,10 +93,23 @@ is the main naming scheme for them, but entries don't depend on any one.
 | `pad2` | Second player's buttons for a keyboard game (optional): button name to key, keys only. The second controller then plays player 2 and the others player 1. |
 | `boot.commands` | Start-up lines run from the desktop instead (optional), for games that wait for a click on their icon bar icon: what the icon would do. Only `Set`/`SetEval` of the game's own variables (a `$Path` must point into the floppy, `adfs::0.$.`), and `Run`, `Filer_Run` or `Filer_Boot` of something on the floppy, and `Dir` of a folder on it (a game's !Run often sets the current folder before loading its files). Older copies of Archimedes' Box don't know `Dir` and use their usual start instead. The emulator checks every line and ignores the list if one isn't allowed. |
 | `match.disc_apps` | Names that must be in the disc's root directory. |
-| `match.dumps` | Known disc images. Hashes are of the image itself, lower-case hex. `source` is where the checksum comes from (MAME, No-Intro, TOSEC); `disc` is the disc number in a multi-disc set (1 if missing); `demo: true` marks a demo of the game kept with the full game's entry (it shares its controls); `mame` names MAME's set. |
+| `match.dumps` | Known disc images. Hashes are of the image itself, lower-case hex. `source` is where the checksum comes from (MAME, No-Intro, TOSEC); `disc` is the disc number in a multi-disc set (1 if missing); `demo: true` marks a demo of the game kept with the full game's entry (it shares its controls); `mame` names MAME's set; `track` is a CD track number and `cdrom: true` marks a CD-ROM image or file. Each dump also says how it can be told apart (below). |
 | `notes` | Tips shown to the player. |
 | `sources` | Where the information came from. At least one is required. |
 | `status` | `tested` (played with this layout), `from-manual`, `from-reference` (a review, wiki or the game's code), or `unverified`. |
+
+### Telling dumps apart
+
+Every checksum in `match.dumps` carries:
+
+| Field | Meaning |
+|---|---|
+| `lists` | The published lists that hold this exact checksum: `TOSEC`, `No-Intro`, `MAME`, `Redump`. Empty when no list has it (an Archimedes Archive file, or the maintainer's copy). |
+| `listed_as` | The name each of those lists gives it. |
+| `flags` | What is known about the dump, from the lists' own naming: `good` (in a list and not marked bad), `verified` (TOSEC `[!]`), `bad` (`[b]`, MAME `baddump`), `alternate` (`[a]`, `(Alt)`), `cracked` (`[cr]`), `hacked` (`[h]`), `trained` (`[t]`), `fixed` (`[f]`), `modified` (`[m]`), `pirated` (`[p]`), `overdump`, `underdump`, `virus`, `demo`, `preview`, `beta`, `prototype`, `public-domain` (`(PD)`), `freeware` (`(FW)`), `unlicensed`; `unlisted` when no list has it, and `maintainer-copy` when it came from the maintainer's own copy. |
+
+So a front end can label a file as, say, a good TOSEC and No-Intro dump, a
+cracked TOSEC dump, a bad dump, or an unlisted copy, from its checksum alone.
 
 ### The `pad` layout
 

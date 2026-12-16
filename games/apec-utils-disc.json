@@ -1,0 +1,52 @@
+{
+  "id": "apec-utils-disc",
+  "title": "APEC Utils Disc",
+  "category": "utility",
+  "year": 1992,
+  "publisher": "Atomwide Ltd",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "APEC Utils Disc v1.3: APEC Utils Disk V1.3 (Atomwide Ltd).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0439f587",
+        "sha1": "fc0046592e0628ca9b30fe81b2a51c071e7abe31",
+        "source": "MAME",
+        "mame": "apecutils",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "APEC Utils Disc v1.3 (apecutils)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "apecutils"
+    ]
+  }
+}

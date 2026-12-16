@@ -60,7 +60,16 @@
         "sha1": "3d155d5d1a97408bf132eebc33878138241305c7",
         "source": "MAME",
         "mame": "lastninja",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Last Ninja (lastninja)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "The Last Ninja (cracked): The Last Ninja (19xx)(Superior).adf",
@@ -70,7 +79,16 @@
         "sha1": "a327c5213db916f69e6f5fdec79f1ebc51057385",
         "source": "MAME",
         "mame": "lastninjac",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Last Ninja (cracked) (lastninjac)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Last Ninja, The (United Kingdom) (Demo).adf",
@@ -80,7 +98,19 @@
         "sha1": "c8ddee99f42b1e54954a21095313b0c2924afe0c",
         "source": "No-Intro",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Last Ninja, The (demo-playable) (1992)(Superior Software)(GB)",
+          "No-Intro": "Last Ninja, The (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       },
       {
         "name": "Last Ninja, The (2005)(Superior Software-ProAction).adf",
@@ -89,7 +119,12 @@
         "crc32": "70a2307d",
         "sha1": "0f51d06fc0f26d65ca5f644e2ea0f3dd6878bf33",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -130,5 +165,6 @@
       "id": 74599,
       "title": "The Last Ninja"
     }
-  }
+  },
+  "category": "game"
 }

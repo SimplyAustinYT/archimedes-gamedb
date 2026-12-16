@@ -44,7 +44,12 @@
         "crc32": "5a2cd807",
         "sha1": "22f40d42032f2bf79ba8f64d6535b1f4902c43e3",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Spobbleoid Fantasy (1994)(The Fourth Dimension)(Disk 2 of 3).hfe",
@@ -53,7 +58,12 @@
         "crc32": "1ae32dd9",
         "sha1": "49e7b98ae3065b820da171474cf5bc04ce4915a9",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Spobbleoid Fantasy (1994)(The Fourth Dimension)(Disk 3 of 3).hfe",
@@ -62,7 +72,12 @@
         "crc32": "c063e038",
         "sha1": "1a585f687b53326525be75f6c9880194790168f2",
         "source": "The Archimedes Archive",
-        "disc": 3
+        "disc": 3,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -88,5 +103,6 @@
   "status": "unverified",
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

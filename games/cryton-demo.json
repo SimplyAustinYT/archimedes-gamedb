@@ -1,0 +1,58 @@
+{
+  "id": "cryton-demo",
+  "title": "Cryton Demo",
+  "category": "demo",
+  "year": 1989,
+  "publisher": "Cryton",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Cryton Demo (1989)(Cryton)[b].adf",
+        "format": "adf",
+        "size": 305528,
+        "crc32": "0aed18d4",
+        "sha1": "b2804c0fd268def07fae6ab7644694d6134fcceb",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Cryton Demo (1989)(Cryton)[b]",
+          "MAME": "Cryton Demo (crytond)"
+        },
+        "flags": [
+          "bad"
+        ],
+        "status": "bad"
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "crytond"
+    ]
+  }
+}

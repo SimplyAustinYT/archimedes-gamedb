@@ -60,7 +60,16 @@
         "sha1": "f0e649a4243da86ff7450a78eb90bca9171d7aa9",
         "source": "MAME",
         "mame": "gods",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Gods (gods)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gods: Gods (1992)(Krisalis Software)(Disk 2 of 2).apd",
@@ -70,7 +79,16 @@
         "sha1": "2e191cec0b7524b0a035d735f74cfe9aadff2473",
         "source": "MAME",
         "mame": "gods",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Gods (gods)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gods (cracked): Gods (19xx)(Krisalis)(Disc 1 of 2).adf",
@@ -80,7 +98,16 @@
         "sha1": "a8de15c8032ec3c24a7d5e1fcec5e69123a12047",
         "source": "MAME",
         "mame": "godsc",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Gods (cracked) (godsc)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gods (cracked): Gods (19xx)(Krisalis)(Disc 2 of 2).adf",
@@ -90,7 +117,16 @@
         "sha1": "b7139d9bd927b8e4d933fd8aa3080a7249117495",
         "source": "MAME",
         "mame": "godsc",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Gods (cracked) (godsc)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gods (United Kingdom) (Disk 1).jfd",
@@ -99,7 +135,18 @@
         "crc32": "b994184f",
         "sha1": "b42403c8313d170e601d3569e573aaea447909e4",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Gods (1992)(Krisalis Software)(GB)(Disk 1 of 2)[F1017201]",
+          "No-Intro": "Gods (United Kingdom) (Disk 1) (F1017201)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gods (United Kingdom) (Disk 2).jfd",
@@ -108,7 +155,18 @@
         "crc32": "9ed6ad3f",
         "sha1": "4c36f115a3d8f27c1c35ab5839d1b6985b7e8ad4",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Gods (1992)(Krisalis Software)(GB)(Disk 2 of 2)[F1017202]",
+          "No-Intro": "Gods (United Kingdom) (Disk 2) (F1017202)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gods (United Kingdom) (RPC Version).jfd",
@@ -117,7 +175,18 @@
         "crc32": "70338feb",
         "sha1": "bab9355d57b0537d338480436f020ec77621bd71",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Gods (2001)(R-Comp Interactive)[F1054501 - RPC-SA-Kinetic-RO4 Compatible Version]",
+          "No-Intro": "Gods (United Kingdom) (RPC-SA-Kinetic-RO4 Compatible Version) (F1054501)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -151,5 +220,6 @@
       "id": 80009,
       "title": "Gods"
     }
-  }
+  },
+  "category": "game"
 }

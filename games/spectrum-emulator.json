@@ -1,0 +1,76 @@
+{
+  "id": "spectrum-emulator",
+  "title": "Spectrum Emulator",
+  "category": "application",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Spectrum Emulator (19xx)(-)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7b7a494c",
+        "sha1": "3492b359d6331c94e8fc821ffc760b4662ca2989",
+        "source": "TOSEC",
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Spectrum Emulator (19xx)(-)(Disk 1 of 2)",
+          "MAME": "Speculator (specemu)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Spectrum Emulator (19xx)(-)(Disk 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "859b9d4d",
+        "sha1": "8d73d75979fd9229d9555e3391f80bcac74be8f5",
+        "source": "TOSEC",
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Spectrum Emulator (19xx)(-)(Disk 2 of 2)",
+          "MAME": "Speculator (specemu)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "specemu"
+    ]
+  }
+}

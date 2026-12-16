@@ -1,0 +1,71 @@
+{
+  "id": "genesis-plus",
+  "title": "Genesis Plus",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Oak Solutions",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Genesis Plus: Genesis applications(1991)(Oak Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ff907bea",
+        "sha1": "ae7a034366fc9cbd3efd307c24285bbf995bed9a",
+        "source": "MAME",
+        "mame": "genespls",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Plus (genespls)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Genesis Plus: Genesis editor(1991)(Oak Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7ab93068",
+        "sha1": "182a32960f44bfeeffe5cd205f563047e65b7885",
+        "source": "MAME",
+        "mame": "genespls",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Plus (genespls)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "genespls"
+    ]
+  }
+}

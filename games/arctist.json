@@ -1,0 +1,37 @@
+{
+  "id": "arctist",
+  "title": "Arctist",
+  "category": "application",
+  "aliases": [
+    "Paintbox"
+  ],
+  "year": 1991,
+  "publisher": "The Fourth Dimension",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "A drawing and painting program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Arctist",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79752"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79752,
+      "title": "Arctist"
+    }
+  }
+}

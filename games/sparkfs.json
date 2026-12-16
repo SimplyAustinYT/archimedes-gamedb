@@ -1,0 +1,63 @@
+{
+  "id": "sparkfs",
+  "title": "SparkFS",
+  "category": "utility",
+  "year": 2004,
+  "publisher": "RISC OS Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SparkFS v1.41b (2004)(RISC OS Software)(GB).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "b360801c",
+        "sha1": "1dd6c3409b0f3468110623920732cd74c55028c6",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "SparkFS v1.41b (2004)(RISC OS Software)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "SparkFS v1.41b (2004)(RISC OS Software)(GB).scp",
+        "format": "scp",
+        "size": 126208298,
+        "crc32": "4efc4226",
+        "sha1": "bfdd9327bda892241852d85bd34ba521e261afe1",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "SparkFS v1.41b (2004)(RISC OS Software)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

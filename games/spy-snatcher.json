@@ -43,7 +43,12 @@
         "crc32": "7be0aeee",
         "sha1": "9a18a296011ec8b913b3c0f4bff32038c7a30d42",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -64,5 +69,6 @@
       "id": 80426,
       "title": "Spy Snatcher"
     }
-  }
+  },
+  "category": "game"
 }

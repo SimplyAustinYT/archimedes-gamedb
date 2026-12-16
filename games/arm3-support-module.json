@@ -1,0 +1,45 @@
+{
+  "id": "arm3-support-module",
+  "title": "ARM3 Support Module",
+  "category": "utility",
+  "publisher": "Aleph One",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ARM3 Support Module (19xx)(Aleph One).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5b9006cb",
+        "sha1": "be7d75a84c701dfac000c889dbe73076c462073c",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "ARM3 Support Module (19xx)(Aleph One)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

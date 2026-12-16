@@ -63,7 +63,20 @@
         "sha1": "93d539a6535c21d0843664005e05eb15766abaa2",
         "source": "MAME",
         "mame": "etype",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "E-Type (1989)(Fourth Dimension, The)(GB)(Disk 1 of 2)",
+          "MAME": "E-Type (etype)",
+          "No-Intro": "E-Type (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "E-Type: e-type (1989)(fourth dimension)(disk 2 of 2).adf",
@@ -73,7 +86,20 @@
         "sha1": "f77234e40e9aae0b6c4d16910ddd8dfbd41ba00c",
         "source": "MAME",
         "mame": "etype",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "E-Type (1989)(Fourth Dimension, The)(GB)(Disk 2 of 2)",
+          "MAME": "E-Type (etype)",
+          "No-Intro": "E-Type (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "E-Type - Track Designer: e-type - track designer (1989)(fourth dimension).adf",
@@ -83,7 +109,18 @@
         "sha1": "3a670ea136f354913325fe364d05f907dd558d5b",
         "source": "MAME",
         "mame": "etypetd",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "E-Type - Track Designer (1989)(Fourth Dimension)",
+          "MAME": "E-Type - Track Designer (etypetd)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -113,5 +150,6 @@
       "id": 79798,
       "title": "E-Type"
     }
-  }
+  },
+  "category": "game"
 }

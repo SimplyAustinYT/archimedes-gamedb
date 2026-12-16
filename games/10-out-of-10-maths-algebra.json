@@ -1,0 +1,71 @@
+{
+  "id": "10-out-of-10-maths-algebra",
+  "title": "10 out of 10: Maths: Algebra",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Maths - Algebra: 10 out of 10 - maths - algebra (disk 1) (1993).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "46d3007a",
+        "sha1": "bb5c75ba559b37a858040418054f53b9be66866f",
+        "source": "MAME",
+        "mame": "mathalge",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Maths - Algebra (mathalge)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "10 out of 10 - Maths - Algebra: 10 out of 10 - maths - algebra (disk 2) (1993).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e5b5fb4c",
+        "sha1": "257671f4f2e7fad26ecef7e289a2082b55d70876",
+        "source": "MAME",
+        "mame": "mathalge",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Maths - Algebra (mathalge)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "mathalge"
+    ]
+  }
+}

@@ -113,7 +113,16 @@
         "sha1": "76cc19e9d87c10e48117fcf629ef67fa85fc08f1",
         "source": "MAME",
         "mame": "wolf3d",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Wolfenstein 3D (wolf3d)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Wolfenstein 3D: Wolfenstein 3D (1994) (Powerslave Software) (Disk 1 of 2).apd",
@@ -123,7 +132,16 @@
         "sha1": "dbc7903567fe94e994ac08546c16aa3307e9d610",
         "source": "MAME",
         "mame": "wolf3d",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Wolfenstein 3D (wolf3d)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Wolfenstein 3D: Wolfenstein 3D (1994) (Powerslave Software) (Disk 2 of 2).apd",
@@ -133,7 +151,16 @@
         "sha1": "8ee98e21229865656fb4f82fde6bc00e35b37a59",
         "source": "MAME",
         "mame": "wolf3d",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Wolfenstein 3D (wolf3d)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Wolfenstein 3D (Europe) (Disk 1) [b].adf",
@@ -142,7 +169,18 @@
         "crc32": "97fc0c5d",
         "sha1": "a6502faf15ddb4acaed2ca859cedc1225e7fa762",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Wolfenstein 3D v1.00 (1994)(Powerslave)(Disk 1 of 3)[b]",
+          "No-Intro": "Wolfenstein 3D (Europe) (Disk 1) [b]"
+        },
+        "flags": [
+          "bad"
+        ]
       },
       {
         "name": "Wolfenstein 3D (Europe) (Disk 2) [b].adf",
@@ -151,7 +189,18 @@
         "crc32": "6d700df9",
         "sha1": "81bfd4ab92c538f5b15ad64bba625aac2ffb243d",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Wolfenstein 3D v1.00 (1994)(Powerslave)(Disk 2 of 3)[b]",
+          "No-Intro": "Wolfenstein 3D (Europe) (Disk 2) [b]"
+        },
+        "flags": [
+          "bad"
+        ]
       },
       {
         "name": "Wolfenstein 3D (Europe) (Disk 3) [b].adf",
@@ -160,7 +209,18 @@
         "crc32": "9147da43",
         "sha1": "39318695b6e64c9d7270f2b6d8213a7d4b0b0c43",
         "source": "No-Intro",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Wolfenstein 3D v1.00 (1994)(Powerslave)(Disk 3 of 3)[b]",
+          "No-Intro": "Wolfenstein 3D (Europe) (Disk 3) [b]"
+        },
+        "flags": [
+          "bad"
+        ]
       },
       {
         "name": "Wolf3D.A3000/Wolfenstein3D~0.a3000.adf",
@@ -169,7 +229,12 @@
         "crc32": "92183052",
         "sha1": "334987358c17d251553137f840fc8e22c64cfda5",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Wolf3D.A3000/Wolfenstein3D~1.a3000.adf",
@@ -178,7 +243,12 @@
         "crc32": "e083a604",
         "sha1": "3416fc7d3ec401295b53e07287fd9c75914291ed",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Wolf3D.A3000/Wolfenstein3D~2.a3000.adf",
@@ -187,7 +257,12 @@
         "crc32": "a8d4d832",
         "sha1": "22b212369e5a894887505b04129a999ac9495145",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Wolf3D.A3000/Wolfenstein3D~Harddisk.a3000.adf",
@@ -196,7 +271,12 @@
         "crc32": "88fe0a76",
         "sha1": "b982996aa44ac5b180c3e5af41026feb68ec4740",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -238,5 +318,6 @@
       "id": 80499,
       "title": "Wolfenstein 3D"
     }
-  }
+  },
+  "category": "game"
 }

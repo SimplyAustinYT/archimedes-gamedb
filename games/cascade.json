@@ -20,7 +20,18 @@
         "crc32": "dfbbbe41",
         "sha1": "465879e94ccdebdf4ff4290bb842d3c0ee047de3",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cascade (1992)(Shaffer, Milo - Norman, Richard)[F1035501]",
+          "No-Intro": "Cascade (Europe) (F1035501)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -35,5 +46,6 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

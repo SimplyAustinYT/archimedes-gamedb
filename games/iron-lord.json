@@ -52,7 +52,20 @@
         "sha1": "ca8e9a783ef8d55e8b2a2046f76010d6bbb1675b",
         "source": "MAME",
         "mame": "ironlord",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Iron Lord (1990)(Ubi Soft)",
+          "MAME": "Iron Lord (ironlord)",
+          "No-Intro": "Iron Lord (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Iron Lord (alt): iron lord (1990)(ubi soft)[a].adf",
@@ -62,7 +75,21 @@
         "sha1": "0ab4fe5316b43ddfd5b9eb48eef685cfab747d63",
         "source": "MAME",
         "mame": "ironlorda",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Iron Lord (1990)(Ubi Soft)[a]",
+          "MAME": "Iron Lord (alt) (ironlorda)",
+          "No-Intro": "Iron Lord (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -99,5 +126,6 @@
       "id": 80028,
       "title": "Iron Lord"
     }
-  }
+  },
+  "category": "game"
 }

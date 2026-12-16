@@ -34,7 +34,18 @@
         "crc32": "8b9c26e3",
         "sha1": "2436a6ccc3794bdd6e8b2c85da99e51915aa219d",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Battle Chess (1993)(Krisalis Software)(GB)(Disk 1 of 2)[F1003801]",
+          "No-Intro": "Battle Chess (United Kingdom) (Disk 1) (F1003801)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Battle Chess (United Kingdom) (Disk 2).jfd",
@@ -43,7 +54,18 @@
         "crc32": "d2cff3a4",
         "sha1": "2c847a6dbb72725d77556163f67ff8d3d1136cf0",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Battle Chess (1993)(Krisalis Software)(GB)(Disk 2 of 2)[F1003802]",
+          "No-Intro": "Battle Chess (United Kingdom) (Disk 2) (F1003802)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Battle Chess (19xx)(Krisalis)(Disk 1 of 2)(Needs Manual).adf",
@@ -52,7 +74,12 @@
         "crc32": "b0fe0382",
         "sha1": "4e988bb2f58bbfe6d22ae28ad8bf2bfa47415311",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Battle Chess (19xx)(Krisalis)(Disk 2 of 2)(Needs Manual).adf",
@@ -61,7 +88,12 @@
         "crc32": "2eab6321",
         "sha1": "e913f9bbfd8478acc82a71772914042fff195266",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -97,5 +129,6 @@
   },
   "requires": {
     "protection": "manual"
-  }
+  },
+  "category": "game"
 }

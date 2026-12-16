@@ -55,7 +55,21 @@
         "sha1": "32b2341a0671a974112d6a7fcc1c6a72ac6c4cb0",
         "source": "MAME",
         "mame": "swiv",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "SWIV (1992)(Krisalis Software)(GB)[h includes TrackRip v0.01]",
+          "MAME": "SWIV (swiv)",
+          "No-Intro": "SWIV (United Kingdom) [b]"
+        },
+        "flags": [
+          "bad",
+          "hacked"
+        ]
       },
       {
         "name": "S.W.I.V. (United Kingdom) (BUZZ Version).jfd",
@@ -64,7 +78,18 @@
         "crc32": "df8ced1e",
         "sha1": "ee4a59a1831f0b33499d7f887ffdf28a52c9368e",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "S.W.I.V. (1993)(Krisalis Software)(GB)[F1056601 -BUZZ version]",
+          "No-Intro": "SWIV (United Kingdom) (BUZZ Version) (F1056601)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "S.W.I.V. (United Kingdom).jfd",
@@ -73,7 +98,18 @@
         "crc32": "d8b2702f",
         "sha1": "ac0d99254b117c24d78c45af59142e38401ded82",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "S.W.I.V. (1992)(Krisalis Software)(GB)[F1035901]",
+          "No-Intro": "S.W.I.V. (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -115,5 +151,6 @@
       "id": 80437,
       "title": "SWIV"
     }
-  }
+  },
+  "category": "game"
 }

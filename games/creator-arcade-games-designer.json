@@ -23,7 +23,12 @@
         "crc32": "cbd10251",
         "sha1": "d621f90ca38e183f4e0334c6301f36dccf9a9279",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Creator - Arcade Games Designer (1991)(Alpine)(Disk 2 of 2).adf",
@@ -32,7 +37,12 @@
         "crc32": "9ca74468",
         "sha1": "e7398b0af1e57ae14405a1a1ce612c458429c694",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -47,5 +57,9 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "application",
+  "tags": [
+    "game-maker"
+  ]
 }

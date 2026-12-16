@@ -20,7 +20,18 @@
         "crc32": "5152feeb",
         "sha1": "c2c8cb19a1a35c58a179c1648b685367ef86d4bd",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Brutal Horse Power (1997)(TBA Software)(GB)(Disk 1 of 3)[F1044301]",
+          "No-Intro": "Brutal Horse Power (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Brutal Horse Power (United Kingdom) (Disk 2).jfd",
@@ -29,7 +40,18 @@
         "crc32": "9b01abd1",
         "sha1": "3169c5e035f41e4f3244db2c14ed9adf61489dc1",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Brutal Horse Power (1997)(TBA Software)(GB)(Disk 2 of 3)[F1044302]",
+          "No-Intro": "Brutal Horse Power (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Brutal Horse Power (United Kingdom) (Disk 3).jfd",
@@ -38,7 +60,18 @@
         "crc32": "ac618ecc",
         "sha1": "ab48288cdc69608eb047741c32f00fb70604dba4",
         "source": "No-Intro",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Brutal Horse Power (1997)(TBA Software)(GB)(Disk 3 of 3)[F1044303]",
+          "No-Intro": "Brutal Horse Power (United Kingdom) (Disk 3)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -62,5 +95,6 @@
   },
   "aliases": [
     "Brutal Horse Power"
-  ]
+  ],
+  "category": "game"
 }

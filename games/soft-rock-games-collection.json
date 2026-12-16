@@ -21,7 +21,34 @@
         "crc32": "ea41adb1",
         "sha1": "62bcf0e6c4a7706a494f067c9d1c1e3c6bcba916",
         "source": "Redump",
-        "cdrom": true
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Soft Rock Games Collection CD, The (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Soft Rock Games Collection CD, The (UK).cue",
+        "format": "cue",
+        "size": 120,
+        "crc32": "9a19b4a9",
+        "sha1": "dbf6375a756923b34b325ded92f802799144299f",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Soft Rock Games Collection CD, The (UK)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +59,9 @@
       "url": "http://redump.org/discs/system/arch/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

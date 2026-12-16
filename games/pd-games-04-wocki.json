@@ -21,7 +21,16 @@
         "size": 1638400,
         "crc32": "e8ced76b",
         "sha1": "c69338ea5c952da601f186531021fb7291759cfb",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "PD Games 04 (2002)(Wocki)(DE)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +41,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

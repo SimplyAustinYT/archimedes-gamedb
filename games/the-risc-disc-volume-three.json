@@ -1,0 +1,109 @@
+{
+  "id": "the-risc-disc-volume-three",
+  "title": "The RISC DISC: Volume Three",
+  "category": "application",
+  "tags": [
+    "cd-rom",
+    "compilation"
+  ],
+  "year": 1996,
+  "publisher": "Uniqueway",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISC DISC, The - Volume Three (1996)(Uniqueway).cue",
+        "format": "cue",
+        "size": 136,
+        "crc32": "2fb42331",
+        "sha1": "e1fc9402c99d8944de10edcb5fd6f38318950c62",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RISC DISC, The - Volume Three (1996)(Uniqueway)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "RISC DISC, The - Volume Three (1996)(Uniqueway).iso",
+        "format": "iso",
+        "size": 649183232,
+        "crc32": "bef0dc5e",
+        "sha1": "39dc6f55dc25e43f18216db2025cefdee998a07f",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RISC DISC, The - Volume Three (1996)(Uniqueway)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Risc Disc, The - Volume Three (UK).cue",
+        "format": "cue",
+        "size": 123,
+        "crc32": "245fcf15",
+        "sha1": "c4d2a336eaa0c7e1703c2b0ab7f32e8a9576f91e",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Risc Disc, The - Volume Three (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Risc Disc, The - Volume Three (UK).bin",
+        "format": "bin",
+        "size": 745546368,
+        "crc32": "bc371a44",
+        "sha1": "256dd41f8341af2366772c3b2b4ab2197bef96d4",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Risc Disc, The - Volume Three (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

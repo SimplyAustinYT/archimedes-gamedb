@@ -1,0 +1,67 @@
+{
+  "id": "skyfall-pd-disc-o09-scanned-sprites-food-and-drink",
+  "title": "Skyfall PD Disc O09: Scanned Sprites: Food and Drink",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "Skyfall Archimedes Public Domain",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall PD Disc O09 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Food and Drink].scp",
+        "format": "scp",
+        "size": 74784730,
+        "crc32": "54c09020",
+        "sha1": "b2d3f4a72c8c2ef7c55613e9d3ed719d88366337",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc O09 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Food and Drink]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "Skyfall PD Disc O09 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Food and Drink].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "63747ba7",
+        "sha1": "ef9c22052eca3e8591f2ad96142d62ebbf15ff12",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc O09 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Food and Drink]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

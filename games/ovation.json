@@ -1,0 +1,66 @@
+{
+  "id": "ovation",
+  "title": "Ovation",
+  "category": "application",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Ovation (UK).cue",
+        "format": "cue",
+        "size": 78,
+        "crc32": "8fb8f3a7",
+        "sha1": "4af7449f73b47830b273c60eb4a65c8124916ba1",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ovation (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Ovation (UK).bin",
+        "format": "bin",
+        "size": 2789472,
+        "crc32": "60979a05",
+        "sha1": "f2ac12eab54ae37f9cc82fb92cf22aa0f2fe8b31",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ovation (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -20,7 +20,18 @@
         "crc32": "65d3cb87",
         "sha1": "1004668e56eaaa833d523c45dc1762fd661d9d2d",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Mirror Image & Merp (1996)(TBA Software)(GB)(Disk 1 of 2)(Mirror Image)[F1025201]",
+          "No-Intro": "Mirror Image and Merp (United Kingdom) (Disk 1 - Mirror Image)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Mirror Image and Merp (United Kingdom) (Disk 2 - Merp).jfd",
@@ -29,7 +40,18 @@
         "crc32": "0f1fd54a",
         "sha1": "fe1f782455c72a3fb1ecf12253cd4713ded14646",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Mirror Image & Merp (1996)(TBA Software)(GB)(Disk 2 of 2)(Merp)[F1025202]",
+          "No-Intro": "Mirror Image and Merp (United Kingdom) (Disk 2 - Merp)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -44,5 +66,6 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

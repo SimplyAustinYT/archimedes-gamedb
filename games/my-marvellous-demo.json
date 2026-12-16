@@ -1,0 +1,61 @@
+{
+  "id": "my-marvellous-demo",
+  "title": "My Marvellous Demo",
+  "category": "demo",
+  "tags": [
+    "public-domain"
+  ],
+  "year": 1991,
+  "publisher": "Kloster, Oddvar",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "My Marvellous Demo (1991)(Kloster, Oddvar)(PD).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2590e148",
+        "sha1": "296c299b804fc686bdc8a4455e4ba3f6fcd707b0",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "My Marvellous Demo (1991)(Kloster, Oddvar)(PD)",
+          "MAME": "My Marvellous Demo (marvello)"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "marvello"
+    ]
+  }
+}

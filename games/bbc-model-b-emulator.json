@@ -1,0 +1,52 @@
+{
+  "id": "bbc-model-b-emulator",
+  "title": "BBC Model B Emulator",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "BBC Model B Emulator: Acorn BBC B emulator.adf",
+        "format": "adf",
+        "size": 655360,
+        "crc32": "f258d279",
+        "sha1": "20f11d131c1899931d714a25f1b0543a72e00040",
+        "source": "MAME",
+        "mame": "bbcbemu",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "BBC Model B Emulator (bbcbemu)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "bbcbemu"
+    ]
+  }
+}

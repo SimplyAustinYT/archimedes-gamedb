@@ -1,0 +1,66 @@
+{
+  "id": "science-electricity-and-magnetism-secondary-edition",
+  "title": "Science: Electricity and Magnetism: Secondary Edition",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Science - Electricity and Magnetism - Secondary Edition (UK).cue",
+        "format": "cue",
+        "size": 149,
+        "crc32": "d2bff0b9",
+        "sha1": "a5f0c52c847ef42f2eee07063121fd35294504ee",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Science - Electricity and Magnetism - Secondary Edition (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Science - Electricity and Magnetism - Secondary Edition (UK).bin",
+        "format": "bin",
+        "size": 358468320,
+        "crc32": "846bdf86",
+        "sha1": "1c1cc1f88f81a00579f4026709221b16c3690d61",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Science - Electricity and Magnetism - Secondary Edition (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

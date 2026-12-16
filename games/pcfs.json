@@ -1,0 +1,57 @@
+{
+  "id": "pcfs",
+  "title": "PCFS",
+  "category": "utility",
+  "year": 1999,
+  "publisher": "Chris-O",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PCFS v1.0 (1999)(Chris-O).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0eb8fd41",
+        "sha1": "2d116f196700a9d8579a8134af3242924727d035",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "PCFS v1.0 (1999)(Chris-O)",
+          "MAME": "PCFS v1.0 (pcfs)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "pcfs"
+    ]
+  }
+}

@@ -97,7 +97,13 @@
         "crc32": "036285c6",
         "sha1": "dbfc2e825418d8e952e03503e14d10c1b3a2fe95",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -115,5 +121,6 @@
   "status": "from-reference",
   "requires": {
     "riscos": "2+"
-  }
+  },
+  "category": "game-demo"
 }

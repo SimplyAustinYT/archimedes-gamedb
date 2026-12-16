@@ -1,0 +1,46 @@
+{
+  "id": "the-animated-alphabet",
+  "title": "The Animated Alphabet",
+  "category": "educational",
+  "year": 1988,
+  "publisher": "Sherston Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Animated Alphabet, The (1988)(Sherston Software)(GB).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6515d8b6",
+        "sha1": "945da14369f61bcda30e7b7a3d78126346d76789",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Animated Alphabet, The (1988)(Sherston Software)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

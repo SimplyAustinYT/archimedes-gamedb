@@ -20,7 +20,13 @@
         "crc32": "76cd0481",
         "sha1": "726ebf0d4fd04c215b827f9a691be74419befc46",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -36,5 +42,6 @@
   "publisher": "Artex Software",
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game-demo"
 }

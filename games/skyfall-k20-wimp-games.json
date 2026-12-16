@@ -1,6 +1,6 @@
 {
   "id": "skyfall-k20-wimp-games",
-  "title": "Skyfall PD Games: Wimp Games",
+  "title": "Skyfall Disc K20: PD Games: Wimp Games",
   "publisher": "SkyFall",
   "input": {
     "keyboard": true,
@@ -21,7 +21,16 @@
         "crc32": "5e31b37a",
         "sha1": "41015329efede18a9def64d6616c63c92a395c20",
         "source": "MAME",
-        "mame": "sfk20"
+        "mame": "sfk20",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Skyfall Disc K20: PD Games - Wimp Games (sfk20)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -37,5 +46,12 @@
     "mame": [
       "sfk20"
     ]
-  }
+  },
+  "category": "game",
+  "tags": [
+    "compilation"
+  ],
+  "aliases": [
+    "Skyfall PD Games: Wimp Games"
+  ]
 }

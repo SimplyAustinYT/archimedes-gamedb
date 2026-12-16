@@ -21,7 +21,12 @@
         "size": 4343,
         "crc32": "70040f45",
         "sha1": "4e0136d3626ce33aa5df04262f068ed191523b28",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -36,5 +41,6 @@
   "publisher": "Matt Belamy",
   "aliases": [
     "Burderworm"
-  ]
+  ],
+  "category": "game"
 }

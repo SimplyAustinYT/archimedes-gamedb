@@ -1,0 +1,71 @@
+{
+  "id": "acorn-desktop-publisher",
+  "title": "Acorn Desktop Publisher",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Desktop Publisher: AcornDTP_1 (Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e2dbdab0",
+        "sha1": "2268bb317fdd41dfa55151fd8f48373628cb2681",
+        "source": "MAME",
+        "mame": "acorndtp",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn Desktop Publisher (acorndtp)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Desktop Publisher: AcornDTP_2 (Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "77715969",
+        "sha1": "06abbdd620e76789aa9d199bf75be3aba41ee654",
+        "source": "MAME",
+        "mame": "acorndtp",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn Desktop Publisher (acorndtp)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "acorndtp"
+    ]
+  }
+}

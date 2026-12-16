@@ -20,7 +20,18 @@
         "crc32": "519ef228",
         "sha1": "bc05319838a93356127a96a1279fe58ce35bd434",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Flying High v1.01 (1997)(The Datafile)(GB)(Disk 1 of 2)[F1016301]",
+          "No-Intro": "Flying High (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flying High (United Kingdom) (Disk 2).jfd",
@@ -29,7 +40,18 @@
         "crc32": "7fe185ae",
         "sha1": "817ab2f5b8e799b4653364ef160e89debd168bef",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Flying High v1.01 (1997)(The Datafile)(GB)(Disk 2 of 2)[F1016302]",
+          "No-Intro": "Flying High (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -51,5 +73,6 @@
       "title": "Flying High"
     }
   },
-  "year": 1997
+  "year": 1997,
+  "category": "game"
 }

@@ -66,7 +66,16 @@
         "sha1": "6b6f47be05e7164c1e9088e9de8cb9234293e7dc",
         "source": "MAME",
         "mame": "xenon2",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Xenon 2: Megablast (xenon2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Xenon 2: Megablast: Xenon 2 (19xx)(Eclispe)(Disc 2 of 2).adf",
@@ -76,7 +85,16 @@
         "sha1": "45ca34d11569133fe57ddaab2daaea9bd61f1a10",
         "source": "MAME",
         "mame": "xenon2",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Xenon 2: Megablast (xenon2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Xenon 2 (United Kingdom) (Demo).adf",
@@ -86,7 +104,19 @@
         "sha1": "9d1de071c8cfa311e98a34c548745113a7a3c3e1",
         "source": "No-Intro",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Xenon 2 (demo-playable) (1993)(GamesWare)(GB)",
+          "No-Intro": "Xenon 2 (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -118,5 +148,6 @@
       "id": 74949,
       "title": "Xenon 2: Megablast"
     }
-  }
+  },
+  "category": "game"
 }

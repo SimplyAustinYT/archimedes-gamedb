@@ -1,6 +1,6 @@
 {
   "id": "trivial-pursuit",
-  "title": "Trivial Pursuit",
+  "title": "Trivial Pursuit: The Computer Game: Genus Edition",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -21,7 +21,20 @@
         "sha1": "15003d4306131905905a834cfc1368c1c88f7405",
         "source": "MAME",
         "mame": "trivial",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Trivial Pursuit (1989)(Domark)",
+          "MAME": "Trivial Pursuit (trivial)",
+          "No-Intro": "Trivial Pursuit (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Trivial Pursuit (1989)(Domark).adf",
@@ -30,7 +43,12 @@
         "crc32": "83deeb6b",
         "sha1": "d65eba487d498be8f2179406422076664045326b",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -63,6 +81,7 @@
   "publisher": "Domark",
   "year": 1989,
   "aliases": [
-    "Trivial Pursuit: The Computer Game: Genus Edition"
-  ]
+    "Trivial Pursuit"
+  ],
+  "category": "game"
 }

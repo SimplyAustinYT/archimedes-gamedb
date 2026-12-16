@@ -1,0 +1,105 @@
+{
+  "id": "risc-domain-issue-two-december-2001",
+  "title": "RISC Domain: Issue Two: December 2001",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISC Domain - Issue Two - December 2001 (UK).cue",
+        "format": "cue",
+        "size": 110,
+        "crc32": "d0c82e55",
+        "sha1": "a85921da7c5deade7404dd9498e9946f53c1ddb3",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "RISC Domain - Issue Two - December 2001 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "RISC Domain - Issue Two - December 2001 (UK).bin",
+        "format": "bin",
+        "size": 67650576,
+        "crc32": "d3ba0bd8",
+        "sha1": "956fd0bd1ff8c38ee1d8e2d2d207c8e5cd2dcfad",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "RISC Domain - Issue Two - December 2001 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "RISC Domain - Issue Two - December 2001 (UK) (Alt).cue",
+        "format": "cue",
+        "size": 116,
+        "crc32": "3386dfec",
+        "sha1": "1c4935887dbfc97a724a92b289cbe83a8d1de2ea",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "RISC Domain - Issue Two - December 2001 (UK) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      },
+      {
+        "name": "RISC Domain - Issue Two - December 2001 (UK) (Alt).bin",
+        "format": "bin",
+        "size": 67650576,
+        "crc32": "5ad06cef",
+        "sha1": "cf74179a2cbbd8460fb406f95b8cd70cf34e9699",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "RISC Domain - Issue Two - December 2001 (UK) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

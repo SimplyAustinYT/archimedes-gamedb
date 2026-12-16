@@ -21,7 +21,16 @@
         "sha1": "87deb213397f4606e714c08fc7f9ace4657f57f0",
         "source": "MAME",
         "mame": "pias2",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Play It Again Sam 2 (pias2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Play It Again Sam 2: Play It Again Sam 2 (1993)(Superior Software)(Disk 2 of 2).apd",
@@ -31,7 +40,16 @@
         "sha1": "945ca36d9d6b60dcc2abdd4ed468172ee3750532",
         "source": "MAME",
         "mame": "pias2",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Play It Again Sam 2 (pias2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Play it Again Sam 2 (1993)(Superior)(Disk 1 of 2).adf",
@@ -40,7 +58,12 @@
         "crc32": "03f54e6c",
         "sha1": "8907d4ffa1b5ced5d357a7c2e21dde3982fa4063",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Play it Again Sam 2 (1993)(Superior)(Disk 2 of 2).adf",
@@ -49,7 +72,12 @@
         "crc32": "62744957",
         "sha1": "388ecaead7837a58b4a852afbeedb299e8b768ca",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -78,5 +106,9 @@
       "pias2"
     ]
   },
-  "year": 1993
+  "year": 1993,
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

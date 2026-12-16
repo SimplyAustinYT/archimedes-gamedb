@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-tables",
+  "title": "10 out of 10: Tables",
+  "category": "educational",
+  "year": 1997,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Tables: 10 out of 10 - tables (1997).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b68428da",
+        "sha1": "70c25c311a820d39573da0596dcb45e902f9f138",
+        "source": "MAME",
+        "mame": "tables",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Tables (tables)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "tables"
+    ]
+  }
+}

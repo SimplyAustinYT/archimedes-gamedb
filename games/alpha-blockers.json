@@ -20,7 +20,12 @@
         "crc32": "3861f346",
         "sha1": "0cfc2e8afcbdd9a6d29e869b8e18ce910f00b6ae",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -36,5 +41,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Software Services"
+  "publisher": "Software Services",
+  "category": "game"
 }

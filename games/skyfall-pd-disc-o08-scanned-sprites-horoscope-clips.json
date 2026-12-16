@@ -1,0 +1,67 @@
+{
+  "id": "skyfall-pd-disc-o08-scanned-sprites-horoscope-clips",
+  "title": "Skyfall PD Disc O08: Scanned Sprites: Horoscope Clips",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "Skyfall Archimedes Public Domain",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall PD Disc O08 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Horoscope Clips].scp",
+        "format": "scp",
+        "size": 68964724,
+        "crc32": "b8ea9acd",
+        "sha1": "c0d10370d9fc788ec73bc6ee6c682fcb99c713e8",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc O08 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Horoscope Clips]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "Skyfall PD Disc O08 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Horoscope Clips].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cf51142d",
+        "sha1": "8de3816ebad2382d7f2a9d8937e97fdd80f69437",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc O08 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Horoscope Clips]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

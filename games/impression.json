@@ -1,0 +1,52 @@
+{
+  "id": "impression",
+  "title": "Impression",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Computer Concepts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Impression [no dongle]: Impression (no dongle)(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e8d9773e",
+        "sha1": "6fb92f6f864e9907a156da3f3cf164fe8b7b6786",
+        "source": "MAME",
+        "mame": "impresnd",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression [no dongle] (impresnd)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "impresnd"
+    ]
+  }
+}

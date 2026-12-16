@@ -80,7 +80,12 @@
         "crc32": "25bebed7",
         "sha1": "ec16d90802c7bdc2b2e14bd1a3c19947aa1cc685",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Silver Ball (1997) (The Fourth Dimension) (Disk 2 of 2).adf",
@@ -89,7 +94,12 @@
         "crc32": "9174e4dd",
         "sha1": "b16f21c131997021d40c1bc4f597d1dd643949c7",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -123,5 +133,6 @@
   "year": 1997,
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

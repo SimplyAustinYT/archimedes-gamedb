@@ -1,0 +1,55 @@
+{
+  "id": "acorn-user-issue-159-sep-1995",
+  "title": "Acorn User Issue 159 (Sep 1995)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1995,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User Issue 159 (Sep 1995): AU_Sep95.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2ff8d8ed",
+        "sha1": "121a26125c089ec073fc95f6dcd746483e43fdd0",
+        "source": "MAME",
+        "mame": "au_sep95",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn User Issue 159 (Sep 1995) (au_sep95)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "au_sep95"
+    ]
+  }
+}

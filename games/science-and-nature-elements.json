@@ -1,0 +1,66 @@
+{
+  "id": "science-and-nature-elements",
+  "title": "Science & Nature: Elements",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Science & Nature - Elements (UK).cue",
+        "format": "cue",
+        "size": 121,
+        "crc32": "e7b08731",
+        "sha1": "b47ac1d4eac637a0a6eabe309e8d2079f333da1d",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Science & Nature - Elements (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Science & Nature - Elements (UK).bin",
+        "format": "bin",
+        "size": 357814464,
+        "crc32": "b826ce6b",
+        "sha1": "ebca00d433e31a17508bf9a3a9d5c53b1fae1df6",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Science & Nature - Elements (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

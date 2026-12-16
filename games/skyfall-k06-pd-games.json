@@ -1,6 +1,6 @@
 {
   "id": "skyfall-k06-pd-games",
-  "title": "Skyfall PD Games: Poker, Daleks and Quartet",
+  "title": "Skyfall PD Disc K06",
   "publisher": "SkyFall",
   "input": {
     "keyboard": true,
@@ -20,7 +20,17 @@
         "size": 819200,
         "crc32": "d818c9cf",
         "sha1": "708d933f6e2900f632e6bd0063f6d9daa7933c1f",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc K06 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[PD Games - !Poker, !Daleks, !Quartet]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
       },
       {
         "name": "Skyfall PD Disc K06 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[PD Games - !Poker, !Daleks, !Quartet].scp",
@@ -28,7 +38,17 @@
         "size": 68865020,
         "crc32": "6e3801d3",
         "sha1": "c7aa668c51b6da7a5d3a08063986f9adbf628f48",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc K06 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[PD Games - !Poker, !Daleks, !Quartet]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
       }
     ]
   },
@@ -39,5 +59,12 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ],
+  "aliases": [
+    "Skyfall PD Games: Poker, Daleks and Quartet"
+  ]
 }

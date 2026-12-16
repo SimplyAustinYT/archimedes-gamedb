@@ -1,6 +1,6 @@
 {
   "id": "james-pond",
-  "title": "James Pond",
+  "title": "James Pond: Underwater Agent",
   "year": 1990,
   "publisher": "Krisalis",
   "input": {
@@ -45,7 +45,20 @@
         "sha1": "a35f82587f8141b147c7ff748e4cef427b6cef57",
         "source": "MAME",
         "mame": "jpond",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "James Pond (1990)(Krisalis)",
+          "MAME": "James Pond (jpond)",
+          "No-Intro": "James Pond (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "James Pond (alt): james pond (1990)(krisalis)[a].adf",
@@ -55,7 +68,21 @@
         "sha1": "0f4309c5c54a7447c0f1751c835c82e5fea72fd1",
         "source": "MAME",
         "mame": "jponda",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "James Pond (1990)(Krisalis)[a]",
+          "MAME": "James Pond (alt) (jponda)",
+          "No-Intro": "James Pond (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "James Pond (United Kingdom).jfd",
@@ -64,7 +91,18 @@
         "crc32": "45ae63c3",
         "sha1": "a7ccee85d708a2614ffb4e63c8f6916a208553fd",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "James Pond (1990)(Krisalis Software)(GB)[F1021101]",
+          "No-Intro": "James Pond (United Kingdom) (F1021101)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "James Pond (United Kingdom) (SA Version).jfd",
@@ -73,7 +111,18 @@
         "crc32": "c8fafcde",
         "sha1": "7bd929272792ab463e6bc9d0eaf6a87371bb3b76",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "James Pond (2001)(R-Comp Interactive)(GB)[F1060301 - RPC-SA-Kinetic-RO4 Compatible Version]",
+          "No-Intro": "James Pond (United Kingdom) (RPC-SA-Kinetic-RO4 Compatible Version) (F1060301)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -117,6 +166,7 @@
     }
   },
   "aliases": [
-    "James Pond: Underwater Agent"
-  ]
+    "James Pond"
+  ],
+  "category": "game"
 }

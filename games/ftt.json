@@ -21,7 +21,16 @@
         "sha1": "976c39818fe28964b03d6d3a9962e098c71ffba1",
         "source": "MAME",
         "mame": "ftt",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "FTT (ftt)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "FTT: FTT (1994)(TBA Software)(Disk 2 of 2).apd",
@@ -31,7 +40,16 @@
         "sha1": "c0498df871cccd6598b2c185ce8ab7b9e7b33e63",
         "source": "MAME",
         "mame": "ftt",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "FTT (ftt)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -61,5 +79,6 @@
   "year": 1994,
   "aliases": [
     "FTT - Formula 2000"
-  ]
+  ],
+  "category": "game"
 }

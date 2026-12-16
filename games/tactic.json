@@ -43,7 +43,18 @@
         "crc32": "ac112a94",
         "sha1": "de2a424bb9e33953f063ad73cec89bb9b8831059",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Tactic (1990)(Eterna)(FR)(en)[F1062901]",
+          "No-Intro": "Tactic (France) (En) (F1056601)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -71,5 +82,6 @@
       "id": 81846,
       "title": "Tactic"
     }
-  }
+  },
+  "category": "game"
 }

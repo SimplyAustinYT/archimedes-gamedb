@@ -20,7 +20,12 @@
         "crc32": "bded3ccf",
         "sha1": "dd3799c7842b17e144f0067c548613ab479c57f4",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "The Chaos Engine (2000) (R-Comp) (Install Disc).adf",
@@ -29,7 +34,12 @@
         "crc32": "c686218e",
         "sha1": "bc065b9a7ee78857354fa9ee0bfc02b9631508d8",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -58,5 +68,6 @@
   "publisher": "R-Comp Interactive",
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

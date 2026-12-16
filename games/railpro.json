@@ -23,7 +23,12 @@
         "size": 22682,
         "crc32": "3c470a47",
         "sha1": "3f243328272b0e5efec5f75736b39784f53c1d10",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "RailPro (FR) 1.4 ()().zip",
@@ -31,7 +36,12 @@
         "size": 160513,
         "crc32": "1b07ae36",
         "sha1": "55072b33ee74e7f707fadd9019d0832a89dd4a0b",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -50,5 +60,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

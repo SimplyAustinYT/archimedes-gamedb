@@ -1,0 +1,58 @@
+{
+  "id": "multi-program-23",
+  "title": "Multi-Program 23",
+  "category": "collection",
+  "tags": [
+    "compilation"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Multi-Program 23 (19xx)(-).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9833c250",
+        "sha1": "b317df5f028652b61b28b9f2ce6d88d833515ad2",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Multi-Program 23 (19xx)(-)",
+          "MAME": "Multi-Program 23 (mprg23)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of assorted programs. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "mprg23"
+    ]
+  }
+}

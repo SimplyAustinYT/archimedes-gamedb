@@ -21,7 +21,16 @@
         "sha1": "6e7a2615abe5bbb81ff90f9c15a3bdbdefc68192",
         "source": "MAME",
         "mame": "darkwood",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Darkwood (darkwood)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Darkwood: Darkwood (1995)(Eclipse)(Disk 2 of 6).adf",
@@ -31,7 +40,16 @@
         "sha1": "65f14fdcb2a34fc266db8f236cf593d07c25827a",
         "source": "MAME",
         "mame": "darkwood",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Darkwood (darkwood)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Darkwood: Darkwood (1995)(Eclipse)(Disk 3 of 6).adf",
@@ -41,7 +59,16 @@
         "sha1": "9d621c35b4d601677095e77284ba895851e1baf2",
         "source": "MAME",
         "mame": "darkwood",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Darkwood (darkwood)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Darkwood: Darkwood (1995)(Eclipse)(Disk 4 of 6).adf",
@@ -51,7 +78,16 @@
         "sha1": "1b8cf79da43d354e0975477c78a03cfc71ec1b61",
         "source": "MAME",
         "mame": "darkwood",
-        "disc": 4
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Darkwood (darkwood)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Darkwood: Darkwood (1995)(Eclipse)(Disk 5 of 6).adf",
@@ -61,7 +97,16 @@
         "sha1": "48cc7e51ed742106a481543d391044faefa8a28f",
         "source": "MAME",
         "mame": "darkwood",
-        "disc": 5
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Darkwood (darkwood)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Darkwood: Darkwood (1995)(Eclipse)(Disk 6 of 6).adf",
@@ -71,7 +116,16 @@
         "sha1": "29994cca0c2f23ff7da6ed719ae2b5477b38d574",
         "source": "MAME",
         "mame": "darkwood",
-        "disc": 6
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Darkwood (darkwood)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -98,5 +152,6 @@
     }
   },
   "publisher": "Eclipse",
-  "year": 1995
+  "year": 1995,
+  "category": "game"
 }

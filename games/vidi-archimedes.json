@@ -1,0 +1,71 @@
+{
+  "id": "vidi-archimedes",
+  "title": "Vidi-ARChimedes",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Rombo Productions",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Vidi-ARChimedes: Vidi Program disc.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d346530b",
+        "sha1": "5ae28821a0e1ffc9ceab474d6c1de832f6956baa",
+        "source": "MAME",
+        "mame": "vidiarc",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Vidi-ARChimedes (vidiarc)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Vidi-ARChimedes: Vidi Slideshow disc.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7f96881b",
+        "sha1": "f69f035e7de3f8e1aa4a9721e0575980c1c21869",
+        "source": "MAME",
+        "mame": "vidiarc",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Vidi-ARChimedes (vidiarc)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "vidiarc"
+    ]
+  }
+}

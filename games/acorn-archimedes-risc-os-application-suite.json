@@ -1,0 +1,138 @@
+{
+  "id": "acorn-archimedes-risc-os-application-suite",
+  "title": "Acorn Archimedes RISC OS Application Suite",
+  "category": "operating-system",
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Archimedes RISC OS Application Suite v1.00 (19xx)(Acorn)(Disk 1 of 2)[a][Req RISC OS].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e43166b9",
+        "sha1": "e03f1c8d48c3d0dc907e624b9546922b67584e6c",
+        "source": "TOSEC",
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Archimedes RISC OS Application Suite v1.00 (19xx)(Acorn)(Disk 1 of 2)[a][Req RISC OS]",
+          "MAME": "Archimedes Applications (RISC OS 2) (alt) (riscappsa)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes RISC OS Application Suite v1.00 (19xx)(Acorn)(Disk 1 of 2)[Req RISC OS].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "28144dfa",
+        "sha1": "af61deeb2a8e33085ab3087e3464843396fffc92",
+        "source": "TOSEC",
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Archimedes RISC OS Application Suite v1.00 (19xx)(Acorn)(Disk 1 of 2)[Req RISC OS]",
+          "MAME": "Archimedes Applications (RISC OS 2) (riscapps)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes RISC OS Application Suite v1.00 (19xx)(Acorn)(Disk 2 of 2)[a][Req RISC OS].adf",
+        "format": "adf",
+        "size": 820224,
+        "crc32": "45ff05fd",
+        "sha1": "0a926620d68688766e81593b8150dbcebdb51b11",
+        "source": "TOSEC",
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Archimedes RISC OS Application Suite v1.00 (19xx)(Acorn)(Disk 2 of 2)[a][Req RISC OS]",
+          "MAME": "Archimedes Applications (RISC OS 2) (alt) (riscappsa)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes RISC OS Application Suite v1.00 (19xx)(Acorn)(Disk 2 of 2)[Req RISC OS].adf",
+        "format": "adf",
+        "size": 820224,
+        "crc32": "d5fdf2ca",
+        "sha1": "bfc96eff8cab5b61f6db82dd135dd95b32f40d4f",
+        "source": "TOSEC",
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Archimedes RISC OS Application Suite v1.00 (19xx)(Acorn)(Disk 2 of 2)[Req RISC OS]",
+          "MAME": "Archimedes Applications (RISC OS 2) (riscapps)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Applications Suite for RISC OS v1.00 (199x)(Acorn Computers)(GB)(Disk 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c27ec1c6",
+        "sha1": "41e66b1b467a1d91d8cefdf3c9aa6882e19ae724",
+        "source": "TOSEC",
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Applications Suite for RISC OS v1.00 (199x)(Acorn Computers)(GB)(Disk 1 of 2)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A system disc from Acorn or a RISC OS distribution. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "riscapps",
+      "riscappsa"
+    ]
+  }
+}

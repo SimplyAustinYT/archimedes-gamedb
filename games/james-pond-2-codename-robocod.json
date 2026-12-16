@@ -1,6 +1,6 @@
 {
   "id": "james-pond-2-codename-robocod",
-  "title": "James Pond 2 - Codename Robocod",
+  "title": "James Pond 2: RoboCod",
   "year": 1993,
   "publisher": "Eclipse",
   "input": {
@@ -43,7 +43,12 @@
         "size": 1062485,
         "crc32": "82ec4e1a",
         "sha1": "1ac72e452059c78ee76ec9b89f485df96969559f",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "James Pond 2 - Codename Robocod 1.01 (1993)(Eclipse & Millenium).hfe",
@@ -51,7 +56,12 @@
         "size": 2008064,
         "crc32": "1bd76b7f",
         "sha1": "02a2ebd613e81ec0edc02df4a0a58ed91ef07045",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -78,9 +88,10 @@
     }
   },
   "aliases": [
-    "James Pond 2: RoboCod"
+    "James Pond 2 - Codename Robocod"
   ],
   "requires": {
     "riscos": "2+"
-  }
+  },
+  "category": "game"
 }

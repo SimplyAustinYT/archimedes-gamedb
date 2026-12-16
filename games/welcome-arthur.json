@@ -1,0 +1,52 @@
+{
+  "id": "welcome-arthur",
+  "title": "Welcome (Arthur)",
+  "category": "operating-system",
+  "year": 1987,
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Welcome (Arthur): Welcome.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0ab1cb85",
+        "sha1": "8ff58ba7491610e975e7f0b9da9f67ebc4fde80b",
+        "source": "MAME",
+        "mame": "welcomea",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Welcome (Arthur) (welcomea)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A system disc from Acorn or a RISC OS distribution. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "welcomea"
+    ]
+  }
+}

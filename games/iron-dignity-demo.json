@@ -22,7 +22,13 @@
         "crc32": "29e6a540",
         "sha1": "1d89994e69f150f0443233d813c493f59f7b3c75",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1997,
-  "publisher": "Jared"
+  "publisher": "Jared",
+  "category": "game-demo"
 }

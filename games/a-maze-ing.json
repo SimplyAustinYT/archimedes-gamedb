@@ -21,7 +21,12 @@
         "sha1": "95095df8cc54579d0cb98f98dddb504418697420",
         "source": "The Archimedes Archive",
         "disc": 1,
-        "cdrom": true
+        "cdrom": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -38,5 +43,6 @@
   ],
   "status": "unverified",
   "year": 2023,
-  "publisher": "AMCOG"
+  "publisher": "AMCOG",
+  "category": "game"
 }

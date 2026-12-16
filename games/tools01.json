@@ -1,0 +1,51 @@
+{
+  "id": "tools01",
+  "title": "Tools01",
+  "category": "utility",
+  "publisher": "<unknown>",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Tools01: tools01.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "56c622c5",
+        "sha1": "91a7bf788b35ec9ccb5925b85a2f660c0fb807c2",
+        "source": "MAME",
+        "mame": "tools01a",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Tools01 (tools01a)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "tools01a"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "id": "skyfall-k22-yaig-two",
-  "title": "Skyfall PD Games: Yaig Two",
+  "title": "Skyfall Disc K22: PD Games: Yaig Two",
   "publisher": "SkyFall",
   "input": {
     "keyboard": true,
@@ -21,7 +21,16 @@
         "crc32": "11f8404a",
         "sha1": "146127ec47ba25ffcf7e42505ddce0466f0e90b4",
         "source": "MAME",
-        "mame": "sfk22"
+        "mame": "sfk22",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Skyfall Disc K22: PD Games - Yaig Two (sfk22)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -37,5 +46,12 @@
     "mame": [
       "sfk22"
     ]
-  }
+  },
+  "category": "game",
+  "tags": [
+    "compilation"
+  ],
+  "aliases": [
+    "Skyfall PD Games: Yaig Two"
+  ]
 }

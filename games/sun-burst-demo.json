@@ -22,7 +22,13 @@
         "crc32": "9235aaf4",
         "sha1": "7b90040f3c3cc6f4e2f1728ca0d4a0991a18accf",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -38,5 +44,6 @@
   "publisher": "VOTI",
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game-demo"
 }

@@ -1,0 +1,46 @@
+{
+  "id": "tipsy-cube",
+  "title": "Tipsy Cube",
+  "category": "demo",
+  "year": 2022,
+  "publisher": "Bitshifters - Slipstream",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Tipsy Cube (2022-12-31)(Bitshifters - Slipstream).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ee161d20",
+        "sha1": "c4f78438ccffb90db118eecbccabab603433f4a3",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Tipsy Cube (2022-12-31)(Bitshifters - Slipstream)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

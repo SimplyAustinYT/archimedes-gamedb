@@ -29,7 +29,20 @@
         "sha1": "8db181f24881545a73898bb3b924e5b5c98dbc7c",
         "source": "MAME",
         "mame": "lemmings",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Lemmings (1991)(Krisalis)",
+          "MAME": "Lemmings (lemmings)",
+          "No-Intro": "Lemmings (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Lemmings (alt): lemmings (1991)(krisalis)[a].adf",
@@ -39,7 +52,21 @@
         "sha1": "d64ef85d2e70487591fa623c2f4e4e0967c0db12",
         "source": "MAME",
         "mame": "lemmingsa",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Lemmings (1991)(Krisalis)[a]",
+          "MAME": "Lemmings (alt) (lemmingsa)",
+          "No-Intro": "Lemmings (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Lemmings (United Kingdom).jfd",
@@ -48,7 +75,18 @@
         "crc32": "4c75f9a0",
         "sha1": "0b0d5332bf4abb5bd2ca5c37e802f5aa942a3aa6",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Lemmings (1991)(Krisalis Software)(GB)[F1022701]",
+          "No-Intro": "Lemmings (United Kingdom) (F1022701)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Lemmings (United Kingdom) (RPC Version).jfd",
@@ -57,7 +95,18 @@
         "crc32": "c4d35b0e",
         "sha1": "8fa065cd44c9d2b298088f53585f2b9a2faf04e5",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Lemmings (2001)(R-Comp Interactive)(GB)[F1044101 - RPC-SA-Kinetic-RO4 Compatible Version]",
+          "No-Intro": "Lemmings (United Kingdom) (RPC-SA-Kinetic-RO4 Compatible Version) (F1044101)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Lemmings (Europe) (Alt 2).adf",
@@ -66,7 +115,16 @@
         "crc32": "efab55c9",
         "sha1": "f5892ed264bc1a36467798d8e54ce138bf3ac490",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "Lemmings (Europe) (Alt 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Lemmings - Learning Curve Pack (1991)(Krisalis).adf",
@@ -75,7 +133,12 @@
         "crc32": "19f9721e",
         "sha1": "81c42b6e54c0914ae6d4d0727e55a13dfcbd104a",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -113,5 +176,6 @@
       "id": 80038,
       "title": "Lemmings"
     }
-  }
+  },
+  "category": "game"
 }

@@ -71,7 +71,16 @@
         "sha1": "5b1282ba3eade27cad62b91682da015f90cc1aa3",
         "source": "MAME",
         "mame": "dropship",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Drop Ship (dropship)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Drop Ship: Drop Ship (1990) (The Fourth Dimension) (Disk 2 of 2).apd",
@@ -81,7 +90,16 @@
         "sha1": "5ead8e93cc983398c138c266afa5c7f75b56cb38",
         "source": "MAME",
         "mame": "dropship",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Drop Ship (dropship)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Drop Ship (1990)(The Fourth Dimension)(Disk 1 of 2).adf",
@@ -90,7 +108,12 @@
         "crc32": "d3c13449",
         "sha1": "3c6ea6c27786c22dbe5224b781f30850d2faf5bd",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Drop Ship (1990)(The Fourth Dimension)(Disk 2 of 2).adf",
@@ -99,7 +122,12 @@
         "crc32": "538f6eaa",
         "sha1": "ee563801ae5bdc406376ec035b34d2a9663c3cff",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -134,5 +162,6 @@
     }
   },
   "publisher": "Fourth Dimension",
-  "year": 1990
+  "year": 1990,
+  "category": "game"
 }

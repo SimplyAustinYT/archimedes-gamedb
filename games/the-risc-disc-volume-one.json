@@ -1,0 +1,109 @@
+{
+  "id": "the-risc-disc-volume-one",
+  "title": "The RISC DISC: Volume One",
+  "category": "application",
+  "tags": [
+    "cd-rom",
+    "compilation"
+  ],
+  "year": 1994,
+  "publisher": "Uniqueway",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISC DISC, The - Volume One (1994)(Uniqueway).cue",
+        "format": "cue",
+        "size": 134,
+        "crc32": "2fbf3272",
+        "sha1": "73be1b06dab9dd70d9e53f937a3184ae822dfade",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RISC DISC, The - Volume One (1994)(Uniqueway)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "RISC DISC, The - Volume One (1994)(Uniqueway).iso",
+        "format": "iso",
+        "size": 534489088,
+        "crc32": "5861438a",
+        "sha1": "0d823e451dcadc1e55263bb537f2ed622c3db70b",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RISC DISC, The - Volume One (1994)(Uniqueway)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Risc Disc, The - Volume One (UK).cue",
+        "format": "cue",
+        "size": 121,
+        "crc32": "fceda6fe",
+        "sha1": "6b2238da31cdf648705ffb50228b7447e86eabd4",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Risc Disc, The - Volume One (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Risc Disc, The - Volume One (UK).bin",
+        "format": "bin",
+        "size": 613827312,
+        "crc32": "d61c6ccb",
+        "sha1": "814e6fc294461dad3b085ebf79c75bcd8b42fdae",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Risc Disc, The - Volume One (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

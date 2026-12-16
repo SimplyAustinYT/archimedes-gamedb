@@ -20,7 +20,18 @@
         "crc32": "2d0e9650",
         "sha1": "23e998588533d70f7f6d5be1d3ebb2cbdf9e40ed",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "COPS - An Interactive Story v1.02 (1989)(Alpine Software)(GB)[F1008901]",
+          "No-Intro": "Cops - An Interactive Story (United Kingdom) (v1.02)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -35,5 +46,6 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

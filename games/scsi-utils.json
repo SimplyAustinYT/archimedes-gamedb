@@ -1,0 +1,44 @@
+{
+  "id": "scsi-utils",
+  "title": "SCSI Utils",
+  "category": "utility",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "SCSI Utils (19xx)(-).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4aa00401",
+        "sha1": "9644afca1276a866638bbbfb011822ff92fc6042",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "SCSI Utils (19xx)(-)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

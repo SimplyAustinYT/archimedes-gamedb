@@ -78,7 +78,20 @@
         "sha1": "2114b1ca4ee2575147890056d0328f15d9fcdddf",
         "source": "MAME",
         "mame": "aggress",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Agressor (1992)(Atomic)",
+          "MAME": "Aggressor (aggress)",
+          "No-Intro": "Agressor (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -106,5 +119,6 @@
   },
   "aliases": [
     "Agressor"
-  ]
+  ],
+  "category": "game"
 }

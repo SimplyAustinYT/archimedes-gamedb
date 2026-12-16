@@ -57,7 +57,20 @@
         "sha1": "6cfdbce5224ed8acff35b5c7a0cec9c7a2ae14ac",
         "source": "MAME",
         "mame": "gorm",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Gorm v1.40 (1994)(Archimedes World)",
+          "MAME": "Gorm (gorm)",
+          "No-Intro": "Gorm (Europe) (v1.40)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Gorm v1.40 (1994)(Archimedes World).adf",
@@ -66,7 +79,12 @@
         "crc32": "44054938",
         "sha1": "380c76f89ae54859f77b452812a2a6d5f237db47",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -95,5 +113,6 @@
       "id": 149518,
       "title": "Gorm"
     }
-  }
+  },
+  "category": "game"
 }

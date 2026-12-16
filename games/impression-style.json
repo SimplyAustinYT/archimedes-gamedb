@@ -1,0 +1,147 @@
+{
+  "id": "impression-style",
+  "title": "Impression Style",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Computer Concepts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Impression Style: ImpressionStyle1(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "22dab317",
+        "sha1": "43ec69a4a56e4ee95adcd9ef2ec176b00e9056b3",
+        "source": "MAME",
+        "mame": "impstyle",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Style (impstyle)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impression Style: ImpressionStyle2(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "db01c181",
+        "sha1": "93332112d0c301bbe0c8b7b2766ddd476fdc6e2a",
+        "source": "MAME",
+        "mame": "impstyle",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Style (impstyle)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impression Style: ImpressionStyle3(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "89d04fcc",
+        "sha1": "d775cd825378f0210c8b7c59089b8ffcc73ac396",
+        "source": "MAME",
+        "mame": "impstyle",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Style (impstyle)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impression Style: ImpressionStyle4(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "67a5d395",
+        "sha1": "1d1a399fa698d9a0e693e593ffa5b4747a69b969",
+        "source": "MAME",
+        "mame": "impstyle",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Style (impstyle)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impression Style: ImpressionStyle5(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1f9857c5",
+        "sha1": "63f2d152dd7bb410cf523a0dfdc0633009878488",
+        "source": "MAME",
+        "mame": "impstyle",
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Style (impstyle)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impression Style: ImpressionStyle6(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2e0c928a",
+        "sha1": "ce9a09dcbb02ca1a5d9e32b405d8f16df9c5f478",
+        "source": "MAME",
+        "mame": "impstyle",
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Style (impstyle)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "impstyle"
+    ]
+  }
+}

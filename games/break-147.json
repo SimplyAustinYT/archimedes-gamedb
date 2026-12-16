@@ -24,7 +24,20 @@
         "sha1": "2c1c0ecbf70cc8c6562b46644f6a94e989b4d589",
         "source": "MAME",
         "mame": "break147",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Break 147 (1991)(Fourth Dimension, The)(GB)",
+          "MAME": "Break 147 (break147)",
+          "No-Intro": "Break 147 (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -49,5 +62,6 @@
       "break147"
     ],
     "mame_works": "yes"
-  }
+  },
+  "category": "game"
 }

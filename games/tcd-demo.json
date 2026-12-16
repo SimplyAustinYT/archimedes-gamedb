@@ -1,0 +1,45 @@
+{
+  "id": "tcd-demo",
+  "title": "TCD Demo",
+  "category": "demo",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TCD Demo (19xx)(-)[b].adf",
+        "format": "adf",
+        "size": 226628,
+        "crc32": "c8721c48",
+        "sha1": "6b868d83acdeba3a9814161720dbd181ab29f271",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "TCD Demo (19xx)(-)[b]"
+        },
+        "flags": [
+          "bad"
+        ],
+        "status": "bad"
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

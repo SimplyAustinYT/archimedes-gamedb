@@ -21,7 +21,16 @@
         "sha1": "c53b369d6f26a87c4a718af752f7051bc7a00e0f",
         "source": "MAME",
         "mame": "guildthvs",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Guild of Thieves (guildthvs)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -48,5 +57,6 @@
     }
   },
   "publisher": "Magnetic Scrolls",
-  "year": 1989
+  "year": 1989,
+  "category": "game"
 }

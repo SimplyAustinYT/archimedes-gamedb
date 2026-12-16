@@ -57,7 +57,16 @@
         "sha1": "2758a23bbe6282700e0c3fb4bf9375892fee54e3",
         "source": "MAME",
         "mame": "revelatn",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Revelation (revelatn)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Revelation! (United Kingdom) (BUZZ Version).jfd",
@@ -66,7 +75,18 @@
         "crc32": "2732eef3",
         "sha1": "c5baa08ebe03d871c18556fd081442c0c4a66403",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Revelation! (1993)(Krisalis Software)(GB)[F1059501 - BUZZ version]",
+          "No-Intro": "Revelation! (United Kingdom) (BUZZ Version) (F1059501)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -96,5 +116,6 @@
       "id": 82858,
       "title": "Revelation"
     }
-  }
+  },
+  "category": "game"
 }

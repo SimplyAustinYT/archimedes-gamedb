@@ -21,7 +21,16 @@
         "size": 819200,
         "crc32": "791acd8c",
         "sha1": "d235855bc131e605ee7d3d1ce3dfa99e04469230",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "PD Games 01 (2001)(Wocki)(DE)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +41,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

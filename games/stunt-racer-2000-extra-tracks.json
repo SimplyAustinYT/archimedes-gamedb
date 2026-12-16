@@ -1,6 +1,6 @@
 {
   "id": "stunt-racer-2000-extra-tracks",
-  "title": "Stunt Racer 2000 - Extra Tracks",
+  "title": "Stunt Racer 2000: Extra Tracks",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -20,7 +20,12 @@
         "crc32": "df701f83",
         "sha1": "e75ee71f98b89df29dd5e0faf06ae3ca1a9bbe7f",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -37,5 +42,15 @@
   ],
   "status": "unverified",
   "year": 1994,
-  "publisher": "The Fourth Dimension"
+  "publisher": "The Fourth Dimension",
+  "category": "game",
+  "aliases": [
+    "Stunt Racer 2000 - Extra Tracks"
+  ],
+  "xref": {
+    "launchbox": {
+      "id": 80434,
+      "title": "Stunt Racer 2000: Extra Tracks"
+    }
+  }
 }

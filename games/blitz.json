@@ -1,8 +1,8 @@
 {
   "id": "blitz",
-  "title": "Blitz!",
+  "title": "Blitz",
   "aliases": [
-    "Blitz"
+    "Blitz!"
   ],
   "year": 1991,
   "publisher": "Arxe Systems",
@@ -92,7 +92,20 @@
         "sha1": "71d5bd09839361743ad3a7bf1d1c896c14da5829",
         "source": "MAME",
         "mame": "blitz",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Blitz (1991)(Arxe Systems)",
+          "MAME": "Blitz! (blitz)",
+          "No-Intro": "Blitz (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -125,5 +138,6 @@
       "id": 79755,
       "title": "Blitz"
     }
-  }
+  },
+  "category": "game"
 }

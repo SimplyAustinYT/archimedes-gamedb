@@ -21,7 +21,12 @@
         "size": 521261,
         "crc32": "aecc0a06",
         "sha1": "ccc7a5f9f7c5edb32e8ca4f12ed079a1b05290ef",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +38,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Martin Bazley"
+  "publisher": "Martin Bazley",
+  "category": "game"
 }

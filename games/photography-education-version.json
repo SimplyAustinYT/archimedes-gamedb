@@ -1,0 +1,66 @@
+{
+  "id": "photography-education-version",
+  "title": "Photography: Education Version",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Photography - Education Version (UK).cue",
+        "format": "cue",
+        "size": 125,
+        "crc32": "25e09aa1",
+        "sha1": "d916f4a3085ae580d89d2e70462c38bc2a58cebf",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Photography - Education Version (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Photography - Education Version (UK).bin",
+        "format": "bin",
+        "size": 471583056,
+        "crc32": "07c75874",
+        "sha1": "2c6031b17581156a50ede8399c302eab4d1cdb66",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Photography - Education Version (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "king-arthur-legends-of-saxon-conquest-and-medieval-chivalry",
+  "title": "King Arthur: Legends of Saxon Conquest and Medieval Chivalry",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "King Arthur - Legends of Saxon Conquest and Medieval Chivalry (UK).cue",
+        "format": "cue",
+        "size": 155,
+        "crc32": "bbc75e01",
+        "sha1": "8a1a6ff57a2a9b5387908141295e106b06afbc88",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "King Arthur - Legends of Saxon Conquest and Medieval Chivalry (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "King Arthur - Legends of Saxon Conquest and Medieval Chivalry (UK).bin",
+        "format": "bin",
+        "size": 419742624,
+        "crc32": "297a8fbb",
+        "sha1": "3b317c93342320636ebfaa5947b4564f23d0ad8c",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "King Arthur - Legends of Saxon Conquest and Medieval Chivalry (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

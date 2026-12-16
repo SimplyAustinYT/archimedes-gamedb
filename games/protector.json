@@ -21,7 +21,12 @@
         "sha1": "e53b64cf6eaff39dd500982fd68f623012fe0562",
         "source": "The Archimedes Archive",
         "disc": 1,
-        "cdrom": true
+        "cdrom": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -38,5 +43,6 @@
   ],
   "status": "unverified",
   "year": 2018,
-  "publisher": "AMCOG"
+  "publisher": "AMCOG",
+  "category": "game"
 }

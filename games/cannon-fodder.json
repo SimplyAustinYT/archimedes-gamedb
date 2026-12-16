@@ -38,7 +38,20 @@
         "sha1": "ed71cc7f71bb294d0a35d49377e318fdf564d57a",
         "source": "MAME",
         "mame": "cfodder",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Cannon Fodder (1993)(Gamemodes)(Disk 1 of 3)",
+          "MAME": "Cannon Fodder (cfodder)",
+          "No-Intro": "Cannon Fodder (Europe) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cannon Fodder: cannon fodder (1993)(gamemodes)(disk 2 of 3).adf",
@@ -48,7 +61,20 @@
         "sha1": "c30664a1dd5539b08d6afc5b59ad89e10445e6ef",
         "source": "MAME",
         "mame": "cfodder",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Cannon Fodder (1993)(Gamemodes)(Disk 2 of 3)",
+          "MAME": "Cannon Fodder (cfodder)",
+          "No-Intro": "Cannon Fodder (Europe) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cannon Fodder: cannon fodder (1993)(gamemodes)(disk 3 of 3).adf",
@@ -58,7 +84,20 @@
         "sha1": "eeba33855512805908e4c2b2bc23ab404dcc707a",
         "source": "MAME",
         "mame": "cfodder",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Cannon Fodder (1993)(Gamemodes)(Disk 3 of 3)",
+          "MAME": "Cannon Fodder (cfodder)",
+          "No-Intro": "Cannon Fodder (Europe) (Disk 3)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cannon Fodder (United Kingdom) (Disk 1).jfd",
@@ -67,7 +106,18 @@
         "crc32": "80e516eb",
         "sha1": "1cfb72e941b3c17a2db19543b6ac43fa07e62483",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cannon Fodder (1994)(Krisalis Software)(GB)(Disk 1 of 3)[F1006501 - min 2MB RAM]",
+          "No-Intro": "Cannon Fodder (United Kingdom) (Disk 1) (F1006501)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cannon Fodder (United Kingdom) (Disk 2).jfd",
@@ -76,7 +126,18 @@
         "crc32": "9b1db60f",
         "sha1": "f3fd9b49768902ca748a506b2bbe034d51f24ae5",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cannon Fodder (1994)(Krisalis Software)(GB)(Disk 2 of 3)[F1006502 - min 2MB RAM]",
+          "No-Intro": "Cannon Fodder (United Kingdom) (Disk 2) (F1006502)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cannon Fodder (United Kingdom) (Disk 3).jfd",
@@ -85,7 +146,18 @@
         "crc32": "3e164401",
         "sha1": "4055c4559d2c636471ce48c87e9e3c076f2190a9",
         "source": "No-Intro",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cannon Fodder (1994)(Krisalis Software)(GB)(Disk 3 of 3)[F1006503 - min 2MB RAM]",
+          "No-Intro": "Cannon Fodder (United Kingdom) (Disk 3) (F1006503)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -127,5 +199,6 @@
       "id": 74595,
       "title": "Cannon Fodder"
     }
-  }
+  },
+  "category": "game"
 }

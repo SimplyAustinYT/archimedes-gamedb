@@ -100,7 +100,16 @@
         "crc32": "62db91a4",
         "sha1": "d712253f230419ddc2d7686c63c165b16c808769",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "WolfPack (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "WolfPack (United Kingdom) (Disk 2).jfd",
@@ -109,7 +118,16 @@
         "crc32": "0efa024e",
         "sha1": "7485a210ba80088c44a7fa6fde9323df0df7fded",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "WolfPack (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -142,5 +160,6 @@
   "publisher": "Software 42",
   "requires": {
     "riscos": "2+"
-  }
+  },
+  "category": "game"
 }

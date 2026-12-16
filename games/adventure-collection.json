@@ -16,7 +16,18 @@
         "crc32": "aeab2fdb",
         "sha1": "622143bfdb56f34692019c45b5404a924533c63f",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Adventure Collection, The (1993)(Alpine Software)(GB)[F1049201]",
+          "No-Intro": "Adventure Collection, The (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Adventure Collection, The (United Kingdom) (Disk 2).jfd",
@@ -25,7 +36,18 @@
         "crc32": "e00a2df3",
         "sha1": "596709cbb21857c37b0ac8cc4254ee012c128af3",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Adventure Collection, The (1993)(Alpine Software)(GB)[F1049202]",
+          "No-Intro": "Adventure Collection, The (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -80,5 +102,9 @@
       "id": 80440,
       "title": "The Adventure Collection"
     }
-  }
+  },
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

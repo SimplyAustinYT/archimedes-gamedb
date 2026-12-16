@@ -1,0 +1,66 @@
+{
+  "id": "vikings",
+  "title": "Vikings!",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Vikings! (UK).cue",
+        "format": "cue",
+        "size": 102,
+        "crc32": "5fbc02e5",
+        "sha1": "90e95e80e780f4327f0f7e50b3bcc9640a5bbdeb",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Vikings! (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Vikings! (UK).bin",
+        "format": "bin",
+        "size": 681715440,
+        "crc32": "acf3e935",
+        "sha1": "5ceb7ea35fe34ac7130e2630ef8eb16e5149f72d",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Vikings! (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

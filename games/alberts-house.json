@@ -20,7 +20,18 @@
         "crc32": "716023a2",
         "sha1": "4fe6dd8d1661f49c56032a41e3deb761344d0a1a",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Albert's House v1.1 (1995)(The RESOURCE Centre)(GB)",
+          "No-Intro": "Albert's House (United Kingdom) (v1.1) (ADF)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -37,5 +48,6 @@
   ],
   "status": "unverified",
   "year": 1995,
-  "publisher": "The Resource Centre"
+  "publisher": "The Resource Centre",
+  "category": "game"
 }

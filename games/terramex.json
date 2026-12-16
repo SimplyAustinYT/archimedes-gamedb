@@ -1,8 +1,8 @@
 {
   "id": "terramex",
-  "title": "Terramex",
+  "title": "Terramex: The Cartoon Animation Game",
   "aliases": [
-    "Terramex: The Cartoon Animation Game"
+    "Terramex"
   ],
   "year": 1988,
   "publisher": "Krisalis Software (Grandslam)",
@@ -105,7 +105,20 @@
         "sha1": "d41ea1ab6065971a48e82cecd96cb6fb679a07be",
         "source": "MAME",
         "mame": "terramex",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Terramex (1988)(Grand Slam)",
+          "MAME": "Terramex (terramex)",
+          "No-Intro": "Terramex (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Terramex (Revised Version, v2.05): terramex.adf",
@@ -115,7 +128,16 @@
         "sha1": "5129d423916178428bf6cbcefa44e8b74c950b12",
         "source": "MAME",
         "mame": "terramexa",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Terramex (Revised Version, v2.05) (terramexa)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Terramex (United Kingdom).jfd",
@@ -124,7 +146,18 @@
         "crc32": "c846269c",
         "sha1": "97e5341ef1bb7eaebf7b409e0ce688e2c1617412",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Terramex (1988)(Grandslam Entertainments)(GB)[F1036601]",
+          "No-Intro": "Terramex (United Kingdom) (F1036601)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Terramex (1988)(Grand Slam)[b].adf",
@@ -133,7 +166,16 @@
         "crc32": "08d5f4a9",
         "sha1": "c1e62d3846c9c61075226782cd209aa57c1d473d",
         "source": "TOSEC",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Terramex (1988)(Grand Slam)[b]"
+        },
+        "flags": [
+          "bad"
+        ]
       }
     ]
   },
@@ -167,5 +209,6 @@
       "id": 82902,
       "title": "Terramex: The Cartoon Animation Game"
     }
-  }
+  },
+  "category": "game"
 }

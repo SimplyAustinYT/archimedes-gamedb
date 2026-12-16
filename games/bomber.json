@@ -21,7 +21,12 @@
         "size": 97966,
         "crc32": "8b4f4f23",
         "sha1": "032e339d80fd6e59d92afcc2037698484c7dccef",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +38,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Richard Whincup"
+  "publisher": "Richard Whincup",
+  "category": "game"
 }

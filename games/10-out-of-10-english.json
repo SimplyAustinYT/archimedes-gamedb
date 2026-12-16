@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-english",
+  "title": "10 out of 10: English",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - English: 10 out of 10 - english (1994).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a6fe2571",
+        "sha1": "aa0c2f3bcffa5c23d6022325e52114f5b4af9a2c",
+        "source": "MAME",
+        "mame": "english",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - English (english)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "english"
+    ]
+  }
+}

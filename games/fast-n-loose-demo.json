@@ -22,7 +22,13 @@
         "crc32": "989de28a",
         "sha1": "64d194cf388ea8c35c67a3e5c76b878fc2840915",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,5 +40,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Pirate Software"
+  "publisher": "Pirate Software",
+  "category": "game-demo"
 }

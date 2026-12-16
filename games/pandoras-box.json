@@ -88,7 +88,16 @@
         "sha1": "de3172906cede08a23b2d113927e8fb3ae1cee32",
         "source": "MAME",
         "mame": "pandbox",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Pandora's Box (Risc OS 2) (pandbox)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Pandora's Box (Risc OS 2): Pandora's Box (1991) (The Fourth Dimension) (RISC OS 2) (Disk 2 of 2).apd",
@@ -98,7 +107,16 @@
         "sha1": "489a13bd025bb701e43290b6545dd93da53ba228",
         "source": "MAME",
         "mame": "pandbox",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Pandora's Box (Risc OS 2) (pandbox)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Pandora's Box (cracked, Risc OS 3): Pandora's Box (1991)(Fourth Dimension)(Disc 1 of 2).adf",
@@ -108,7 +126,16 @@
         "sha1": "3d9d3e968d8acc0d868e1d392e2961b30210e944",
         "source": "MAME",
         "mame": "pandboxc",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Pandora's Box (cracked, Risc OS 3) (pandboxc)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Pandora's Box (cracked, Risc OS 3): Pandora's Box (1991)(Fourth Dimension)(Disc 2 of 2).adf",
@@ -118,7 +145,16 @@
         "sha1": "6e95a0c794e21b27a8b14b39ebc1040aa10dada3",
         "source": "MAME",
         "mame": "pandboxc",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Pandora's Box (cracked, Risc OS 3) (pandboxc)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -151,5 +187,6 @@
       "id": 72749,
       "title": "Pandora's Box"
     }
-  }
+  },
+  "category": "game"
 }

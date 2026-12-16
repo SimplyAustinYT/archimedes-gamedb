@@ -20,7 +20,13 @@
         "crc32": "d48e3f12",
         "sha1": "0ead5754ed916a6404c11b0f59031784fe908646",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "preview",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -37,5 +43,6 @@
   ],
   "status": "unverified",
   "year": 1997,
-  "publisher": "Robert Templeman & Robert Alcock"
+  "publisher": "Robert Templeman & Robert Alcock",
+  "category": "game-demo"
 }

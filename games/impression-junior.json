@@ -1,0 +1,138 @@
+{
+  "id": "impression-junior",
+  "title": "Impression Jr",
+  "category": "application",
+  "publisher": "Computer Concepts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Impression Jr (Europe).adf",
+        "format": "adf",
+        "size": 814080,
+        "crc32": "1fe45813",
+        "sha1": "8eacd5856d3e8fcf643ecc575d668fda3fe530ca",
+        "source": "No-Intro",
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Impression Jr (19xx)(Computer Concepts)",
+          "No-Intro": "Impression Jr (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impression Junior: Impression Junior Disc 1(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "821f15f9",
+        "sha1": "42b00c0598664f95e9f5b6125a31ee7857772d01",
+        "source": "MAME",
+        "mame": "impresjr",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Junior (impresjr)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impression Junior: Impression Junior Disc 2(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "51a10a7b",
+        "sha1": "f4effe3b70a76876f1f65de4a18941c20dca06d6",
+        "source": "MAME",
+        "mame": "impresjr",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Junior (impresjr)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impression Junior: Impression Junior Disc 3(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9d51ca2c",
+        "sha1": "c8865d8e14eafc6b2a4e409c59f6a6494eccc0c4",
+        "source": "MAME",
+        "mame": "impresjr",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Junior (impresjr)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impression Junior: Impression Junior Disc 4(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "419cdcd7",
+        "sha1": "299a1a2f1d26eabeffba9f46c5b19efc1274cdf7",
+        "source": "MAME",
+        "mame": "impresjr",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impression Junior (impresjr)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "No-Intro Acorn Archimedes and RISC OS lists (2022-2023): disc image checksums",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "impresjr"
+    ]
+  },
+  "aliases": [
+    "Impression Junior"
+  ]
+}

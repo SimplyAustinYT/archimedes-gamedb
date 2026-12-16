@@ -20,7 +20,12 @@
         "crc32": "864062bf",
         "sha1": "c62b1b3fa051ad88b59fac2983a5ffc1a61c4c3f",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -36,5 +41,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "J M Faber"
+  "publisher": "J M Faber",
+  "category": "game"
 }

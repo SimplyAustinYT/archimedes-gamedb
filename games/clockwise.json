@@ -20,7 +20,16 @@
         "crc32": "95b97083",
         "sha1": "221954319f9239dfae154d79a739530fbff09c2f",
         "source": "TOSEC",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Clockwise v2.31 (1992)(Greygum Software)(AU)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -37,5 +46,6 @@
   ],
   "status": "unverified",
   "year": 1992,
-  "publisher": "Greygum Software"
+  "publisher": "Greygum Software",
+  "category": "game"
 }

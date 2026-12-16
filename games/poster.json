@@ -1,0 +1,34 @@
+{
+  "id": "poster",
+  "title": "Poster",
+  "category": "educational",
+  "year": 1990,
+  "publisher": "4Mation Educational Resources",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Poster",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80097"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 80097,
+      "title": "Poster"
+    }
+  }
+}

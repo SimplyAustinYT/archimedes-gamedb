@@ -1,6 +1,6 @@
 {
   "id": "zool",
-  "title": "Zool",
+  "title": "Zool: Ninja of the 'Nth' Dimension",
   "year": 1993,
   "publisher": "Gremlin",
   "input": {
@@ -81,7 +81,20 @@
         "sha1": "d74da4860607cef8e9eafd87afc0c953f4e51e64",
         "source": "MAME",
         "mame": "zool",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Zool (1993)(Gremlin)(Disk 1 of 2)",
+          "MAME": "Zool (zool)",
+          "No-Intro": "Zool (Europe) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Zool: zool (1993)(gremlin)(disk 2 of 2).adf",
@@ -91,7 +104,20 @@
         "sha1": "d169bde4c9e402a5b864a3d3629066aba4aa8cc7",
         "source": "MAME",
         "mame": "zool",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Zool (1993)(Gremlin)(Disk 2 of 2)",
+          "MAME": "Zool (zool)",
+          "No-Intro": "Zool (Europe) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Zool - Ninja of the 'Nth' Dimension (United Kingdom) (32-bit Version).jfd",
@@ -100,7 +126,18 @@
         "crc32": "7ffe1878",
         "sha1": "e54675569ee5b54394a8a962966894cb7eeed3ad",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Zool - Ninja of the 'Nth' Dimension (2002)(Gremlin Graphics)[F1057301 - 32bit version]",
+          "No-Intro": "Zool - Ninja of the 'Nth' Dimension (Europe) (32-bit Version) (F1057301)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -134,6 +171,7 @@
     }
   },
   "aliases": [
-    "Zool: Ninja of the 'Nth' Dimension"
-  ]
+    "Zool"
+  ],
+  "category": "game"
 }

@@ -1,6 +1,6 @@
 {
   "id": "sim-city-2000-a5000-version",
-  "title": "Sim City 2000 - A5000 version",
+  "title": "Sim City 2000",
   "year": 1993,
   "publisher": "Krisalis",
   "input": {
@@ -22,7 +22,12 @@
         "size": 1917830,
         "crc32": "13cbac1a",
         "sha1": "1674d59f25efc126cbd3db039321e9585a2501ed",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -46,5 +51,9 @@
   },
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Sim City 2000 - A5000 version"
+  ]
 }

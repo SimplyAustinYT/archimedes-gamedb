@@ -66,7 +66,20 @@
         "size": 819200,
         "crc32": "27090aa4",
         "sha1": "1ecad58219bdf04185ba70a3daf52a1a18b66e70",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Mr. Doo (1994)(Archimedes World)",
+          "MAME": "Mr. Doo (mrdoo)",
+          "No-Intro": "Mr. Doo (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Mr. Doo (1994)(Archimedes World)[a].adf",
@@ -74,7 +87,21 @@
         "size": 819200,
         "crc32": "6d1e75ba",
         "sha1": "e853255fd56420c7092311d300872aee288acb7d",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Mr. Doo (1994)(Archimedes World)[a]",
+          "MAME": "Mr. Doo (alt) (mrdooa)",
+          "No-Intro": "Mr. Doo (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -100,5 +127,6 @@
       "id": 122739,
       "title": "Mr Doo"
     }
-  }
+  },
+  "category": "game"
 }

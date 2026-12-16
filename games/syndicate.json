@@ -1,6 +1,6 @@
 {
   "id": "syndicate",
-  "title": "Syndicate+",
+  "title": "Syndicate Plus",
   "year": 1993,
   "publisher": "Electronic Arts",
   "input": {
@@ -23,7 +23,12 @@
         "crc32": "35e3e03e",
         "sha1": "883b2c73468ee7d27e038a60c0bb7b05f8a8ae20",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Syndicate (1993)(Electronic Arts)[215013 RF1].iso",
@@ -33,7 +38,12 @@
         "sha1": "8b8b3ff3a337072e1d0053ef8d8d4889532d1306",
         "source": "The Archimedes Archive",
         "disc": 1,
-        "cdrom": true
+        "cdrom": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "R-Comp release: Syndicate+ (1998)(R-Comp Interactive)(GB).adf",
@@ -41,7 +51,16 @@
         "size": 1638400,
         "crc32": "63a1e3a0",
         "sha1": "6a9063c1573e4efdc33f9d007db816a74b7af2dc",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Syndicate+ (1998)(R-Comp Interactive)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "R-Comp release: Syndicate+ (1998)(R-Comp Interactive)(GB).scp",
@@ -49,7 +68,16 @@
         "size": 126405144,
         "crc32": "3e1c8f7d",
         "sha1": "21a32c7a0a4a5dd65d6e7265968a649e5d56c9ef",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Syndicate+ (1998)(R-Comp Interactive)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -79,6 +107,7 @@
     }
   },
   "aliases": [
-    "Syndicate Plus"
-  ]
+    "Syndicate+"
+  ],
+  "category": "game"
 }

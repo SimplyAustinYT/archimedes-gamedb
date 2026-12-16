@@ -1,0 +1,55 @@
+{
+  "id": "acorn-computing-megadisk-vol-11-no-8",
+  "title": "Acorn Computing MegaDisk: Vol.11 No.8",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1993,
+  "publisher": "Acorn Computing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Computing MegaDisk: Vol.11 No.8: AC_Oct93.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b5079a41",
+        "sha1": "75d80c5b1c5982f64a8f5ea36ea308a6c1206011",
+        "source": "MAME",
+        "mame": "ac_oct93",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn Computing MegaDisk: Vol.11 No.8 (ac_oct93)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "ac_oct93"
+    ]
+  }
+}

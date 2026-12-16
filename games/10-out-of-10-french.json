@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-french",
+  "title": "10 out of 10: French",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - French: 10 out of 10 - french (1993).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "382b85b4",
+        "sha1": "799e5381d4e7d7fcc8204171ed746fce8d8b9708",
+        "source": "MAME",
+        "mame": "french",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - French (french)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "french"
+    ]
+  }
+}

@@ -148,7 +148,20 @@
         "size": 819200,
         "crc32": "a21f92e4",
         "sha1": "371b30787a782cb1fe6cb6ad2217a832a06e1e96",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Time Zone (19xx)(Cobra)",
+          "MAME": "Time Zone (timezone)",
+          "No-Intro": "Time Zone (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "TimeZone.adf",
@@ -156,7 +169,12 @@
         "size": 819200,
         "crc32": "6b044e0a",
         "sha1": "36e2c0d4fe91536d4423992d29dbe0af2f65ba0e",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -177,5 +195,6 @@
       "id": 127700,
       "title": "Time Zone"
     }
-  }
+  },
+  "category": "game"
 }

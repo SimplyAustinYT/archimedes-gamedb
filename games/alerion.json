@@ -59,7 +59,20 @@
         "size": 819200,
         "crc32": "65e7bac5",
         "sha1": "3303889188d1920fc3c2ee29395015143c26a490",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Alerion (1994)(Archimedes World)",
+          "MAME": "Alerion (alerion)",
+          "No-Intro": "Alerion (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -80,5 +93,6 @@
       "id": 41409,
       "title": "Alerion"
     }
-  }
+  },
+  "category": "game"
 }

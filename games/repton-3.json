@@ -64,7 +64,16 @@
         "sha1": "87b4616e00c5577fd8e0702c094d11a657ecee62",
         "source": "MAME",
         "mame": "repton3",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Repton 3 (repton3)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Repton 3 (cracked): Repton 3 (1988)(Superior).adf",
@@ -74,7 +83,20 @@
         "sha1": "cc6acf8b65204c314b7e2c8dc764482c7fbd9218",
         "source": "MAME",
         "mame": "repton3c",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Repton 3 (1988)(Superior Software)",
+          "MAME": "Repton 3 (cracked) (repton3c)",
+          "No-Intro": "Repton 3 (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Repton 3 - later version (1990)(Superior).adf",
@@ -83,7 +105,12 @@
         "crc32": "4b5a405a",
         "sha1": "a73061cd926440b4de1ccdc0df0a1333a279ac17",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -113,5 +140,6 @@
       "id": 80107,
       "title": "Repton 3"
     }
-  }
+  },
+  "category": "game"
 }

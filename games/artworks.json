@@ -1,0 +1,71 @@
+{
+  "id": "artworks",
+  "title": "ArtWorks",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Computer Concepts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ArtWorks: Artworks disc 1(1992)(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d9a0d6da",
+        "sha1": "a6c8d323304e6aa0407e0e923a9abb007511fffc",
+        "source": "MAME",
+        "mame": "artworks",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArtWorks (artworks)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ArtWorks: Artworks disc 2(1992)(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0ef30350",
+        "sha1": "0c28cde55901698aaee62d86ff56245112f93cb2",
+        "source": "MAME",
+        "mame": "artworks",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArtWorks (artworks)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "artworks"
+    ]
+  }
+}

@@ -67,7 +67,13 @@
         "crc32": "7107898e",
         "sha1": "e7a91814f5c0a8cbb72978ab53bf2fc45c28e1a1",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       },
       {
         "name": "Star Fighter 3000 (demo): star fighter 3000 (1994)(fednet).adf",
@@ -77,7 +83,21 @@
         "sha1": "6f2c094fd7d1c7eaebb79e8343d52cf6bfb86d1b",
         "source": "MAME",
         "mame": "starf3kd",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Star Fighter 3000 (1994)(Fednet)",
+          "MAME": "Star Fighter 3000 (demo) (starf3kd)",
+          "No-Intro": "Star Fighter 3000 (Europe)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       },
       {
         "name": "Star Fighter 3000 (United Kingdom) (Demo).adf",
@@ -86,7 +106,19 @@
         "crc32": "fa5cad28",
         "sha1": "02a548106287f0ea662fe404cb2fcdc7f14089dd",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Star Fighter 3000 (demo-playable) (1993)(Fednet)(GB)",
+          "No-Intro": "Star Fighter 3000 (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -115,5 +147,6 @@
   "requires": {
     "ram_kb": 2048
   },
-  "machine": "a5000"
+  "machine": "a5000",
+  "category": "game-demo"
 }

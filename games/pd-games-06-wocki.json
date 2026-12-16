@@ -21,7 +21,16 @@
         "size": 1638400,
         "crc32": "ac3ae61a",
         "sha1": "4f5e94f8f3ad09af83b96b715be7ec4b66404148",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "PD Games 06 (2002)(Wocki)(DE)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +41,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

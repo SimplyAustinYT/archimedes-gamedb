@@ -21,7 +21,21 @@
         "sha1": "525f37de06025689e8a33dd37dcfa06bb2ace858",
         "source": "MAME",
         "mame": "dinosaw",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "DinoSaw v1.0 (1993-08-28)(Cooper, Tom)(PD)",
+          "MAME": "DinoSaw PD (v1.0) (dinosaw)",
+          "No-Intro": "DinoSaw (Europe)"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
       }
     ]
   },
@@ -50,5 +64,6 @@
   "year": 1993,
   "aliases": [
     "DinoSaw PD"
-  ]
+  ],
+  "category": "game"
 }

@@ -21,7 +21,12 @@
         "size": 198147,
         "crc32": "be74f954",
         "sha1": "93cf139aa97adc9fe689658408cad2518984be6e",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -51,5 +56,6 @@
   "year": 1989,
   "requires": {
     "riscos": "2+"
-  }
+  },
+  "category": "game"
 }

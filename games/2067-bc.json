@@ -82,7 +82,18 @@
         "sha1": "af1441ef677fb02a864f709dd2c74e154f963511",
         "source": "MAME",
         "mame": "2067bc",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "2067 BC v2.1 (19xx)(Oregan)",
+          "MAME": "2067 BC (v2.1) (2067bc)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "2067BC (1992)(Oregan).adf",
@@ -91,7 +102,12 @@
         "crc32": "e6f350c5",
         "sha1": "6e3a8ee1c48c5d0ba7a95c9859ad3889115a00eb",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -124,5 +140,6 @@
       "id": 79724,
       "title": "2067 BC"
     }
-  }
+  },
+  "category": "game"
 }

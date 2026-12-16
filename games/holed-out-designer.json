@@ -20,7 +20,12 @@
         "crc32": "a5d287c0",
         "sha1": "54f1a7ac83ebc2a3a5908c07c84b4a3500871306",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -49,5 +54,9 @@
   "publisher": "4th Dimension",
   "requires": {
     "riscos": "2+"
-  }
+  },
+  "category": "application",
+  "tags": [
+    "game-maker"
+  ]
 }

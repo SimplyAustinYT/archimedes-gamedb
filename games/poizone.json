@@ -44,7 +44,20 @@
         "sha1": "affba8e6070150970f5de0ceb4de520794bf3918",
         "source": "MAME",
         "mame": "poizone",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Poizone (19xx)(Eterna)",
+          "MAME": "Poizone (poizone)",
+          "No-Intro": "Poizone (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Poizone (United Kingdom).jfd",
@@ -53,7 +66,18 @@
         "crc32": "d20e0add",
         "sha1": "f9aaf428324fa7852742cc8d9bcbf266bfa46fe2",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Poizone (1991)(Eterna)(FR)(en)[F1028201]",
+          "No-Intro": "Poizone (France) (En) (F1028201)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -100,5 +124,6 @@
       "Dir adfs::0.$.!Poizone",
       "Run adfs::0.$.!Poizone.!RUN3"
     ]
-  }
+  },
+  "category": "game"
 }

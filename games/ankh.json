@@ -1,6 +1,6 @@
 {
   "id": "ankh",
-  "title": "Ankh",
+  "title": "Ankh: The Tales of Mystery",
   "year": 1998,
   "publisher": "Artex Software",
   "input": {
@@ -24,7 +24,12 @@
         "size": 5967616,
         "crc32": "2a078032",
         "sha1": "0ef8efa05775f83784455283dad6cc3a72f9ddc4",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Ankh - The Tales of Mystery CD: Ankh - The Tales of Mystery (UK) (Track 1).bin",
@@ -33,7 +38,16 @@
         "crc32": "24e729ae",
         "sha1": "5401756986a0b15b866d96e4b8d3002da00381f0",
         "source": "Redump",
-        "cdrom": true
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ankh - The Tales of Mystery (UK)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "CD update disc: Ankh - The Tales of Mystery (1998)(R-Comp Interactive)(GB)(CD Update Disc).adf",
@@ -41,7 +55,16 @@
         "size": 819200,
         "crc32": "b014a55b",
         "sha1": "47a3443189a7a293081bc6eb08268582610d99b5",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Ankh - The Tales of Mystery (1998)(R-Comp Interactive)(GB)(CD Update Disc)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "CD update disc: Ankh - The Tales of Mystery (1998)(R-Comp Interactive)(GB)(CD Update Disc).scp",
@@ -49,7 +72,167 @@
         "size": 55406474,
         "crc32": "33bbec74",
         "sha1": "fa2516df3472073c7ad2f35b035f02fe3c2ebc9e",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Ankh - The Tales of Mystery (1998)(R-Comp Interactive)(GB)(CD Update Disc)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Ankh - The Tales of Mystery (UK).cue",
+        "format": "cue",
+        "size": 875,
+        "crc32": "7b50f259",
+        "sha1": "29cd0a7a313f6c0b6f7932f4103e83602a894bb1",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ankh - The Tales of Mystery (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Ankh - The Tales of Mystery (UK) (Track 2).bin",
+        "format": "bin",
+        "size": 96961200,
+        "crc32": "e295f8b3",
+        "sha1": "b2356de5305a18c5c2036bb8243bcbc3dffe2bca",
+        "source": "Redump",
+        "track": 2,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ankh - The Tales of Mystery (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Ankh - The Tales of Mystery (UK) (Track 3).bin",
+        "format": "bin",
+        "size": 105562464,
+        "crc32": "1b4bbaea",
+        "sha1": "2a166475f23f7cddc47175daf2c29e2c2b6f6e25",
+        "source": "Redump",
+        "track": 3,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ankh - The Tales of Mystery (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Ankh - The Tales of Mystery (UK) (Track 4).bin",
+        "format": "bin",
+        "size": 76604640,
+        "crc32": "60701906",
+        "sha1": "ba61e9cf60f277758e33f2baa098ca46955a567e",
+        "source": "Redump",
+        "track": 4,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ankh - The Tales of Mystery (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Ankh - The Tales of Mystery (UK) (Track 5).bin",
+        "format": "bin",
+        "size": 94668000,
+        "crc32": "fc003814",
+        "sha1": "ffc8c6a7845cdec92d6f3cb32891f60ab8f573cc",
+        "source": "Redump",
+        "track": 5,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ankh - The Tales of Mystery (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Ankh - The Tales of Mystery (UK) (Track 6).bin",
+        "format": "bin",
+        "size": 123844560,
+        "crc32": "276651eb",
+        "sha1": "7a3f5f21d88f43abb58504d2aeef3ae04ff6ea72",
+        "source": "Redump",
+        "track": 6,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ankh - The Tales of Mystery (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Ankh - The Tales of Mystery (UK) (Track 7).bin",
+        "format": "bin",
+        "size": 145021968,
+        "crc32": "6a57b253",
+        "sha1": "7a73b1140166990db162497e2d0b4fa15cf87299",
+        "source": "Redump",
+        "track": 7,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ankh - The Tales of Mystery (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Ankh - The Tales of Mystery (UK) (Track 8).bin",
+        "format": "bin",
+        "size": 18601968,
+        "crc32": "460724d3",
+        "sha1": "14b15a9c315b7a765d03602a9ec0fdaa6005d013",
+        "source": "Redump",
+        "track": 8,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Ankh - The Tales of Mystery (UK)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -83,6 +266,7 @@
     }
   },
   "aliases": [
-    "Ankh: The Tales of Mystery"
-  ]
+    "Ankh"
+  ],
+  "category": "game"
 }

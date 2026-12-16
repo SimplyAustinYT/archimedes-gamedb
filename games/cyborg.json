@@ -39,7 +39,18 @@
         "crc32": "8039079d",
         "sha1": "7d4900a1c3f6331abbd176947ea158af862f0b33",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cyborg v1.01 (1992)(Alpine Software)(GB)(Disk 1 of 3)[F1010201]",
+          "No-Intro": "Cyborg (United Kingdom) (v1.01) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cyborg (United Kingdom) (v1.01) (Disk 2).jfd",
@@ -48,7 +59,18 @@
         "crc32": "aa45116f",
         "sha1": "cfea220c5fcff8c064821e0cd12abbc77147d4b9",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cyborg v1.01 (1992)(Alpine Software)(GB)(Disk 2 of 3)[F1010202]",
+          "No-Intro": "Cyborg (United Kingdom) (v1.01) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cyborg (United Kingdom) (v1.01) (Disk 3).jfd",
@@ -57,7 +79,18 @@
         "crc32": "7c60b820",
         "sha1": "6a3dd1055bb9ab560c1d92f5107c7fb2f6486b0c",
         "source": "No-Intro",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cyborg v1.01 (1992)(Alpine Software)(GB)(Disk 3 of 3)[F1010203]",
+          "No-Intro": "Cyborg (United Kingdom) (v1.01) (Disk 3)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -94,5 +127,6 @@
   "publisher": "Alpine Software",
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

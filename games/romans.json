@@ -1,0 +1,66 @@
+{
+  "id": "romans",
+  "title": "Romans",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Romans (UK).cue",
+        "format": "cue",
+        "size": 100,
+        "crc32": "a8e7a934",
+        "sha1": "169d747036a6ce89c10ad91451b49291fa71e53b",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Romans (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Romans (UK).bin",
+        "format": "bin",
+        "size": 782399856,
+        "crc32": "a104c3a2",
+        "sha1": "50229e87a411be6afc13dfe5c56dea4dcc237fe5",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Romans (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

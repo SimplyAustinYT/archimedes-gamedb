@@ -21,7 +21,12 @@
         "size": 15586,
         "crc32": "ca071f20",
         "sha1": "3a8e86fcb353b371fb94031cc8ac2746d12232b4",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -36,5 +41,6 @@
   "publisher": "Kevin Edwards",
   "requires": {
     "cpu": "risc-pc"
-  }
+  },
+  "category": "game"
 }

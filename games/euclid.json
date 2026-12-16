@@ -1,0 +1,166 @@
+{
+  "id": "euclid",
+  "title": "Euclid",
+  "category": "application",
+  "year": 1988,
+  "publisher": "Ace Computing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Euclid v2.06: Euclid (1988)(Ace Computing).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "522d6279",
+        "sha1": "55fa6b28b457258c02977c9c77a55467eaf18e0a",
+        "source": "MAME",
+        "mame": "euclid206",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Euclid v2.06 (euclid206)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Euclid v2.19: Euclid(AceComputing).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8e56205d",
+        "sha1": "f6763276cd7272f381465903ecfbcb517ced7ff0",
+        "source": "MAME",
+        "mame": "euclid",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Euclid v2.19 (euclid)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Euclid v2.19: ArcLight(AceComputing).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "87e0ada9",
+        "sha1": "ba4c2fee1713ad0772f02080c3866e33ebe49a55",
+        "source": "MAME",
+        "mame": "euclid",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Euclid v2.19 (euclid)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Euclid v2.19: Mogul(AceComputing).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b9673c77",
+        "sha1": "519f786dc9c3d430811b89ea48c5eb1d2dcc926d",
+        "source": "MAME",
+        "mame": "euclid",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Euclid v2.19 (euclid)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Euclid v2.19: Qrt(AceComputing).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ff59946f",
+        "sha1": "eac22852f022ef5ce47067e680c97e0c0fa713dc",
+        "source": "MAME",
+        "mame": "euclid",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Euclid v2.19 (euclid)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Euclid v2.19: Splice(AceComputing).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d4dd51ea",
+        "sha1": "3f96c5c0e407053d2302542db1d12fa19d6b912f",
+        "source": "MAME",
+        "mame": "euclid",
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Euclid v2.19 (euclid)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Euclid v2.19: Tween(AceComputing).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2d28048d",
+        "sha1": "c622b732b424d136090be93438a614ad96d5f4bf",
+        "source": "MAME",
+        "mame": "euclid",
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Euclid v2.19 (euclid)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "euclid",
+      "euclid206"
+    ]
+  }
+}

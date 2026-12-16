@@ -17,7 +17,20 @@
         "sha1": "bed95cbefaa86a2b8d6d87cf3a6cf1f3d1e9808d",
         "source": "MAME",
         "mame": "hacker",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Hacker, The v3.05 (1993)(DoggySoft)",
+          "MAME": "The Hacker (v3.05) (hacker)",
+          "No-Intro": "Hacker, The (Europe) (v3.05)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "The Hacker (v3.05, alt): hacker, the v3.05 (1993)(doggysoft)[a].adf",
@@ -27,7 +40,21 @@
         "sha1": "b02d6495f6a9a1099cb06cac7d0e0d1756f175a0",
         "source": "MAME",
         "mame": "hackera",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Hacker, The v3.05 (1993)(Doggysoft)[a]",
+          "MAME": "The Hacker (v3.05, alt) (hackera)",
+          "No-Intro": "Hacker, The (Europe) (v3.05) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Hacker, The (Europe) (v3.05) (Alt 2).adf",
@@ -36,7 +63,19 @@
         "crc32": "12864add",
         "sha1": "8dcc0c2d7074e62d34eb0727d5d4e484117be496",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Hacker, The v3.05 (1993)(Doggysoft)[a2]",
+          "No-Intro": "Hacker, The (Europe) (v3.05) (Alt 2)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -86,5 +125,6 @@
       "hackera"
     ],
     "mame_works": "yes"
-  }
+  },
+  "category": "utility"
 }

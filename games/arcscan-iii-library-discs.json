@@ -1,0 +1,166 @@
+{
+  "id": "arcscan-iii-library-discs",
+  "title": "ArcScan III Library Discs",
+  "category": "application",
+  "year": 1991,
+  "publisher": "RISC Developments",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ArcScan III Library Discs: ArcscanIII Library disc 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7f84dcb6",
+        "sha1": "75e08a799b19b155acb17df62c187b8a8ca2830d",
+        "source": "MAME",
+        "mame": "arcscanl",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArcScan III Library Discs (arcscanl)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ArcScan III Library Discs: ArcscanIII Library disc 2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b1eccc7b",
+        "sha1": "33dd546d0288171e9cf53eb16846b242c59b8639",
+        "source": "MAME",
+        "mame": "arcscanl",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArcScan III Library Discs (arcscanl)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ArcScan III Library Discs: ArcScanIII AcornPublisher Library disk.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "894f12b5",
+        "sha1": "140194efc9e9f2cec3e934ac12c97ece25008dfd",
+        "source": "MAME",
+        "mame": "arcscanl",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArcScan III Library Discs (arcscanl)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ArcScan III Library Discs: ArcScanIII AcornUser Library disk.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9fbed052",
+        "sha1": "cbc5c9821712e977ea7c9adf348d5f1c18fdec49",
+        "source": "MAME",
+        "mame": "arcscanl",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArcScan III Library Discs (arcscanl)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ArcScan III Library Discs: ArcScanIII ArchimedesWorld Library disk.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "45b56fbc",
+        "sha1": "b5124095024541c1a9c5b755f17dd859e6cb7a11",
+        "source": "MAME",
+        "mame": "arcscanl",
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArcScan III Library Discs (arcscanl)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ArcScan III Library Discs: ArcScanIII MicroUser Library disk.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "52218a1a",
+        "sha1": "4d48a422e27d002b3d9bef87334495d288987455",
+        "source": "MAME",
+        "mame": "arcscanl",
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArcScan III Library Discs (arcscanl)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ArcScan III Library Discs: ArcScanIII RISCUser Library disk.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a8496e78",
+        "sha1": "b7b98ae603f0bbfa6645aaadc0029dd6a61a3374",
+        "source": "MAME",
+        "mame": "arcscanl",
+        "disc": 7,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArcScan III Library Discs (arcscanl)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "arcscanl"
+    ]
+  }
+}

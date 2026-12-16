@@ -1,0 +1,52 @@
+{
+  "id": "pc-emulator",
+  "title": "PC Emulator",
+  "category": "application",
+  "year": 1989,
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PC Emulator v1.6: PC Emulator (Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8f0e4809",
+        "sha1": "bf6708ff04f4f16e6afc0984a493f104b515b293",
+        "source": "MAME",
+        "mame": "pcemul",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "PC Emulator v1.6 (pcemul)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "pcemul"
+    ]
+  }
+}

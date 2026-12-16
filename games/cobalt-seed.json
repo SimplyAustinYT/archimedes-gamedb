@@ -20,7 +20,18 @@
         "crc32": "c18e9563",
         "sha1": "69c89a01b4b7f0392d3eb46b65199e284a20e863",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Cobalt Seed, The v1.02 (1995)(TBA Software)(GB)[F1008301]",
+          "No-Intro": "Cobalt Seed, The (United Kingdom) (v1.02)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -52,5 +63,6 @@
   },
   "aliases": [
     "The Cobalt Seed"
-  ]
+  ],
+  "category": "game"
 }

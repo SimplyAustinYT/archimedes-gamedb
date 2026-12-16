@@ -1,0 +1,54 @@
+{
+  "id": "skyfall-disc-i30-outline-fonts",
+  "title": "Skyfall Disc I30: Outline Fonts",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "SkyFall",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall Disc I30: Outline Fonts: Skyfall I30 - Outline Fonts.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2da9f056",
+        "sha1": "28885443142b64629e7980a48c4992d7bed3c5e5",
+        "source": "MAME",
+        "mame": "sfi30",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Skyfall Disc I30: Outline Fonts (sfi30)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "sfi30"
+    ]
+  }
+}

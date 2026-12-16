@@ -21,7 +21,16 @@
         "sha1": "357922f8a297089055be17a94ab062b56472c615",
         "source": "MAME",
         "mame": "dungeon",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Dungeon (dungeon)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "The Dungeon: Dungeon, The (1993) (The Fourth Dimension) (Disk 2 of 3).apd",
@@ -31,7 +40,16 @@
         "sha1": "d3017538b24106853fab2acd4005028d00c27428",
         "source": "MAME",
         "mame": "dungeon",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Dungeon (dungeon)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "The Dungeon: Dungeon, The (1993) (The Fourth Dimension) (Disk 3 of 3).apd",
@@ -41,7 +59,16 @@
         "sha1": "59c1ada0c7fd5198b2596677c363e1d6717e85a5",
         "source": "MAME",
         "mame": "dungeon",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Dungeon (dungeon)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -68,5 +95,6 @@
     }
   },
   "publisher": "Fourth Dimension",
-  "year": 1993
+  "year": 1993,
+  "category": "game"
 }

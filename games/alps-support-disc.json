@@ -1,0 +1,52 @@
+{
+  "id": "alps-support-disc",
+  "title": "ALPS Support Disc",
+  "category": "application",
+  "year": 1990,
+  "publisher": "Alpine Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ALPS Support Disc (United Kingdom).jfd",
+        "format": "jfd",
+        "size": 105891,
+        "crc32": "2a98cd55",
+        "sha1": "461c5cf8b20e190f2be60130996396ddfe193062",
+        "source": "No-Intro",
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "ALPS Support Disc (1990)(Alpine Software)(GB)[F1046001]",
+          "No-Intro": "ALPS Support Disc (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "No-Intro Acorn Archimedes and RISC OS lists (2022-2023): disc image checksums",
+      "url": "https://datomatic.no-intro.org/"
+    }
+  ],
+  "status": "unverified"
+}

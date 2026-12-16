@@ -32,7 +32,12 @@
         "crc32": "0aaba744",
         "sha1": "5345c8e969bb0c9e8fd3b98d5c876cc774ecb52d",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Chess 1.21 (1990)(David Pilling).adf",
@@ -41,7 +46,12 @@
         "crc32": "d3a29aa6",
         "sha1": "9d32cda2022f3f9ae8581aca02d278864744769a",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Chess 1.22 (1990)(David Pilling).adf",
@@ -50,7 +60,12 @@
         "crc32": "99775d6e",
         "sha1": "1a227e208560c82ab4497c8115e6e4dba78e7667",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -69,5 +84,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual"
+  "status": "from-manual",
+  "category": "game"
 }

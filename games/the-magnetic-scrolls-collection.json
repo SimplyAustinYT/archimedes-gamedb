@@ -21,7 +21,16 @@
         "sha1": "d3e79d8676253c85d00fe9c0dea7475aa9dffabb",
         "source": "MAME",
         "mame": "magscrolls",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Magnetic Scrolls Collection (magscrolls)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "The Magnetic Scrolls Collection: Magnetic Scrolls Collection (1991)(Magnetic Scrolls) Disc 2.adf",
@@ -31,7 +40,16 @@
         "sha1": "b3c45b460ad197028e1ead9146b7bb7255d37d53",
         "source": "MAME",
         "mame": "magscrolls",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Magnetic Scrolls Collection (magscrolls)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "The Magnetic Scrolls Collection: Magnetic Scrolls Collection (1991)(Magnetic Scrolls) Disc 3.adf",
@@ -41,7 +59,16 @@
         "sha1": "05e3de49a0e317da884abef425ab98c3c4f31202",
         "source": "MAME",
         "mame": "magscrolls",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Magnetic Scrolls Collection (magscrolls)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "The Magnetic Scrolls Collection: Magnetic Scrolls Collection (1991)(Magnetic Scrolls) Disc 4.adf",
@@ -51,7 +78,16 @@
         "sha1": "1c10d44e96f90d48a866e5645dbf6ff73c0332d3",
         "source": "MAME",
         "mame": "magscrolls",
-        "disc": 4
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Magnetic Scrolls Collection (magscrolls)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -82,5 +118,9 @@
   "requires": {
     "drives": 2,
     "riscos": "2"
-  }
+  },
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

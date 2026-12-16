@@ -1,6 +1,6 @@
 {
   "id": "karma-the-flight-trainer",
-  "title": "Karma - The Flight Trainer",
+  "title": "Karma: The Flight Trainer",
   "year": 1991,
   "publisher": "Periscope Software",
   "input": {
@@ -121,7 +121,16 @@
         "sha1": "2766b870f9c1366f3a6457c5294771aa54f171bd",
         "source": "MAME",
         "mame": "karmaft",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Karma: The Flight Trainer (karmaft)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Karma: The Flight Trainer: Karma_2.adf",
@@ -131,7 +140,16 @@
         "sha1": "b5ba834c4c1d3321ca48b94fc6b668783e23a4f0",
         "source": "MAME",
         "mame": "karmaft",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Karma: The Flight Trainer (karmaft)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Karma - The Flight Trainer (1991)(Periscope Software)(Disk 1 of 2).adf",
@@ -140,7 +158,12 @@
         "crc32": "c7ac6354",
         "sha1": "4f95dc7d8c9838ae616b9d6558beea26f93aea36",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Karma - The Flight Trainer (1991)(Periscope Software)(Disk 2 of 2).adf",
@@ -149,7 +172,12 @@
         "crc32": "c6b4d842",
         "sha1": "d75e15c74167b783d4472f90c33989cb162332e8",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -186,5 +214,9 @@
       "id": 420623,
       "title": "Karma: The Flight Trainer"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Karma - The Flight Trainer"
+  ]
 }

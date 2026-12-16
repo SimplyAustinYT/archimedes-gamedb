@@ -1,0 +1,67 @@
+{
+  "id": "archive-magazine-cd-1996",
+  "title": "Archive Magazine CD 1996",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Archive Magazine CD 1996 (UK).cue",
+        "format": "cue",
+        "size": 95,
+        "crc32": "83013606",
+        "sha1": "579e30bbc960dbcc75911f0c6f7e08a0680852c1",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Archive Magazine CD 1996 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Archive Magazine CD 1996 (UK).bin",
+        "format": "bin",
+        "size": 442119552,
+        "crc32": "161b8f26",
+        "sha1": "175bcfffffdaa3be069cc5a2889bbc2272754784",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Archive Magazine CD 1996 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

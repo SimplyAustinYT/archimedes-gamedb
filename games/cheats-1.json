@@ -1,0 +1,61 @@
+{
+  "id": "cheats-1",
+  "title": "Cheats 1",
+  "category": "utility",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Cheats 1 (Europe).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "eb5dd0a8",
+        "sha1": "2c31ebd407544ade56e785cf9340862947a1040a",
+        "source": "No-Intro",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Cheats 1 (19xx)(-)",
+          "MAME": "Cheats 1 (cheats1)",
+          "No-Intro": "Cheats 1 (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "No-Intro Acorn Archimedes and RISC OS lists (2022-2023): disc image checksums",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "cheats1"
+    ]
+  }
+}

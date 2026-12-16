@@ -1,6 +1,6 @@
 {
   "id": "ego-repton-4",
-  "title": "Ego - Repton 4",
+  "title": "Ego: Repton 4",
   "year": 1992,
   "publisher": "Superior Software",
   "input": {
@@ -45,7 +45,16 @@
         "sha1": "8e7bccb5029bbddab4ee0754260a79f113ab140f",
         "source": "MAME",
         "mame": "ego",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "EGO: Repton 4 (ego)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "EGO: Repton 4 [passwords]: ego - repton 4 (1992)(superior software).adf",
@@ -55,7 +64,21 @@
         "sha1": "4581c6f40ea3eaaeaa5ea356bb0811c887d0a5ed",
         "source": "MAME",
         "mame": "egoc",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "EGO - Repton 4 (1992)(Superior Software)",
+          "MAME": "EGO: Repton 4 [passwords] (egoc)",
+          "No-Intro": "EGO - Repton 4 (Europe)"
+        },
+        "flags": [
+          "good",
+          "pirated"
+        ]
       }
     ]
   },
@@ -85,5 +108,9 @@
       "id": 79799,
       "title": "Ego: Repton 4"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Ego - Repton 4"
+  ]
 }

@@ -106,7 +106,12 @@
         "crc32": "3590b4e6",
         "sha1": "115286ab966e600ed6959eda96f2c5f1d0d1b26a",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -132,5 +137,6 @@
       "title": "Chocks Away Compendium"
     }
   },
-  "year": 1992
+  "year": 1992,
+  "category": "game"
 }

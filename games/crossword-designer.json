@@ -1,0 +1,51 @@
+{
+  "id": "crossword-designer",
+  "title": "Crossword Designer",
+  "category": "application",
+  "publisher": "Hi-Flight Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Crossword Designer: Crossword Designer (HiFlight).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "795d3e27",
+        "sha1": "030a6a15eeeb196d711e97ba34fb17dcf7a4e065",
+        "source": "MAME",
+        "mame": "crossword",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Crossword Designer (crossword)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "crossword"
+    ]
+  }
+}

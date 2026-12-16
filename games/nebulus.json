@@ -41,7 +41,20 @@
         "sha1": "d3493850e8ed91ae0a55a53866139781ad65e63d",
         "source": "MAME",
         "mame": "nebulus",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Nebulus (1992)(Krisalis)",
+          "MAME": "Nebulus (nebulus)",
+          "No-Intro": "Nebulus (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Nebulus (United Kingdom).jfd",
@@ -50,7 +63,18 @@
         "crc32": "ff39409e",
         "sha1": "7d43c3adc0dfb7d7005c5628cdc3c7214090d702",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Nebulus (1992)(Krisalis Software)(GB)[F1026001]",
+          "No-Intro": "Nebulus (United Kingdom) (F1026001)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -83,5 +107,6 @@
       "id": 75030,
       "title": "Nebulus"
     }
-  }
+  },
+  "category": "game"
 }

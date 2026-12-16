@@ -1,6 +1,6 @@
 {
   "id": "bobby-blockhead-vs-the-dark-planet",
-  "title": "Bobby Blockhead vs The Dark Planet",
+  "title": "Bobby Blockhead vs the Dark Planet",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -58,7 +58,20 @@
         "sha1": "af0b17adf90a63531dc4ae91939b2a9efb8758dc",
         "source": "MAME",
         "mame": "bobbyblk",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Bobby Blockhead vs The Dark Planet (1991)(Atomic Software)",
+          "MAME": "Bobby Blockhead vs The Dark Planet (bobbyblk)",
+          "No-Intro": "Bobbie Blockhead vs The Dark Planet (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Bobby Blockhead vs The Dark Planet (United Kingdom).jfd",
@@ -67,7 +80,18 @@
         "crc32": "cd437999",
         "sha1": "ab14b31361ac83492e8f6f014ff82477e1d5fcd6",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Bobby Blockhead vs The Dark Planet (1991)(Atomic Software)(GB)[F1005201]",
+          "No-Intro": "Bobby Blockhead vs The Dark Planet (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -104,6 +128,8 @@
   "publisher": "Atomic Software",
   "year": 1991,
   "aliases": [
-    "Bobbie Blockhead Vs The Dark Planet"
-  ]
+    "Bobbie Blockhead Vs The Dark Planet",
+    "Bobby Blockhead vs The Dark Planet"
+  ],
+  "category": "game"
 }

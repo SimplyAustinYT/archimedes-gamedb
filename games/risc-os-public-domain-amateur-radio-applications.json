@@ -1,0 +1,128 @@
+{
+  "id": "risc-os-public-domain-amateur-radio-applications",
+  "title": "RISC OS Public Domain Amateur Radio Applications",
+  "category": "application",
+  "tags": [
+    "compilation",
+    "public-domain"
+  ],
+  "year": 1994,
+  "publisher": "Sterry, Rick",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 1 of 5)(DataComms).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "69529f1b",
+        "sha1": "6a47c2bcd6fc17d2993961dd86072c742c55256a",
+        "source": "TOSEC",
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 1 of 5)(DataComms)"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 2 of 5)(Misc).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7439ed5d",
+        "sha1": "710fb479000fdfb2c3a7948e0d893928c2110720",
+        "source": "TOSEC",
+        "disc": 2,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 2 of 5)(Misc)"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 3 of 5)(SSTV).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7cd3384c",
+        "sha1": "afd3f381fe4fb72839d43eb7fdc94f3416e2b715",
+        "source": "TOSEC",
+        "disc": 3,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 3 of 5)(SSTV)"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 4 of 5)(Encoders).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "832b70e4",
+        "sha1": "f1dbcddd21e520de0867a0829fd9b87a05a89d5e",
+        "source": "TOSEC",
+        "disc": 4,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 4 of 5)(Encoders)"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 5 of 5)(Fax).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "091e5a9b",
+        "sha1": "cfe6f8dfa08503e44689feb5e735a4cab154657b",
+        "source": "TOSEC",
+        "disc": 5,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "RISC OS Public Domain Amateur Radio Applications (1994-07)(Sterry, Rick)(PD)(Disc 5 of 5)(Fax)"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "revelation-2",
+  "title": "Revelation 2",
+  "category": "application",
+  "tags": [
+    "cd-rom"
+  ],
+  "year": 1992,
+  "publisher": "Longman Logotron",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Revelation 2: Revelation 2 Master Disk.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c4bc5ac5",
+        "sha1": "819d0a9a2948341ceaa04e489a121dc1832f6c4d",
+        "source": "MAME",
+        "mame": "revelat2",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Revelation 2 (revelat2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Revelation 2: Revelation 2 Curr Guide 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "55545c87",
+        "sha1": "2dfa913cc86d92eeaa19f9ddae41fec08ea48bf5",
+        "source": "MAME",
+        "mame": "revelat2",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Revelation 2 (revelat2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Revelation 2: Revelation 2 Curr Guide 2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6c9ae856",
+        "sha1": "9aa667b5866c46d8c895cf072a594bb367b2fe8b",
+        "source": "MAME",
+        "mame": "revelat2",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Revelation 2 (revelat2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Revelation 2 - CD Edition (UK).cue",
+        "format": "cue",
+        "size": 96,
+        "crc32": "4bc6b7b0",
+        "sha1": "411403f20f7ce8f216c91b8149434c8ebada42a5",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Revelation 2 - CD Edition (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Revelation 2 - CD Edition (UK).bin",
+        "format": "bin",
+        "size": 86483040,
+        "crc32": "97dba8c4",
+        "sha1": "4be05bb305e12fd85b3c8810755059e11230ae54",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Revelation 2 - CD Edition (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "revelat2"
+    ]
+  }
+}

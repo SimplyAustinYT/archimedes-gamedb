@@ -45,7 +45,16 @@
         "sha1": "b0055702d2908f59056f02f319052b2714b7753e",
         "source": "MAME",
         "mame": "axis",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Axis (axis)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Axis: TBA_AXIS_Disc2.adf",
@@ -55,7 +64,16 @@
         "sha1": "9c82f7d55b125b945b925906fa97fb5b87c23e0c",
         "source": "MAME",
         "mame": "axis",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Axis (axis)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Axis (1993)(TBA)(Disk 1 of 2).adf",
@@ -64,7 +82,12 @@
         "crc32": "ff4783f8",
         "sha1": "eae9236dd75ab2c9e69de814c74731bc02273adb",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -97,5 +120,6 @@
       "id": 79854,
       "title": "Axis"
     }
-  }
+  },
+  "category": "game"
 }

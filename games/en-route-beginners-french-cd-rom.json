@@ -1,0 +1,66 @@
+{
+  "id": "en-route-beginners-french-cd-rom",
+  "title": "En Route: Beginners' French CD-ROM",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "En Route - Beginners' French CD-ROM (UK).cue",
+        "format": "cue",
+        "size": 129,
+        "crc32": "49f58a63",
+        "sha1": "b94e075aafc56d663a7dde9d6d0073281b866aab",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "En Route - Beginners' French CD-ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "En Route - Beginners' French CD-ROM (UK).bin",
+        "format": "bin",
+        "size": 667158912,
+        "crc32": "733a9fc8",
+        "sha1": "933a258af5720e026a97e12d7fd12bd90a6a701d",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "En Route - Beginners' French CD-ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

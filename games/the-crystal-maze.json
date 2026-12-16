@@ -47,7 +47,21 @@
         "mame": "crysmaze",
         "disc": 1,
         "status": "baddump",
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Crystal Maze, The (demo) (19xx)(Sherston)[b]",
+          "MAME": "The Crystal Maze (demo) (crysmaze)",
+          "No-Intro": "Crystal Maze, The (Europe) (Demo) [b]"
+        },
+        "flags": [
+          "bad",
+          "demo"
+        ]
       },
       {
         "name": "Crystal Maze, The (United Kingdom) (Demo).adf",
@@ -57,7 +71,19 @@
         "sha1": "f0f1190d00f55f6b491efcfd5db24d546f56d49e",
         "source": "No-Intro",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Crystal Maze, The (demo-playable) (1990)(Sherston Software)(GB)",
+          "No-Intro": "Crystal Maze, The (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       },
       {
         "name": "Crystal Maze, The ()().iso",
@@ -67,7 +93,12 @@
         "sha1": "51cf57b4b085ebf7cbc9d58b8dfc1efa1478eaec",
         "source": "The Archimedes Archive",
         "disc": 1,
-        "cdrom": true
+        "cdrom": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -108,5 +139,6 @@
       "id": 80443,
       "title": "The Crystal Maze"
     }
-  }
+  },
+  "category": "game"
 }

@@ -64,7 +64,20 @@
         "sha1": "0f7e51aa38f9568bffd231f324793ffe9475f310",
         "source": "MAME",
         "mame": "paradr2k",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Paradroid 2000 (19xx)(-)",
+          "MAME": "Paradroid 2000 (paradr2k)",
+          "No-Intro": "Paradroid 2000 (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Paradroid 2000 (alt): paradroid2000.adf",
@@ -74,7 +87,17 @@
         "sha1": "04e2c272f445d4ec4eb7384f4a1c14cb772a6572",
         "source": "MAME",
         "mame": "paradr2ka",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Paradroid 2000 (alt) (paradr2ka)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Paradroid 2000.adf",
@@ -83,7 +106,12 @@
         "crc32": "0c04159d",
         "sha1": "1be9b30444627710d6a4bf34f0741644590b4282",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -121,5 +149,6 @@
       "id": 80091,
       "title": "Paradroid 2000"
     }
-  }
+  },
+  "category": "game"
 }

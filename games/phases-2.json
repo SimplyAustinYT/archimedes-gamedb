@@ -1,0 +1,71 @@
+{
+  "id": "phases-2",
+  "title": "Phases#2",
+  "category": "educational",
+  "year": 1988,
+  "publisher": "Northwest SEMERC",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Phases#2: Phases2 (1988)(SEMERC).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9668092b",
+        "sha1": "ae38ecaf2010d9adec143a75f88a8164153f8469",
+        "source": "MAME",
+        "mame": "phases2",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Phases#2 (phases2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Phases#2: Phases Clipart Disc 1 (1988)(SEMERC).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "def8db42",
+        "sha1": "054b69171ffa788dcce46712bf39e0918086e596",
+        "source": "MAME",
+        "mame": "phases2",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Phases#2 (phases2)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "phases2"
+    ]
+  }
+}

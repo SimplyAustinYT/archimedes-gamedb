@@ -1,0 +1,63 @@
+{
+  "id": "beta-cd-update-disk",
+  "title": "Beta CD.Update Disk",
+  "category": "utility",
+  "year": 1997,
+  "publisher": "Acorn Computers",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Beta CD.Update Disk (1997)(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3abe539c",
+        "sha1": "a73268f67e0ced65bf12911b119525aadfd5d7bf",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Beta CD.Update Disk (1997)(Acorn Computers)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Beta CD.Update Disk (1997)(Acorn Computers).scp",
+        "format": "scp",
+        "size": 58573422,
+        "crc32": "f7669740",
+        "sha1": "cba7eda45b423ca2c000918420db1beb5c7fb9c3",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Beta CD.Update Disk (1997)(Acorn Computers)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

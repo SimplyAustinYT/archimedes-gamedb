@@ -1,0 +1,32 @@
+{
+  "id": "faces",
+  "title": "Faces",
+  "category": "unknown",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "Listed by LaunchBox with no details. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Faces",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79816"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79816,
+      "title": "Faces"
+    }
+  }
+}

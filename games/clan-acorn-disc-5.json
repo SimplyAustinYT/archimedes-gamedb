@@ -1,0 +1,63 @@
+{
+  "id": "clan-acorn-disc-5",
+  "title": "Clan Acorn Disc 5",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Acorn RISC Technologies",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Clan Acorn Disc 5 (1996-03)(Acorn RISC Technologies)(GB).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "cdddbfd1",
+        "sha1": "3c94460a42668ecf114643ae9cbd0900b246d1cd",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Clan Acorn Disc 5 (1996-03)(Acorn RISC Technologies)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Clan Acorn Disc 5 (1996-03)(Acorn RISC Technologies)(GB).scp",
+        "format": "scp",
+        "size": 126140928,
+        "crc32": "05e38949",
+        "sha1": "9bea926da2c2a663b1617279c28f16a3f54a52d8",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Clan Acorn Disc 5 (1996-03)(Acorn RISC Technologies)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

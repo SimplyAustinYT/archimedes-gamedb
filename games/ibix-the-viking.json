@@ -65,7 +65,16 @@
         "sha1": "b4230325bb20330f8fbad584e788d964f4f84986",
         "source": "MAME",
         "mame": "ibix",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Ibix the Viking (ibix)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Ibix the Viking (United Kingdom).jfd",
@@ -74,7 +83,18 @@
         "crc32": "cd6d3ce0",
         "sha1": "6b7d3e8298409f5502b1ae5f37d8ff24b8c0811e",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Ibix the Viking (1989)(Minerva)[F1020401]",
+          "No-Intro": "Ibix the Viking (Europe) (F1020401)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -109,5 +129,6 @@
     }
   },
   "publisher": "Minerva",
-  "year": 1989
+  "year": 1989,
+  "category": "game"
 }

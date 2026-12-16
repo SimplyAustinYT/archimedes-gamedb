@@ -55,7 +55,21 @@
         "sha1": "baa5dc8148cdca11753ac61f9c73df83f17f4301",
         "source": "MAME",
         "mame": "conquer",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Conqueror (19xx)(-)[a]",
+          "MAME": "Conqueror (conquer)",
+          "No-Intro": "Conqueror (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Conqueror (Europe).adf",
@@ -64,7 +78,18 @@
         "crc32": "d4935557",
         "sha1": "c7a67d2f7b6095581ba3e19139e5f539c7b89109",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Conqueror (19xx)(-)",
+          "No-Intro": "Conqueror (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -106,5 +131,6 @@
       "id": 81711,
       "title": "Conqueror"
     }
-  }
+  },
+  "category": "game"
 }

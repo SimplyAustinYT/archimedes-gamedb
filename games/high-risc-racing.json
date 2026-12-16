@@ -20,7 +20,12 @@
         "crc32": "27e7829e",
         "sha1": "18cdc2e1bb21a937507012457927568867166479",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "High Risc Racing (1995)(Modus)(RISC PC)(Disk 2 of 2).adf",
@@ -29,7 +34,12 @@
         "crc32": "9ccba664",
         "sha1": "3a2982c33bd93ad9fd73a50b512d39f59705182e",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -59,5 +69,6 @@
   "year": 1995,
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

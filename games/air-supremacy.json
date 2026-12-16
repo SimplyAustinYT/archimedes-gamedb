@@ -50,7 +50,20 @@
         "sha1": "cb89723c1f651827aa36ff80465980840e8deb8a",
         "source": "MAME",
         "mame": "airsuprm",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Air Supremecy (19xx)(Acornsoft - Superior Software)",
+          "MAME": "Air Supremacy (airsuprm)",
+          "No-Intro": "Air Supremecy (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Air Supremacy ()(Superior).adf",
@@ -59,7 +72,12 @@
         "crc32": "cd355fa8",
         "sha1": "a560b9061b952f08600dddb1077176ab4baeeff2",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -93,5 +111,6 @@
       "id": 41408,
       "title": "Air Supremacy"
     }
-  }
+  },
+  "category": "game"
 }

@@ -1,0 +1,46 @@
+{
+  "id": "maths-bingo",
+  "title": "Maths Bingo",
+  "category": "educational",
+  "year": 1989,
+  "publisher": "Jacaranda Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Maths Bingo (1989)(Jacaranda Software)(AU).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0e648457",
+        "sha1": "a969abaa6450ae894bcf30579cb97e0bd723af5f",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Maths Bingo (1989)(Jacaranda Software)(AU)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

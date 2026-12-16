@@ -1,0 +1,52 @@
+{
+  "id": "artisan",
+  "title": "Artisan",
+  "category": "application",
+  "year": 1987,
+  "publisher": "Clares Micro Supplies",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Artisan: Artisan(1987)(Clares).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "704b5820",
+        "sha1": "f61b9e5c0096c0fdc5aa36288e80b287b65f7a1b",
+        "source": "MAME",
+        "mame": "artisan",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Artisan (artisan)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "artisan"
+    ]
+  }
+}

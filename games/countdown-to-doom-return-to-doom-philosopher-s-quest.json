@@ -19,7 +19,16 @@
         "size": 819200,
         "crc32": "d12b6b7c",
         "sha1": "53f95c169bbe9cfa7252d90d6181ced31086f1a5",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Countdown to Doom (includes Return to Doom & Philosopher's Quest) (ctodoom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1991,
-  "publisher": "Topologika"
+  "publisher": "Topologika",
+  "category": "game"
 }

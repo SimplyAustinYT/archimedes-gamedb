@@ -1,0 +1,46 @@
+{
+  "id": "arcmas",
+  "title": "Arcmas",
+  "category": "demo",
+  "year": 2022,
+  "publisher": "Slipstream",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Arcmas (2022-12)(Slipstream).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "bb30d7ff",
+        "sha1": "4f0da799cb3ee1cd0c10a34828c6cc66e6a61fe3",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Arcmas (2022-12)(Slipstream)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

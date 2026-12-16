@@ -20,7 +20,18 @@
         "crc32": "537346c2",
         "sha1": "d95de1113f678d411c87ee2d61f15fd74baf14c6",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Crisis (1990)(Cambridge International Software)(GB)[F1009501]",
+          "No-Intro": "Crisis (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -35,5 +46,6 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

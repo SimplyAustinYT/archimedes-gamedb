@@ -1,6 +1,6 @@
 {
   "id": "leeds-united-champions",
-  "title": "Leeds United - Champions!",
+  "title": "Leeds United Champions",
   "input": {
     "keyboard": true,
     "mouse": true,
@@ -41,7 +41,20 @@
         "sha1": "4ba0835c415bde82742c61328acf711d821619e2",
         "source": "MAME",
         "mame": "leedsutd",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Leeds Utd - Champions! (19xx)(CDS)",
+          "MAME": "Leeds United Champions! (leedsutd)",
+          "No-Intro": "Leeds Utd - Champions! (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -73,6 +86,8 @@
   },
   "year": 1993,
   "aliases": [
-    "Leeds Utd - Champions!"
-  ]
+    "Leeds Utd - Champions!",
+    "Leeds United - Champions!"
+  ],
+  "category": "game"
 }

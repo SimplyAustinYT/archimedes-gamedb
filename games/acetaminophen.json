@@ -1,0 +1,46 @@
+{
+  "id": "acetaminophen",
+  "title": "Acetaminophen",
+  "category": "demo",
+  "year": 2023,
+  "publisher": "The Orz",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acetaminophen (2023-06)(The Orz).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3691b9df",
+        "sha1": "f4c2c4d6d57c926abbfb518d61ed8226a0ea5884",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acetaminophen (2023-06)(The Orz)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,108 @@
+{
+  "id": "strongarm-cd-rom",
+  "title": "StrongARM CD-ROM",
+  "category": "application",
+  "tags": [
+    "cd-rom"
+  ],
+  "year": 1996,
+  "publisher": "Acorn Risc Technologies",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "StrongARM CD-ROM (1996)(Acorn Risc Technologies).cue",
+        "format": "cue",
+        "size": 137,
+        "crc32": "a915eaeb",
+        "sha1": "274dbed5a63ccf38fc28ec6fa46e895c29e33742",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "StrongARM CD-ROM (1996)(Acorn Risc Technologies)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "StrongARM CD-ROM (1996)(Acorn Risc Technologies).iso",
+        "format": "iso",
+        "size": 537442304,
+        "crc32": "c2aa53ec",
+        "sha1": "02c2ed637b56abd867024405653a225fa0394c38",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "StrongARM CD-ROM (1996)(Acorn Risc Technologies)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "StrongARM CD-ROM, The (UK).cue",
+        "format": "cue",
+        "size": 115,
+        "crc32": "075b714d",
+        "sha1": "770501b15eaca09ad68e8dfbd8849c649e3909a0",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "StrongARM CD-ROM, The (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "StrongARM CD-ROM, The (UK).bin",
+        "format": "bin",
+        "size": 617218896,
+        "crc32": "bcf69874",
+        "sha1": "91f30f1387f3441e4165eb9d520349b1757eb64f",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "StrongARM CD-ROM, The (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

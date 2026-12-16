@@ -20,7 +20,18 @@
         "crc32": "0049306a",
         "sha1": "2141750c859033e6730d22b27ff68c29e6a61f47",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Ballarena (1990)(Sisteme)[F1023101]",
+          "No-Intro": "Ballarena (Europe) (F1023101)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -50,5 +61,6 @@
   "year": 1990,
   "requires": {
     "riscos": "2"
-  }
+  },
+  "category": "game"
 }

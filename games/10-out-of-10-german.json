@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-german",
+  "title": "10 out of 10: German",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - German: 10 out of 10 - german (1994).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "68893666",
+        "sha1": "135a1118294561b96bb1145c73599fd2d8390e4d",
+        "source": "MAME",
+        "mame": "german",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - German (german)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "german"
+    ]
+  }
+}

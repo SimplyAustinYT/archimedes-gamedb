@@ -1,0 +1,109 @@
+{
+  "id": "advance",
+  "title": "Advance",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Advance: Advance Program disc 1 (Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ef02cda5",
+        "sha1": "a4cb272e2f77e85b852611383d0492a0015cd032",
+        "source": "MAME",
+        "mame": "advance",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Advance (advance)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Advance: Advance Program disc 2 (Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "626977b7",
+        "sha1": "76cfcdffb1cc99df49af08f15130568ccb81d34a",
+        "source": "MAME",
+        "mame": "advance",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Advance (advance)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Advance: Advance Data disc A (Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d3aadb3b",
+        "sha1": "13054f84f6868903bc9393e437c1f5276da1a4c5",
+        "source": "MAME",
+        "mame": "advance",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Advance (advance)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Advance: Advance Data disc B (Acorn).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1494214b",
+        "sha1": "be7932e7390e17dffcd53b3842c7377b23733a94",
+        "source": "MAME",
+        "mame": "advance",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Advance (advance)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "advance"
+    ]
+  }
+}

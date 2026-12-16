@@ -56,7 +56,13 @@
         "crc32": "c16fb028",
         "sha1": "b90c97e64f59cffe5d8ce0b5b55a5e5f1828768f",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -75,5 +81,6 @@
   "publisher": "Eclipse",
   "requires": {
     "drives": 2
-  }
+  },
+  "category": "game-demo"
 }

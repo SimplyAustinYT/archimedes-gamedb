@@ -22,7 +22,13 @@
         "crc32": "aa36481e",
         "sha1": "fd2458c45f946cc70eee998b2af815e4095b733a",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1995,
-  "publisher": "Mindgaemz"
+  "publisher": "Mindgaemz",
+  "category": "game-demo"
 }

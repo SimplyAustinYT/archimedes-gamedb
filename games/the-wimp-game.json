@@ -24,7 +24,16 @@
         "sha1": "f0a0bcfd65997a3d207a78ec946c45def2b724db",
         "source": "MAME",
         "mame": "wimpgame",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Wimp Game (wimpgame)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "The Wimp Game (cracked): Wimp Game, The (1990) (The Fourth Dimension).adf",
@@ -34,7 +43,20 @@
         "sha1": "32c108fae7ba4d4a443f7828b8ebece1bbd0e1c8",
         "source": "MAME",
         "mame": "wimpgamec",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Wimp Game, The (1990)(Fourth Dimension, The)(GB)",
+          "MAME": "The Wimp Game (cracked) (wimpgamec)",
+          "No-Intro": "Wimp Game, The (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -63,5 +85,6 @@
       "id": 80487,
       "title": "The Wimp Game"
     }
-  }
+  },
+  "category": "game"
 }

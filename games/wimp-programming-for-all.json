@@ -1,0 +1,52 @@
+{
+  "id": "wimp-programming-for-all",
+  "title": "Wimp Programming for All",
+  "category": "educational",
+  "year": 1992,
+  "publisher": "RISC Developments",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Wimp Programming for All: Wimp Programming for All.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "52fe6aba",
+        "sha1": "b1f84c4a13d01f744b9c568aede93fadbc94f692",
+        "source": "MAME",
+        "mame": "wimpprog",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Wimp Programming for All (wimpprog)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "wimpprog"
+    ]
+  }
+}

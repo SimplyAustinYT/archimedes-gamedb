@@ -37,7 +37,20 @@
         "sha1": "252bfde8d602fe171e0657fa3f9dfeba1803e6eb",
         "source": "MAME",
         "mame": "blowpipe",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Blowpipe (19xx)(Eclipse)(Disk 1 of 2)",
+          "MAME": "Blowpipe (blowpipe)",
+          "No-Intro": "Blowpipe (Europe) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Blowpipe: blowpipe (19xx)(eclipse)(disk 2 of 2).adf",
@@ -47,7 +60,20 @@
         "sha1": "0088bc7f35b3399b8373c81ff5d6b86398d0b6f7",
         "source": "MAME",
         "mame": "blowpipe",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Blowpipe (19xx)(Eclipse)(Disk 2 of 2)",
+          "MAME": "Blowpipe (blowpipe)",
+          "No-Intro": "Blowpipe (Europe) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Blowpipe (1990)(Eclipse)(Disk 1 of 2).adf",
@@ -56,7 +82,12 @@
         "crc32": "cd14eb45",
         "sha1": "e6e8628fe44ab76cd8ddfe73b980c9a41a1d3dd1",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -91,5 +122,6 @@
       "id": 79758,
       "title": "Blowpipe"
     }
-  }
+  },
+  "category": "game"
 }

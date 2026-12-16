@@ -44,7 +44,18 @@
         "crc32": "02743cf1",
         "sha1": "e42da1b2e1251810fd35ea58e121663814de981a",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Hoverbod (1988)(Minerva)(GB)[F1020201]",
+          "No-Intro": "Hoverbod (United Kingdom) (F1020201)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -77,5 +88,6 @@
   "year": 1988,
   "requires": {
     "riscos": "2"
-  }
+  },
+  "category": "game"
 }

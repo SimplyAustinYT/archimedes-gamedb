@@ -22,7 +22,13 @@
         "crc32": "faa1c44a",
         "sha1": "fd8b445f4b46b3951de093e01164ea897d35bb47",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,5 +40,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Tom Cooper"
+  "publisher": "Tom Cooper",
+  "category": "game"
 }

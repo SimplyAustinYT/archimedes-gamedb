@@ -1,0 +1,52 @@
+{
+  "id": "mathmania",
+  "title": "MathMania",
+  "category": "educational",
+  "year": 1995,
+  "publisher": "Topologika",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "MathMania: MathMania(1995)(Topologika).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "548263e6",
+        "sha1": "e6acdd15830c461247563e54d93159c44ed103ff",
+        "source": "MAME",
+        "mame": "mathmani",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "MathMania (mathmani)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "mathmani"
+    ]
+  }
+}

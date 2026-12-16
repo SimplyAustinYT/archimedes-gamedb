@@ -20,7 +20,18 @@
         "crc32": "3862cace",
         "sha1": "e6a070200fc9f515922aa201e678f1d5b57748f1",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Avon & Murdac (1989)(Topologika)(GB)[F1048901]",
+          "No-Intro": "Avon and Murdac (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Avon + Murdac (1992)(Topologika).adf",
@@ -29,7 +40,12 @@
         "crc32": "69b224bf",
         "sha1": "337f5803660d070ac4c8913860f855750e61f0af",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -53,5 +69,6 @@
   "publisher": "Topologika",
   "aliases": [
     "Avon and Murdac"
-  ]
+  ],
+  "category": "game"
 }

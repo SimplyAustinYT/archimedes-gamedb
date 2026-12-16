@@ -56,7 +56,20 @@
         "sha1": "b206f4920518206715981ab9203c5474fc0bf060",
         "source": "MAME",
         "mame": "3dtanks",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "3D Tanks (19xx)(-)",
+          "MAME": "3D Tanks (3dtanks)",
+          "No-Intro": "3D Tanks (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -89,5 +102,6 @@
       "id": 108971,
       "title": "3D Tanks"
     }
-  }
+  },
+  "category": "game"
 }

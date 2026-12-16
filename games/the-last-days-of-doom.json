@@ -1,6 +1,6 @@
 {
   "id": "the-last-days-of-doom",
-  "title": "The Last Days of Doom",
+  "title": "The Last Days of Doom: Part 3",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -21,7 +21,16 @@
         "sha1": "273e57d1455648e085fb95a9ae606fc00ad44bae",
         "source": "MAME",
         "mame": "ldaydoom",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "The Last Days of Doom (includes Hezarin) (ldaydoom)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Last Days of Doom and Hezarin, The (United Kingdom).jfd",
@@ -30,7 +39,18 @@
         "crc32": "f8aaacbb",
         "sha1": "2faad1de66f728b26658fb80c0b55a3721de19e7",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Last Days of Doom, The & Hezarin (1990)(Topologika)(GB)[F1008401]",
+          "No-Intro": "Last Days of Doom and Hezarin, The (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -67,9 +87,10 @@
   "publisher": "Topologika",
   "year": 1993,
   "aliases": [
-    "The Last Days of Doom: Part 3",
     "The Last Days of Doom and Hezarin",
     "Last Days of Doom + The Hezarin",
-    "Last Days of Doom, The + Hezarin"
-  ]
+    "Last Days of Doom, The + Hezarin",
+    "The Last Days of Doom"
+  ],
+  "category": "game"
 }

@@ -42,7 +42,16 @@
         "crc32": "8f358b48",
         "sha1": "db9acba8c326cb373e1814b8ffbad76973956e97",
         "source": "TOSEC",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Aleph One PC Software v1.00 (1992-12-01)(Aleph One)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -62,5 +71,6 @@
     }
   ],
   "status": "from-reference",
-  "card": "pccard"
+  "card": "pccard",
+  "category": "game"
 }

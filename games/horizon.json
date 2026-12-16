@@ -18,7 +18,16 @@
         "size": 819200,
         "crc32": "df4f9c29",
         "sha1": "a2dcdc9e3be63382f024b955c02bf8f45b680691",
-        "source": "Maintainer's checked copy"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Horizon (2019-06)(The Master)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -29,9 +38,10 @@
       "url": ""
     },
     {
-      "what": "Maintainer's checked copy: disc image checksum taken from the maintainer's own copy, because no published list has this release yet",
-      "url": ""
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "category": "demo"
 }

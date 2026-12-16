@@ -19,7 +19,12 @@
         "size": 9137512,
         "crc32": "a5cf2343",
         "sha1": "0d78934cad023a19e430068eef054fe45652f787",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Installation disc: Hexen (1999)(R-Comp Interactive)(GB)(Acorn Installation Disc).scp",
@@ -27,7 +32,16 @@
         "size": 127341574,
         "crc32": "7ffab455",
         "sha1": "d4678d1dbd0c66ede96f7b67aef31be83badb4fc",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Hexen (1999)(R-Comp Interactive)(GB)(Acorn Installation Disc)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Installation disc: Hexen (1999)(R-Comp Interactive)(GB)[Acorn Installation Disc].adf",
@@ -35,7 +49,16 @@
         "size": 1638400,
         "crc32": "31d34377",
         "sha1": "939312872eb8e96fe3b25bde5784ead63d6e4a33",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Hexen (1999)(R-Comp Interactive)(GB)[Acorn Installation Disc]"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Deathkings of the Dark Citadel add-on: Hexen - Deathkings of the Dark Citadel (1999)(R-Comp Interactive)(GB).adf",
@@ -43,7 +66,16 @@
         "size": 1638400,
         "crc32": "8f85afea",
         "sha1": "2446dabd512fc45736cd6cc982336e1f8455d3d2",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Hexen - Deathkings of the Dark Citadel (1999)(R-Comp Interactive)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Deathkings of the Dark Citadel add-on: Hexen - Deathkings of the Dark Citadel (1999)(R-Comp Interactive)(GB).scp",
@@ -51,7 +83,16 @@
         "size": 125791044,
         "crc32": "b6f44920",
         "sha1": "76c9ffa00c00ce0b055861d427d2ef6662e42e77",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Hexen - Deathkings of the Dark Citadel (1999)(R-Comp Interactive)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -71,5 +112,6 @@
   "publisher": "RCI",
   "requires": {
     "cpu": "risc-pc"
-  }
+  },
+  "category": "game"
 }

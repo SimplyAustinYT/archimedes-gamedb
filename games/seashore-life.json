@@ -1,0 +1,66 @@
+{
+  "id": "seashore-life",
+  "title": "Seashore Life",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Seashore Life (UK).cue",
+        "format": "cue",
+        "size": 107,
+        "crc32": "6a385318",
+        "sha1": "53c889bae1d9b522ed6ce635d53b800559797d3c",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Seashore Life (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Seashore Life (UK).bin",
+        "format": "bin",
+        "size": 735630336,
+        "crc32": "3ebc3fb1",
+        "sha1": "2dea1a0bdee71cc3cd798bb578c7763bc815014c",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Seashore Life (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

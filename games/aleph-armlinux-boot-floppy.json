@@ -1,0 +1,46 @@
+{
+  "id": "aleph-armlinux-boot-floppy",
+  "title": "Aleph ARMLinux Boot Floppy",
+  "category": "operating-system",
+  "year": 2000,
+  "publisher": "Aleph One",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Aleph ARMLinux Boot Floppy (2000-12-08)(Aleph One).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "76ad5557",
+        "sha1": "32b5e8b94feee0c5c4972e650b343167463220ca",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Aleph ARMLinux Boot Floppy (2000-12-08)(Aleph One)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A system disc from Acorn or a RISC OS distribution. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

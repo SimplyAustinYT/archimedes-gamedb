@@ -1,0 +1,67 @@
+{
+  "id": "skyfall-pd-disc-o13-scanned-sprites-plants-and-trees",
+  "title": "Skyfall PD Disc O13: Scanned Sprites: Plants and Trees",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "Skyfall Archimedes Public Domain",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall PD Disc O13 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Plants and Trees].scp",
+        "format": "scp",
+        "size": 72543780,
+        "crc32": "8f449061",
+        "sha1": "6c97618845c824ac6ee2ca9e9af6bc5089bb57d9",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc O13 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Plants and Trees]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "Skyfall PD Disc O13 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Plants and Trees].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "91100871",
+        "sha1": "0d4ab40f02b1e109c57d5b95bb3d066eefe45012",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc O13 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Scanned Sprites - Plants and Trees]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -39,7 +39,18 @@
         "crc32": "e292bc1a",
         "sha1": "dc11f6d8ff7f9c2d8217f72e3b640a77c2bcec84",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "MicroDrive (1990)(Cambridge International Software)(GB)[F1024701]",
+          "No-Intro": "MicroDrive (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "MicroDrive (United Kingdom) (World Edition) (Disk 1).jfd",
@@ -48,7 +59,18 @@
         "crc32": "e78e0f76",
         "sha1": "368d9c69f37e53810258a154ea06bda0df1f9daf",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "MicroDrive World Edition (1991)(Cambridge International Software)(GB)(Disk 1 of 2)[F1024801]",
+          "No-Intro": "MicroDrive (United Kingdom) (World Edition) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "MicroDrive (United Kingdom) (World Edition) (Disk 2 - Courses).jfd",
@@ -57,7 +79,18 @@
         "crc32": "a51bf0a4",
         "sha1": "9945604eaa8631f5f97b7afb2ff39057433e0a4b",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "MicroDrive World Edition (1991)(Cambridge International Software)(GB)(Disk 2 of 2)(Courses)[F1024801]",
+          "No-Intro": "MicroDrive (United Kingdom) (World Edition) (Disk 2 - Courses)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "MicroDrive (1990)(CIS).adf",
@@ -66,7 +99,12 @@
         "crc32": "50d56f40",
         "sha1": "bd888fdcaef9aa1759fb28ce12ae112485f28ad4",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -91,5 +129,6 @@
   ],
   "status": "from-manual",
   "year": 1990,
-  "publisher": "CIS"
+  "publisher": "CIS",
+  "category": "game"
 }

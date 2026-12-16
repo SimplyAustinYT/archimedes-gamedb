@@ -21,7 +21,21 @@
         "source": "MAME",
         "mame": "hamsters",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Hamsters v1.10 (demo) (1994)(GamesWare)",
+          "MAME": "Hamsters (demo) (hamsters)",
+          "No-Intro": "Hamsters (Europe) (v1.10) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       },
       {
         "name": "Hamsters (United Kingdom) (v1.10).adf",
@@ -30,7 +44,18 @@
         "crc32": "5e2b405e",
         "sha1": "d9563ef272d14d397a522c8d0ad18a0bbfeb83ed",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Hamsters v1.10 (1994-04-14)(Berty - Xymox)(GB)",
+          "No-Intro": "Hamsters (United Kingdom) (v1.10)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -60,5 +85,6 @@
       "title": "Hamsters"
     }
   },
-  "year": 1994
+  "year": 1994,
+  "category": "game"
 }

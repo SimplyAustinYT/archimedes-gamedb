@@ -21,7 +21,16 @@
         "sha1": "0c8bce397205bcb3f1d285570086572cd1ca0cc0",
         "source": "MAME",
         "mame": "hostages",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Hostages (hostages)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -51,5 +60,6 @@
   "year": 1990,
   "requires": {
     "riscos": "2+"
-  }
+  },
+  "category": "game"
 }

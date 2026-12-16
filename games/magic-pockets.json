@@ -45,7 +45,16 @@
         "sha1": "11c32acd481ac9ebc6d522154b94a89e8d3e0f94",
         "source": "MAME",
         "mame": "magpockets",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Magic Pockets (magpockets)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Magic Pockets (United Kingdom).jfd",
@@ -54,7 +63,18 @@
         "crc32": "32361190",
         "sha1": "a1376f7d2b063757ffa1b58db3f4ac5282cf402d",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Magic Pockets (1993)(Renegade)(GB)[F1023601]",
+          "No-Intro": "Magic Pockets (United Kingdom) (F1023601)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -87,5 +107,6 @@
       "id": 81484,
       "title": "Magic Pockets"
     }
-  }
+  },
+  "category": "game"
 }

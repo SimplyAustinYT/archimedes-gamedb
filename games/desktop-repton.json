@@ -24,7 +24,12 @@
         "sha1": "854c501f49997df41c8a8522428178a98a5f9773",
         "source": "The Archimedes Archive",
         "disc": 1,
-        "cdrom": true
+        "cdrom": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Desktop Repton - Issue Two CD: Desktop Repton - Issue Two (UK).bin",
@@ -33,7 +38,34 @@
         "crc32": "c1d94252",
         "sha1": "56093e2d70472820a9572695c02127beab92b636",
         "source": "Redump",
-        "cdrom": true
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Desktop Repton - Issue Two (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Desktop Repton - Issue Two (UK).cue",
+        "format": "cue",
+        "size": 97,
+        "crc32": "56550541",
+        "sha1": "d0dc14dcfc268c33e27f77cd38cb5d8357ba5d95",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Desktop Repton - Issue Two (UK)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -52,5 +84,6 @@
       "url": "http://redump.org/discs/system/arch/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

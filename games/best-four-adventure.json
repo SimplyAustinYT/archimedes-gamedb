@@ -22,7 +22,16 @@
         "crc32": "50bbb52c",
         "sha1": "514e359ffb18e2c9fa591ca548573d38a6d4d3b3",
         "source": "MAME",
-        "mame": "best4adv"
+        "mame": "best4adv",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Best Four Adventure (best4adv)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -38,5 +47,6 @@
     "mame": [
       "best4adv"
     ]
-  }
+  },
+  "category": "game"
 }

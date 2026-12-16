@@ -1,0 +1,67 @@
+{
+  "id": "acorn-user-cd-9",
+  "title": "Acorn User CD 9",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User CD 9 (UK).cue",
+        "format": "cue",
+        "size": 86,
+        "crc32": "9b020e30",
+        "sha1": "b65264d3a830bbeb75fd1e15b4eb03a5b02d0760",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User CD 9 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User CD 9 (UK).bin",
+        "format": "bin",
+        "size": 781626048,
+        "crc32": "1c06935c",
+        "sha1": "a5da0fe83944010b021eef5687b32a6bec042739",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User CD 9 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

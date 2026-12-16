@@ -1,6 +1,6 @@
 {
   "id": "repton-1-pro-action",
-  "title": "Repton 1 (Pro Action)",
+  "title": "Repton",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -19,7 +19,12 @@
         "size": 79928,
         "crc32": "6774596a",
         "sha1": "00168954655b1727128b2491a834662cca0e609f",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -38,13 +43,14 @@
   "year": 1997,
   "publisher": "ProAction-RCI",
   "aliases": [
-    "Repton",
-    "Repton 1"
+    "Repton 1",
+    "Repton 1 (Pro Action)"
   ],
   "xref": {
     "launchbox": {
       "id": 160038,
       "title": "Repton"
     }
-  }
+  },
+  "category": "game"
 }

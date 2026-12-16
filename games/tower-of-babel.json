@@ -42,7 +42,20 @@
         "sha1": "9e656be2f1f09d2859cf68200d8f2794fa795e49",
         "source": "MAME",
         "mame": "towbabel",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Tower of Babel (1991)(Cygnus)",
+          "MAME": "Tower of Babel (towbabel)",
+          "No-Intro": "Tower of Babel (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -75,5 +88,6 @@
       "title": "Tower of Babel"
     }
   },
-  "machine": "a5000"
+  "machine": "a5000",
+  "category": "game"
 }

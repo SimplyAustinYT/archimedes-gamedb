@@ -1,0 +1,55 @@
+{
+  "id": "acorn-user-issue-163-xmas-1995",
+  "title": "Acorn User Issue 163 (Xmas 1995)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1995,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User Issue 163 (Xmas 1995): AU_Xmas95A.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "949087ae",
+        "sha1": "5e8a97b1f2c5df1de2de2b6bab0b104dec59bb9a",
+        "source": "MAME",
+        "mame": "au_xmas95",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn User Issue 163 (Xmas 1995) (au_xmas95)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "au_xmas95"
+    ]
+  }
+}

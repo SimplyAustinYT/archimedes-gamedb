@@ -1,0 +1,71 @@
+{
+  "id": "desk-top-stories",
+  "title": "Desk Top Stories",
+  "category": "educational",
+  "year": 1988,
+  "publisher": "Resource",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Desk Top Stories: Desk Top Stories Story Disk(Resource).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7cdf6586",
+        "sha1": "4ebd1318b0ae2b8694d32960d3befcfe3c283aa6",
+        "source": "MAME",
+        "mame": "dtstories",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Desk Top Stories (dtstories)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Desk Top Stories: Desk Top Stories Library Disk(Resource).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "fbe31de6",
+        "sha1": "c947fd4f925add9ce089cadf354af924da1d38a1",
+        "source": "MAME",
+        "mame": "dtstories",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Desk Top Stories (dtstories)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "dtstories"
+    ]
+  }
+}

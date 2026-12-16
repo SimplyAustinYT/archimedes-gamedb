@@ -1,0 +1,66 @@
+{
+  "id": "easiwriter-pro",
+  "title": "EasiWriter Pro",
+  "category": "application",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "EasiWriter Pro (UK).cue",
+        "format": "cue",
+        "size": 85,
+        "crc32": "070e2e00",
+        "sha1": "ac61e10eb32cfec21ca6e1a7e23637c6ee90ca94",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "EasiWriter Pro (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "EasiWriter Pro (UK).bin",
+        "format": "bin",
+        "size": 58635360,
+        "crc32": "9a5654c0",
+        "sha1": "2e9894accc3db46fadbc5c45ba65adccc74fdaa4",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "EasiWriter Pro (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

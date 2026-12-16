@@ -1,0 +1,46 @@
+{
+  "id": "armageddon-demo-collection-3",
+  "title": "ARMageddon Demo Collection 3",
+  "category": "demo",
+  "year": 1991,
+  "publisher": "ARMageddon",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ARMageddon Demo Collection 3 (1991-11)(ARMageddon).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "33afa917",
+        "sha1": "814281121f15e01077cb8efcd57925127daae666",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "ARMageddon Demo Collection 3 (1991-11)(ARMageddon)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

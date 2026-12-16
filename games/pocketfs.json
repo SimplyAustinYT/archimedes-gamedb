@@ -1,0 +1,52 @@
+{
+  "id": "pocketfs",
+  "title": "PocketFS",
+  "category": "utility",
+  "year": 1992,
+  "publisher": "Computer Concepts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PocketFS: PocketFS2(1992)(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e2c728eb",
+        "sha1": "194aea8d144d34673556b12c92f8c8c7295bc1a4",
+        "source": "MAME",
+        "mame": "pocketfs",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "PocketFS (pocketfs)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "pocketfs"
+    ]
+  }
+}

@@ -22,7 +22,13 @@
         "crc32": "a922d2a0",
         "sha1": "e91f881492b01ab282bd7489b31055152f2fe4ea",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1995,
-  "publisher": "Modus Software"
+  "publisher": "Modus Software",
+  "category": "game-demo"
 }

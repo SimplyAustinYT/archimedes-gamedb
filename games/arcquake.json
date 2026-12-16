@@ -22,7 +22,13 @@
         "crc32": "2080df8b",
         "sha1": "794475aefece1c26e013223eaf0bf7388b8e38bf",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1997,
-  "publisher": "Peter Teichmann et al"
+  "publisher": "Peter Teichmann et al",
+  "category": "game"
 }

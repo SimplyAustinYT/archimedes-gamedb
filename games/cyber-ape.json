@@ -20,7 +20,16 @@
         "crc32": "e3619d53",
         "sha1": "8cd5e75bfd2e5a9374a0ec13cbd7827a45f36fb1",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "Cyber Ape (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Cyber Ape (United Kingdom) (Disk 2).jfd",
@@ -29,7 +38,16 @@
         "crc32": "83e9216c",
         "sha1": "ecddad8e603a794ae0dfc53b8a274e1baffa8d23",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "Cyber Ape (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -44,5 +62,6 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

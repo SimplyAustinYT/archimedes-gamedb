@@ -22,7 +22,13 @@
         "crc32": "9b752957",
         "sha1": "f6be39600a0b6c3ac7a80e1f30de1f5b35a4780a",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1991,
-  "publisher": "QSoft"
+  "publisher": "QSoft",
+  "category": "game-demo"
 }

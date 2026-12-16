@@ -22,7 +22,20 @@
         "source": "MAME",
         "mame": "jetfight",
         "disc": 1,
-        "status": "baddump"
+        "status": "baddump",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Jet Fighter (1988)(MB Dixon)",
+          "MAME": "Jet Fighter (jetfight)",
+          "No-Intro": "Jet Fighter (Europe)"
+        },
+        "flags": [
+          "bad"
+        ]
       },
       {
         "name": "Jet Fighter (United Kingdom).jfd",
@@ -31,7 +44,18 @@
         "crc32": "6d187b9e",
         "sha1": "9e7d5b6e17cca187f34681b711a1e4dbe7ba2ec2",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Jet Fighter (1988)(Minerva)(GB)[F1021301]",
+          "No-Intro": "Jet Fighter (United Kingdom) (F1021301)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -62,5 +86,6 @@
     }
   },
   "publisher": "Minerva",
-  "year": 1988
+  "year": 1988,
+  "category": "game"
 }

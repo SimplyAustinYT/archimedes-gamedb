@@ -28,7 +28,16 @@
         "sha1": "f73b4e98b91dd291cff3b8b4107f66d24178a59e",
         "source": "MAME",
         "mame": "alonedark",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Alone In The Dark (alonedark)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Alone In The Dark: Alone In The Dark (1995)(Krisalis)(Disk 2 of 8).adf",
@@ -38,7 +47,16 @@
         "sha1": "5cc4610dcd05b01528ce53709944fdbe4a3d21b4",
         "source": "MAME",
         "mame": "alonedark",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Alone In The Dark (alonedark)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Alone In The Dark: Alone In The Dark (1995)(Krisalis)(Disk 3 of 8).adf",
@@ -48,7 +66,16 @@
         "sha1": "c783d6f225ba74e5e5d30107d15a8214c28cbab0",
         "source": "MAME",
         "mame": "alonedark",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Alone In The Dark (alonedark)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Alone In The Dark: Alone In The Dark (1995)(Krisalis)(Disk 4 of 8).adf",
@@ -58,7 +85,16 @@
         "sha1": "ed6e6bc3b9ba0d9dcab56ab7b3ee273755c5d86b",
         "source": "MAME",
         "mame": "alonedark",
-        "disc": 4
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Alone In The Dark (alonedark)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Alone In The Dark: Alone In The Dark (1995)(Krisalis)(Disk 5 of 8).adf",
@@ -68,7 +104,16 @@
         "sha1": "9a93a4341c36c55dd801b2ff0bdde90efbdceccf",
         "source": "MAME",
         "mame": "alonedark",
-        "disc": 5
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Alone In The Dark (alonedark)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Alone In The Dark: Alone In The Dark (1995)(Krisalis)(Disk 6 of 8).adf",
@@ -78,7 +123,16 @@
         "sha1": "b1ed75ee5882809c5671e8dc44e19ef5f932edef",
         "source": "MAME",
         "mame": "alonedark",
-        "disc": 6
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Alone In The Dark (alonedark)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Alone In The Dark: Alone In The Dark (1995)(Krisalis)(Disk 7 of 8).adf",
@@ -88,7 +142,16 @@
         "sha1": "b18c95e9d4cb78d21f3b0d7584e0d91c567edf30",
         "source": "MAME",
         "mame": "alonedark",
-        "disc": 7
+        "disc": 7,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Alone In The Dark (alonedark)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Alone In The Dark: Alone In The Dark (1995)(Krisalis)(Disk 8 of 8).adf",
@@ -98,7 +161,16 @@
         "sha1": "cbf5f42a59a9b76db2e82c72edc4d584cfce01a9",
         "source": "MAME",
         "mame": "alonedark",
-        "disc": 8
+        "disc": 8,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Alone In The Dark (alonedark)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Alone in the Dark (United Kingdom) (Demo).adf",
@@ -107,7 +179,19 @@
         "crc32": "d8d9ae66",
         "sha1": "cd0da67aee1c26f2fbd231edb84614e01de2fa4c",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Alone in the Dark (demo-playable) (1992)(Infogrames)(GB)",
+          "No-Intro": "Alone in the Dark (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -140,5 +224,6 @@
       "alonedark"
     ],
     "mame_works": "no"
-  }
+  },
+  "category": "game-demo"
 }

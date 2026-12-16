@@ -21,7 +21,12 @@
         "size": 178376,
         "crc32": "d0fc154a",
         "sha1": "a47585f2744fe370e61b5b5a0eba6bc373c7bf2d",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -37,5 +42,6 @@
   "publisher": "Soft Rock Software",
   "requires": {
     "riscos": "3"
-  }
+  },
+  "category": "game"
 }

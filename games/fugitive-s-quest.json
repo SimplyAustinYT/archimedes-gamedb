@@ -20,7 +20,12 @@
         "crc32": "809eeaed",
         "sha1": "ab3d9f899be84855ff5b2fc40d8f565c75d9e95a",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -37,5 +42,6 @@
   ],
   "status": "unverified",
   "year": 1989,
-  "publisher": "Robico"
+  "publisher": "Robico",
+  "category": "game"
 }

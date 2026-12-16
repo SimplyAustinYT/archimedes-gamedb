@@ -20,7 +20,16 @@
         "size": 819200,
         "crc32": "69f85b84",
         "sha1": "2e4cd138aa0be0cd0730cee2d0383bc0246592fe",
-        "source": "Maintainer's checked copy"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Chipo Django 2 (2023-04)(Bitshifters - Rabenauge)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -31,9 +40,10 @@
       "url": ""
     },
     {
-      "what": "Maintainer's checked copy: disc image checksum taken from the maintainer's own copy, because no published list has this release yet",
-      "url": ""
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "category": "demo"
 }

@@ -21,7 +21,17 @@
         "crc32": "176748b4",
         "sha1": "20ed6ef8871fe07bf421e1572e0369f1ac11ccc5",
         "source": "TOSEC",
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Heimdall (demo-playable) (1993)(Krisalis)(GB) & Magic Pockets (demo-playable) (1993)(Krisalis)(GB) & Populous (demo-playable) (1993)(Krisalis)(GB)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +42,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game-demo",
+  "tags": [
+    "compilation"
+  ]
 }

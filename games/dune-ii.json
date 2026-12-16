@@ -1,10 +1,10 @@
 {
   "id": "dune-ii",
-  "title": "Dune II",
+  "title": "Dune II: The Battle for Arrakis",
   "aliases": [
     "Dune II The Battle for Arrakis",
     "Dune 2",
-    "Dune II: The Battle for Arrakis"
+    "Dune II"
   ],
   "year": 1995,
   "publisher": "Eclipse / Virgin",
@@ -40,7 +40,16 @@
         "sha1": "ba0c4a5218b2292ae94b8f2aa0f825cd6019b51b",
         "source": "MAME",
         "mame": "dune2",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Dune II - The Battle for Arrakis (v1.23F) (dune2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 2 of 8).adf",
@@ -50,7 +59,16 @@
         "sha1": "816c1aa3f8848fff6620546189852d86fcad7bbb",
         "source": "MAME",
         "mame": "dune2",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Dune II - The Battle for Arrakis (v1.23F) (dune2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 3 of 8).adf",
@@ -60,7 +78,16 @@
         "sha1": "9c050c47138a63ea5cdd17d4974f8a36a370ef6f",
         "source": "MAME",
         "mame": "dune2",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Dune II - The Battle for Arrakis (v1.23F) (dune2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 4 of 8).adf",
@@ -70,7 +97,16 @@
         "sha1": "d6ead5a025322c4c545269dfd62cdcc2d2e9123a",
         "source": "MAME",
         "mame": "dune2",
-        "disc": 4
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Dune II - The Battle for Arrakis (v1.23F) (dune2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 5 of 8).adf",
@@ -80,7 +116,16 @@
         "sha1": "7c60387241ea1b080b01a9ac015d3e4820015ad1",
         "source": "MAME",
         "mame": "dune2",
-        "disc": 5
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Dune II - The Battle for Arrakis (v1.23F) (dune2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 6 of 8).adf",
@@ -90,7 +135,16 @@
         "sha1": "8fd65c3f8c8f337d56c3b4b2a3e0cca51e473b07",
         "source": "MAME",
         "mame": "dune2",
-        "disc": 6
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Dune II - The Battle for Arrakis (v1.23F) (dune2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 7 of 8).adf",
@@ -100,7 +154,16 @@
         "sha1": "ae5d0e7197a941ed8374917eff8cc9e5383db631",
         "source": "MAME",
         "mame": "dune2",
-        "disc": 7
+        "disc": 7,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Dune II - The Battle for Arrakis (v1.23F) (dune2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Dune II - The Battle for Arrakis (v1.23F): Dune II - Battle for Arrakis (1995)(Eclipse)(Disk 8 of 8).adf",
@@ -110,7 +173,16 @@
         "sha1": "13c48d191329a9056c1179e44eeb0d848964cecf",
         "source": "MAME",
         "mame": "dune2",
-        "disc": 8
+        "disc": 8,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Dune II - The Battle for Arrakis (v1.23F) (dune2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 1 of 8).adf",
@@ -119,7 +191,12 @@
         "crc32": "55abd444",
         "sha1": "ee345d1127f128473cd973d98d661f7afa900b80",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 2 of 8).adf",
@@ -128,7 +205,12 @@
         "crc32": "5044f376",
         "sha1": "3e0aadf81258c7161d6f94128fd6672c2f6f27e0",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 3 of 8).adf",
@@ -137,7 +219,12 @@
         "crc32": "065efc43",
         "sha1": "36772838144544c474656c58afa9bd0cb8aad68d",
         "source": "The Archimedes Archive",
-        "disc": 3
+        "disc": 3,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 4 of 8).adf",
@@ -146,7 +233,12 @@
         "crc32": "5263f060",
         "sha1": "03672244691b292d6b4816aa592b312ea6297b22",
         "source": "The Archimedes Archive",
-        "disc": 4
+        "disc": 4,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 5 of 8).adf",
@@ -155,7 +247,12 @@
         "crc32": "591da805",
         "sha1": "23cd4845f7e0bf993e566352af3635bbdb90c119",
         "source": "The Archimedes Archive",
-        "disc": 5
+        "disc": 5,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 6 of 8).adf",
@@ -164,7 +261,12 @@
         "crc32": "c52c92d6",
         "sha1": "9bfa6513c23b614f02147b731f1b40f5974e1b9e",
         "source": "The Archimedes Archive",
-        "disc": 6
+        "disc": 6,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 7 of 8).adf",
@@ -173,7 +275,12 @@
         "crc32": "5eec311b",
         "sha1": "676d39a6c9c3640742a738742fe40fa6d9b6c377",
         "source": "The Archimedes Archive",
-        "disc": 7
+        "disc": 7,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Dune II 1.07 (1995)(7AS Eclipse Virgen)(Disk 8 of 8).adf",
@@ -182,7 +289,12 @@
         "crc32": "93baa6af",
         "sha1": "5eaeade0797b5de6574e21ff104781ba128fd867",
         "source": "The Archimedes Archive",
-        "disc": 8
+        "disc": 8,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Dune II 1.30 (1995)(7AS Eclipse Virgen).iso",
@@ -192,7 +304,12 @@
         "sha1": "5a8dacc93f189c99aea80856a15ac9f3ef7555c9",
         "source": "The Archimedes Archive",
         "disc": 1,
-        "cdrom": true
+        "cdrom": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Dune II - Battle for Arrakis CD: Dune II - Battle for Arrakis (UK).bin",
@@ -201,7 +318,34 @@
         "crc32": "23ba6d27",
         "sha1": "319245d5bbeada6dffd09bce822ba59fa9afcb28",
         "source": "Redump",
-        "cdrom": true
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Dune II - Battle for Arrakis (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Dune II - Battle for Arrakis (UK).cue",
+        "format": "cue",
+        "size": 122,
+        "crc32": "e6f9902d",
+        "sha1": "43c41044245c6b9ec6d3760d7e45f1596cad816d",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Dune II - Battle for Arrakis (UK)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -242,5 +386,6 @@
       "id": 74947,
       "title": "Dune II: The Battle for Arrakis"
     }
-  }
+  },
+  "category": "game"
 }

@@ -1,0 +1,52 @@
+{
+  "id": "magpie",
+  "title": "Magpie",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Logotron",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magpie: Magpie(1992)(Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "51a556c5",
+        "sha1": "c25db02c22e46500635cf3a0328f7c3c21ee73bb",
+        "source": "MAME",
+        "mame": "magpie",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Magpie (magpie)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "magpie"
+    ]
+  }
+}

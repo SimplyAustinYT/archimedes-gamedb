@@ -44,7 +44,16 @@
         "sha1": "c9cf1df5ac009315d85e60f10b5ebaf19e318096",
         "source": "MAME",
         "mame": "xfire",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "X-Fire (xfire)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "X-Fire: X-Fire (The Fourth Dimension) (Disk 2 of 2).apd",
@@ -54,7 +63,16 @@
         "sha1": "10e3ead31d4b33d917b8b5e9ae74ef6220dc7b8e",
         "source": "MAME",
         "mame": "xfire",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "X-Fire (xfire)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -79,5 +97,6 @@
       "id": 80505,
       "title": "X-Fire"
     }
-  }
+  },
+  "category": "game"
 }

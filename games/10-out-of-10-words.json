@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-words",
+  "title": "10 out of 10: Words",
+  "category": "educational",
+  "year": 1997,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Words: 10 out of 10 - words (1997).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "007e280c",
+        "sha1": "e541a88667e1b6c4bc216bdaa4c0787e95f8fe46",
+        "source": "MAME",
+        "mame": "words",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Words (words)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "words"
+    ]
+  }
+}

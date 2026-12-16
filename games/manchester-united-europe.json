@@ -45,7 +45,20 @@
         "sha1": "1a12e36e246fabc6c5c69a1916e561990741c893",
         "source": "MAME",
         "mame": "manchutd",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Manchester United Europe (1991)(Krisalis)",
+          "MAME": "Manchester United Europe (manchutd)",
+          "No-Intro": "Manchester United Europe (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Manchester United Europe (United Kingdom) (v2.1).jfd",
@@ -54,7 +67,18 @@
         "crc32": "9964e6dc",
         "sha1": "22126c9d912d4beb242473c704a588ac7e1cc26d",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Manchester United Europe (1991)(Krisalis Software)(GB)[F1049101]",
+          "No-Intro": "Manchester United Europe (United Kingdom) (F1049101)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -91,5 +115,6 @@
       "id": 80373,
       "title": "Manchester United Europe"
     }
-  }
+  },
+  "category": "game"
 }

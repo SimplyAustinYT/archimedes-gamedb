@@ -88,7 +88,16 @@
         "sha1": "784f2421b626251d6a6eaf76fb4413788f264179",
         "source": "MAME",
         "mame": "flashbk",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flashback (flashbk)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flashback: Flashback (1994)(US Gold)(Disk 2 of 6).adf",
@@ -98,7 +107,16 @@
         "sha1": "ea4d71344a1c48d1d77920703828ed476ee127f8",
         "source": "MAME",
         "mame": "flashbk",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flashback (flashbk)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flashback: Flashback (1994)(US Gold)(Disk 3 of 6).adf",
@@ -108,7 +126,16 @@
         "sha1": "a5262af281bc639d8f890bc0df7cf847bf3b67b5",
         "source": "MAME",
         "mame": "flashbk",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flashback (flashbk)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flashback: Flashback (1994)(US Gold)(Disk 4 of 6).adf",
@@ -118,7 +145,16 @@
         "sha1": "673188a5afa9b70a95d6235305edcec17003f2bd",
         "source": "MAME",
         "mame": "flashbk",
-        "disc": 4
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flashback (flashbk)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flashback: Flashback (1994)(US Gold)(Disk 5 of 6).adf",
@@ -128,7 +164,16 @@
         "sha1": "4ddc56374eba7bfe79885a79ddf91ddd118099b1",
         "source": "MAME",
         "mame": "flashbk",
-        "disc": 5
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flashback (flashbk)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flashback: Flashback (1994)(US Gold)(Disk 6 of 6).adf",
@@ -138,7 +183,16 @@
         "sha1": "171f3a7ed4cc68a4d5942b6512e1b25011878c44",
         "source": "MAME",
         "mame": "flashbk",
-        "disc": 6
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flashback (flashbk)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flashback (cracked manual protection): Flashback (1994)(US Gold)(Disc 1 of 6).adf",
@@ -148,7 +202,16 @@
         "sha1": "7815f2e4484c77d82e16caa65c79e495033bd0db",
         "source": "MAME",
         "mame": "flashbkc",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flashback (cracked manual protection) (flashbkc)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flashback (cracked manual protection): Flashback (1994)(US Gold)(Disc 3 of 6).adf",
@@ -158,7 +221,16 @@
         "sha1": "cee9c5a4c41ce0c6a1027afe635e65a1db55ae6e",
         "source": "MAME",
         "mame": "flashbkc",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flashback (cracked manual protection) (flashbkc)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flashback (cracked manual protection): Flashback (1994)(US Gold)(Disc 5 of 6).adf",
@@ -168,7 +240,16 @@
         "sha1": "a4e4343cdd9f7488a2634e9de9c65e84e3c13090",
         "source": "MAME",
         "mame": "flashbkc",
-        "disc": 5
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flashback (cracked manual protection) (flashbkc)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -198,5 +279,6 @@
       "id": 79808,
       "title": "Flashback"
     }
-  }
+  },
+  "category": "game"
 }

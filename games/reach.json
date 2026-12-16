@@ -1,0 +1,46 @@
+{
+  "id": "reach",
+  "title": "Reach",
+  "category": "demo",
+  "year": 2020,
+  "publisher": "Progen",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Reach (2020-06)(Progen).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7c32c077",
+        "sha1": "37daf8ab42f83c94d04fcc36a1330cd2bbdc7e3c",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Reach (2020-06)(Progen)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

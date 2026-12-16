@@ -129,7 +129,12 @@
         "size": 2109440,
         "crc32": "b3dd6a15",
         "sha1": "4223baa05a1e4887b955955326f8177026cbae3c",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Black Angel (1992)(The Fourth Dimension)(Disk 1 of 2).hfe",
@@ -138,7 +143,12 @@
         "crc32": "45586cb6",
         "sha1": "c3b5fd6e119a14ee0cff373c9ec3ee178b24114a",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Black Angel (1992)(The Fourth Dimension)(Disk 2 of 2).hfe",
@@ -147,7 +157,12 @@
         "crc32": "815c4dd0",
         "sha1": "66a82651f86d9cf0aa5b54c55bcaa8fefd3901da",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -179,5 +194,6 @@
       "id": 79859,
       "title": "Black Angel"
     }
-  }
+  },
+  "category": "game"
 }

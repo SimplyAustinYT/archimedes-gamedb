@@ -60,7 +60,13 @@
         "crc32": "c5c8c83c",
         "sha1": "48028e4d43fc9ff38eb5039a8fb6596d95105438",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -77,5 +83,6 @@
   ],
   "status": "from-reference",
   "year": 1995,
-  "publisher": "Digital Psychosis"
+  "publisher": "Digital Psychosis",
+  "category": "game-demo"
 }

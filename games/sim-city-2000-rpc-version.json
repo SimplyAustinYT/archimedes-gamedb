@@ -21,7 +21,12 @@
         "size": 1436762,
         "crc32": "30922fc8",
         "sha1": "608fd2dfbf9595659ba4d1158abb7f7506a40e3f",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -37,5 +42,6 @@
   "publisher": "Krisalis",
   "requires": {
     "cpu": "risc-pc"
-  }
+  },
+  "category": "game"
 }

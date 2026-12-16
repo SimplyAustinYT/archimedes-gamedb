@@ -20,7 +20,18 @@
         "crc32": "ed68fd2e",
         "sha1": "2ca800926c264b11d4716fb634601f6e7fa8b922",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Maddingly Hall (1989)(Minerva)(GB)[F1023501]",
+          "No-Intro": "Maddingly Hall (United Kingdom) (F1023501)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -42,5 +53,6 @@
       "title": "Maddingly Hall"
     }
   },
-  "year": 1989
+  "year": 1989,
+  "category": "game"
 }

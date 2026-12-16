@@ -1,0 +1,67 @@
+{
+  "id": "skyfall-pd-disc-i32-fonts-1-3-of-4",
+  "title": "Skyfall PD Disc I32: Fonts 1: 3 of 4",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "Skyfall Archimedes Public Domain",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall PD Disc I32 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Fonts 1 - 3 of 4].scp",
+        "format": "scp",
+        "size": 67794634,
+        "crc32": "b02ca805",
+        "sha1": "3f638faf1ee3f53a9ec93a3507a3f3ebcc12d56e",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc I32 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Fonts 1 - 3 of 4]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "Skyfall PD Disc I32 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Fonts 1 - 3 of 4].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d5488437",
+        "sha1": "89e4f342900ef1bef566dc5753ac89ab0ee9fbcc",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc I32 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Fonts 1 - 3 of 4]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

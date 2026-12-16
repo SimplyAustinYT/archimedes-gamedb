@@ -1,6 +1,6 @@
 {
   "id": "archimedes-moria",
-  "title": "Moria",
+  "title": "Amoria",
   "publisher": "",
   "input": {
     "keyboard": true,
@@ -50,7 +50,20 @@
         "sha1": "670d120249ab6aef67e3b87956637196dbfe9d4f",
         "source": "MAME",
         "mame": "amoria",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Amoria (19xx)(-)",
+          "MAME": "Arc Moria (amoria)",
+          "No-Intro": "Amoria (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Archimedes Moria (Europe).adf",
@@ -59,7 +72,18 @@
         "crc32": "e855d09d",
         "sha1": "5ae480ff4765575e5fac504e25daeb885a41228d",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Archimedes Moria (19xx)(-)",
+          "No-Intro": "Archimedes Moria (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -89,7 +113,8 @@
     ]
   },
   "aliases": [
-    "Amoria",
-    "Archimedes Moria"
-  ]
+    "Archimedes Moria",
+    "Moria"
+  ],
+  "category": "game"
 }

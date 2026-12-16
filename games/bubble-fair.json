@@ -58,7 +58,20 @@
         "sha1": "52924827d448385b8088182fc51ad944be49030e",
         "source": "MAME",
         "mame": "bublfair",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Bubble Fair (1991)(Eterna)",
+          "MAME": "Bubble Fair (bublfair)",
+          "No-Intro": "Bubble Fair (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Bubble Fair (France).jfd",
@@ -67,7 +80,18 @@
         "crc32": "78188c8e",
         "sha1": "fd8ff2fc1d30e190ce2190e19e54661ee7f5c379",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Bubble Fair (1991)(Eterna)(FR)(en)[F1005701]",
+          "No-Intro": "Bubble Fair (France) (En) (F1005701)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -108,5 +132,6 @@
       "id": 79766,
       "title": "Bubble Fair"
     }
-  }
+  },
+  "category": "game"
 }

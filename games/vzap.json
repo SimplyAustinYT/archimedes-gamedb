@@ -1,0 +1,79 @@
+{
+  "id": "vzap",
+  "title": "VZap",
+  "category": "utility",
+  "year": 2000,
+  "publisher": "Vigay, Paul",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "VZap (2000)(Vigay, Paul).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "bde476ec",
+        "sha1": "7f9824d11b22c7c57dba6a8c85a9962e8e284e22",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "VZap (2000)(Vigay, Paul)",
+          "MAME": "VZap (vzap)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "VZap (2000)(Vigay, Paul)[b].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e127dc09",
+        "sha1": "54da1d0545b62591070b4f586efd5f3bf2859f62",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "VZap (2000)(Vigay, Paul)[b]"
+        },
+        "flags": [
+          "bad"
+        ],
+        "status": "bad"
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "vzap"
+    ],
+    "launchbox": {
+      "id": 427806,
+      "title": "VZap"
+    }
+  }
+}

@@ -21,7 +21,16 @@
         "sha1": "ccf071462971caa310993503542029b96b13a138",
         "source": "MAME",
         "mame": "revolver",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Revolver (revolver)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Revolver (199x)(Psycore).adf",
@@ -30,7 +39,12 @@
         "crc32": "5d89f3cf",
         "sha1": "cb4d96150ffbf653230a770ae2154b5be98c8997",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -57,5 +71,6 @@
     "mame_works": "yes"
   },
   "publisher": "Psycore",
-  "year": 1995
+  "year": 1995,
+  "category": "game"
 }

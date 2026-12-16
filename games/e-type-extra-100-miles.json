@@ -1,6 +1,6 @@
 {
   "id": "e-type-extra-100-miles",
-  "title": "E-Type - Extra 100 Miles",
+  "title": "E-Type: Extra 100 Miles",
   "year": 1989,
   "publisher": "The Fourth Dimension",
   "input": {
@@ -23,7 +23,12 @@
         "crc32": "d962a822",
         "sha1": "1ee7f6f354c58ce620d60b00bc89ad9f09bed6bd",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -51,5 +56,9 @@
       "id": 79811,
       "title": "E-Type: Extra 100 Miles"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "E-Type - Extra 100 Miles"
+  ]
 }

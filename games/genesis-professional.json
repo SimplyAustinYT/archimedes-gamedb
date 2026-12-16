@@ -1,0 +1,189 @@
+{
+  "id": "genesis-professional",
+  "title": "Genesis Professional",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Oak Solutions",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Genesis Professional: Genesis Professional Disc 1(1993)(Oak Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "32bd000d",
+        "sha1": "e49c3a27b78cd689dbc7213f7ca315eac1d15d45",
+        "source": "MAME",
+        "mame": "genespro",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Professional (genespro)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Genesis Professional: Genesis Professional Disc 2(1993)(Oak Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9879a8c7",
+        "sha1": "0d924ad322d19606e949207b0857484ef1417858",
+        "source": "MAME",
+        "mame": "genespro",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Professional (genespro)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Genesis Professional: Genesis Professional Disc 3(1993)(Oak Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7a779251",
+        "sha1": "da7eaa5eb46b4a78359b2577391084b5c4ca8ed0",
+        "source": "MAME",
+        "mame": "genespro",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Professional (genespro)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Genesis Professional: Genesis Professional Disc 4(1993)(Oak Solutions).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7f11a9cf",
+        "sha1": "1e0cd12297712b5b74d7d0524b3b33848afd3a48",
+        "source": "MAME",
+        "mame": "genespro",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Professional (genespro)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Genesis Professional (alt): Genesis_1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "06866f7e",
+        "sha1": "5939b9b3369647fbe894e6bb8f22addc305fa2a2",
+        "source": "MAME",
+        "mame": "genesproa",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Professional (alt) (genesproa)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      },
+      {
+        "name": "Genesis Professional (alt): Genesis_2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "00cc3938",
+        "sha1": "cf6ebfe9ca07dd30ebfedcebff8165e824f9f52b",
+        "source": "MAME",
+        "mame": "genesproa",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Professional (alt) (genesproa)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      },
+      {
+        "name": "Genesis Professional (alt): Genesis_3.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "098b050e",
+        "sha1": "94a60d95ea21faa4751c008d6d05734571c7b3fa",
+        "source": "MAME",
+        "mame": "genesproa",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Professional (alt) (genesproa)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      },
+      {
+        "name": "Genesis Professional (alt): Genesis_4.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9d56c6a3",
+        "sha1": "23c62b9a9ddfd9e351d1bd24ffc29e7921ed223e",
+        "source": "MAME",
+        "mame": "genesproa",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Genesis Professional (alt) (genesproa)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "genespro",
+      "genesproa"
+    ]
+  }
+}

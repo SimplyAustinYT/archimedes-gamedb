@@ -1,0 +1,67 @@
+{
+  "id": "acorn-user-200th-issue-cover-cd",
+  "title": "Acorn User: 200th Issue Cover CD",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User - 200th Issue Cover CD (UK).cue",
+        "format": "cue",
+        "size": 127,
+        "crc32": "f952e69c",
+        "sha1": "5c968f51fe9645272735e567dda13a17debba30d",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User - 200th Issue Cover CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User - 200th Issue Cover CD (UK).bin",
+        "format": "bin",
+        "size": 620939760,
+        "crc32": "83f710ba",
+        "sha1": "bc858e15ef9a8d4521181fbfa0c37b1900d73eed",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User - 200th Issue Cover CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

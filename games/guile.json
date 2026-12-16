@@ -39,7 +39,21 @@
         "sha1": "07d171bb3e89ee52f2c88de114a28e239b08ba2a",
         "source": "MAME",
         "mame": "guile",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Guile (1992)(Dream)(GB)[800K]",
+          "MAME": "Guile (guile)",
+          "No-Intro": "Guile (United Kingdom) (Demo) (800K)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       },
       {
         "name": "Guile (United Kingdom) (1600K).adf",
@@ -48,7 +62,18 @@
         "crc32": "02b2ba66",
         "sha1": "62c091132b60974c942a0b11f37b59512cbc3812",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Guile (1992)(Dream)(GB)[1600K]",
+          "No-Intro": "Guile (United Kingdom) (1600K)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -84,5 +109,6 @@
       "title": "Guile"
     }
   },
-  "year": 1992
+  "year": 1992,
+  "category": "game"
 }

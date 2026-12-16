@@ -20,7 +20,17 @@
         "crc32": "c1df774f",
         "sha1": "9b65347ce1445f6c1fcafe2cf3b7fe25c2d9d7bf",
         "source": "TOSEC",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Bug Hunter 2 v3.22 (1990)(Minerva)[h]"
+        },
+        "flags": [
+          "good",
+          "hacked"
+        ]
       }
     ]
   },
@@ -37,5 +47,6 @@
   ],
   "status": "unverified",
   "year": 1990,
-  "publisher": "Minerva"
+  "publisher": "Minerva",
+  "category": "game"
 }

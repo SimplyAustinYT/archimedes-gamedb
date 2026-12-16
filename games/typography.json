@@ -1,0 +1,66 @@
+{
+  "id": "typography",
+  "title": "Typography",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Typography (UK).cue",
+        "format": "cue",
+        "size": 81,
+        "crc32": "5a6b168d",
+        "sha1": "31f74af0c2e9bc39aa42b31e77c4f8068c68872d",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Typography (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Typography (UK).bin",
+        "format": "bin",
+        "size": 189056112,
+        "crc32": "b980d748",
+        "sha1": "0835e06c8226dbb7a433e458c9b25ad31dcc6fce",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Typography (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

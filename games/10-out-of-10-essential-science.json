@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-essential-science",
+  "title": "10 out of 10: Essential Science",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Essential Science: 10 out of 10 - essential science (1994).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1573d2b9",
+        "sha1": "8eae18f2a6d32caac6a21141b6d1257bf0f5d3d1",
+        "source": "MAME",
+        "mame": "essscien",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Essential Science (essscien)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "essscien"
+    ]
+  }
+}

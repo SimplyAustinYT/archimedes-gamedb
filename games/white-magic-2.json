@@ -77,7 +77,20 @@
         "sha1": "15faf20baad51a439d74a43274500300cffa5090",
         "source": "MAME",
         "mame": "whitema2",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "White Magic 2 (1989)(Fourth Dimension, The)(GB)",
+          "MAME": "White Magic 2 (whitema2)",
+          "No-Intro": "White Magic 2 (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -102,5 +115,6 @@
       "id": 80041,
       "title": "White Magic 2"
     }
-  }
+  },
+  "category": "game"
 }

@@ -21,7 +21,16 @@
         "sha1": "53f95c169bbe9cfa7252d90d6181ced31086f1a5",
         "source": "MAME",
         "mame": "ctodoom",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Countdown to Doom (includes Return to Doom & Philosopher's Quest) (ctodoom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -48,5 +57,6 @@
     }
   },
   "publisher": "Topologika",
-  "year": 1991
+  "year": 1991,
+  "category": "game"
 }

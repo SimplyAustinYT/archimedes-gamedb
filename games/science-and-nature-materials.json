@@ -1,0 +1,66 @@
+{
+  "id": "science-and-nature-materials",
+  "title": "Science & Nature: Materials",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Science & Nature - Materials (UK).cue",
+        "format": "cue",
+        "size": 122,
+        "crc32": "bdec8a58",
+        "sha1": "e25d6566ce9ceab82e899bbbbb62d0636590dff9",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Science & Nature - Materials (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Science & Nature - Materials (UK).bin",
+        "format": "bin",
+        "size": 513371040,
+        "crc32": "54834314",
+        "sha1": "73689b726b23c663b8ce092f489c8280bfb4289a",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Science & Nature - Materials (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

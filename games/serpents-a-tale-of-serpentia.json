@@ -1,6 +1,6 @@
 {
   "id": "serpents-a-tale-of-serpentia",
-  "title": "Serpents: A Tale of Serpentia",
+  "title": "Serpents",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -21,7 +21,16 @@
         "sha1": "b035e0105d4a1a8201af2d9448dd6e6bd87231af",
         "source": "MAME",
         "mame": "serpents",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Serpents: A Tale of Serpentia (serpents)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Serpents (United Kingdom).jfd",
@@ -30,7 +39,18 @@
         "crc32": "65175c1f",
         "sha1": "105b9d7ed9f694c880441095a5ec9eff7fc06d29",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Serpents (1993)(Cambridge International Software)(GB)[F1032701]",
+          "No-Intro": "Serpents (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Serpents (19xx)(Cambridge International Software).adf",
@@ -39,7 +59,12 @@
         "crc32": "9f8adde3",
         "sha1": "c1a896dcac388597aa1f6a25217393d510431af4",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -76,6 +101,7 @@
   "publisher": "Cambridge International Software",
   "year": 1993,
   "aliases": [
-    "Serpents"
-  ]
+    "Serpents: A Tale of Serpentia"
+  ],
+  "category": "game"
 }

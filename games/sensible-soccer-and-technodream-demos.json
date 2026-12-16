@@ -21,7 +21,17 @@
         "crc32": "20b56213",
         "sha1": "dea12d5ed48fb0ec5b0d4067e5fd641ae09acc78",
         "source": "TOSEC",
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Sensible Soccer (demo-playable) (1993)(Sensible Software)(GB) & Technodream (demo-playable) (1993)(Superior Software)(GB)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +42,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game-demo",
+  "tags": [
+    "compilation"
+  ]
 }

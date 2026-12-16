@@ -73,7 +73,20 @@
         "size": 814080,
         "crc32": "80a8cd98",
         "sha1": "961063d2a9206edd2142cb62ff664e322c24f3c7",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Oddball (1995)(Amnesia)",
+          "MAME": "Oddball (oddball)",
+          "No-Intro": "Oddball (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -98,5 +111,6 @@
       "id": 80084,
       "title": "Oddball"
     }
-  }
+  },
+  "category": "game"
 }

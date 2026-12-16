@@ -22,7 +22,12 @@
         "size": 34698,
         "crc32": "0c64e2fc",
         "sha1": "cb4c33a5293a122b7d5e13c5c66d47454f7af344",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Shanghai (FR) 2.00 (1991)(Wynand Thomas).zip",
@@ -30,7 +35,12 @@
         "size": 23091,
         "crc32": "4d77d928",
         "sha1": "4df4f6fae6d53ca73be0d4790438839e5dec517a",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -49,5 +59,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

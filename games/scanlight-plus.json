@@ -1,0 +1,52 @@
+{
+  "id": "scanlight-plus",
+  "title": "ScanLight Plus",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Computer Concepts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ScanLight Plus: Scanlight Plus(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "47c222f4",
+        "sha1": "1f87f29f5385f607400ff4a372fffe6c6c372af1",
+        "source": "MAME",
+        "mame": "scanlitp",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ScanLight Plus (scanlitp)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "scanlitp"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "acorn-user-march-1996",
+  "title": "Acorn User: March 1996",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1996,
+  "publisher": "Acorn Computers",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User (1996-03)(Acorn Computers)(GB)(Disc 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8fa03cad",
+        "sha1": "6758888db12a778571679943b3257add712074c2",
+        "source": "TOSEC",
+        "disc": 2,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn User (1996-03)(Acorn Computers)(GB)(Disc 2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User (1996-03)(Acorn Computers)(GB)(Disc 2).scp",
+        "format": "scp",
+        "size": 62133388,
+        "crc32": "6212de22",
+        "sha1": "e795d61d6e7fa110a3df4890c1463e73771aacaa",
+        "source": "TOSEC",
+        "disc": 2,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn User (1996-03)(Acorn Computers)(GB)(Disc 2)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

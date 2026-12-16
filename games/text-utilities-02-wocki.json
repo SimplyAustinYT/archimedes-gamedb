@@ -1,0 +1,49 @@
+{
+  "id": "text-utilities-02-wocki",
+  "title": "Text Utilities 02 (Wocki)",
+  "category": "utility",
+  "tags": [
+    "public-domain"
+  ],
+  "year": 2002,
+  "publisher": "Wocki",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Text Utilities 02 (2002)(Wocki)(DE).adf",
+        "format": "adf",
+        "size": 1638400,
+        "crc32": "5a8db654",
+        "sha1": "5966905bb45933c898ded5b3ae9fa557ef820321",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Text Utilities 02 (2002)(Wocki)(DE)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

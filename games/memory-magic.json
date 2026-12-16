@@ -23,7 +23,18 @@
         "crc32": "0ee5e0bf",
         "sha1": "78e1d23ec7f5ae760e10eef0a56b8d2f5e383043",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Memory Magic (1990)(Cambridge International Software)(GB)[F1056401]",
+          "No-Intro": "Memory Magic (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -42,5 +53,6 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

@@ -21,7 +21,12 @@
         "size": 4323,
         "crc32": "9eb8d7f1",
         "sha1": "1326f167381dc6d92b7be1f5743c0a278cd009da",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +38,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Mike Williams"
+  "publisher": "Mike Williams",
+  "category": "game"
 }

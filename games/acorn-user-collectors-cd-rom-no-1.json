@@ -1,0 +1,109 @@
+{
+  "id": "acorn-user-collectors-cd-rom-no-1",
+  "title": "Acorn User Collector's CD-ROM No. 1",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "year": 1995,
+  "publisher": "IDG Media",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User Collector's CD-ROM No. 1 (1995)(IDG Media)(GB).cue",
+        "format": "cue",
+        "size": 146,
+        "crc32": "2041aacb",
+        "sha1": "b0c7b18eb25385217c56c33976a7acc7317d31cc",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn User Collector's CD-ROM No. 1 (1995)(IDG Media)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User Collector's CD-ROM No. 1 (1995)(IDG Media)(GB).iso",
+        "format": "iso",
+        "size": 545284096,
+        "crc32": "f217089c",
+        "sha1": "52d0fc8769b6381492a428a8002647c89a54d5e1",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn User Collector's CD-ROM No. 1 (1995)(IDG Media)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User - Collector's CD-ROM No. 1 (UK).cue",
+        "format": "cue",
+        "size": 108,
+        "crc32": "267085c7",
+        "sha1": "f70de166f27637eb10895ead867478ffa83df82f",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User - Collector's CD-ROM No. 1 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User - Collector's CD-ROM No. 1 (UK).bin",
+        "format": "bin",
+        "size": 626224704,
+        "crc32": "ae3ab59f",
+        "sha1": "f7f8d28d79599191f7d0014d76d34d482f62926b",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User - Collector's CD-ROM No. 1 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

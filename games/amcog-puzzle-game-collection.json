@@ -20,7 +20,17 @@
         "size": 531890176,
         "crc32": "3739fae1",
         "sha1": "9425a74a51e5657bff7c59226a47caa52f6c083e",
-        "source": "No-Intro"
+        "source": "No-Intro",
+        "cdrom": true,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "AmCoG Puzzle Game Collection 1, The (United Kingdom) (Flash Media)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -31,5 +41,9 @@
       "url": "https://datomatic.no-intro.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

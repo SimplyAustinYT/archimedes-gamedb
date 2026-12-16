@@ -1,0 +1,77 @@
+{
+  "id": "british-countrysides-education-version",
+  "title": "British Countrysides",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "British Countrysides - Education Version (UK).cue",
+        "format": "cue",
+        "size": 134,
+        "crc32": "4c650382",
+        "sha1": "983e0913e8d5a2c44e029be02f5e3d76bb65edb2",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "British Countrysides - Education Version (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "British Countrysides - Education Version (UK).bin",
+        "format": "bin",
+        "size": 510391056,
+        "crc32": "cbdcab4c",
+        "sha1": "f3e69718cf0c1bf47fe01ba9115d534cc591d316",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "British Countrysides - Education Version (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified",
+  "aliases": [
+    "British Countrysides: Education Version"
+  ],
+  "publisher": "The National Trust",
+  "year": 1997,
+  "xref": {
+    "launchbox": {
+      "id": 79765,
+      "title": "British Countrysides"
+    }
+  }
+}

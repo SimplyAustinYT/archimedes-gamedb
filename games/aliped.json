@@ -33,7 +33,20 @@
         "sha1": "208209f346f89644127f79f3a9a1e7a5db0bd89b",
         "source": "MAME",
         "mame": "aliped",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Aliped (1990)(Andrew, Felix)",
+          "MAME": "Aliped (aliped)",
+          "No-Intro": "Aliped (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Aliped (alt): aliped.adf",
@@ -43,7 +56,19 @@
         "sha1": "9cd1ef595872969a651a1d0a507af8aa0d4fd2b7",
         "source": "MAME",
         "mame": "alipeda",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Aliped (1990)(Andrew, Felix)[a]",
+          "MAME": "Aliped (alt) (alipeda)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -77,5 +102,6 @@
       "id": 74470,
       "title": "Aliped"
     }
-  }
+  },
+  "category": "game"
 }

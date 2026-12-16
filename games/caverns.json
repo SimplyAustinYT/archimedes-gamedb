@@ -21,7 +21,16 @@
         "sha1": "3a7e69449d600650985f8f9a889a7bba3d67cc69",
         "source": "MAME",
         "mame": "caverns",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Caverns (caverns)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Caverns (United Kingdom).jfd",
@@ -30,7 +39,18 @@
         "crc32": "da580208",
         "sha1": "090278741a1fd4f28f41c9ed769f6af259d3e347",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Caverns (1991)(Minerva)(GB)[F1007201]",
+          "No-Intro": "Caverns (United Kingdom) (F1007201)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -61,5 +81,6 @@
     }
   },
   "publisher": "Minerva",
-  "year": 1991
+  "year": 1991,
+  "category": "game"
 }

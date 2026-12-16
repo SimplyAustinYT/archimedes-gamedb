@@ -73,7 +73,16 @@
         "sha1": "f74b2382471303caf85ab92f963a0023c15a3b67",
         "source": "MAME",
         "mame": "nevryon",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Nevryon (nevryon)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Nevryon: Nevryon (1990) (The Fourth Dimension) (Disk 2 of 2).apd",
@@ -83,7 +92,16 @@
         "sha1": "1758aa3e11b83a7aca1fad23b336d8a34441959a",
         "source": "MAME",
         "mame": "nevryon",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Nevryon (nevryon)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Nevryon (cracked): Nevryon_Disc_1.adf",
@@ -93,7 +111,16 @@
         "sha1": "a4b6b3fd8b009c974fe271545df4ce40602ece0e",
         "source": "MAME",
         "mame": "nevryonc",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Nevryon (cracked) (nevryonc)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Nevryon (cracked): Nevryon_Disc_2.adf",
@@ -103,7 +130,16 @@
         "sha1": "7dd8500e574bdae0d8a063731da4cdf7d750fcca",
         "source": "MAME",
         "mame": "nevryonc",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Nevryon (cracked) (nevryonc)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -129,5 +165,6 @@
       "id": 80081,
       "title": "Nevryon"
     }
-  }
+  },
+  "category": "game"
 }

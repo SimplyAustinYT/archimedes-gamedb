@@ -21,7 +21,16 @@
         "sha1": "672add2e003b2d5fd82d889bbb1acef56f8b988b",
         "source": "MAME",
         "mame": "microdrv",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "MicroDrive 3D (microdrv)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "MicroDrive 3D: Microdrive_Extra.adf",
@@ -31,7 +40,16 @@
         "sha1": "2f75a01fb54af28646729f06be6ed002e4b237d2",
         "source": "MAME",
         "mame": "microdrv",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "MicroDrive 3D (microdrv)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -54,5 +72,6 @@
     "mame_works": "yes"
   },
   "publisher": "Cambridge International Software",
-  "year": 1990
+  "year": 1990,
+  "category": "game"
 }

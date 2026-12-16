@@ -144,7 +144,20 @@
         "sha1": "fde0f540e0d5732646c1eebb54629a162f40db91",
         "source": "MAME",
         "mame": "elite",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Elite (1991)(Hybrid Technology)",
+          "MAME": "Elite (elite)",
+          "No-Intro": "Elite (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Elite (cracked copy protection): archimedes elite (1991)(hybrid technology).adf",
@@ -154,7 +167,20 @@
         "sha1": "49c495bc8001141fecce35469c3de976aae8b32b",
         "source": "MAME",
         "mame": "elitea",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Archimedes Elite (1991)(Hybrid Technology)",
+          "MAME": "Elite (cracked copy protection) (elitea)",
+          "No-Intro": "Archimedes Elite (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Elite 1.14 (1995)(Hybrid Technology)(StrongARM parched).adf",
@@ -163,7 +189,12 @@
         "crc32": "b66e986f",
         "sha1": "8951e04dbb4918efc614ae79ab59972479044dd5",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -209,5 +240,6 @@
   },
   "aliases": [
     "Archimedes Elite"
-  ]
+  ],
+  "category": "game"
 }

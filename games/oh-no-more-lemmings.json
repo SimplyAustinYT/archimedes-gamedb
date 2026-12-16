@@ -32,7 +32,20 @@
         "sha1": "a8539dedd80abb6746df70b6ac590dfea655927c",
         "source": "MAME",
         "mame": "morelemm",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Oh, No! More Lemmings! (1992)(Krisalis)",
+          "MAME": "Oh, No! More Lemmings! (morelemm)",
+          "No-Intro": "Oh, No! More Lemmings! (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Oh, No! More Lemmings! (alt): oh, no more lemmings (1992)(krisalis)[a].adf",
@@ -42,7 +55,21 @@
         "sha1": "ad0928ba5625962fff1130d66b612a7143004f9a",
         "source": "MAME",
         "mame": "morelemma",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Oh, No! More Lemmings! (1992)(Krisalis)[a]",
+          "MAME": "Oh, No! More Lemmings! (alt) (morelemma)",
+          "No-Intro": "Oh, No! More Lemmings! (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Oh, No! More Lemmings (United Kingdom).jfd",
@@ -51,7 +78,18 @@
         "crc32": "e6e6478a",
         "sha1": "2eaaaa5a0ac3015ba7d7ae1ba4bf53b3f5d55042",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Oh No! More Lemmings (1992)(Krisalis Software)(GB)[F1026701]",
+          "No-Intro": "Oh, No! More Lemmings (United Kingdom) (F1059601)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Oh, No! More Lemmings (United Kingdom) (RPC Version).jfd",
@@ -60,7 +98,18 @@
         "crc32": "ea344192",
         "sha1": "58b61c7171cf944ed1e7a949bb6d1998982bef38",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Oh, No! More Lemmings (2001)(R-Comp Interactive)(GB)[F1059601 - RPC-SA-Kinetic-RO4 Compatible Version]",
+          "No-Intro": "Oh, No! More Lemmings (United Kingdom) (RPC-SA-Kinetic-RO4 Compatible Version) (F1026701)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -94,5 +143,6 @@
       "id": 80085,
       "title": "Oh No! More Lemmings"
     }
-  }
+  },
+  "category": "game"
 }

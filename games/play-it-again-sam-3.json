@@ -21,7 +21,20 @@
         "sha1": "416b4b013012115f4ab235b4454d1d7788c6f376",
         "source": "MAME",
         "mame": "pias3",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Superior Disk 1 (1993)(Superior Software)",
+          "MAME": "Play It Again Sam 3 (pias3)",
+          "No-Intro": "Superior (Europe) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Play It Again Sam 3: Play It Again Sam 3 - Disc 2 (1993)(Superior Software).adf",
@@ -31,7 +44,20 @@
         "sha1": "8011ee840d5ef371b5c1964c315df3c0fa66e758",
         "source": "MAME",
         "mame": "pias3",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Superior Disk 2 (1993)(Superior Software)",
+          "MAME": "Play It Again Sam 3 (pias3)",
+          "No-Intro": "Superior (Europe) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Play It Again Sam 3 (1993)(Superior)(Disk 2 of 2)(Letrouve + Top Banana).adf",
@@ -40,7 +66,12 @@
         "crc32": "fee222b3",
         "sha1": "b1ee479425a1f6535978d91ae1484cec3876e56f",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -69,5 +100,9 @@
       "pias3"
     ]
   },
-  "year": 1993
+  "year": 1993,
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

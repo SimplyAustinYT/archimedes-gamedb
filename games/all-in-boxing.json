@@ -1,6 +1,6 @@
 {
   "id": "all-in-boxing",
-  "title": "All In Boxing",
+  "title": "All-In Boxing",
   "year": 1989,
   "publisher": "Alien Images (Mark Dixon)",
   "input": {
@@ -46,7 +46,20 @@
         "sha1": "8debd965e8cc3ee8a8675a7379ac141e74059dd0",
         "source": "MAME",
         "mame": "allinbox",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "All-In Boxing (1994)(Archimedes World)",
+          "MAME": "All-In Boxing (allinbox)",
+          "No-Intro": "All in Boxing (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "All-In Boxing (1994)(Archimedes World)[a].adf",
@@ -55,7 +68,17 @@
         "crc32": "48d74d8b",
         "sha1": "38fcf7b7c1a0b55cab74610c915cde03ad7069f3",
         "source": "TOSEC",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "All-In Boxing (1994)(Archimedes World)[a]"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -84,5 +107,9 @@
       "id": 41412,
       "title": "All-In Boxing"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "All In Boxing"
+  ]
 }

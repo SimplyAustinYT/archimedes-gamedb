@@ -55,7 +55,20 @@
         "sha1": "a8ed0b17377dea96098b274b9982998bee070d3c",
         "source": "MAME",
         "mame": "chess3d",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Chess 3D v1.33 (19xx)(Micropower)",
+          "MAME": "Chess 3D (chess3d)",
+          "No-Intro": "Chess 3D (Europe) (v1.33)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Chess 3D (alt): micropower chess (19xx)(micropower).adf",
@@ -65,7 +78,21 @@
         "sha1": "82ede831b3774834b18baaf7f34cc3766946352e",
         "source": "MAME",
         "mame": "chess3da",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "MicroPower Chess (19xx)(MicroPower)",
+          "MAME": "Chess 3D (alt) (chess3da)",
+          "No-Intro": "MicroPower Chess (Europe)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Chess 3D (Europe).adf",
@@ -74,7 +101,18 @@
         "crc32": "b2f43c2a",
         "sha1": "90d3978556577ce09129ddeabcdeda5247692a68",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Chess 3D (19xx)(Micropower)",
+          "No-Intro": "Chess 3D (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -108,5 +146,6 @@
       "id": 127421,
       "title": "Chess 3D"
     }
-  }
+  },
+  "category": "game"
 }

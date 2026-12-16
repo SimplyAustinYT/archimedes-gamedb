@@ -25,7 +25,20 @@
         "source": "MAME",
         "mame": "suprgolf",
         "disc": 1,
-        "status": "baddump"
+        "status": "baddump",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Superior Golf (1990)(Superior Software)",
+          "MAME": "Superior Golf (suprgolf)",
+          "No-Intro": "Superior Golf (Europe)"
+        },
+        "flags": [
+          "bad"
+        ]
       }
     ]
   },
@@ -50,5 +63,6 @@
       "id": 80436,
       "title": "Superior Golf"
     }
-  }
+  },
+  "category": "game"
 }

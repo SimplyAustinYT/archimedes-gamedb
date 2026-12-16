@@ -1,0 +1,58 @@
+{
+  "id": "speech",
+  "title": "Speech!",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Superior Microcomputing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Speech! v1.3 (1991)(Superior Microcomputing).adf",
+        "format": "adf",
+        "size": 337920,
+        "crc32": "afa0caf6",
+        "sha1": "6bf70e521a803c00665d9402e484ada5decc80dd",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Speech! v1.3 (1991)(Superior Microcomputing)",
+          "MAME": "Speech! (speech)"
+        },
+        "flags": [
+          "bad"
+        ],
+        "status": "bad"
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "speech"
+    ]
+  }
+}

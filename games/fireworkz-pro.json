@@ -1,0 +1,33 @@
+{
+  "id": "fireworkz-pro",
+  "title": "Fireworkz Pro",
+  "category": "application",
+  "publisher": "Colton Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": []
+  },
+  "notes": "An integrated word processor and spreadsheet. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "LaunchBox Games Database: Fireworkz Pro",
+      "url": "https://gamesdb.launchbox-app.com/games/details/79806"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "launchbox": {
+      "id": 79806,
+      "title": "Fireworkz Pro"
+    }
+  }
+}

@@ -42,7 +42,12 @@
         "size": 1739067,
         "crc32": "653cd806",
         "sha1": "463f3f341add40d3945625906c11d28feca59418",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -74,5 +79,6 @@
       "id": 80581,
       "title": "Virtual Golf"
     }
-  }
+  },
+  "category": "game"
 }

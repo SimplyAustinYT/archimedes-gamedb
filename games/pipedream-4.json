@@ -1,0 +1,71 @@
+{
+  "id": "pipedream-4",
+  "title": "PipeDream 4",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Colton Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PipeDream 4: Pipedream4(1991)(Colton).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "34ef4a8b",
+        "sha1": "5327770e23738bee999135e683e0bf98cec4221d",
+        "source": "MAME",
+        "mame": "pipedrm4",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "PipeDream 4 (pipedrm4)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "PipeDream 4: Pipedream4 Examples(1991)(Colton).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "acc49561",
+        "sha1": "a8c2988e58f875cc0eaada2e4e04d0b19d2be9f5",
+        "source": "MAME",
+        "mame": "pipedrm4",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "PipeDream 4 (pipedrm4)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "pipedrm4"
+    ]
+  }
+}

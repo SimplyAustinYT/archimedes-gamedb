@@ -50,7 +50,20 @@
         "sha1": "54183952c0ee20cdbd29d73f8e0df4e5e089c8f7",
         "source": "MAME",
         "mame": "coconizr",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Coconizer v1.3 (1990)(Playfield)",
+          "MAME": "Coconizer+ (v1.3) (coconizr)",
+          "No-Intro": "Coconizer (Europe) (v1.3)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -71,5 +84,6 @@
       "coconizr"
     ],
     "mame_works": "yes"
-  }
+  },
+  "category": "game"
 }

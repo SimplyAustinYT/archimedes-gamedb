@@ -21,7 +21,19 @@
         "sha1": "f1c1b534ae17d20765862f8776408132e3245d26",
         "source": "MAME",
         "mame": "bloxed",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Bloxed v1.09 (1995-02-23)(Singer, Steven)[h]",
+          "MAME": "Bloxed (v1.09, 23 Feb 1995) (bloxed)"
+        },
+        "flags": [
+          "good",
+          "hacked"
+        ]
       }
     ]
   },
@@ -47,5 +59,6 @@
       "title": "Bloxed"
     }
   },
-  "year": 1995
+  "year": 1995,
+  "category": "game"
 }

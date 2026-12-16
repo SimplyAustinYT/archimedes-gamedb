@@ -1,0 +1,47 @@
+{
+  "id": "primesolver",
+  "title": "PrimeSolver",
+  "category": "educational",
+  "year": 1993,
+  "publisher": "Minerva Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PrimeSolver v0.40 (demo) (1993)(Minerva Software)(GB).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "44305908",
+        "sha1": "f9c87cf8e036a6157105615b6b4c359465a2bf77",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "PrimeSolver v0.40 (demo) (1993)(Minerva Software)(GB)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

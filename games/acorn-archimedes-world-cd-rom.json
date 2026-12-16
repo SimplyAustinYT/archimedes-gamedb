@@ -1,0 +1,676 @@
+{
+  "id": "acorn-archimedes-world-cd-rom",
+  "title": "Acorn Archimedes World CD ROM",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Archimedes World CD ROM (UK).cue",
+        "format": "cue",
+        "size": 4239,
+        "crc32": "db8dd5b8",
+        "sha1": "750716935052abb17029d104d969d58ba1eb8231",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 01).bin",
+        "format": "bin",
+        "size": 433880496,
+        "crc32": "af68ba3b",
+        "sha1": "324ac0a60e0426fdc99cc289b151df8d0b4c7976",
+        "source": "Redump",
+        "track": 1,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 02).bin",
+        "format": "bin",
+        "size": 21142128,
+        "crc32": "cb948a48",
+        "sha1": "44fe0077ef469ae5ed237bf886a8098028f84b52",
+        "source": "Redump",
+        "track": 2,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 03).bin",
+        "format": "bin",
+        "size": 5306112,
+        "crc32": "db320e3e",
+        "sha1": "44537be79f359eca3b44af7fdaaea14a7528306b",
+        "source": "Redump",
+        "track": 3,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 04).bin",
+        "format": "bin",
+        "size": 6105792,
+        "crc32": "41bfff03",
+        "sha1": "a613b868839806748429f086276584e5f77ac581",
+        "source": "Redump",
+        "track": 4,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 05).bin",
+        "format": "bin",
+        "size": 5000352,
+        "crc32": "2fef132d",
+        "sha1": "588da508656e1bdaa737adc5067fbf104be8e43e",
+        "source": "Redump",
+        "track": 5,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 06).bin",
+        "format": "bin",
+        "size": 4633440,
+        "crc32": "91863fc8",
+        "sha1": "aaeb53d2847c599feae82b5ff2a361f3e751756d",
+        "source": "Redump",
+        "track": 6,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 07).bin",
+        "format": "bin",
+        "size": 10391136,
+        "crc32": "0377d7d3",
+        "sha1": "34185c0ab6a0e73afc3ee0ad1d6b94c2234902a3",
+        "source": "Redump",
+        "track": 7,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 08).bin",
+        "format": "bin",
+        "size": 3560928,
+        "crc32": "77d354a4",
+        "sha1": "b0222fbca15ce792c50e12aa0f691769b55c86da",
+        "source": "Redump",
+        "track": 8,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 09).bin",
+        "format": "bin",
+        "size": 5059152,
+        "crc32": "b67d9560",
+        "sha1": "5ba7ced4f2eaccc4ce8b8f07882783743e362a42",
+        "source": "Redump",
+        "track": 9,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 10).bin",
+        "format": "bin",
+        "size": 5115600,
+        "crc32": "e7c05f92",
+        "sha1": "7a121f3f32f373059278a138b7b727c147717700",
+        "source": "Redump",
+        "track": 10,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 11).bin",
+        "format": "bin",
+        "size": 8869392,
+        "crc32": "adcee691",
+        "sha1": "9efee05b1072ecf7bccf4a124d1fae0d3ef02bad",
+        "source": "Redump",
+        "track": 11,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 12).bin",
+        "format": "bin",
+        "size": 7785120,
+        "crc32": "5f331eb2",
+        "sha1": "3f6061724ac1bc6c86173a9eb7c3fba02f6e2f0f",
+        "source": "Redump",
+        "track": 12,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 13).bin",
+        "format": "bin",
+        "size": 5682432,
+        "crc32": "6d1b22e4",
+        "sha1": "18e322d9d1a42f590544b0a1a0c4413a83fcccc6",
+        "source": "Redump",
+        "track": 13,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 14).bin",
+        "format": "bin",
+        "size": 1898064,
+        "crc32": "84e721cd",
+        "sha1": "f709d56855cc849989eaa3e3c6de34fbf0c460d1",
+        "source": "Redump",
+        "track": 14,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 15).bin",
+        "format": "bin",
+        "size": 2180304,
+        "crc32": "bb43a19d",
+        "sha1": "04c49202799b955c80358a680ad417242e48c7e3",
+        "source": "Redump",
+        "track": 15,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 16).bin",
+        "format": "bin",
+        "size": 3158736,
+        "crc32": "575abea2",
+        "sha1": "1396f8ad8726b363e6ebf2723079364b895efda1",
+        "source": "Redump",
+        "track": 16,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 17).bin",
+        "format": "bin",
+        "size": 2366112,
+        "crc32": "684824c2",
+        "sha1": "3417298e14d6cfeee9f02c0400858cb7413e52b3",
+        "source": "Redump",
+        "track": 17,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 18).bin",
+        "format": "bin",
+        "size": 2852976,
+        "crc32": "6e141d3e",
+        "sha1": "915e3330f8129e5b80c2ea866233834b54f98ddc",
+        "source": "Redump",
+        "track": 18,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 19).bin",
+        "format": "bin",
+        "size": 3114048,
+        "crc32": "c0ef6b3d",
+        "sha1": "af2f2923b6934977146bcdeac534663599a1542d",
+        "source": "Redump",
+        "track": 19,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 20).bin",
+        "format": "bin",
+        "size": 3492720,
+        "crc32": "f7fa2760",
+        "sha1": "9c63864187a4f29c170322bad48e628cb6ce68c9",
+        "source": "Redump",
+        "track": 20,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 21).bin",
+        "format": "bin",
+        "size": 4210080,
+        "crc32": "1c32f2b9",
+        "sha1": "a789fc01f1b728ab483428c52ca05159142a8aa2",
+        "source": "Redump",
+        "track": 21,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 22).bin",
+        "format": "bin",
+        "size": 4245360,
+        "crc32": "c05016ce",
+        "sha1": "8bcf12d8a50646112d18bded037e9cb36e2f8153",
+        "source": "Redump",
+        "track": 22,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 23).bin",
+        "format": "bin",
+        "size": 3916080,
+        "crc32": "0bbed731",
+        "sha1": "38af9c0ea24d7f78b5dcd1c4d7e5251191f8dab0",
+        "source": "Redump",
+        "track": 23,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 24).bin",
+        "format": "bin",
+        "size": 3556224,
+        "crc32": "3c783ead",
+        "sha1": "d341252b1e8ded660a0fbee8f794939282485ddf",
+        "source": "Redump",
+        "track": 24,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 25).bin",
+        "format": "bin",
+        "size": 3546816,
+        "crc32": "5b6cba61",
+        "sha1": "358d7137b9ea202f60636db10a77198c89592136",
+        "source": "Redump",
+        "track": 25,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 26).bin",
+        "format": "bin",
+        "size": 2537808,
+        "crc32": "699065e9",
+        "sha1": "b0c209b55feafe488eb0d8a665ff7124c6441b45",
+        "source": "Redump",
+        "track": 26,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 27).bin",
+        "format": "bin",
+        "size": 4845120,
+        "crc32": "eff88b16",
+        "sha1": "bd04dc99e92bc87703a984500b18387ccb17093d",
+        "source": "Redump",
+        "track": 27,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 28).bin",
+        "format": "bin",
+        "size": 52103856,
+        "crc32": "546833c5",
+        "sha1": "5d95385d42cb0e9cfc83717d11dc920e6701d889",
+        "source": "Redump",
+        "track": 28,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 29).bin",
+        "format": "bin",
+        "size": 4146576,
+        "crc32": "86286430",
+        "sha1": "deba016ab010de664ffb6f789af577070a27829f",
+        "source": "Redump",
+        "track": 29,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 30).bin",
+        "format": "bin",
+        "size": 6190464,
+        "crc32": "6fad3e3e",
+        "sha1": "4d4acd8df8d81e5607aaf99c72d3c8e602dfe040",
+        "source": "Redump",
+        "track": 30,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 31).bin",
+        "format": "bin",
+        "size": 5016816,
+        "crc32": "92720176",
+        "sha1": "f2cf42c798faf91c4f0ca5b0341fa37fa21dcb19",
+        "source": "Redump",
+        "track": 31,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 32).bin",
+        "format": "bin",
+        "size": 28186368,
+        "crc32": "ca54a0be",
+        "sha1": "9fafad346e5daa00b13904fb285d704de17d910e",
+        "source": "Redump",
+        "track": 32,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World CD ROM (UK) (Track 33).bin",
+        "format": "bin",
+        "size": 22668576,
+        "crc32": "982bb4a7",
+        "sha1": "754a977f761de7d4842af1082e2a1af686e2f59c",
+        "source": "Redump",
+        "track": 33,
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Archimedes World CD ROM (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

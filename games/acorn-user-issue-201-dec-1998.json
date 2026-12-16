@@ -1,0 +1,55 @@
+{
+  "id": "acorn-user-issue-201-dec-1998",
+  "title": "Acorn User Issue 201 (Dec 1998)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1998,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User Issue 201 (Dec 1998): AU_Dec98.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f16f5af6",
+        "sha1": "5347ef009138aa82e33ef51ad748c6f5851b907c",
+        "source": "MAME",
+        "mame": "au_dec98",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn User Issue 201 (Dec 1998) (au_dec98)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "au_dec98"
+    ]
+  }
+}

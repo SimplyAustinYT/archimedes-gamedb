@@ -1,0 +1,68 @@
+{
+  "id": "pdcd-4",
+  "title": "PDCD-4",
+  "category": "application",
+  "tags": [
+    "cd-rom",
+    "compilation",
+    "public-domain"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "PDCD-4 (UK).cue",
+        "format": "cue",
+        "size": 92,
+        "crc32": "8c9608c9",
+        "sha1": "5264b03d743ba0f2e3eaae1e057e4954ea65e800",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "PDCD-4 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "PDCD-4 (UK).bin",
+        "format": "bin",
+        "size": 765279648,
+        "crc32": "faf4351d",
+        "sha1": "1f9e28442f392697e55fa45c5fa52892248fc2f3",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "PDCD-4 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

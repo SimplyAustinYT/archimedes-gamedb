@@ -1,0 +1,66 @@
+{
+  "id": "acorn-replay-videoclip-collection-one",
+  "title": "Acorn Replay: VideoClip Collection One",
+  "category": "data",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Replay - VideoClip Collection One (UK).cue",
+        "format": "cue",
+        "size": 110,
+        "crc32": "28aab29e",
+        "sha1": "e660953b3ffac47f2447eace069983b732dd8349",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Replay - VideoClip Collection One (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Replay - VideoClip Collection One (UK).bin",
+        "format": "bin",
+        "size": 643860000,
+        "crc32": "1f21f161",
+        "sha1": "2579110889a2817fb55745cb73c636f49f061e19",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Replay - VideoClip Collection One (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

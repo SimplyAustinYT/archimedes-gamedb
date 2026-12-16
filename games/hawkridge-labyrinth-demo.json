@@ -20,7 +20,13 @@
         "crc32": "d6fbcf6d",
         "sha1": "3e7a41267e900833188461580229852d5fbee88e",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +39,6 @@
   ],
   "status": "unverified",
   "year": 1989,
-  "publisher": "Alex Hopkins"
+  "publisher": "Alex Hopkins",
+  "category": "game-demo"
 }

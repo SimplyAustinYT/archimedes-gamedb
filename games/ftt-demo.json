@@ -22,7 +22,13 @@
         "crc32": "7de0125e",
         "sha1": "b0b718e7cee8d56b60540c0beabe0af13ef65317",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1994,
-  "publisher": "TBA Software"
+  "publisher": "TBA Software",
+  "category": "game-demo"
 }

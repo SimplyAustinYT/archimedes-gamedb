@@ -1,6 +1,6 @@
 {
   "id": "fireball-ii-xtra",
-  "title": "Fireball II Xtra",
+  "title": "Fireball II",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -21,7 +21,20 @@
         "sha1": "fe598ce21fa3b54051a2502ae912ea2b912f654f",
         "source": "MAME",
         "mame": "firebal2",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Fireball II (1990)(Cambridge International)",
+          "MAME": "Fireball II Xtra (firebal2)",
+          "No-Intro": "Fireball II (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Fireball II Xtra (alt): fireball ii extra (1990)(cambridge international).adf",
@@ -31,7 +44,21 @@
         "sha1": "b6ec13c90a337af31f0cd13525ae743f55e1680f",
         "source": "MAME",
         "mame": "firebal2e",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Fireball II Extra (1990)(Cambridge International)",
+          "MAME": "Fireball II Xtra (alt) (firebal2e)",
+          "No-Intro": "Fireball II Extra (Europe)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Fireball II (United Kingdom).jfd",
@@ -40,7 +67,18 @@
         "crc32": "77d11829",
         "sha1": "d4b84e9e83c47c44cb92167845d43f6cbaee8461",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Fireball II (1990)(Cambridge International Software)(GB)[F1015701]",
+          "No-Intro": "Fireball II (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -74,7 +112,8 @@
   "publisher": "Cambridge International Software",
   "year": 1990,
   "aliases": [
-    "Fireball II",
-    "Fireball II Extra"
-  ]
+    "Fireball II Extra",
+    "Fireball II Xtra"
+  ],
+  "category": "game"
 }

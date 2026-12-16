@@ -20,7 +20,18 @@
         "crc32": "c9ea687a",
         "sha1": "97c92fe81ec7ea1c506ee2c765736bd119ab863f",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Mah-Jong Patience (1990)(Cambridge International Software)(GB)[F1023901]",
+          "No-Intro": "Mahjong Patience (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -49,5 +60,6 @@
   "publisher": "CIS",
   "requires": {
     "riscos": "2"
-  }
+  },
+  "category": "game"
 }

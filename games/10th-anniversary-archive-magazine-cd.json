@@ -1,0 +1,67 @@
+{
+  "id": "10th-anniversary-archive-magazine-cd",
+  "title": "10th Anniversary Archive Magazine CD",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10th Anniversary Archive Magazine CD (UK).cue",
+        "format": "cue",
+        "size": 122,
+        "crc32": "1b18992a",
+        "sha1": "ad187bcb30d4cf234ff53ad367380377f70741c9",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "10th Anniversary Archive Magazine CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "10th Anniversary Archive Magazine CD (UK).bin",
+        "format": "bin",
+        "size": 534219168,
+        "crc32": "9d14c274",
+        "sha1": "1775670131121948c0866ce50bc32f0d6316b6c6",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "10th Anniversary Archive Magazine CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

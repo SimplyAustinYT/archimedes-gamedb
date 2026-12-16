@@ -85,7 +85,19 @@
         "sha1": "502d7f78bf828462a181c62d878dfb812976d2ad",
         "source": "No-Intro",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Magnetoids (demo-playable) (1994)(Oregan Software Developments)(GB)",
+          "No-Intro": "Magnetoids (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -122,5 +134,6 @@
       "id": 80042,
       "title": "Magnetoids"
     }
-  }
+  },
+  "category": "game"
 }

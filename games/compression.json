@@ -1,0 +1,52 @@
+{
+  "id": "compression",
+  "title": "Compression",
+  "category": "utility",
+  "year": 1991,
+  "publisher": "Computer Concepts",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Compression: Compression(1991)(Computer Concepts).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "969fb38e",
+        "sha1": "8d4a64792efa7714c86dd19e8ed4f2ea0e2cf39d",
+        "source": "MAME",
+        "mame": "compress",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Compression (compress)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "compress"
+    ]
+  }
+}

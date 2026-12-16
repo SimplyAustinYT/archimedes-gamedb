@@ -1,0 +1,66 @@
+{
+  "id": "all-about-handwriting-and-all-about-planes",
+  "title": "All About Handwriting & All About Planes",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "All About Handwriting & All About Planes (UK).cue",
+        "format": "cue",
+        "size": 111,
+        "crc32": "1cc9ed15",
+        "sha1": "c288e25609cccca9af97850caa7d87d9c5e14523",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "All About Handwriting & All About Planes (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "All About Handwriting & All About Planes (UK).bin",
+        "format": "bin",
+        "size": 80713584,
+        "crc32": "59a64278",
+        "sha1": "b520a5d39e918bbe07715c6ab397c0cede34ce3a",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "All About Handwriting & All About Planes (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

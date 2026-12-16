@@ -1,0 +1,67 @@
+{
+  "id": "apdl-dtp-3-clip-art-cd",
+  "title": "APDL DTP-3 Clip Art CD",
+  "category": "data",
+  "tags": [
+    "cd-rom",
+    "public-domain"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "APDL DTP-3 Clip Art CD (UK).cue",
+        "format": "cue",
+        "size": 93,
+        "crc32": "18565b70",
+        "sha1": "ea4dc97d75b70a55fc06ac8b412fe3eed7565683",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "APDL DTP-3 Clip Art CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "APDL DTP-3 Clip Art CD (UK).bin",
+        "format": "bin",
+        "size": 770997360,
+        "crc32": "15957510",
+        "sha1": "9541881fca9a28e89f3ec724ce353839db7f504c",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "APDL DTP-3 Clip Art CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

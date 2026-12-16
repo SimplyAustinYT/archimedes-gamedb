@@ -23,7 +23,12 @@
         "crc32": "39f0e17e",
         "sha1": "92f85ed48e40c8c8507ffb47ba27a68cbb7a00f1",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Days of Steam (1992)(UK Software)(Disk 2 of 2)(Save Game Disc).adf",
@@ -32,7 +37,12 @@
         "crc32": "5ae2166c",
         "sha1": "62a9ddb9800e8dbe06bf2e68a43c8130c44100cc",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -50,5 +60,6 @@
   "status": "unverified",
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

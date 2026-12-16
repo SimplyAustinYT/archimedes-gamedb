@@ -1,0 +1,52 @@
+{
+  "id": "arcscan-iii-risc-user",
+  "title": "ArcScan III RISC User",
+  "category": "application",
+  "year": 1991,
+  "publisher": "RISC Developments",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ArcScan III RISC User: ArcscanIII RISC user.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "99940be3",
+        "sha1": "580b9ebeb0e13c2603797942c6d8a409a5c25344",
+        "source": "MAME",
+        "mame": "arcscan3r",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArcScan III RISC User (arcscan3r)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "arcscan3r"
+    ]
+  }
+}

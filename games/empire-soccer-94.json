@@ -1,6 +1,6 @@
 {
   "id": "empire-soccer-94",
-  "title": "Empire Soccer '94",
+  "title": "Empire Soccer 94",
   "year": 1995,
   "publisher": "Empire",
   "input": {
@@ -55,7 +55,16 @@
         "sha1": "b67baf3bca0f5d087a3fd9d493c04ab95a1ec06c",
         "source": "MAME",
         "mame": "empsoccr94",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Empire Soccer 94 (empsoccr94)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Empire Soccer '94 (United Kingdom).jfd",
@@ -64,7 +73,18 @@
         "crc32": "7250d6a4",
         "sha1": "c087c02ff6e10cdeb261ecfbe331bb13a91e42e6",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Empire Soccer 94 (1995)(Empire Software)(GB)[F1013201]",
+          "No-Intro": "Empire Soccer 94 (United Kingdom) (F1013201)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -114,5 +134,9 @@
     "a": "Space",
     "righttrigger": "Space",
     "b": "1"
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Empire Soccer '94"
+  ]
 }

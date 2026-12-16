@@ -1,0 +1,74 @@
+{
+  "id": "archimedes-world-march-1995",
+  "title": "Archimedes World March 1995",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1995,
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Archimedes World March 1995: AW_1995-03_Disc1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "11460a0d",
+        "sha1": "76867393e5494dcbde79c8e4914496c458903428",
+        "source": "MAME",
+        "mame": "aw_mar95",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Archimedes World March 1995 (aw_mar95)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Archimedes World March 1995: AW_1995-03_Disc2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0b5c6a35",
+        "sha1": "7b8267c364a5d74c3123f28e7032890146975a7f",
+        "source": "MAME",
+        "mame": "aw_mar95",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Archimedes World March 1995 (aw_mar95)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "aw_mar95"
+    ]
+  }
+}

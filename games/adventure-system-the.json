@@ -20,7 +20,12 @@
         "crc32": "fafaf663",
         "sha1": "5bdca704596dbdd39e1de85fbba6baca31a42a86",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -37,5 +42,6 @@
   ],
   "status": "unverified",
   "year": 1990,
-  "publisher": "Graham I West"
+  "publisher": "Graham I West",
+  "category": "game"
 }

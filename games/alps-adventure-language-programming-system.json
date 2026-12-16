@@ -1,0 +1,79 @@
+{
+  "id": "alps-adventure-language-programming-system",
+  "title": "ALPS: Adventure Language Programming System",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Alpine Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ALPS - Adventure Language Programming System (United Kingdom) (v5.12A).jfd",
+        "format": "jfd",
+        "size": 162240,
+        "crc32": "68336b81",
+        "sha1": "d52b9efb5aeff2be14d3aaeb6914a6316e7c9980",
+        "source": "No-Intro",
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "ALPS - Adventure Language Programming System v5.12A (1995)(Alpine Software)(GB)[F1066301]",
+          "No-Intro": "ALPS - Adventure Language Programming System (United Kingdom) (v5.12A)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "ALPS - Adventure Language Programming System: ALPS (1994)(Alpine Software).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "70410b68",
+        "sha1": "6758b80917b92b5fb907d37b19d7fc089ceac048",
+        "source": "MAME",
+        "mame": "alps",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ALPS - Adventure Language Programming System (alps)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "No-Intro Acorn Archimedes and RISC OS lists (2022-2023): disc image checksums",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "alps"
+    ]
+  }
+}

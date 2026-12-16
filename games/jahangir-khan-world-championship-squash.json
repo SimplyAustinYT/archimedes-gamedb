@@ -53,7 +53,16 @@
         "sha1": "787633a151fae12cfa76ed05b4b5c73b9ab39b61",
         "source": "MAME",
         "mame": "jksquash",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Jahangir Khan's World Championship Squash (jksquash)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Jahangir Khan World Championship Squash (United Kingdom).jfd",
@@ -62,7 +71,18 @@
         "crc32": "f205ee76",
         "sha1": "20e7a4cb7edef7c2d215d1f537dfe75785b9aa4f",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Jahangir Khan World Championship Squash (1991)(Krisalis Software)(GB)[F1021001]",
+          "No-Intro": "Jahangir Khan World Championship Squash (United Kingdom) (F1021001)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Jahangir Khan World Championship Squash (1991)(Krisalis).adf",
@@ -71,7 +91,12 @@
         "crc32": "ab295e0a",
         "sha1": "7a0518f5011e6816af8351f3050284905c22c8aa",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -115,5 +140,6 @@
     "mame": [
       "jksquash"
     ]
-  }
+  },
+  "category": "game"
 }

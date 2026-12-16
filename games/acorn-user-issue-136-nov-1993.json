@@ -1,0 +1,55 @@
+{
+  "id": "acorn-user-issue-136-nov-1993",
+  "title": "Acorn User Issue 136 (Nov 1993)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1993,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User Issue 136 (Nov 1993): AU_Nov93.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c5e631e7",
+        "sha1": "26ede6b8dd15e781b4c2d5d31e6eec137c6a00b5",
+        "source": "MAME",
+        "mame": "au_nov93",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn User Issue 136 (Nov 1993) (au_nov93)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "au_nov93"
+    ]
+  }
+}

@@ -21,7 +21,16 @@
         "sha1": "261bdb8c8b56cd25202d540efd502ed53d830318",
         "source": "MAME",
         "mame": "minotaur",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Minotaur (minotaur)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Minotaur (United Kingdom).jfd",
@@ -30,7 +39,18 @@
         "crc32": "48bc1e6a",
         "sha1": "60a83b38ec52abf7b57c1d438be49a4c4e89fcc5",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Minotaur (1987)(Minerva)(GB)[F1025101]",
+          "No-Intro": "Minotaur (United Kingdom) (F1025101)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -61,5 +81,6 @@
     }
   },
   "publisher": "Minerva",
-  "year": 1987
+  "year": 1987,
+  "category": "game"
 }

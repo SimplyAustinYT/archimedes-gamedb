@@ -1,8 +1,8 @@
 {
   "id": "pac-mania",
-  "title": "Pac-Mania",
+  "title": "Pacmania",
   "aliases": [
-    "Pacmania"
+    "Pac-Mania"
   ],
   "year": 1991,
   "publisher": "Grandslam / Domark",
@@ -54,7 +54,20 @@
         "sha1": "a84c0bbb6702e7c58de1f109c03cb6f2057a91c7",
         "source": "MAME",
         "mame": "pacmania",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Pacmania (1991)(Krisalis)",
+          "MAME": "Pac-Mania (pacmania)",
+          "No-Intro": "Pacmania (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Pac-Mania (United Kingdom).jfd",
@@ -63,7 +76,18 @@
         "crc32": "d46d6602",
         "sha1": "9b0192a1efe1637f2972ab25b2264954f9cc073f",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Pac-mania (1989)(Grandslam Entertainments)(GB)(M3)[F1050701]",
+          "No-Intro": "Pac-mania (United Kingdom) (F1050701)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -96,5 +120,6 @@
       "id": 80090,
       "title": "Pacmania"
     }
-  }
+  },
+  "category": "game"
 }

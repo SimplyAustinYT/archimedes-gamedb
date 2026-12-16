@@ -1,0 +1,71 @@
+{
+  "id": "notate",
+  "title": "Notate",
+  "category": "application",
+  "year": 1991,
+  "publisher": "Longman Logotron",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Notate: Notate Program Disc (1991)(Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ff7ff2ea",
+        "sha1": "6cd5b7a0d7e8ac0f8c02b21a9a4f773e54c91060",
+        "source": "MAME",
+        "mame": "notate",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Notate (notate)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Notate: Notate Extra Voices (1991)(Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "29dfc98e",
+        "sha1": "2eda255fe201b48cf967b5476b4984f21206725d",
+        "source": "MAME",
+        "mame": "notate",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Notate (notate)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "notate"
+    ]
+  }
+}

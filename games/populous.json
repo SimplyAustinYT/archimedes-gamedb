@@ -42,7 +42,16 @@
         "sha1": "9f90ff345a169893745f1c620bf648b3d06161a9",
         "source": "MAME",
         "mame": "populous",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Populous (populous)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Populous (cracked): Populous (1989)(Bullfrog).adf",
@@ -52,7 +61,20 @@
         "sha1": "00b5723f7838fd4562b6d9c1c39f2ca9b17cecae",
         "source": "MAME",
         "mame": "populousc",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Populous (1989)(Bullfrog)",
+          "MAME": "Populous (cracked) (populousc)",
+          "No-Intro": "Populous (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Populous (United Kingdom).jfd",
@@ -61,7 +83,18 @@
         "crc32": "e8d4d3ce",
         "sha1": "5a541ea99fd3e143285922799fd33628d8a4830c",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Populous (1992)(Krisalis Software)(GB)[F1028501]",
+          "No-Intro": "Populous (United Kingdom) (F1028501)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Populous (United Kingdom) (RPC Version).jfd",
@@ -70,7 +103,18 @@
         "crc32": "24fb8efc",
         "sha1": "1113b08a53e8cf4c97e5e6582c95a1e4b40ae78d",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Populous (2001)(R-Comp Interactive)(GB)[F1059701 - RPC-SA-Kinetic-RO4 Compatible Version]",
+          "No-Intro": "Populous (United Kingdom) (RPC-SA-Kinetic-RO4 Compatible Version) (F1059701)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Populous (1989)(Bullfrog)[b].adf",
@@ -79,7 +123,16 @@
         "crc32": "07cc7b41",
         "sha1": "68c27f6cb1477b71e6e6e0502486e77ca96e7624",
         "source": "TOSEC",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Populous (1989)(Bullfrog)[b]"
+        },
+        "flags": [
+          "bad"
+        ]
       },
       {
         "name": "Populous.adf",
@@ -88,7 +141,12 @@
         "crc32": "9e2a9cc0",
         "sha1": "12fff48b6309b5d717f2b6857e7507209836a44c",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -130,5 +188,6 @@
       "id": 76346,
       "title": "Populous"
     }
-  }
+  },
+  "category": "game"
 }

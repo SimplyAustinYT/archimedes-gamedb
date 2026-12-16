@@ -21,7 +21,12 @@
         "size": 2524301,
         "crc32": "307a464a",
         "sha1": "e5b03d7793d8a747b12b42f579e4c87b50bf9182",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -51,5 +56,6 @@
   "year": 1998,
   "requires": {
     "cpu": "risc-pc"
-  }
+  },
+  "category": "game"
 }

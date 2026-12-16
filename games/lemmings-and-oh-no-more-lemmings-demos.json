@@ -21,7 +21,17 @@
         "crc32": "f3f1ad85",
         "sha1": "3a6ed8a1688abb1e74046258979fac27ad3d11d0",
         "source": "TOSEC",
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Lemmings (demo-playable) (1991)(Psygnosis)(GB) & Oh No! More Lemmings (demo-playable) (1991)(Psygnosis)(GB)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +42,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game-demo",
+  "tags": [
+    "compilation"
+  ]
 }

@@ -21,7 +21,16 @@
         "sha1": "f1a80a6d382f3416656f2c5150bc67e2326f28fb",
         "source": "MAME",
         "mame": "quazer",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Quazer (v2.00) (quazer)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -48,5 +57,6 @@
     }
   },
   "publisher": "Impact Software",
-  "year": 1988
+  "year": 1988,
+  "category": "game"
 }

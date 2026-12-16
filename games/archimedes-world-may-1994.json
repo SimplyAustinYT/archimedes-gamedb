@@ -1,0 +1,74 @@
+{
+  "id": "archimedes-world-may-1994",
+  "title": "Archimedes World May 1994",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1994,
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Archimedes World May 1994: AW_1994-05_Disk1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "600a53cd",
+        "sha1": "8290cbf7b5a43792f213e4876c8dc8a69e713413",
+        "source": "MAME",
+        "mame": "aw_may94",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Archimedes World May 1994 (aw_may94)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Archimedes World May 1994: AW_1994-05_Disk2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cf78e2fb",
+        "sha1": "46e66ba5527eee4c1516db5c56898be43c83b944",
+        "source": "MAME",
+        "mame": "aw_may94",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Archimedes World May 1994 (aw_may94)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "aw_may94"
+    ]
+  }
+}

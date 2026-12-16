@@ -1,0 +1,71 @@
+{
+  "id": "10-out-of-10-driving-test",
+  "title": "10 out of 10: Driving Test",
+  "category": "educational",
+  "year": 1994,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Driving Test: 10 out of 10 - driving test (disk 1) (1994).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "44d3d133",
+        "sha1": "ea23a86d067b115cfcb9fc9b8bb2c32793b26975",
+        "source": "MAME",
+        "mame": "drivtest",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Driving Test (drivtest)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "10 out of 10 - Driving Test: 10 out of 10 - driving test (disk 2) (1994).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e181d252",
+        "sha1": "330edc4cc6b4347e1ae67436340523011fab0840",
+        "source": "MAME",
+        "mame": "drivtest",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Driving Test (drivtest)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "drivtest"
+    ]
+  }
+}

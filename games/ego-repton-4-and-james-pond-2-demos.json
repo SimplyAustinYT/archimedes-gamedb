@@ -21,7 +21,17 @@
         "crc32": "a6b9146b",
         "sha1": "4e18477954567312e87f6ab10723b15a88fbc972",
         "source": "TOSEC",
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "EGO - Repton 4 (demo-playable) (1992)(Superior Software)(GB) & James Pond 2 - Robocod (demo-playable) (199x)(Eclipse)(GB)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +42,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game-demo",
+  "tags": [
+    "compilation"
+  ]
 }

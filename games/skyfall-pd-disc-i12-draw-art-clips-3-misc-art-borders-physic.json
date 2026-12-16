@@ -1,0 +1,67 @@
+{
+  "id": "skyfall-pd-disc-i12-draw-art-clips-3-misc-art-borders-physic",
+  "title": "Skyfall PD Disc I12: Draw Art Clips 3: Misc Art-Borders-Physics",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "Skyfall Archimedes Public Domain",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall PD Disc I12 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 3 - Misc Art-Borders-Physics].scp",
+        "format": "scp",
+        "size": 66860046,
+        "crc32": "f0a1eda7",
+        "sha1": "20fda1ac6052e1ea31aab9e1a933a908e94f7c57",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc I12 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 3 - Misc Art-Borders-Physics]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "Skyfall PD Disc I12 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 3 - Misc Art-Borders-Physics].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ed515c0b",
+        "sha1": "4813cf63baea62bbac4e6b10aa69d604be006199",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc I12 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 3 - Misc Art-Borders-Physics]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

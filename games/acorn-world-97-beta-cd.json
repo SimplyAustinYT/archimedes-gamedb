@@ -1,0 +1,67 @@
+{
+  "id": "acorn-world-97-beta-cd",
+  "title": "Acorn World 97 Beta CD",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn World 97 Beta CD (UK).cue",
+        "format": "cue",
+        "size": 93,
+        "crc32": "0a854e7e",
+        "sha1": "5efbfe2d4a27c057d427070be2c40d477d0a2380",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn World 97 Beta CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn World 97 Beta CD (UK).bin",
+        "format": "bin",
+        "size": 135202368,
+        "crc32": "c174dfbf",
+        "sha1": "ed442dbbf6a59b8146ee59b0cdd22e3450a0e918",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn World 97 Beta CD (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

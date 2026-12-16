@@ -1,0 +1,93 @@
+{
+  "id": "acorn-ansi-c-release-3",
+  "title": "Acorn ANSI C (Release 3)",
+  "category": "application",
+  "tags": [
+    "programming"
+  ],
+  "year": 1989,
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn ANSI C (Release 3): Acorn C Release 3 - Disc 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7e7fbab4",
+        "sha1": "13634be2476f0b546efab3f23d89e4095ca98b2d",
+        "source": "MAME",
+        "mame": "ansicr3",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn ANSI C (Release 3) (ansicr3)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn ANSI C (Release 3): Acorn C Release 3 - Disc 2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ee0235dd",
+        "sha1": "b06ba5b9eb7caecbdac914ef948b4e23463575e7",
+        "source": "MAME",
+        "mame": "ansicr3",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn ANSI C (Release 3) (ansicr3)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn ANSI C (Release 3): Acorn C Release 3 - Disc 3.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c714c7e8",
+        "sha1": "df941f11c06518305b7e3f287bbda44b4a53b15d",
+        "source": "MAME",
+        "mame": "ansicr3",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn ANSI C (Release 3) (ansicr3)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "ansicr3"
+    ]
+  }
+}

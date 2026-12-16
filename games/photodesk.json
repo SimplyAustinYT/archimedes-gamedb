@@ -1,0 +1,66 @@
+{
+  "id": "photodesk",
+  "title": "Photodesk",
+  "category": "application",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Photodesk v3.12 (UK).cue",
+        "format": "cue",
+        "size": 86,
+        "crc32": "61ff5879",
+        "sha1": "0d3678c3f700506f036871222af6c9e511513908",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Photodesk v3.12 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Photodesk v3.12 (UK).bin",
+        "format": "bin",
+        "size": 15125712,
+        "crc32": "8aaec243",
+        "sha1": "4505f61c950d2f1fca877093e74c73f16c01ad94",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Photodesk v3.12 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

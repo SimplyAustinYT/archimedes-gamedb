@@ -1,0 +1,71 @@
+{
+  "id": "acorn-risc-os-3-applications",
+  "title": "Acorn RISC OS 3 Applications",
+  "category": "operating-system",
+  "year": 1992,
+  "publisher": "Acorn",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn RISC OS 3 Applications: Acorn RISC OS 3 Applications disc 1 (App1) (0296,050).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "2735250c",
+        "sha1": "2c274a3c697705372055453ba2b605527bc758ab",
+        "source": "MAME",
+        "mame": "ros3apps",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn RISC OS 3 Applications (ros3apps)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn RISC OS 3 Applications: Acorn RISC OS 3 Applications disc 2 (App2) (0296,052).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a1de0c53",
+        "sha1": "fd56112221601ec5ab38ec818a4221df4a61a529",
+        "source": "MAME",
+        "mame": "ros3apps",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Acorn RISC OS 3 Applications (ros3apps)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A system disc from Acorn or a RISC OS distribution. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "ros3apps"
+    ]
+  }
+}

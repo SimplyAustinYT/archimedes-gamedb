@@ -21,7 +21,16 @@
         "sha1": "621abffd8aad89c79cfaf57ee65a8ee5de2a2e98",
         "source": "MAME",
         "mame": "enthar7",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Enthar Seven (enthar7)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -44,5 +53,6 @@
     "mame_works": "no"
   },
   "publisher": "Robico",
-  "year": 1988
+  "year": 1988,
+  "category": "game"
 }

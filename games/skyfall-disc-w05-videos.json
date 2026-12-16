@@ -1,0 +1,54 @@
+{
+  "id": "skyfall-disc-w05-videos",
+  "title": "Skyfall Disc W05: Videos",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "SkyFall",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall Disc W05: Videos: Skyfall W05 - Videos.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "98d047fa",
+        "sha1": "ff2e06e5ab3248ce96b6e24d16880bd07c3ad324",
+        "source": "MAME",
+        "mame": "sfw05",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Skyfall Disc W05: Videos (sfw05)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "sfw05"
+    ]
+  }
+}

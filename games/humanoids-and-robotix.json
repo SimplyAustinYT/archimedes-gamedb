@@ -75,7 +75,18 @@
         "crc32": "53cce5ac",
         "sha1": "eb4aedf32361a570ba143f9da6455af82d436bb1",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Humanoids & Robotix (1993)(Cambridge International Software)(GB)[F1056501]",
+          "No-Intro": "Humanoids and Robotix (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -101,5 +112,6 @@
       "title": "Humanoids and Robotix"
     }
   },
-  "year": 1993
+  "year": 1993,
+  "category": "game"
 }

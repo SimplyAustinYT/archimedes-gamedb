@@ -22,7 +22,13 @@
         "crc32": "44c81968",
         "sha1": "a524c6855cbf9cc41ae35b0ddc90cd4d2090dccd",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1996,
-  "publisher": "Uwe Kiwitt-Frischenbruder"
+  "publisher": "Uwe Kiwitt-Frischenbruder",
+  "category": "game-demo"
 }

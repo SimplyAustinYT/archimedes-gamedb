@@ -21,7 +21,17 @@
         "crc32": "d7bfde95",
         "sha1": "3a96bdc6a341ebfd09ac837f93e3917e655a17aa",
         "source": "TOSEC",
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Cataclysm (demo-playable) (1991)(The Fourth Dimension)(GB) & James Pond 2 - Robocod (demo-playable) (199x)(Eclipse)(GB)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +42,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game-demo",
+  "tags": [
+    "compilation"
+  ]
 }

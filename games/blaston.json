@@ -63,7 +63,18 @@
         "crc32": "ca6d4e06",
         "sha1": "fac982710fda89ece3292fb2dbe8d7604a0004f4",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Blaston (1991)(Eterna)(FR)(en)[F1064001]",
+          "No-Intro": "Blaston (France) (En) (F1064001)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -95,5 +106,6 @@
       "id": 79860,
       "title": "Blaston"
     }
-  }
+  },
+  "category": "game"
 }

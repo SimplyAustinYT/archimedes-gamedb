@@ -21,7 +21,16 @@
         "sha1": "ef523fbb3b078f78e43860d139866817aee1877e",
         "source": "MAME",
         "mame": "yaig",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "YAIG (yaig)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -43,5 +52,6 @@
     ],
     "mame_works": "yes"
   },
-  "year": 1989
+  "year": 1989,
+  "category": "game"
 }

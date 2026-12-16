@@ -1,0 +1,66 @@
+{
+  "id": "eff1-professional-typography-1997",
+  "title": "EFF1 Professional Typography 1997",
+  "category": "data",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "EFF1 Professional Typography 1997 (UK).cue",
+        "format": "cue",
+        "size": 104,
+        "crc32": "945b9ecd",
+        "sha1": "d191d6e8bfee1c1d75d05cdabfd7ee60ec210666",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "EFF1 Professional Typography 1997 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "EFF1 Professional Typography 1997 (UK).bin",
+        "format": "bin",
+        "size": 73060176,
+        "crc32": "abbd503e",
+        "sha1": "dadb4b8cdab75ba2e70750ae06eef5128071e569",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "EFF1 Professional Typography 1997 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

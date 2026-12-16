@@ -1,6 +1,6 @@
 {
   "id": "sensible-soccer",
-  "title": "Sensible Soccer",
+  "title": "Sensible Soccer: European Champions: 92/93 Edition",
   "year": 1993,
   "publisher": "Renegade",
   "input": {
@@ -45,7 +45,16 @@
         "sha1": "892e93b7bfeb7790c8a24cabd3585fc564faa6b2",
         "source": "MAME",
         "mame": "sensoccr",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Sensible Soccer (v1.1) (sensoccr)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Sensible Soccer (v1.1): Sensible Soccer (1993)(Renegade)(Disk 2 of 2).adf",
@@ -55,7 +64,16 @@
         "sha1": "57e87e43c0f0e7a139ddca2ec2152dd0af46bebb",
         "source": "MAME",
         "mame": "sensoccr",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Sensible Soccer (v1.1) (sensoccr)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Sensible Soccer (United Kingdom) (v1.1) (Disk 1).jfd",
@@ -64,7 +82,18 @@
         "crc32": "f26ba90b",
         "sha1": "53bac5fd2b940a399fbf163363a2920c3cd225e2",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Sensible Soccer v1.1 (1993)(Renegade)(GB)(Disk 1 of 2)[F1032601]",
+          "No-Intro": "Sensible Soccer (United Kingdom) (v1.1) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Sensible Soccer (United Kingdom) (v1.1) (Disk 2).jfd",
@@ -73,7 +102,18 @@
         "crc32": "7bd3e9e7",
         "sha1": "493b0ba31b1ebcc0f9e807297eb54eb23bce5fca",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Sensible Soccer v1.1 (1993)(Renegade)(GB)(Disk 2 of 2)[F1032602]",
+          "No-Intro": "Sensible Soccer (United Kingdom) (v1.1) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -106,5 +146,9 @@
       "id": 80415,
       "title": "Sensible Soccer: European Champions: 92/93 Edition"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Sensible Soccer"
+  ]
 }

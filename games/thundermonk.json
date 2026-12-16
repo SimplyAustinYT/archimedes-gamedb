@@ -20,7 +20,18 @@
         "crc32": "edffa4b6",
         "sha1": "c5823d2bd0d6164902fb1ef4c0176e0bd419bbdb",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Thundermonk (1989)(Minerva)[F1036701]",
+          "No-Intro": "Thundermonk (Europe) (F1036701)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -50,5 +61,6 @@
   "year": 1989,
   "requires": {
     "riscos": "2"
-  }
+  },
+  "category": "game"
 }

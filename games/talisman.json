@@ -51,7 +51,20 @@
         "sha1": "3459adef724e2cd6f3681050a9ce47394231b4f9",
         "source": "MAME",
         "mame": "talisman",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Talisman (1989)(Minerva)",
+          "MAME": "Talisman (talisman)",
+          "No-Intro": "Talisman (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Talisman (alt): talisman (1989)(minerva)[a].adf",
@@ -61,7 +74,21 @@
         "sha1": "d6fc041f97f15bbe4b266de595b7bb0204b87ee6",
         "source": "MAME",
         "mame": "talismana",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Talisman (1989)(Minerva)[a]",
+          "MAME": "Talisman (alt) (talismana)",
+          "No-Intro": "Talisman (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Talisman (United Kingdom).jfd",
@@ -70,7 +97,18 @@
         "crc32": "2565a8f9",
         "sha1": "f11baba32d2062b88fbedc2e108288f6f5d3b680",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Talisman (1989)(Minerva)(GB)[F1036201]",
+          "No-Intro": "Talisman (United Kingdom) (F1036201)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -106,5 +144,6 @@
     }
   },
   "publisher": "Minerva",
-  "year": 1989
+  "year": 1989,
+  "category": "game"
 }

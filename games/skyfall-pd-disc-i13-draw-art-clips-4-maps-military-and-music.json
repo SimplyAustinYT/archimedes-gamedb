@@ -1,0 +1,67 @@
+{
+  "id": "skyfall-pd-disc-i13-draw-art-clips-4-maps-military-and-music",
+  "title": "Skyfall PD Disc I13: Draw Art Clips 4: Maps-Military & Musical Fonts",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "Skyfall Archimedes Public Domain",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall PD Disc I13 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 4 - Maps-Military & Musical Fonts].scp",
+        "format": "scp",
+        "size": 70421308,
+        "crc32": "48654eb3",
+        "sha1": "d7f7c1173286d8d5666d5a481d3bbf28be436b35",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc I13 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 4 - Maps-Military & Musical Fonts]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      },
+      {
+        "name": "Skyfall PD Disc I13 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 4 - Maps-Military & Musical Fonts].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "37b07bf7",
+        "sha1": "b90c269b03d228b5a1229afb1c4d0e362395e9ae",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Skyfall PD Disc I13 (19xx)(Skyfall Archimedes Public Domain)(GB)(PD)[Draw Art Clips 4 - Maps-Military & Musical Fonts]"
+        },
+        "flags": [
+          "good",
+          "public-domain"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -22,7 +22,13 @@
         "crc32": "e307b05b",
         "sha1": "9e2148edbd345d5f18855752415370b40ac34e13",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -35,5 +41,6 @@
   ],
   "status": "unverified",
   "year": 1998,
-  "publisher": "RCI"
+  "publisher": "RCI",
+  "category": "game-demo"
 }

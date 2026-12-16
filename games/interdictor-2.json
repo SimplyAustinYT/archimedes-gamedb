@@ -1,6 +1,6 @@
 {
   "id": "interdictor-2",
-  "title": "Interdictor 2",
+  "title": "Interdictor: Mission 2",
   "year": 1989,
   "publisher": "Clares Microsupplies",
   "input": {
@@ -156,7 +156,20 @@
         "sha1": "0be4c7d47da5634b68fda1408daa2c9cfd227e2b",
         "source": "MAME",
         "mame": "interdc2",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Interdictor 2 (1989)(Microsupplies)",
+          "MAME": "Interdictor 2 (interdc2)",
+          "No-Intro": "Interdictor 2 (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -194,6 +207,7 @@
     }
   },
   "aliases": [
-    "Interdictor: Mission 2"
-  ]
+    "Interdictor 2"
+  ],
+  "category": "game"
 }

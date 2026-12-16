@@ -126,7 +126,16 @@
         "sha1": "111018275cc5b50cdccc00345ec9a2bba305bdc4",
         "source": "MAME",
         "mame": "flsimtkit",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flight Sim Toolkit (flsimtkit)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flight Sim Toolkit: Flight Sim Toolkit (1991)(Simis)(Disk 2 of 3).adf",
@@ -136,7 +145,16 @@
         "sha1": "90b6bb9a7307422eba78558244037aea59ed57a4",
         "source": "MAME",
         "mame": "flsimtkit",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flight Sim Toolkit (flsimtkit)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flight Sim Toolkit: Flight Sim Toolkit (1991)(Simis)(Disk 3 of 3).adf",
@@ -146,7 +164,16 @@
         "sha1": "45529122178ad14949e35edd445afeae6a7bfc3c",
         "source": "MAME",
         "mame": "flsimtkit",
-        "disc": 3
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Flight Sim Toolkit (flsimtkit)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Flight Sim Toolkit - Examples.adf",
@@ -155,7 +182,12 @@
         "crc32": "1d5f259f",
         "sha1": "cd46d5e6a36248848eb3c1d8c59a4f8720dc8f78",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Flight Sim Toolkit - Tools.adf",
@@ -164,7 +196,12 @@
         "crc32": "c76ecd36",
         "sha1": "8dee70824037e26cba10c796def4af758ee058c7",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -203,5 +240,9 @@
     }
   },
   "year": 1991,
-  "publisher": "Simis"
+  "publisher": "Simis",
+  "category": "application",
+  "tags": [
+    "game-maker"
+  ]
 }

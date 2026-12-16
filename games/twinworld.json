@@ -1,6 +1,6 @@
 {
   "id": "twinworld",
-  "title": "Twinworld",
+  "title": "Twin World",
   "year": 1990,
   "publisher": "Ubi Soft",
   "input": {
@@ -75,7 +75,20 @@
         "sha1": "088b9ad03376520821e446a1be89525b502bb025",
         "source": "MAME",
         "mame": "twinwrld",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Twinworld (1991)(Ubisoft)",
+          "MAME": "Twin World (twinwrld)",
+          "No-Intro": "Twinworld (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Twin World (alt): twinworld.adf",
@@ -85,7 +98,17 @@
         "sha1": "81b15c81efca791e6791417b1b4760b60eda17fc",
         "source": "MAME",
         "mame": "twinwrlda",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Twin World (alt) (twinwrlda)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -114,5 +137,9 @@
       "id": 80496,
       "title": "Twin World"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Twinworld"
+  ]
 }

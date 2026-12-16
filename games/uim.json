@@ -1,6 +1,6 @@
 {
   "id": "uim",
-  "title": "UIM",
+  "title": "U.I.M.",
   "year": 1989,
   "publisher": "4th Dimension",
   "input": {
@@ -59,7 +59,12 @@
         "crc32": "4db841a2",
         "sha1": "14c3785b3bc3f7e2d4a81e92ff06e11656e6b76c",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -91,5 +96,9 @@
       "id": 420621,
       "title": "U.I.M."
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "UIM"
+  ]
 }

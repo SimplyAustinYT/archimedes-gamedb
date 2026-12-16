@@ -23,7 +23,12 @@
         "crc32": "cdedc336",
         "sha1": "074d3fef8776c8266bc0449e651a4796ed5ed8c9",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Holed Out 2 - Extra Courses Vol 1 (1989)(The Fourth Dimension).adf",
@@ -32,7 +37,12 @@
         "crc32": "ccc0a147",
         "sha1": "2ec2619dd2c9eccd5a469c271e2feefe8a3f0376",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -51,5 +61,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

@@ -22,7 +22,13 @@
         "crc32": "bb0155b0",
         "sha1": "5a2738bc1226502cd83e610cf9e55911a48e0920",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,5 +40,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Powerslave"
+  "publisher": "Powerslave",
+  "category": "game-demo"
 }

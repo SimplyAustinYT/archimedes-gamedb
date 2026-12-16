@@ -21,7 +21,12 @@
         "size": 214162,
         "crc32": "4533d992",
         "sha1": "4337fcc12b5cc2d984430c46071148bb97bd673e",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +38,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Rich Talbot-Watkins & Matthew Godbolt"
+  "publisher": "Rich Talbot-Watkins & Matthew Godbolt",
+  "category": "game"
 }

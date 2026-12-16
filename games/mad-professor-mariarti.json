@@ -49,7 +49,20 @@
         "sha1": "0c78593f587476f68e2d7b5742b88a340412ca8b",
         "source": "MAME",
         "mame": "mariarti",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Mad Professor Mariarti (1990)(Krisalis)",
+          "MAME": "Mad Professor Mariarti (mariarti)",
+          "No-Intro": "Mad Professor Mariarti (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Mad Professor Mariarti (alt): mad professor mariarti (1990)(krisalis)[a].adf",
@@ -59,7 +72,21 @@
         "sha1": "e64f832705c6923edcec7e85df4cceafe30b817e",
         "source": "MAME",
         "mame": "mariartia",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Mad Professor Mariarti (1990)(Krisalis)[a]",
+          "MAME": "Mad Professor Mariarti (alt) (mariartia)",
+          "No-Intro": "Mad Professor Mariarti (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Mad Professor Mariarti (alt 2): mad professor mariarti (1990)(krisalis)[a2].adf",
@@ -69,7 +96,21 @@
         "sha1": "75648b234d04c5d71dc85f581bbdbe6b1de4813e",
         "source": "MAME",
         "mame": "mariartib",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Mad Professor Mariarti (1990)(Krisalis)[a2]",
+          "MAME": "Mad Professor Mariarti (alt 2) (mariartib)",
+          "No-Intro": "Mad Professor Mariarti (Europe) (Alt 2)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Mad Professor Mariarti (United Kingdom).jfd",
@@ -78,7 +119,18 @@
         "crc32": "62acc647",
         "sha1": "9831743e6bb1e1929c01ede7ef54f1a18405a98e",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Mad Professor Mariarti (1990)(Krisalis Software)(GB)[F1023301]",
+          "No-Intro": "Mad Professor Mariarti (United Kingdom) (F1023501)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -125,5 +177,6 @@
       "id": 80040,
       "title": "Mad Professor Mariarti"
     }
-  }
+  },
+  "category": "game"
 }

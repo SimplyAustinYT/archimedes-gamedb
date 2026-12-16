@@ -44,7 +44,20 @@
         "sha1": "a2336f6cce10384268efd362fce64e8acce5f50f",
         "source": "MAME",
         "mame": "ixion",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Ixion (1992)(Software 42)(Disk 1 of 2)",
+          "MAME": "Ixion (ixion)",
+          "No-Intro": "Ixion (Europe) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Ixion: ixion (1992)(software 42)(disk 2 of 2).adf",
@@ -54,7 +67,20 @@
         "sha1": "5fec9daf4499e5161306be9f66c0795aaa0f75cb",
         "source": "MAME",
         "mame": "ixion",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Ixion (1992)(Software 42)(Disk 2 of 2)",
+          "MAME": "Ixion (ixion)",
+          "No-Intro": "Ixion (Europe) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Ixion (United Kingdom) (Disk 1).jfd",
@@ -63,7 +89,16 @@
         "crc32": "a10f643a",
         "sha1": "1ec824040fc34aed14ff9c3501fbc186841baced",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "Ixion (United Kingdom) (Disk 1)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Ixion (United Kingdom) (Disk 2).jfd",
@@ -72,7 +107,16 @@
         "crc32": "dd75e7a7",
         "sha1": "ed2f92fa6d95474df9b75c45374238ec02e21436",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "No-Intro"
+        ],
+        "listed_as": {
+          "No-Intro": "Ixion (United Kingdom) (Disk 2)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Ixion (2004)(Imparo)(FW).adf",
@@ -81,7 +125,17 @@
         "crc32": "37fb990a",
         "sha1": "2f4dfac0a2aa4547547c96ce0f0a51a8fea5f090",
         "source": "TOSEC",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Ixion (2004)(Imparo)(FW)"
+        },
+        "flags": [
+          "freeware",
+          "good"
+        ]
       }
     ]
   },
@@ -118,5 +172,6 @@
       "id": 80029,
       "title": "Ixion"
     }
-  }
+  },
+  "category": "game"
 }

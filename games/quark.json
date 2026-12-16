@@ -21,7 +21,19 @@
         "sha1": "8d9d51cd5283858b968358fc7d9eb6b6f87904ec",
         "source": "No-Intro",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Quark (demo-playable) (1993)(Oregan Software Developments)(GB)",
+          "No-Intro": "Quark (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -51,5 +63,6 @@
   "year": 1993,
   "requires": {
     "riscos": "2+"
-  }
+  },
+  "category": "game"
 }

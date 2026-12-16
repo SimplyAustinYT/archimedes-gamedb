@@ -22,7 +22,12 @@
         "size": 10795,
         "crc32": "82430d06",
         "sha1": "5dbe0703637fbe28285de472b7b9404a5b41d4db",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Reversi (FR) 1.20 (1989)(Alex Hopkins).zip",
@@ -30,7 +35,12 @@
         "size": 9576,
         "crc32": "078b1113",
         "sha1": "9460994ff57ba6d04b728c31afc0621fe76a9de5",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -49,5 +59,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

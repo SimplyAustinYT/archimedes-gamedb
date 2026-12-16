@@ -18,7 +18,20 @@
         "source": "MAME",
         "mame": "mastrbrk",
         "disc": 1,
-        "status": "baddump"
+        "status": "baddump",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Master Break (19xx)(Superior Software)",
+          "MAME": "Master Break (mastrbrk)",
+          "No-Intro": "Master Break (Europe)"
+        },
+        "flags": [
+          "bad"
+        ]
       }
     ]
   },
@@ -63,5 +76,6 @@
       "mastrbrk"
     ],
     "mame_works": "no"
-  }
+  },
+  "category": "game"
 }

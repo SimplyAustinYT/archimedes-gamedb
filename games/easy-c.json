@@ -1,0 +1,55 @@
+{
+  "id": "easy-c",
+  "title": "Easy C",
+  "category": "application",
+  "tags": [
+    "programming"
+  ],
+  "year": 1993,
+  "publisher": "RISC Developments",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Easy C: EasyC(1993)(RISC Development).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d67beb3d",
+        "sha1": "fee528214ab968380fb355e5d62a07bece2d3865",
+        "source": "MAME",
+        "mame": "easyc",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Easy C (easyc)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "easyc"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "archimedes-operating-system",
+  "title": "Archimedes Operating System",
+  "category": "educational",
+  "year": 1989,
+  "publisher": "Dabhand Computing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Archimedes Operating System: Archimedes Operating System(Dabhand).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8ce3f29e",
+        "sha1": "019f4834d11afe2cbcdc1d59358a456236732bb4",
+        "source": "MAME",
+        "mame": "arcopsys",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Archimedes Operating System (arcopsys)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "arcopsys"
+    ]
+  }
+}

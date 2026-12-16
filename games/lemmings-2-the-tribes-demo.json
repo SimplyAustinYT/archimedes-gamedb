@@ -33,7 +33,13 @@
         "crc32": "3723a0d1",
         "sha1": "6e4f07c3dbcc5350c02fc03e72cdfe20b081c32f",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -53,5 +59,6 @@
   "publisher": "Krisalis",
   "requires": {
     "ram_kb": 2048
-  }
+  },
+  "category": "game-demo"
 }

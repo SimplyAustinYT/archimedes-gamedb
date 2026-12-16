@@ -22,7 +22,13 @@
         "crc32": "d60c6969",
         "sha1": "22dcf636cb4ed0ebaea6b76049650ca942cd4fe5",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -37,5 +43,6 @@
   "publisher": "David Spence",
   "aliases": [
     "DavidFame3 Demo"
-  ]
+  ],
+  "category": "game-demo"
 }

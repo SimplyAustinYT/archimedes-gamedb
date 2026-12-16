@@ -56,7 +56,19 @@
         "sha1": "eba52f1fc19bce85542fc23b00334b2394035b72",
         "source": "No-Intro",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Wavelength (demo-playable) (1995)(GamesWare)(GB)",
+          "No-Intro": "Wavelength (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       },
       {
         "name": "Wavelength Demo (FR) 1.01 (1995)(GamesWare).zip",
@@ -64,7 +76,12 @@
         "size": 688659,
         "crc32": "1cf55940",
         "sha1": "8215e95753ac4f09c82df0026d5911f3da124540",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -87,5 +104,6 @@
   },
   "requires": {
     "riscos": "3"
-  }
+  },
+  "category": "game-demo"
 }

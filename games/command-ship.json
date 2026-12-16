@@ -20,7 +20,18 @@
         "crc32": "8c5c1a29",
         "sha1": "549836ed1ae4391b285b639adefdccdcd38df881",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Command Ship v1.01 (1995)(TBA Software)(GB)[F1008801]",
+          "No-Intro": "Command Ship (United Kingdom) (v1.01)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -49,5 +60,6 @@
   "year": 1995,
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

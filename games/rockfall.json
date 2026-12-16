@@ -43,7 +43,18 @@
         "crc32": "764566a0",
         "sha1": "ab1f903b209458bc2d8a74965d87a7bf599c043b",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Rockfall (1991)(Eterna)(FR)(en)[F1031501]",
+          "No-Intro": "Rockfall (France) (En) (F1031501)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -75,5 +86,6 @@
       "id": 80410,
       "title": "Rockfall"
     }
-  }
+  },
+  "category": "game"
 }

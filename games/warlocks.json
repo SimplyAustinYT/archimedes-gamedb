@@ -23,7 +23,21 @@
         "mame": "warlocks",
         "disc": 1,
         "status": "baddump",
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Warlocks (demo) (1993)(Network XXIII)[b]",
+          "MAME": "Warlocks (demo) (warlocks)",
+          "No-Intro": "Warlocks (Europe) (Demo) [b]"
+        },
+        "flags": [
+          "bad",
+          "demo"
+        ]
       },
       {
         "name": "Warlocks (United Kingdom) (Demo).adf",
@@ -33,7 +47,19 @@
         "sha1": "1ac0a6def320f0c391c581a5e8c559c4392d0cc7",
         "source": "No-Intro",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Warlocks (demo-playable) (1993)(Network XIII)(GB)",
+          "No-Intro": "Warlocks (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       },
       {
         "name": "Warlocks (1993)(Network 23)(Disk 1 of 2).adf",
@@ -42,7 +68,12 @@
         "crc32": "51399854",
         "sha1": "fe0820a7a234c1448c3e49d6b77697333e8ebe0c",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Warlocks (1993)(Network 23)(Disk 2 of 2).adf",
@@ -51,7 +82,12 @@
         "crc32": "71ed392f",
         "sha1": "7187a4c876dda25bce244e18f9a8f35a5549c200",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -86,5 +122,6 @@
     }
   },
   "publisher": "Network 23",
-  "year": 1993
+  "year": 1993,
+  "category": "game"
 }

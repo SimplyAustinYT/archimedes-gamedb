@@ -1,0 +1,49 @@
+{
+  "id": "demos-07-wocki",
+  "title": "Demos 07 (Wocki)",
+  "category": "demo",
+  "tags": [
+    "compilation",
+    "public-domain"
+  ],
+  "publisher": "Wocki",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Demos 07 (19xx)(Wocki)[0 Borders, ArcAngels, Tower of Babel, BouncyNut, FantDemo, TechTech].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8ffd9092",
+        "sha1": "f52a7494d60927a45b8c7a7e9c11f4009b9dbb0c",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Demos 07 (19xx)(Wocki)[0 Borders, ArcAngels, Tower of Babel, BouncyNut, FantDemo, TechTech]"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo: it plays by itself. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

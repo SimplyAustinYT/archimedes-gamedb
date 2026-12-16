@@ -19,7 +19,12 @@
         "size": 59392,
         "crc32": "25223ff2",
         "sha1": "16cc0fd3448c43fa8624e3aed61cd19beefc5ece",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -31,5 +36,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "The Manic Hacker"
+  "publisher": "The Manic Hacker",
+  "category": "game"
 }

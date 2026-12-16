@@ -22,7 +22,13 @@
         "crc32": "7c76dbc6",
         "sha1": "cf0e344bd8b167c6cfd723dee13dc32a06284dd6",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -34,5 +40,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "RCI"
+  "publisher": "RCI",
+  "category": "game-demo"
 }

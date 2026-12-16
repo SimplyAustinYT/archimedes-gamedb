@@ -1,0 +1,109 @@
+{
+  "id": "acorn-education-products-and-services-catalogue-spring-1996",
+  "title": "Acorn Education: Products & Services Catalogue Spring 1996",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "year": 1996,
+  "publisher": "IDG Media",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Education - Products & Services Catalogue Spring 1996 (1996)(IDG Media)(GB)[Acorn User].cue",
+        "format": "cue",
+        "size": 182,
+        "crc32": "0a1de17e",
+        "sha1": "364fc1e1d735c78b6462adbc25bdd6bb7ace2acb",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Education - Products & Services Catalogue Spring 1996 (1996)(IDG Media)(GB)[Acorn User]"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Education - Products & Services Catalogue Spring 1996 (1996)(IDG Media)(GB)[Acorn User].iso",
+        "format": "iso",
+        "size": 638607360,
+        "crc32": "f3fc5370",
+        "sha1": "89b0d67c56dfa656dbeee597424b48bd302e686d",
+        "source": "TOSEC",
+        "cdrom": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Education - Products & Services Catalogue Spring 1996 (1996)(IDG Media)(GB)[Acorn User]"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Education - Products & Services Catalogue Spring 1996 (UK).cue",
+        "format": "cue",
+        "size": 130,
+        "crc32": "059f1d72",
+        "sha1": "f7a6082bdfae0d0c03d5883296e1e659694b92d9",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Education - Products & Services Catalogue Spring 1996 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Education - Products & Services Catalogue Spring 1996 (UK).bin",
+        "format": "bin",
+        "size": 733400640,
+        "crc32": "b829c683",
+        "sha1": "c08a1dab3fb1a7ccb507ff3aa4a7ca7ece141bca",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn Education - Products & Services Catalogue Spring 1996 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

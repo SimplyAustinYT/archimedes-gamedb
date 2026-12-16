@@ -45,7 +45,16 @@
         "sha1": "24db6ffb82e8e82262fe99ef55774a692569a8c8",
         "source": "MAME",
         "mame": "small",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Small (small)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Small (1993)(Virgo)(RISC PC).adf",
@@ -54,7 +63,12 @@
         "crc32": "720af0dc",
         "sha1": "6ed35d633d056343e6ed083a0ba0598bb9930f85",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -87,5 +101,6 @@
       "id": 81140,
       "title": "Small"
     }
-  }
+  },
+  "category": "game"
 }

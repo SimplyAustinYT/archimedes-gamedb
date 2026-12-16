@@ -1,6 +1,6 @@
 {
   "id": "fire-and-ice",
-  "title": "Fire and Ice",
+  "title": "Fire & Ice: The Daring Adventures of Cool Coyote",
   "year": 1995,
   "publisher": "Renegade",
   "input": {
@@ -45,7 +45,16 @@
         "sha1": "0f69d13ba2072f9e3a826ce4efa3b8fa6f77f0b6",
         "source": "MAME",
         "mame": "fireice",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Fire & Ice (fireice)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Fire & Ice: Fire & Ice (1995)(Warner Interactive Entertainmenr)(Disk 2 of 2).adf",
@@ -55,7 +64,16 @@
         "sha1": "b0e24dbde4be0fb9df9d07f6e3f1072d126dd065",
         "source": "MAME",
         "mame": "fireice",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Fire & Ice (fireice)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Fire & Ice (United Kingdom) (Disk 1).jfd",
@@ -64,7 +82,18 @@
         "crc32": "5bfec338",
         "sha1": "8463452f4ee4e867762aca425c58eaf6127befa3",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Fire & Ice (1995)(Warner Interactive Entertainment)(Disc 1 of 2)[F1015401]",
+          "No-Intro": "Fire & Ice (Europe) (Disk 1) (F1015401)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Fire & Ice (United Kingdom) (Disk 2).jfd",
@@ -73,7 +102,18 @@
         "crc32": "70121bd9",
         "sha1": "0838b3ea28fde1d2ec44971b4a64d8c65589b5ff",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Fire & Ice (1995)(Warner Interactive Entertainment)(Disc 2 of 2)[F1015402]",
+          "No-Intro": "Fire & Ice (Europe) (Disk 2) (F1015402)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Fire & Ice (1995)(Renegade)(Disk 1 of 2).adf",
@@ -82,7 +122,12 @@
         "crc32": "d601898b",
         "sha1": "2e1cb15cde588e22f50518b6ffa47a8df89b14c0",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Fire & Ice (1995)(Renegade)(Disk 2 of 2).adf",
@@ -91,7 +136,12 @@
         "crc32": "731dfbe6",
         "sha1": "16f3935be9a966b7a6da6dafc5f666fa5000bead",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -134,7 +184,8 @@
     }
   },
   "aliases": [
-    "Fire & Ice: The Daring Adventures of Cool Coyote",
-    "Fire & Ice"
-  ]
+    "Fire & Ice",
+    "Fire and Ice"
+  ],
+  "category": "game"
 }

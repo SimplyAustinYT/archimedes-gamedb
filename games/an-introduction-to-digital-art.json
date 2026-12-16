@@ -1,0 +1,66 @@
+{
+  "id": "an-introduction-to-digital-art",
+  "title": "An Introduction to Digital Art",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "An Introduction to Digital Art (UK).cue",
+        "format": "cue",
+        "size": 116,
+        "crc32": "3806f7bb",
+        "sha1": "5e6b927f0e44a851784970283b70d8b2bf73726c",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "An Introduction to Digital Art (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "An Introduction to Digital Art (UK).bin",
+        "format": "bin",
+        "size": 414097824,
+        "crc32": "7b605f35",
+        "sha1": "a8af5b0a61f4830eba817a81cfaaafd8a369156e",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "An Introduction to Digital Art (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

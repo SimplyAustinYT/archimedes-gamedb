@@ -47,7 +47,20 @@
         "source": "MAME",
         "mame": "fervour",
         "disc": 1,
-        "status": "baddump"
+        "status": "baddump",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Fervour (19xx)(-)[b]",
+          "MAME": "Fervour (fervour)",
+          "No-Intro": "Fervour (Europe) [b]"
+        },
+        "flags": [
+          "bad"
+        ]
       }
     ]
   },
@@ -76,5 +89,6 @@
       "id": 114241,
       "title": "Fervour"
     }
-  }
+  },
+  "category": "game"
 }

@@ -19,7 +19,20 @@
         "sha1": "38c61cec58c91843ef1ac91f12c93c52eda57a40",
         "source": "MAME",
         "mame": "blackhrt",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Castle Black Heart (1991)(Watson, James)",
+          "MAME": "Castle Black Heart (blackhrt)",
+          "No-Intro": "Castle Black Heart (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -88,5 +101,6 @@
       "id": 127422,
       "title": "Castle Black Heart"
     }
-  }
+  },
+  "category": "game"
 }

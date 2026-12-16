@@ -76,7 +76,7 @@ def main():
         "format": "archimedes-game-db",
         "version": 1,
         "release": release,
-        "description": "Acorn Archimedes games: how to recognise them, their original controls, "
+        "description": "Acorn Archimedes software (games first, also demos, applications, educational titles, magazine and system discs): how to recognise them, what they are, their original controls, "
                        "a suggested game-controller layout and how to start them.",
         "notice": "Controls settings only, provided as is without warranty; use at your own risk.",
         "licence": "CC0-1.0",

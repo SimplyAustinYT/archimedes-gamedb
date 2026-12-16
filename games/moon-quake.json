@@ -1,8 +1,8 @@
 {
   "id": "moon-quake",
-  "title": "Moon Quake",
+  "title": "Moonquake",
   "aliases": [
-    "Moonquake"
+    "Moon Quake"
   ],
   "year": 1992,
   "publisher": "Paul Taylor (Archimedes World)",
@@ -78,7 +78,21 @@
         "sha1": "2a96d10af75b315a362145cf9c8d4f6404aa8f07",
         "source": "MAME",
         "mame": "moonquak",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Moon Quake (1992)(Taylor, Paul)[h]",
+          "MAME": "Moon Quake (moonquak)",
+          "No-Intro": "Moon Quake (Europe)"
+        },
+        "flags": [
+          "good",
+          "hacked"
+        ]
       }
     ]
   },
@@ -107,5 +121,6 @@
       "id": 127426,
       "title": "Moonquake"
     }
-  }
+  },
+  "category": "game"
 }

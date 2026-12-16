@@ -1,0 +1,63 @@
+{
+  "id": "pen-down",
+  "title": "Pen Down",
+  "category": "application",
+  "year": 1992,
+  "publisher": "Logotron",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Pen Down (Europe) (v1.72).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7fb203fe",
+        "sha1": "51ac647d3934482f8a6aaf72819eba96b2d72bc4",
+        "source": "No-Intro",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Pen Down v1.72 (1992)(Logotron)",
+          "MAME": "Pen Down (pendown)",
+          "No-Intro": "Pen Down (Europe) (v1.72)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "No-Intro Acorn Archimedes and RISC OS lists (2022-2023): disc image checksums",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "pendown"
+    ]
+  }
+}

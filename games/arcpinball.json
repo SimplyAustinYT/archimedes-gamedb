@@ -21,7 +21,16 @@
         "sha1": "6a990abfaf0d06f9e41023cbd7d8d43d9ae2dff8",
         "source": "MAME",
         "mame": "arcpinball",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "ArcPinball (arcpinball)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "ArcPinball (1990)(Shibumi Software).adf",
@@ -30,7 +39,12 @@
         "crc32": "e63ee644",
         "sha1": "978b1d25506331a1d2e43fc879cc651d34a3ec8f",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -65,5 +79,6 @@
     }
   },
   "publisher": "Shibumi Software",
-  "year": 1990
+  "year": 1990,
+  "category": "game"
 }

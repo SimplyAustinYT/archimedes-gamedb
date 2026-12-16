@@ -1,6 +1,6 @@
 {
   "id": "enthar-7",
-  "title": "Enthar 7",
+  "title": "Enthar Seven",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -19,7 +19,16 @@
         "size": 819200,
         "crc32": "701c8e07",
         "sha1": "621abffd8aad89c79cfaf57ee65a8ee5de2a2e98",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Enthar Seven (enthar7)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -31,5 +40,9 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Robico"
+  "publisher": "Robico",
+  "category": "game",
+  "aliases": [
+    "Enthar 7"
+  ]
 }

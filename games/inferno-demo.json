@@ -20,7 +20,13 @@
         "crc32": "3131314c",
         "sha1": "692fec476c51412902146b7692faaf950eb5343d",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       },
       {
         "name": "Inferno Demo (FR) ()(Paradise).zip",
@@ -28,7 +34,12 @@
         "size": 479943,
         "crc32": "5c50148a",
         "sha1": "ee2923d88661ccc6546db8be091c64a72505964f",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -44,5 +55,6 @@
     }
   ],
   "status": "unverified",
-  "publisher": "Paradise"
+  "publisher": "Paradise",
+  "category": "game-demo"
 }

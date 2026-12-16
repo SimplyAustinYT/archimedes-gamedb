@@ -1,0 +1,44 @@
+{
+  "id": "blank-800k-disc",
+  "title": "Blank 800K Disc",
+  "category": "blank",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Blank 800K Disc (19xx)(-).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3ae36529",
+        "sha1": "146790bdbe8ebb6bb619ceba524ff2264d214bf8",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Blank 800K Disc (19xx)(-)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A blank formatted disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "fd-backup",
+  "title": "FD Backup",
+  "category": "utility",
+  "year": 2005,
+  "publisher": "Devereux, Francis",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "FD Backup v2.28 (2005-02-21)(Devereux, Francis).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "788c400c",
+        "sha1": "44c1547c920426bac5f50896fc4a7a9618bc5a63",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "FD Backup v2.28 (2005-02-21)(Devereux, Francis)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A utility program, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

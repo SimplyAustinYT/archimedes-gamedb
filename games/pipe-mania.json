@@ -1,8 +1,9 @@
 {
   "id": "pipe-mania",
-  "title": "Pipe Mania",
+  "title": "Pipe Mania!!",
   "aliases": [
-    "PipeMania"
+    "PipeMania",
+    "Pipe Mania"
   ],
   "year": 1990,
   "publisher": "Empire",
@@ -76,7 +77,20 @@
         "sha1": "a2c189d4c336f1114a5161a6b37b3452ac16c429",
         "source": "MAME",
         "mame": "pipmania",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Pipe Mania (1988)(Entertainment International)",
+          "MAME": "Pipe Mania (pipmania)",
+          "No-Intro": "Pipe Mania (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Pipe Mania (United Kingdom).jfd",
@@ -85,7 +99,18 @@
         "crc32": "8ae71a11",
         "sha1": "1f6ac34a030aeb956d9517cbad3e34602d145596",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Pipe Mania (1989)(Krisalis Software)(GB)[F1028101]",
+          "No-Intro": "Pipe Mania (United Kingdom) (F1028101)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -114,5 +139,6 @@
       "id": 80094,
       "title": "Pipe Mania!!"
     }
-  }
+  },
+  "category": "game"
 }

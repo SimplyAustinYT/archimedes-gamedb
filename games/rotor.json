@@ -21,7 +21,16 @@
         "sha1": "06122f33f5e3891020fd635803cf3c66159b9630",
         "source": "MAME",
         "mame": "rotor",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Rotor (rotor)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Rotor (Risc OS 3 patched): Rotor_ROS3 (Arcana).ADF",
@@ -31,7 +40,16 @@
         "sha1": "70c6bfaac3558438319bba62e45104a6f4a50382",
         "source": "MAME",
         "mame": "rotoros3",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Rotor (Risc OS 3 patched) (rotoros3)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -59,5 +77,6 @@
     }
   },
   "publisher": "Arcana",
-  "year": 1989
+  "year": 1989,
+  "category": "game"
 }

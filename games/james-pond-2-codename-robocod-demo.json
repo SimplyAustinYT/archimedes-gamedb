@@ -20,7 +20,13 @@
         "crc32": "e80b0b8e",
         "sha1": "5a17bcb60f3f5652776b0892e6af99054fae5e1c",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +39,6 @@
   ],
   "status": "unverified",
   "year": 1994,
-  "publisher": "Eclispe"
+  "publisher": "Eclispe",
+  "category": "game-demo"
 }

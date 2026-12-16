@@ -44,7 +44,18 @@
         "crc32": "cafd550a",
         "sha1": "3c519c4ebbae60543e45881df36782aacb37c931",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Quest For Gold (1992)(Krisalis Software)(GB)(Disk 1 of 2)[F1029801]",
+          "No-Intro": "Quest for Gold (United Kingdom) (Disk 1) (F1029801)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Quest for Gold (United Kingdom) (Disk 2).jfd",
@@ -53,7 +64,18 @@
         "crc32": "031b44c0",
         "sha1": "bfcd11a5e1bd2e6ad4619a8ddb1ad1c96492a19e",
         "source": "No-Intro",
-        "disc": 2
+        "disc": 2,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Quest For Gold (1992)(Krisalis Software)(GB)(Disk 2 of 2)[F1029802]",
+          "No-Intro": "Quest for Gold (United Kingdom) (Disk 2) (F1029802)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Quest for Gold (1992)(Krisalis)(Disk 1 of 2).adf",
@@ -62,7 +84,12 @@
         "crc32": "db67e746",
         "sha1": "48acc2df4c1e9b3879c680a75ee9dc1750daa483",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Quest for Gold (1992)(Krisalis)(Disk 2 of 2).adf",
@@ -71,7 +98,12 @@
         "crc32": "0b85794e",
         "sha1": "aa9299a0ea57eb905127848eb096d663ce213fae",
         "source": "The Archimedes Archive",
-        "disc": 2
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Quest for Gold (1992)(Krisalis)[HD].adf",
@@ -80,7 +112,12 @@
         "crc32": "94dd6b58",
         "sha1": "2f372fac4f2a42c9ffa8b9be390aba49a88f38a6",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -116,5 +153,6 @@
       "id": 80105,
       "title": "Quest for Gold"
     }
-  }
+  },
+  "category": "game"
 }

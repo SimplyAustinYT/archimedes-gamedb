@@ -22,7 +22,20 @@
         "source": "MAME",
         "mame": "corrupt",
         "disc": 1,
-        "status": "baddump"
+        "status": "baddump",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Corruption (19xx)(-)[b]",
+          "MAME": "Corruption (corrupt)",
+          "No-Intro": "Corruption (Europe) [b]"
+        },
+        "flags": [
+          "bad"
+        ]
       }
     ]
   },
@@ -49,5 +62,6 @@
     }
   },
   "publisher": "Magnetic Scrolls",
-  "year": 1993
+  "year": 1993,
+  "category": "game"
 }

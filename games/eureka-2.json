@@ -1,0 +1,71 @@
+{
+  "id": "eureka-2",
+  "title": "Eureka 2",
+  "category": "application",
+  "year": 1993,
+  "publisher": "Longman Logotron",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Eureka 2: Eureka2 (1993)(Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "31751535",
+        "sha1": "10bc4eae26744308c59215b3c0c7e4ae4916c592",
+        "source": "MAME",
+        "mame": "eureka2",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Eureka 2 (eureka2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Eureka 2: Eureka Examples (Logotron).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "aaf2aa41",
+        "sha1": "eb812be2fcb1ed5c84b7f82ff72eef716cc9a303",
+        "source": "MAME",
+        "mame": "eureka2",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Eureka 2 (eureka2)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "eureka2"
+    ]
+  }
+}

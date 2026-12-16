@@ -24,7 +24,12 @@
         "size": 43014,
         "crc32": "4828a218",
         "sha1": "a85d0f178d63d56e627ba42cde68ebf1dfdbb025",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -39,5 +44,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game"
 }

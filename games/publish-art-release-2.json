@@ -1,0 +1,185 @@
+{
+  "id": "publish-art-release-2",
+  "title": "Publish Art Release 2",
+  "category": "application",
+  "year": 1995,
+  "publisher": "Smart DTP",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Publish Art Release 2: Publish art disc 1(1995)(Smart DTP).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "372eb850",
+        "sha1": "c639189a7208a2aba5cab66ae28d6d077a25ef54",
+        "source": "MAME",
+        "mame": "pubart2",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Publish Art Release 2 (pubart2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Publish Art Release 2: Publish art disc 2(1995)(Smart DTP).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a100ddf6",
+        "sha1": "0c1241adaeef6ba2c6e8505e2aab914e636f4362",
+        "source": "MAME",
+        "mame": "pubart2",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Publish Art Release 2 (pubart2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Publish Art Release 2: Publish art disc 3(1995)(Smart DTP).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "78ef44d8",
+        "sha1": "58254c1da7427da3c3eb088d108d1b499e9aa2b9",
+        "source": "MAME",
+        "mame": "pubart2",
+        "disc": 3,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Publish Art Release 2 (pubart2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Publish Art Release 2: Publish art disc 4(1995)(Smart DTP).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1331f909",
+        "sha1": "a54e6d10c3c92a384a27965c3ccca75a4c0a8618",
+        "source": "MAME",
+        "mame": "pubart2",
+        "disc": 4,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Publish Art Release 2 (pubart2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Publish Art Release 2: Publish art disc 5(1995)(Smart DTP).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "df326856",
+        "sha1": "08e6334698e2c9122634587e8b8601f967e9bde3",
+        "source": "MAME",
+        "mame": "pubart2",
+        "disc": 5,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Publish Art Release 2 (pubart2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Publish Art Release 2: Publish art disc 6(1995)(Smart DTP).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3d74b576",
+        "sha1": "dfd1224558a80a02d2484591c998018f7353bb0a",
+        "source": "MAME",
+        "mame": "pubart2",
+        "disc": 6,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Publish Art Release 2 (pubart2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Publish Art Release 2: Publish art disc 7(1995)(Smart DTP).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3c24311b",
+        "sha1": "21d5f0a0416c2651a0aee3cae2f1968757d1815e",
+        "source": "MAME",
+        "mame": "pubart2",
+        "disc": 7,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Publish Art Release 2 (pubart2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Publish Art Release 2: Publish art disc 8(1995)(Smart DTP).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e4af845e",
+        "sha1": "9dd3e0b961ccdfc5be75c7902e0b64f3c07eda14",
+        "source": "MAME",
+        "mame": "pubart2",
+        "disc": 8,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Publish Art Release 2 (pubart2)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "pubart2"
+    ]
+  }
+}

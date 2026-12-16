@@ -74,7 +74,20 @@
         "sha1": "6c723e1147aa9ad84a88480305c2d04377554ef6",
         "source": "MAME",
         "mame": "alieninv",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Alien Invasion (1994)(Archimedes World)",
+          "MAME": "Alien Invasion (alieninv)",
+          "No-Intro": "Alien Invasion (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Alien Invasion (alt): alien invasion (1994)(archimedes world)[a].adf",
@@ -84,7 +97,21 @@
         "sha1": "a22e24c6e32d8e3e3db19ab5eac33c32dc30e37e",
         "source": "MAME",
         "mame": "alieninva",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Alien Invasion (1994)(Archimedes World)[a]",
+          "MAME": "Alien Invasion (alt) (alieninva)",
+          "No-Intro": "Alien Invasion (Europe) (Alt)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       }
     ]
   },
@@ -114,5 +141,6 @@
       "id": 79727,
       "title": "Alien Invasion"
     }
-  }
+  },
+  "category": "game"
 }

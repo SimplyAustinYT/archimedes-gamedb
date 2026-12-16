@@ -18,7 +18,16 @@
         "size": 819200,
         "crc32": "cccc93ac",
         "sha1": "526310a48a835aa7dd04b21d1ffbb6314ca23a0c",
-        "source": "Maintainer's checked copy"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Moirisc (2023-06)(The Orz)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -29,9 +38,10 @@
       "url": ""
     },
     {
-      "what": "Maintainer's checked copy: disc image checksum taken from the maintainer's own copy, because no published list has this release yet",
-      "url": ""
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "tested"
+  "status": "tested",
+  "category": "demo"
 }

@@ -21,7 +21,17 @@
         "crc32": "6f425bcf",
         "sha1": "834d966f29ee19cafa1159fe11558d482fc7a055",
         "source": "TOSEC",
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Fervour (demo-playable) (1992)(Clares Micro Supplies)(GB) & Nebulus (demo-playable) (1992)(Krisalis)(GB)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +42,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game-demo",
+  "tags": [
+    "compilation"
+  ]
 }

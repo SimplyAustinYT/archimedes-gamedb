@@ -1,0 +1,46 @@
+{
+  "id": "support-disc-issue-1",
+  "title": "Support Disc: Issue 1",
+  "category": "operating-system",
+  "year": 1989,
+  "publisher": "Acorn Computers",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Support Disc - Issue 1 (1989)(Acorn Computers)(GB).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c42fe4d3",
+        "sha1": "b403ff10aba8e08ad1bdd9a681e0bf6872c4b1c9",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Support Disc - Issue 1 (1989)(Acorn Computers)(GB)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A system disc from Acorn or a RISC OS distribution. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "tablemate-designer",
+  "title": "TableMate Designer",
+  "category": "application",
+  "year": 1996,
+  "publisher": "Dalriada Data Technology",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "TableMate Designer: TableMate Designer(1996)(Dalriada).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "79d4d4e7",
+        "sha1": "61cef8b1a8905cb6ff41efd13bc233242aba4e2d",
+        "source": "MAME",
+        "mame": "tblmtdes",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "TableMate Designer (tblmtdes)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "tblmtdes"
+    ]
+  }
+}

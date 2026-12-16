@@ -1,0 +1,55 @@
+{
+  "id": "wimp-programmers-toolkit",
+  "title": "Wimp Programmer's Toolkit",
+  "category": "application",
+  "tags": [
+    "programming"
+  ],
+  "year": 1991,
+  "publisher": "RISC Developments",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Wimp Programmer's Toolkit: Wimp Programmer's Toolkit.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c4a8cbb2",
+        "sha1": "e1d915db2184de85a9d9b8e71ff057bb976064eb",
+        "source": "MAME",
+        "mame": "wimptkit",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Wimp Programmer's Toolkit (wimptkit)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "wimptkit"
+    ]
+  }
+}

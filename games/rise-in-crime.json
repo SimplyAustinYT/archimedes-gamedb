@@ -21,7 +21,16 @@
         "sha1": "0c14a9bbc6f4cdad47d4429ca4b33c55cc68b8fc",
         "source": "MAME",
         "mame": "risecrime",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Rise In Crime (risecrime)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -44,5 +53,6 @@
     "mame_works": "yes"
   },
   "publisher": "Robico",
-  "year": 1988
+  "year": 1988,
+  "category": "game"
 }

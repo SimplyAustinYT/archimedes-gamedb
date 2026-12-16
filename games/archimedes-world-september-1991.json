@@ -1,0 +1,55 @@
+{
+  "id": "archimedes-world-september-1991",
+  "title": "Archimedes World September 1991",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1991,
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Archimedes World September 1991: AW_Sep91.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d4e11ee6",
+        "sha1": "28bb63f3ca87e93854d95d6b4837aab3362609fb",
+        "source": "MAME",
+        "mame": "aw_sep91",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Archimedes World September 1991 (aw_sep91)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "aw_sep91"
+    ]
+  }
+}

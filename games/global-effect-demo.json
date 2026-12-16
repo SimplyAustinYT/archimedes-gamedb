@@ -20,7 +20,13 @@
         "crc32": "33b33a38",
         "sha1": "cac030bba99cb74c41935548feafb5e87655265a",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -33,5 +39,6 @@
   ],
   "status": "unverified",
   "year": 1995,
-  "publisher": "Eclipse"
+  "publisher": "Eclipse",
+  "category": "game-demo"
 }

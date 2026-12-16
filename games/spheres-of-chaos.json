@@ -54,7 +54,19 @@
         "source": "MAME",
         "mame": "spheres",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Spheres of Chaos (1993)(Black, Matt - McLeod, Iain)",
+          "MAME": "Spheres of Chaos (demo) (spheres)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       },
       {
         "name": "Spheres of Chaos: spheres of chaos (1993)(black, matt - mcleod, iain).adf",
@@ -64,7 +76,19 @@
         "sha1": "eadf13055748205061b82fe008e971c7769c999f",
         "source": "MAME",
         "mame": "spheresc",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Spheres of Chaos (1993)(Black, Matt - McLeod, Iain)[a3]",
+          "MAME": "Spheres of Chaos (spheresc)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Spheres of Chaos (demo, alt): spheres of chaos (1992)(black, matt - mcleod, iain)[a].adf",
@@ -75,7 +99,20 @@
         "source": "MAME",
         "mame": "spheresa",
         "disc": 1,
-        "demo": true
+        "demo": true,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Spheres of Chaos (1993)(Black, Matt - McLeod, Iain)[a]",
+          "MAME": "Spheres of Chaos (demo, alt) (spheresa)"
+        },
+        "flags": [
+          "alternate",
+          "demo",
+          "good"
+        ]
       },
       {
         "name": "Spheres of Chaos (United Kingdom).jfd",
@@ -84,7 +121,18 @@
         "crc32": "3fb93200",
         "sha1": "e911a7b6671f1ae3889699f4ffd67d7d380cafa0",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Spheres of Chaos (1992)(Black, Matt)(GB)[F1033901]",
+          "No-Intro": "Spheres of Chaos (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Spheres of Chaos (1993)(Black, Matt - McLeod, Iain)[a2].adf",
@@ -93,7 +141,17 @@
         "crc32": "24683c11",
         "sha1": "afbab8e7d2512c0d8f217f016ed8aabc53342689",
         "source": "TOSEC",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Spheres of Chaos (1993)(Black, Matt - McLeod, Iain)[a2]"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
       },
       {
         "name": "Spheres of Chaos (1992)(Matt Black Software).adf",
@@ -102,7 +160,12 @@
         "crc32": "f07ce538",
         "sha1": "fbed9467e456f9121e145f7fa64e4bfef2e9d7eb",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -137,5 +200,6 @@
       "id": 81122,
       "title": "Spheres of Chaos"
     }
-  }
+  },
+  "category": "game"
 }

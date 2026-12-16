@@ -1,0 +1,67 @@
+{
+  "id": "risc-world-volume-6-issue-6-april-2006",
+  "title": "RISC World: Volume 6 Issue 6 April 2006",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISC World - Volume 6 Issue 6 April 2006 (UK).cue",
+        "format": "cue",
+        "size": 111,
+        "crc32": "7309ad47",
+        "sha1": "b9a45d4039b9207129302eb37230c350b4b842c2",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "RISC World - Volume 6 Issue 6 April 2006 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "RISC World - Volume 6 Issue 6 April 2006 (UK).bin",
+        "format": "bin",
+        "size": 65858352,
+        "crc32": "c33db6af",
+        "sha1": "10289a832f5d4330a88b3be459f101467b3e0669",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "RISC World - Volume 6 Issue 6 April 2006 (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

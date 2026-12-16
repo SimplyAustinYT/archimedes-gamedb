@@ -1,0 +1,67 @@
+{
+  "id": "arcomini",
+  "title": "Arcomini",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ],
+  "year": 1990,
+  "publisher": "Fairbrother",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Arcomini (Europe) [b].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b3028298",
+        "sha1": "f1f70ad7c124ab863ba9deaca797e09b7c51bb40",
+        "source": "No-Intro",
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Arcomini (1990)(Fairbrother)[b]",
+          "MAME": "ArcOmnibus (arcomini)",
+          "No-Intro": "Arcomini (Europe) [b]"
+        },
+        "flags": [
+          "bad"
+        ],
+        "status": "bad"
+      }
+    ]
+  },
+  "notes": "Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "No-Intro Acorn Archimedes and RISC OS lists (2022-2023): disc image checksums",
+      "url": "https://datomatic.no-intro.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "arcomini"
+    ]
+  }
+}

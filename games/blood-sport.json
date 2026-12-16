@@ -21,7 +21,12 @@
         "size": 555371,
         "crc32": "a24c9256",
         "sha1": "55189cfa8a0621fd599822019182023872dba78b",
-        "source": "The Archimedes Archive"
+        "source": "The Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -48,5 +53,6 @@
     }
   },
   "publisher": "Matt Black",
-  "year": 1993
+  "year": 1993,
+  "category": "game"
 }

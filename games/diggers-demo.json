@@ -22,7 +22,13 @@
         "crc32": "3c4869e0",
         "sha1": "693bda3b09af9a3544dfd19c759579303c4c0ab3",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       },
       {
         "name": "Diggers (United Kingdom) (Demo).adf",
@@ -31,7 +37,19 @@
         "crc32": "ce75689f",
         "sha1": "44e71d71d0b88a5b9f71c1ff0ccaa1c329e68276",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Diggers (demo-playable) (1992)(GamesWare)(GB)",
+          "No-Intro": "Diggers (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -52,5 +70,6 @@
   ],
   "status": "unverified",
   "year": 1994,
-  "publisher": "Millennium Interactive"
+  "publisher": "Millennium Interactive",
+  "category": "game-demo"
 }

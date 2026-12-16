@@ -21,7 +21,12 @@
         "sha1": "c9f7ef008b8f12ad80b0852d3dd5382e6bd34533",
         "source": "The Archimedes Archive",
         "disc": 1,
-        "cdrom": true
+        "cdrom": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       },
       {
         "name": "Wizard Apprentice CD: Wizard Apprentice (UK).bin",
@@ -30,7 +35,34 @@
         "crc32": "2ad0fa44",
         "sha1": "1f36f9c2aff876f702b445ae7738a9a9af8b1bb2",
         "source": "Redump",
-        "cdrom": true
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Wizard Apprentice (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Wizard Apprentice (UK).cue",
+        "format": "cue",
+        "size": 88,
+        "crc32": "b723bb34",
+        "sha1": "8238bad9ff38b5a61918d852e0da0ba573c3a276",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Wizard Apprentice (UK)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -54,5 +86,6 @@
   "publisher": "Fantasia",
   "requires": {
     "cpu": "risc-pc"
-  }
+  },
+  "category": "game"
 }

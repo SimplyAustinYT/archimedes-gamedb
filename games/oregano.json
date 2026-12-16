@@ -1,0 +1,66 @@
+{
+  "id": "oregano",
+  "title": "Oregano",
+  "category": "application",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Oregano (UK).cue",
+        "format": "cue",
+        "size": 78,
+        "crc32": "2db19c32",
+        "sha1": "d2d092829f2edb8e4a3f6459ed04e9c938913af6",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Oregano (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Oregano (UK).bin",
+        "format": "bin",
+        "size": 27850032,
+        "crc32": "c0455be1",
+        "sha1": "b8426594eb35d88e60a96d416d1ef7f67521bae3",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Oregano (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

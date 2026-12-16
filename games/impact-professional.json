@@ -1,0 +1,71 @@
+{
+  "id": "impact-professional",
+  "title": "Impact Professional",
+  "category": "application",
+  "year": 1994,
+  "publisher": "Circle Software",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Impact Professional: Impact Pro (1994)(Circle).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e4dff93b",
+        "sha1": "c8c7b47407ed02a5ac63a8912a461ec171b02f1d",
+        "source": "MAME",
+        "mame": "impactpro",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impact Professional (impactpro)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Impact Professional: Impact Pro Update (Circle).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8b6f9fd7",
+        "sha1": "f1eae8347dd4f4f23360cd8704886094e8539585",
+        "source": "MAME",
+        "mame": "impactpro",
+        "disc": 2,
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Impact Professional (impactpro)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "impactpro"
+    ]
+  }
+}

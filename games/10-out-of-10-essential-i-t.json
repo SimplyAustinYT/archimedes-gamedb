@@ -1,0 +1,52 @@
+{
+  "id": "10-out-of-10-essential-i-t",
+  "title": "10 out of 10: Essential I.T.",
+  "category": "educational",
+  "year": 1996,
+  "publisher": "Ten Out Of Ten Educational Systems",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "10 out of 10 - Essential I.T.: 10 out of 10 - essential it (1996).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "13b05bf5",
+        "sha1": "c703fc18470a0f8782698b1a21d302eaa453a61c",
+        "source": "MAME",
+        "mame": "essit",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "10 out of 10 - Essential I.T. (essit)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "essit"
+    ]
+  }
+}

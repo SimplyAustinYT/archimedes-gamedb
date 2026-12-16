@@ -1,0 +1,54 @@
+{
+  "id": "skyfall-disc-h24-desktop-applications-disc-bits-one",
+  "title": "Skyfall Disc H24: Desktop Applications: Disc Bits One",
+  "category": "application",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "SkyFall",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall Disc H24: Desktop Applications - Disc Bits One: Skyfall H24 - Desktop Apps.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d93c0507",
+        "sha1": "3f4225d73d3e7ee9f1f9ad524e64553b7538194c",
+        "source": "MAME",
+        "mame": "sfh24",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Skyfall Disc H24: Desktop Applications - Disc Bits One (sfh24)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "sfh24"
+    ]
+  }
+}

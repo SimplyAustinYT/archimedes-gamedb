@@ -1,0 +1,104 @@
+{
+  "id": "acorn-archimedes-world-june-1996",
+  "title": "Acorn Archimedes World: June 1996",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1996,
+  "publisher": "Argus",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn Archimedes World (1996-06)(Argus)(GB)(Disc 1 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "00b9dad9",
+        "sha1": "dec1b4bcb92baeb4d7b8a4a74ce518b327001cab",
+        "source": "TOSEC",
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Archimedes World (1996-06)(Argus)(GB)(Disc 1 of 2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World (1996-06)(Argus)(GB)(Disc 2 of 2).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5d1814ed",
+        "sha1": "e712607a0d836ebceb0b12be01f79ad348053dc1",
+        "source": "TOSEC",
+        "disc": 2,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Archimedes World (1996-06)(Argus)(GB)(Disc 2 of 2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World (1996-06)(Argus)(GB)(Disc 1 of 2).scp",
+        "format": "scp",
+        "size": 63047434,
+        "crc32": "a87b7d7f",
+        "sha1": "1c1febd38f71bc5620e50d5e4addeef6151deec3",
+        "source": "TOSEC",
+        "disc": 1,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Archimedes World (1996-06)(Argus)(GB)(Disc 1 of 2)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn Archimedes World (1996-06)(Argus)(GB)(Disc 2 of 2).scp",
+        "format": "scp",
+        "size": 63056348,
+        "crc32": "07cf1f91",
+        "sha1": "cc2ef051d9e38601a2e2abfe6343814901ad2862",
+        "source": "TOSEC",
+        "disc": 2,
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Acorn Archimedes World (1996-06)(Argus)(GB)(Disc 2 of 2)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

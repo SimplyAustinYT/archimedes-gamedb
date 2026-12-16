@@ -1,6 +1,6 @@
 {
   "id": "hero-quest",
-  "title": "Hero Quest",
+  "title": "HeroQuest",
   "year": 1991,
   "publisher": "Krisalis",
   "input": {
@@ -24,7 +24,19 @@
         "sha1": "4f92efecfc1e3a510a816f570ccb7082f0154e37",
         "source": "MAME",
         "mame": "heroqst",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Hero Quest (1991)(Krisalis)[h]",
+          "MAME": "Hero Quest (heroqst)"
+        },
+        "flags": [
+          "good",
+          "hacked"
+        ]
       },
       {
         "name": "Hero Quest (United Kingdom).jfd",
@@ -33,7 +45,18 @@
         "crc32": "8c4841b3",
         "sha1": "ee101e6667e82b03283df2a3bbb7024096c6b83f",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Hero Quest (1991)(Krisalis Software)(GB)(M4)[F1019201]",
+          "No-Intro": "Hero Quest (United Kingdom) (F1019201)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -66,5 +89,9 @@
       "id": 74598,
       "title": "HeroQuest"
     }
-  }
+  },
+  "category": "game",
+  "aliases": [
+    "Hero Quest"
+  ]
 }

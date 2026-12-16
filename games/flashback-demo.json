@@ -85,7 +85,13 @@
         "crc32": "dc4fe4d9",
         "sha1": "fcdc8c2118e218c252af4394847e9eb418b7d1f8",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       },
       {
         "name": "Flashback (demo): flashback v1.0 (demo) (1992)(delphine).adf",
@@ -95,7 +101,21 @@
         "sha1": "7153b6b25222be07a47af360407bb0b7828ecc8c",
         "source": "MAME",
         "mame": "flashbd",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Flashback v1.0 (demo) (1992)(Delphine)",
+          "MAME": "Flashback (demo) (flashbd)",
+          "No-Intro": "Flashback (Europe) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -118,5 +138,6 @@
   "publisher": "Krisalis",
   "requires": {
     "protection": "manual"
-  }
+  },
+  "category": "game-demo"
 }

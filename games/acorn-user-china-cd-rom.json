@@ -1,0 +1,103 @@
+{
+  "id": "acorn-user-china-cd-rom",
+  "title": "Acorn User China CD-ROM",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn User China CD-ROM (UK) (Disc A).cue",
+        "format": "cue",
+        "size": 103,
+        "crc32": "ae777041",
+        "sha1": "d3fd970db9901f5ef87113d853166e0ebecb3d66",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User China CD-ROM (UK) (Disc A)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User China CD-ROM (UK) (Disc A).bin",
+        "format": "bin",
+        "size": 665126784,
+        "crc32": "8d87e2f4",
+        "sha1": "8c394e460caa5230cc78fe8ef868e4cd2c258aa9",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User China CD-ROM (UK) (Disc A)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User China CD-ROM (UK) (Disc B).cue",
+        "format": "cue",
+        "size": 103,
+        "crc32": "af2a5690",
+        "sha1": "b7827c825d7a73f9b6e3e5e5386b9125470e0018",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User China CD-ROM (UK) (Disc B)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Acorn User China CD-ROM (UK) (Disc B).bin",
+        "format": "bin",
+        "size": 647736096,
+        "crc32": "6434c84b",
+        "sha1": "b928fc19e1af13848f909b839aef2116efb9ac33",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Acorn User China CD-ROM (UK) (Disc B)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "archimedes-public-domain-library-b338-risc-os-3-printer-mana",
+  "title": "Archimedes Public Domain Library B338: RISC OS 3 Printer Manager !Printers 1.53 Issue 1",
+  "category": "application",
+  "tags": [
+    "compilation",
+    "public-domain"
+  ],
+  "publisher": "APDL",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Archimedes Public Domain Library B338 (19xx)(APDL)(GB)[RISC OS 3 Printer Manager !Printers 1.53 Issue 1].scp",
+        "format": "scp",
+        "size": 62017980,
+        "crc32": "246851d1",
+        "sha1": "c9967164e0a533c8d75b355eb5bc0f3c21dd50f9",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Archimedes Public Domain Library B338 (19xx)(APDL)(GB)[RISC OS 3 Printer Manager !Printers 1.53 Issue 1]"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Archimedes Public Domain Library B338 (19xx)(APDL)(GB)[RISC OS 3 Printer Manager !Printers 1.53 Issue 1].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "3d600b32",
+        "sha1": "e6ed57a04141b940f8a792ad6857500b0796fd2a",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "Archimedes Public Domain Library B338 (19xx)(APDL)(GB)[RISC OS 3 Printer Manager !Printers 1.53 Issue 1]"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "An application, not a game. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    }
+  ],
+  "status": "unverified"
+}

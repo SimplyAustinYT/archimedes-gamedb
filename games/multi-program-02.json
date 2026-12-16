@@ -1,0 +1,79 @@
+{
+  "id": "multi-program-02",
+  "title": "Multi-Program 02",
+  "category": "collection",
+  "tags": [
+    "compilation"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Multi-Program 02 (19xx)(-).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "6d8c06b9",
+        "sha1": "cda1db4b6fa606f1607d6e0a80c907dac716aae2",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Multi-Program 02 (19xx)(-)",
+          "MAME": "Multi-Program 02 (mprg02)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Multi-Program 02 (19xx)(-)[a].adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "614b88f0",
+        "sha1": "d9e60e8b5b396813d04fab62f3975ce6ef0042d3",
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Multi-Program 02 (19xx)(-)[a]",
+          "MAME": "Multi-Program 02 (alt) (mprg02a)"
+        },
+        "flags": [
+          "alternate",
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of assorted programs. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
+      "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "mprg02",
+      "mprg02a"
+    ]
+  }
+}

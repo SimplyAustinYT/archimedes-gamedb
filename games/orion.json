@@ -20,7 +20,18 @@
         "crc32": "45f63509",
         "sha1": "83740bcf6bb49f967d11d81c93c7c514d231050b",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Orion (1988)(Minerva)(GB)[F1027001]",
+          "No-Intro": "Orion (United Kingdom) (F1027001)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -50,5 +61,6 @@
   "year": 1988,
   "requires": {
     "riscos": "2+"
-  }
+  },
+  "category": "game"
 }

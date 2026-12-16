@@ -1,6 +1,6 @@
 {
   "id": "creepie-crawlie",
-  "title": "Creepie Crawlie",
+  "title": "Creepie Crawlie 1 & 2",
   "publisher": "Mark Johnson",
   "input": {
     "keyboard": true,
@@ -54,7 +54,20 @@
         "sha1": "68718a2496fe020f916fa59e9c5a78d97d6e8af0",
         "source": "MAME",
         "mame": "creepie",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Creepie Crawlie 1 & 2 (19xx)(Johnson, Mark)",
+          "MAME": "Creepie Crawlie 1 & 2 (creepie)",
+          "No-Intro": "Creepie Crawlie 1 & 2 (Europe)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -81,6 +94,7 @@
     }
   },
   "aliases": [
-    "Creepie Crawlie 1 & 2"
-  ]
+    "Creepie Crawlie"
+  ],
+  "category": "game"
 }

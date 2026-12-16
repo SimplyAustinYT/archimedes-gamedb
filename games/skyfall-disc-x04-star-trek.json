@@ -1,0 +1,54 @@
+{
+  "id": "skyfall-disc-x04-star-trek",
+  "title": "Skyfall Disc X04: Star Trek",
+  "category": "data",
+  "tags": [
+    "public-domain"
+  ],
+  "publisher": "SkyFall",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Skyfall Disc X04: Star Trek: Skyfall X04 - Star Trek.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "a35be0db",
+        "sha1": "d7a3826a4d9f90c7d948bd350759ed0d6ba0b7e0",
+        "source": "MAME",
+        "mame": "sfx04",
+        "lists": [
+          "MAME"
+        ],
+        "listed_as": {
+          "MAME": "Skyfall Disc X04: Star Trek (sfx04)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "A disc of data (fonts, clip art, pictures or a catalogue) rather than a program. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "MAME's Archimedes software list: disc image checksums",
+      "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    }
+  ],
+  "status": "unverified",
+  "xref": {
+    "mame": [
+      "sfx04"
+    ]
+  }
+}

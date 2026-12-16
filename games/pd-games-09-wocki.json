@@ -21,7 +21,16 @@
         "size": 819200,
         "crc32": "01484cb3",
         "sha1": "c77d6380e7587075fd7ebaedc34d77cf0c871183",
-        "source": "TOSEC"
+        "source": "TOSEC",
+        "lists": [
+          "TOSEC"
+        ],
+        "listed_as": {
+          "TOSEC": "PD Games 09 (2003)(Wocki)(DE)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -32,5 +41,9 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "category": "game",
+  "tags": [
+    "compilation"
+  ]
 }

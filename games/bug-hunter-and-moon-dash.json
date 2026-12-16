@@ -1,6 +1,6 @@
 {
   "id": "bug-hunter-and-moon-dash",
-  "title": "Bug Hunter and Moon Dash",
+  "title": "Bug Hunter Together With Moon Dash",
   "input": {
     "keyboard": true,
     "mouse": false,
@@ -21,7 +21,19 @@
         "sha1": "2d3e0c5557bfe780353df75ce43026ec1467a334",
         "source": "MAME",
         "mame": "bugmoon",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Bug Hunter v3.22 & Moon Dash (1990)(Minerva)[t +1 Alastair H Montgomery][lives]",
+          "MAME": "Bug Hunter & Moon Dash (bugmoon)"
+        },
+        "flags": [
+          "good",
+          "trained"
+        ]
       },
       {
         "name": "Bug Hunter & Moondash (United Kingdom).jfd",
@@ -30,7 +42,18 @@
         "crc32": "ee6cd844",
         "sha1": "3e53836f8c5444529d6795db70c7748aa4a99e52",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Bug Hunter & Moondash (1990)(Minerva)(GB)[F1005901]",
+          "No-Intro": "Bug Hunter & Moondash (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -63,7 +86,8 @@
   "publisher": "Minerva",
   "year": 1990,
   "aliases": [
-    "Bug Hunter Together With Moon Dash",
-    "Bug Hunter + Moon Dash"
-  ]
+    "Bug Hunter + Moon Dash",
+    "Bug Hunter and Moon Dash"
+  ],
+  "category": "game"
 }

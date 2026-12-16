@@ -36,7 +36,12 @@
         "crc32": "0c12c6c8",
         "sha1": "427c149c46002a89860bfee18b3ff342308c429b",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -60,5 +65,6 @@
       "id": 80026,
       "title": "Interdictor"
     }
-  }
+  },
+  "category": "game"
 }

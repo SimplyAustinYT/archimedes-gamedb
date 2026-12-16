@@ -1,0 +1,66 @@
+{
+  "id": "window-on-the-world",
+  "title": "Window on the World",
+  "category": "educational",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Window on the World (UK) (Covermount).cue",
+        "format": "cue",
+        "size": 126,
+        "crc32": "41e9743d",
+        "sha1": "0ad3ac90441bdde79d7d3b5f74db0470a0e7e2d7",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Window on the World (UK) (Covermount)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Window on the World (UK) (Covermount).bin",
+        "format": "bin",
+        "size": 681861264,
+        "crc32": "728d9a92",
+        "sha1": "4de9bb6f314b3ea8af1a62cedd3194e610906e75",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Window on the World (UK) (Covermount)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    }
+  ],
+  "status": "unverified"
+}

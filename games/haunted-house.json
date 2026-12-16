@@ -34,7 +34,12 @@
         "size": 1071646,
         "crc32": "60567ac7",
         "sha1": "6816f9df5e666f9f2f97294906c0c4d94c3a5430",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -54,5 +59,6 @@
   "publisher": "The Fourth Dimension",
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

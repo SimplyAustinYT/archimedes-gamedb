@@ -21,7 +21,12 @@
         "size": 1265904,
         "crc32": "f12b9603",
         "sha1": "2a4e05f91116b9cd06f73ebf17e78ca61052e4ab",
-        "source": "Archimedes Archive"
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -40,5 +45,6 @@
   ],
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

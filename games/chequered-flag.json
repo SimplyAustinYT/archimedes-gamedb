@@ -74,7 +74,18 @@
         "crc32": "4064594c",
         "sha1": "0613e6aa989073a9ffd7bb79679a62d8f9cb90e7",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Chequered Flag (1992)(Cambridge International Software)(GB)[F1062401][RISC OS 3 version]",
+          "No-Intro": "Chequered Flag (United Kingdom) (Risc OS 3 Version)"
+        },
+        "flags": [
+          "good"
+        ]
       }
     ]
   },
@@ -108,5 +119,6 @@
   "year": 1991,
   "requires": {
     "riscos": "3+"
-  }
+  },
+  "category": "game"
 }

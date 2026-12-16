@@ -64,7 +64,20 @@
         "sha1": "7ad6e00dc20ab54a5fadd0a71904598074362d1b",
         "source": "MAME",
         "mame": "bigbang",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro",
+          "MAME"
+        ],
+        "listed_as": {
+          "TOSEC": "Big Bang (19xx)(Psycore)(GB)",
+          "MAME": "Big Bang (bigbang)",
+          "No-Intro": "Big Bang (United Kingdom)"
+        },
+        "flags": [
+          "good"
+        ]
       },
       {
         "name": "Big Bang (199x)(Psycore).adf",
@@ -73,7 +86,12 @@
         "crc32": "b2f166fc",
         "sha1": "4168bb21f6df0976ce227a20f9fa4eb240289f3b",
         "source": "The Archimedes Archive",
-        "disc": 1
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -102,5 +120,6 @@
       "id": 79858,
       "title": "Big Bang"
     }
-  }
+  },
+  "category": "game"
 }

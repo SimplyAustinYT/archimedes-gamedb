@@ -22,7 +22,13 @@
         "crc32": "63df0f78",
         "sha1": "2f6373a12a215dfbeb844a5832e42f159da02baf",
         "source": "Archimedes Archive",
-        "demo": true
+        "demo": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "demo",
+          "unlisted"
+        ]
       },
       {
         "name": "Arcturus (United Kingdom) (Demo).adf",
@@ -31,7 +37,19 @@
         "crc32": "7640793e",
         "sha1": "60f95260f954eefdc82a60f7240eec618d7a9fdf",
         "source": "No-Intro",
-        "disc": 1
+        "disc": 1,
+        "lists": [
+          "TOSEC",
+          "No-Intro"
+        ],
+        "listed_as": {
+          "TOSEC": "Arcturus (demo-playable) (1994)(Oregan Software Developments)(GB)",
+          "No-Intro": "Arcturus (United Kingdom) (Demo)"
+        },
+        "flags": [
+          "demo",
+          "good"
+        ]
       }
     ]
   },
@@ -48,5 +66,6 @@
   ],
   "status": "unverified",
   "year": 1994,
-  "publisher": "Oregan Developments"
+  "publisher": "Oregan Developments",
+  "category": "game-demo"
 }
