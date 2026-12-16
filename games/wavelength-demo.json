@@ -4,30 +4,76 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": []
+    "joystick": [
+      "a3010"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Rotate anticlockwise",
+      "key": "Z"
+    },
+    {
+      "action": "Rotate clockwise",
+      "key": "X"
+    },
+    {
+      "action": "Thrust",
+      "key": "Shift"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Smart bomb",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Shift",
+    "a": "Shift",
+    "b": "Return",
+    "righttrigger": "Return",
+    "x": "Space",
+    "leftshoulder": "Space"
   },
   "match": {
     "disc_apps": [
       "!WaveDemo",
       "!ArcFS"
     ],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "Wavelength (United Kingdom) (Demo).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d1867360",
+        "sha1": "eba52f1fc19bce85542fc23b00334b2394035b72",
+        "source": "No-Intro",
+        "disc": 1,
+        "demo": true
+      }
+    ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware demo of WaveLength; the same keys as the full game. D-pad left and right rotate, A (or d-pad up) thrusts, B or RT fires, X or LB drops a smart bomb. Its game is inside an ArcFS archive on the disc, so ArcFS starts first.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Wavelength Demo (FR) 1.01 (1995)(GamesWare).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "GamesWare",
   "boot": {
     "run": "!WaveDemo.WaveLength.!WaveLgth1"
+  },
+  "requires": {
+    "riscos": "3"
   }
 }
