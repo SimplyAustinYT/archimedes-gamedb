@@ -14,8 +14,12 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Moving the mouse bumps (nudges) the table.",
   "sources": [
+    {
+      "what": "JASPP game page: ArcPinball (1990) (Shibumi Soft): moving the mouse bumps the table",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=708"
+    },
     {
       "what": "MAME Archimedes software list (arcpinball)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"

@@ -8,17 +8,39 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Next step (aim, club, practice, swing)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Set the direction on the map; hold to fine-aim",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Go back a step",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Swing: move the mouse smoothly right to left",
+      "mouse": "Move"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
-    "start": "Return"
+    "start": "none",
+    "leftshoulder": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse in four steps: aim (X on the map sets the direction), club (move up/down), practice swings (hold X and move left/right to fine-aim) and the stroke. A goes to the next step, B goes back. For the stroke, move the left stick smoothly from right to left like a club head, without moving it up or down.",
   "sources": [
+    {
+      "what": "Virtual Golf manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=694"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -28,7 +50,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "3"
   },

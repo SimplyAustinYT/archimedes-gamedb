@@ -6,22 +6,60 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Punch (fire a weapon you've picked up)",
+      "key": "Return"
+    },
+    {
+      "action": "Jump and kick",
+      "key": "Shift"
+    },
+    {
+      "action": "Sound on/off",
+      "key": "Q"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Shift",
+    "y": "Shift",
+    "leftshoulder": "P",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Beat-'em-up: the d-pad or left stick walks left and right, A (or RT) punches and fires any weapon you pick up (walk over it), B jumps and kicks. Start or LB pauses. The keys can be changed with !Keys on the disc before the game starts.",
   "sources": [
+    {
+      "what": "Grievous Bodily 'ARM manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=712"
+    },
     {
       "what": "LaunchBox Games Database: Grievous Bodily 'ARM",
       "url": "https://gamesdb.launchbox-app.com/games/details/163837-grievous-bodily-arm"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 163837,

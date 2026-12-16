@@ -2,26 +2,49 @@
   "id": "microdrive",
   "title": "MicroDrive",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose a club (up/down), aim (left/right)",
+      "mouse": "Move"
+    },
+    {
+      "action": "Select, continue; the three swing clicks",
+      "mouse": "Select"
+    },
+    {
+      "action": "Go back a stage (choose the club again)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Hole plan",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "none",
+    "leftshoulder": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Golf with the mouse: move the left stick up or down to pick a club and press A, left or right to line up, then three presses of A: start the backswing, start the downswing, and release halfway down for a straight shot (early hooks, late slices). X goes back a stage, B shows the hole plan. Player names are typed with the on-screen keyboard.",
   "sources": [
+    {
+      "what": "MicroDrive manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=452"
+    },
     {
       "what": "Archimedes Archive game list: MicroDrive (1990)(CIS).adf",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "CIS"
 }

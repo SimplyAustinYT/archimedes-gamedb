@@ -3,19 +3,83 @@
   "title": "Silver Ball",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left flipper(s)",
+      "key": "Shift",
+      "mouse": "Select"
+    },
+    {
+      "action": "Right flipper(s)",
+      "key": "Return",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Launch the ball",
+      "key": "Down",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Tilt (nudge) the table",
+      "key": "Space"
+    },
+    {
+      "action": "Play the selected table",
+      "key": "F1"
+    },
+    {
+      "action": "Choose a table",
+      "key": "F2"
+    },
+    {
+      "action": "Pause",
+      "key": "F3"
+    },
+    {
+      "action": "Keyboard / mouse",
+      "key": "F4"
+    },
+    {
+      "action": "Number of players",
+      "key": "F11"
+    },
+    {
+      "action": "Quit the current game",
+      "key": "Escape"
+    },
+    {
+      "action": "Back to the desktop",
+      "key": "F12"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "lefttrigger": "Mouse Select",
+    "righttrigger": "Mouse Adjust",
+    "leftshoulder": "Mouse Select",
+    "rightshoulder": "Mouse Adjust",
+    "a": "Mouse Menu",
+    "dpdown": "Mouse Menu",
+    "b": "Space",
+    "start": "F1",
+    "x": "F2",
+    "y": "F11",
+    "dpup": "F3"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Pinball, played with the mouse buttons (the game's default): LT/LB flip the left flippers, RT/RB the right, A (or d-pad down) launches the ball, B nudges the table. Start plays the selected table, X chooses another, Y sets the number of players, d-pad up pauses. Escape (quit the game) and F12 (desktop) are on no button.",
   "sources": [
+    {
+      "what": "Silver Ball manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=652"
+    },
     {
       "what": "LaunchBox Games Database: Silver Ball",
       "url": "https://gamesdb.launchbox-app.com/games/details/80419-silver-ball"
@@ -25,7 +89,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80419,

@@ -3,19 +3,103 @@
   "title": "Wolfpack",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Roll left / right",
+      "key": "Left"
+    },
+    {
+      "action": "Pitch down / up",
+      "key": "Up"
+    },
+    {
+      "action": "Fire cannon",
+      "key": "Delete",
+      "mouse": "Select",
+      "joystick": "Button 1"
+    },
+    {
+      "action": "Select weapon",
+      "key": "Backspace"
+    },
+    {
+      "action": "Lock target",
+      "key": "Return"
+    },
+    {
+      "action": "Fire the selected weapon",
+      "key": "Space",
+      "mouse": "Menu",
+      "joystick": "Button 2"
+    },
+    {
+      "action": "Throttle up",
+      "key": "="
+    },
+    {
+      "action": "Throttle down",
+      "key": "-"
+    },
+    {
+      "action": "Engine on/off",
+      "key": "E"
+    },
+    {
+      "action": "Landing gear",
+      "key": "L"
+    },
+    {
+      "action": "Wheel brakes",
+      "key": "W"
+    },
+    {
+      "action": "Air brakes",
+      "key": "B"
+    },
+    {
+      "action": "Autostabiliser",
+      "key": "A"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Mouse / keys / analogue joystick",
+      "key": "Ctrl"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "righttrigger": "Delete",
+    "a": "Space",
+    "b": "Return",
+    "x": "Backspace",
+    "rightshoulder": "=",
+    "leftshoulder": "-",
+    "lefttrigger": "B",
+    "y": "L",
+    "leftstick": "A",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "A Flight Sim Toolkit game, flown with the cursor keys (Ctrl-K): the left stick or d-pad rolls and pitches (push to dive). RT fires the cannon, A the selected weapon, X picks a weapon, B locks a target. RB/LB throttle up and down, LT the air brakes, Y the landing gear, clicking the left stick the autostabiliser. Start pauses. Ctrl-M flies with the mouse instead; the engine (E), wheel brakes (W), views (keypad) and the rest are on the on-screen keyboard.",
   "sources": [
+    {
+      "what": "WolfPack manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=609"
+    },
     {
       "what": "LaunchBox Games Database: Wolfpack",
       "url": "https://gamesdb.launchbox-app.com/games/details/80500-wolfpack"
@@ -25,7 +109,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80500,

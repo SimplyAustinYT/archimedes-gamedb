@@ -3,19 +3,95 @@
   "title": "Man at Arms",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left",
+      "key": "Z"
+    },
+    {
+      "action": "Move right",
+      "key": "X"
+    },
+    {
+      "action": "Move up",
+      "key": "'"
+    },
+    {
+      "action": "Move down",
+      "key": "/"
+    },
+    {
+      "action": "Sword strike left",
+      "key": "A",
+      "mouse": "Select"
+    },
+    {
+      "action": "Sword strike right",
+      "key": "D",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Invincible",
+      "key": "Tab",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Main menu / high scores",
+      "key": "Space"
+    },
+    {
+      "action": "Speaker on/off",
+      "key": "F1"
+    },
+    {
+      "action": "Effects / music",
+      "key": "F2"
+    },
+    {
+      "action": "Next music track",
+      "key": "F3"
+    },
+    {
+      "action": "Kill yourself",
+      "key": "Escape"
+    },
+    {
+      "action": "End game",
+      "key": "Ctrl"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "x": "A",
+    "b": "D",
+    "leftshoulder": "A",
+    "rightshoulder": "D",
+    "y": "Tab",
+    "start": "P",
+    "a": "Space"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "The d-pad or left stick moves; X (or LB) strikes with the sword to the left, B (or RB) to the right, Y makes you invincible for a while. Start pauses, A flips between the main menu and the high scores. Score each castle's target by killing guards and snakes and taking treasure. Escape (kill yourself) and Ctrl-R (end the game) are on no button. The manual's up key didn't survive in the scan; ' is the usual Fourth Dimension key.",
   "sources": [
+    {
+      "what": "Man at Arms manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=653"
+    },
     {
       "what": "LaunchBox Games Database: Man at Arms",
       "url": "https://gamesdb.launchbox-app.com/games/details/80073-man-at-arms"
@@ -25,7 +101,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80073,

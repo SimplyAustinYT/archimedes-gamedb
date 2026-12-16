@@ -2,20 +2,43 @@
   "id": "cyborg",
   "title": "Cyborg",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Aim; push the sight to the edge to scroll left or right",
+      "mouse": "Move"
+    },
+    {
+      "action": "Fire the selected weapon or pick up (tractor beam)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Next weapon",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Tractor beam on/off",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "none",
+    "leftshoulder": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Played with the mouse: the left stick moves the sight (push it to the edge to scroll), A fires the selected weapon, X steps through the weapons you've collected, B turns the tractor beam on or off (with it on, A picks things up instead of firing).",
   "sources": [
+    {
+      "what": "Cyborg manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=379"
+    },
     {
       "what": "LaunchBox Games Database: Cyborg",
       "url": "https://gamesdb.launchbox-app.com/games/details/79786-cyborg"
@@ -25,7 +48,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 79786,

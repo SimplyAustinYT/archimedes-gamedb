@@ -6,22 +6,88 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Up-left",
+      "key": "A"
+    },
+    {
+      "action": "Up-right",
+      "key": "'"
+    },
+    {
+      "action": "Down-right (as printed)",
+      "key": "Z"
+    },
+    {
+      "action": "Down-left (as printed)",
+      "key": "/"
+    },
+    {
+      "action": "Jump",
+      "key": "Space"
+    },
+    {
+      "action": "Do the selected action",
+      "key": "Right Alt"
+    },
+    {
+      "action": "Change the object in use",
+      "key": "Right Shift"
+    },
+    {
+      "action": "Choose the action (get, drop, use, eat, throw)",
+      "key": "Up"
+    },
+    {
+      "action": "Load position",
+      "key": "F3"
+    },
+    {
+      "action": "Save position",
+      "key": "F4"
+    },
+    {
+      "action": "Sound on/off",
+      "key": "F11"
+    },
+    {
+      "action": "Quick objects",
+      "key": "F5"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "A",
+    "dpup": "'",
+    "dpright": "Z",
+    "dpdown": "/",
+    "a": "Space",
+    "b": "Right Alt",
+    "righttrigger": "Right Alt",
+    "x": "Right Shift",
+    "leftshoulder": "Left",
+    "rightshoulder": "Right",
+    "y": "Up",
+    "start": "F3"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "An isometric game: each d-pad direction is one diagonal (left = up-left, up = up-right, right = down-right, down = down-left, following the manual; if two directions seem swapped, the manual's Z and / may be the wrong way round). A jumps, B or RT does the selected action, X changes the object in use, LB/RB/Y choose the action. Start loads a saved position; saving (F4) and the quick-object keys (F5-F9) are on the on-screen keyboard. Ctrl+F12 quits.",
   "sources": [
+    {
+      "what": "Carnage Inc. manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=662"
+    },
     {
       "what": "MAME Archimedes software list (carnagei)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "carnagei"

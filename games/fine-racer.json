@@ -12,33 +12,61 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Start the race",
+      "key": "Space"
     },
     {
-      "action": "Fire",
+      "action": "Rotate the car left",
+      "key": "Z",
+      "joystick": "Left"
+    },
+    {
+      "action": "Rotate the car right",
+      "key": "X",
+      "joystick": "Right"
+    },
+    {
+      "action": "Accelerate",
+      "key": "'",
+      "joystick": "Up"
+    },
+    {
+      "action": "Turbo (use with care)",
+      "key": "Space"
+    },
+    {
+      "action": "Bomb (use with care)",
+      "key": "/",
       "joystick": "Fire"
+    },
+    {
+      "action": "Joystick / keyboard",
+      "key": "R"
     }
   ],
   "pad": {
-    "mode": "rtfm",
+    "mode": "keys",
     "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "righttrigger": "'",
+    "a": "'",
+    "b": "/",
+    "x": "Space",
+    "rightshoulder": "Space",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). To switch the joystick on in the game: press R on Market screen to redefine keys, then Fire; expects RTFM port 2. Not checked yet.",
+  "notes": "Played with the keys: the d-pad or left stick turns the car, up, RT or A accelerates, B drops a bomb, X or RB is the turbo. Start (Space) starts the race. The game also has an RTFM joystick mode (R switches between joystick and keyboard; the joystick's fire drops bombs, turbo stays on Space). Continue Play costs 500 credits.",
   "sources": [
+    {
+      "what": "Fine Racer manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=299"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -52,7 +80,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "2"
   },

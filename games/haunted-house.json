@@ -6,22 +6,41 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick up and carry an object; open or close a door",
+      "mouse": "Select"
+    },
+    {
+      "action": "Describe the object under the pointer",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Use the object you carry",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "none",
+    "leftshoulder": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "A desktop adventure played with the mouse: the left stick moves the pointer, A picks things up and opens doors, X (Menu) describes what's under the pointer, B uses what you carry. The arrow buttons at the top left of the window walk forwards, left, right or back. Closing the window pauses the game; click the door knocker to carry on.",
   "sources": [
+    {
+      "what": "Haunted House manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=701"
+    },
     {
       "what": "Archimedes Archive game list: Haunted House 1.02 (1999)(The Fourth Dimension).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1999,
   "publisher": "The Fourth Dimension",
   "requires": {

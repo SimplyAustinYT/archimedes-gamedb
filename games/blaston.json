@@ -12,33 +12,57 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Begin a game / select a bonus",
+      "key": "Space"
     },
     {
       "action": "Fire",
+      "key": "Return",
       "joystick": "Fire"
+    },
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Redefine keys (in the demo)",
+      "key": "R"
     }
   ],
   "pad": {
-    "mode": "rtfm",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Space",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Played with the keys: the d-pad or left stick moves, A or RT fires, B selects a bonus, Start begins a game. Shoot a bonus only once; its colour matters. Each level has three minutes. The game also reads the RTFM joystick directly (the bonus is still chosen with Space).",
   "sources": [
+    {
+      "what": "Blaston manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=329"
+    },
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
@@ -48,7 +72,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "2"
   },

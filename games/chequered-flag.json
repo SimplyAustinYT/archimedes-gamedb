@@ -3,19 +3,77 @@
   "title": "Chequered Flag",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Steer",
+      "mouse": "Move left / right"
+    },
+    {
+      "action": "Accelerate",
+      "mouse": "Select"
+    },
+    {
+      "action": "Brake",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Halve the acceleration or braking (hold with it)",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Gear up (manual gearbox)",
+      "key": "A"
+    },
+    {
+      "action": "Gear down",
+      "key": "Z"
+    },
+    {
+      "action": "Restart the engine",
+      "key": "E"
+    },
+    {
+      "action": "Reverse (hold while accelerating)",
+      "key": "R"
+    },
+    {
+      "action": "Pause (any key goes on)",
+      "key": "P"
+    },
+    {
+      "action": "Back to the selection screen",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "mouse-steering",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Menu",
+    "a": "Mouse Select",
+    "b": "Mouse Menu",
+    "rightshoulder": "A",
+    "leftshoulder": "Z",
+    "x": "E",
+    "y": "R",
+    "start": "P",
+    "dpup": "none",
+    "dpdown": "none",
+    "dpleft": "none",
+    "dpright": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Driven with the mouse: the left stick steers and springs back to the middle, RT (or A) accelerates and LT (or B) brakes. With the manual gearbox, RB changes up and LB down. X restarts the engine after a crash, hold Y while accelerating to reverse. Start pauses. Escape (back to the selection screen) is on no button. The steering sensitivity can be changed in the game's settings.",
   "sources": [
+    {
+      "what": "Chequered Flag manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=440"
+    },
     {
       "what": "LaunchBox Games Database: Chequered Flag",
       "url": "https://gamesdb.launchbox-app.com/games/details/79781-chequered-flag"
@@ -25,7 +83,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 79781,

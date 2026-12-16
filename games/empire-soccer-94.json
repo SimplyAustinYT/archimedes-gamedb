@@ -5,41 +5,55 @@
   "publisher": "Empire",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": [
       "a3010"
     ]
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Move (combine for diagonals)",
+      "key": "Up"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Button 1 (pass, shoot)",
+      "key": "Return"
+    },
+    {
+      "action": "Button 2",
+      "key": "Right Shift"
+    },
+    {
+      "action": "Pause / quit",
+      "key": "Escape"
+    },
+    {
+      "action": "Menus",
+      "key": "Up"
     }
   ],
-  "machine": "a3010",
   "pad": {
-    "mode": "a3010",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Right Shift",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Played with the keys: the d-pad or left stick moves your player, A (or RT) is button 1 and B button 2; the cursor keys and A also work the menus. A second controller is player 2 (Q, A, Z, X, Space and 1). Escape (pause and quit) is on no button. The game also reads the A3010's joystick port and the mouse.",
   "sources": [
+    {
+      "what": "Empire Soccer '94 manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=293"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -53,7 +67,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "empsoccr94"
@@ -63,5 +77,14 @@
       "id": 80003,
       "title": "Empire Soccer 94"
     }
+  },
+  "pad2": {
+    "dpup": "Q",
+    "dpdown": "A",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Space",
+    "righttrigger": "Space",
+    "b": "1"
   }
 }

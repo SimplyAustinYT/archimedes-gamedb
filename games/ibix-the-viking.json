@@ -6,22 +6,70 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Walk left",
+      "key": "Z"
+    },
+    {
+      "action": "Walk right",
+      "key": "X"
+    },
+    {
+      "action": "Jump left",
+      "key": "Alt"
+    },
+    {
+      "action": "Jump right",
+      "key": "Right Alt"
+    },
+    {
+      "action": "Jump up",
+      "key": "Shift"
+    },
+    {
+      "action": "Pause / sound",
+      "key": "P"
+    },
+    {
+      "action": "Play (main menu)",
+      "key": "Space"
+    },
+    {
+      "action": "Main menu",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Shift",
+    "a": "Shift",
+    "x": "Alt",
+    "b": "Right Alt",
+    "leftshoulder": "Alt",
+    "rightshoulder": "Right Alt",
+    "start": "Space",
+    "y": "P"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "The d-pad or left stick walks left and right; up or A jumps straight up, X (or LB) jumps left and B (or RB) jumps right. Start plays from the main menu, Y pauses. Collect all the treasure on each level. The keys can be redefined on the title page.",
   "sources": [
+    {
+      "what": "Ibix the Viking manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=285"
+    },
     {
       "what": "MAME Archimedes software list (ibix)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "ibix"

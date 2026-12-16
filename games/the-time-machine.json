@@ -6,16 +6,35 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick up and carry an object; open or close a door",
+      "mouse": "Select"
+    },
+    {
+      "action": "Describe the object under the pointer",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Use the object you carry",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "none",
+    "leftshoulder": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "A desktop adventure played with the mouse: the left stick moves the pointer, A picks things up and opens doors, X (Menu) describes what's under the pointer, B uses what you carry. The arrow buttons at the top left of the window walk forwards, left, right or back. Closing the window pauses the game; click the PortaLoo to carry on.",
   "sources": [
+    {
+      "what": "The Time Machine manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=702"
+    },
     {
       "what": "LaunchBox Games Database: The Time Machine",
       "url": "https://gamesdb.launchbox-app.com/games/details/80486-the-time-machine"
@@ -25,7 +44,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80486,

@@ -3,25 +3,84 @@
   "title": "Humanoids and Robotix",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Humanoids: start",
+      "key": "Return"
+    },
+    {
+      "action": "Humanoids: up",
+      "key": "A"
+    },
+    {
+      "action": "Humanoids: down",
+      "key": "Z"
+    },
+    {
+      "action": "Humanoids: reverse",
+      "key": "Space"
+    },
+    {
+      "action": "Humanoids: thrust",
+      "key": "Keypad ."
+    },
+    {
+      "action": "Humanoids: fire",
+      "key": "Keypad Enter"
+    },
+    {
+      "action": "Redefine keys",
+      "key": "R"
+    },
+    {
+      "action": "Quit the game",
+      "key": "Escape"
+    },
+    {
+      "action": "Robotix: move",
+      "mouse": "Move"
+    },
+    {
+      "action": "Robotix: fire in a direction",
+      "key": "Up"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "A",
+    "dpdown": "Z",
+    "dpleft": "Space",
+    "dpright": "Space",
+    "righttrigger": "Keypad .",
+    "b": "Keypad .",
+    "a": "Keypad Enter",
+    "x": "Space",
+    "start": "Return",
+    "rightstickup": "Up",
+    "rightstickdown": "Down",
+    "rightstickleft": "Left",
+    "rightstickright": "Right"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Two games. Humanoids (Defender style): the d-pad or left stick climbs and dives, left or right (or X) reverses, RT or B thrusts, A fires, Start begins. Robotix moves with the mouse and fires with the cursor keys: the right stick fires in its direction; for moving, choose a right-stick mouse in the in-game menu. The smart bomb key didn't survive in the scan; R redefines the keys. Escape quits.",
   "sources": [
+    {
+      "what": "Humanoids and Robotix manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=443"
+    },
     {
       "what": "LaunchBox Games Database: Humanoids and Robotix",
       "url": "https://gamesdb.launchbox-app.com/games/details/80022-humanoids-and-robotix"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80022,

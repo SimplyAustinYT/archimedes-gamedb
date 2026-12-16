@@ -3,25 +3,79 @@
   "title": "Drop Ship",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Rotate left",
+      "key": "Z"
+    },
+    {
+      "action": "Rotate right",
+      "key": "X"
+    },
+    {
+      "action": "Thrust",
+      "key": "Shift",
+      "mouse": "Select"
+    },
+    {
+      "action": "Fire",
+      "key": "Return",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Bomb",
+      "key": "Space",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Pause (fire carries on)",
+      "key": "P"
+    },
+    {
+      "action": "Abort the game (while paused)",
+      "key": "Escape"
+    },
+    {
+      "action": "Demo (main menu)",
+      "key": "D"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "F1"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Shift",
+    "a": "Shift",
+    "righttrigger": "Return",
+    "b": "Return",
+    "x": "Space",
+    "rightshoulder": "Space",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Keyboard control, as the manual recommends: the d-pad or left stick rotates the ship, up or A thrusts, B or RT fires, X or RB drops a bomb. Start pauses; fire carries on. Shooting some objects releases spinning credits to collect for the shop. Escape (abort, while paused) is on no button.",
   "sources": [
+    {
+      "what": "Drop Ship manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=655"
+    },
     {
       "what": "MAME Archimedes software list (dropship)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "dropship"

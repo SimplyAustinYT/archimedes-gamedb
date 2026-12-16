@@ -18,6 +18,10 @@
     {
       "action": "Fire",
       "joystick": "Fire"
+    },
+    {
+      "action": "Act at the right moment (shoot, dig, pick up, throw)",
+      "key": "Return"
     }
   ],
   "pad": {
@@ -27,9 +31,9 @@
     "dpdown": "Joy Down",
     "dpleft": "Joy Left",
     "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Joy Fire 1",
     "lefttrigger": "Mouse Select",
     "rightshoulder": "Mouse Adjust"
   },
@@ -37,8 +41,12 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Each event needs the right move at the right moment: walk, duck (down) or press Return (A or RT), for example hold Return to fire at the Indian with the tomahawk, or press it when a gunslinger's gun glints. The d-pad or left stick moves through the RTFM joystick interface; B is the joystick's fire. Once every task on a level is done, a shaman appears: avoid him to go on. The copy check asks for something from the manual. The joystick side hasn't been checked yet.",
   "sources": [
+    {
+      "what": "JASPP game page: Cartoon Line part one (1991) (Eterna): walkthrough of the key events",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=328"
+    },
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"

@@ -6,22 +6,50 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Aim left / hook (while the power bar moves)",
+      "key": "Z"
+    },
+    {
+      "action": "Aim right / slice (while the power bar moves)",
+      "key": "X"
+    },
+    {
+      "action": "Start the swing, then set the power",
+      "key": "Return"
+    },
+    {
+      "action": "Choose another club",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Escape",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs.",
+  "notes": "Golf with the keys: choose a club, aim with the d-pad (left/right), press A to start the power bar and A again to set the power. Pressing left or right instead of A while the bar moves hooks or slices the shot. B picks another club. It is a compilation of several games on one set of discs.",
   "sources": [
+    {
+      "what": "Holed Out!! Compendium manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=682"
+    },
     {
       "what": "LaunchBox Games Database: Holed Out Compendium",
       "url": "https://gamesdb.launchbox-app.com/games/details/80020-holed-out-compendium"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80020,

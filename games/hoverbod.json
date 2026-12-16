@@ -6,16 +6,44 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Roll left",
+      "key": "Z"
+    },
+    {
+      "action": "Roll right",
+      "key": "X"
+    },
+    {
+      "action": "Hover (the amount left is shown top left)",
+      "key": "Return"
+    },
+    {
+      "action": "Fire (when the gun icon is lit)",
+      "key": "Shift"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Return",
+    "a": "Return",
+    "b": "Shift",
+    "righttrigger": "Shift"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "The d-pad or left stick rolls Hoverbod left and right; up or A hovers (watch the hover meter at the top left). B or RT fires, but only while the gun icon is lit. Green blastable blocks can only be blown up from the side the icons show.",
   "sources": [
+    {
+      "what": "Hoverbod manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=284"
+    },
     {
       "what": "LaunchBox Games Database: Hoverbod",
       "url": "https://gamesdb.launchbox-app.com/games/details/80021-hoverbod"
@@ -25,7 +53,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80021,

@@ -12,33 +12,62 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Jump (with a direction: jump that way)",
+      "key": "'"
+    },
+    {
+      "action": "Crouch",
+      "key": "/"
     },
     {
       "action": "Fire",
-      "joystick": "Fire"
+      "key": "Return"
+    },
+    {
+      "action": "Enter a building or door",
+      "key": "Space",
+      "joystick": "Down + fire"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Quit (with F12)",
+      "key": "Q"
     }
   ],
   "pad": {
-    "mode": "rtfm",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "'",
+    "b": "Return",
+    "righttrigger": "Return",
+    "x": "Space",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "The d-pad or left stick runs, jumps (up, or A) and crouches (down). B or RT fires, X enters a building or door. Start pauses; to carry on, press fire (B) and the game stays in keyboard mode. Quitting needs Q and F12 together, so it is on no button. Also playable with the RTFM joystick: press the joystick's fire at the pause to switch.",
   "sources": [
+    {
+      "what": "Enter The Realm manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=658"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -52,7 +81,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "2+"
   },

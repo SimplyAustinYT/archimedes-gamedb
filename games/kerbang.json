@@ -3,19 +3,43 @@
   "title": "Kerbang",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the bucket",
+      "mouse": "Move"
+    },
+    {
+      "action": "Music on/off",
+      "key": "F1"
+    },
+    {
+      "action": "Sound effects on/off",
+      "key": "F2"
+    },
+    {
+      "action": "Number of players (on the high-score table)",
+      "key": "1"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "x": "F1",
+    "y": "F2",
+    "start": "1"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Played with the mouse: the left stick moves the bucket. Start picks one player on the high-score table (2-9 are on the on-screen keyboard). X turns the music on or off, Y the sound effects. Power-ups appear at the top right: a tick is good, a cross bad (R reverses the mouse).",
   "sources": [
+    {
+      "what": "JASPP game page: KerBang! (1991) (Eterna): game info, keys and power-ups",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=361"
+    },
     {
       "what": "LaunchBox Games Database: Kerbang",
       "url": "https://gamesdb.launchbox-app.com/games/details/80034-kerbang"
@@ -25,7 +49,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "launchbox": {
       "id": 80034,

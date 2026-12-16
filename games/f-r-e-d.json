@@ -12,34 +12,63 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Left",
+      "key": "Z",
+      "joystick": "Left"
     },
     {
-      "action": "Fire",
+      "action": "Right",
+      "key": "X",
+      "joystick": "Right"
+    },
+    {
+      "action": "Jump (and select in the menu)",
+      "key": "Return",
       "joystick": "Fire"
+    },
+    {
+      "action": "Lift up",
+      "key": "'"
+    },
+    {
+      "action": "Lift down",
+      "key": "/"
+    },
+    {
+      "action": "Drop a bomb",
+      "key": "B"
+    },
+    {
+      "action": "Pause",
+      "key": "Space"
+    },
+    {
+      "action": "Quit the game",
+      "key": "Q"
     }
   ],
-  "machine": "a3010",
   "pad": {
-    "mode": "a3010",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "B",
+    "start": "Return",
+    "leftshoulder": "Space"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Played with the keys: the d-pad or left stick walks, and up/down work the lifts. A jumps (and picks menu options), B drops a bomb, LB pauses. The key that turns a mirror isn't legible in the scanned manual: use the on-screen keyboard, or check Define Keys in the game's menu. The game can also use the A3010's joystick port (Game Options: Joystick).",
   "sources": [
+    {
+      "what": "F.R.E.D. manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=667"
+    },
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
@@ -49,7 +78,7 @@
       "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "3+"
   },

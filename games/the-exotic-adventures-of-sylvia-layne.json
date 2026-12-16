@@ -6,22 +6,79 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Run left (somersault in the air, roll when crouching)",
+      "key": "Z"
+    },
+    {
+      "action": "Run right",
+      "key": "X"
+    },
+    {
+      "action": "Crouch, climb down",
+      "key": "/"
+    },
+    {
+      "action": "Jump, climb up",
+      "key": "'"
+    },
+    {
+      "action": "Kick (high, low or flying)",
+      "key": "Space"
+    },
+    {
+      "action": "Punch",
+      "key": "Return"
+    },
+    {
+      "action": "Pick up an object",
+      "key": "Up"
+    },
+    {
+      "action": "Drop the selected object",
+      "key": "Down"
+    },
+    {
+      "action": "Change the selected object",
+      "key": "Left"
+    },
+    {
+      "action": "Pause",
+      "key": "Delete"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "b": "Return",
+    "x": "Up",
+    "y": "Down",
+    "leftshoulder": "Left",
+    "rightshoulder": "Right",
+    "start": "Delete"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "The d-pad or left stick runs, jumps and climbs (up), crouches and climbs down (down); the same key does different things depending on what Sylvia is doing. A kicks, B punches. X picks an object up, Y drops the selected one, LB/RB change the selected object. Start pauses. The view scroll keys (: and .) are on the on-screen keyboard.",
   "sources": [
+    {
+      "what": "The Exotic Adventures of Sylvia Layne manual, from JASPP's full archive of the game (Material folder)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=711"
+    },
     {
       "what": "LaunchBox Games Database: The Exotic Adventures of Sylvia Layne",
       "url": "https://gamesdb.launchbox-app.com/games/details/75041-the-exotic-adventures-of-sylvia-layne"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 75041,
