@@ -101,7 +101,7 @@
       }
     ]
   },
-  "notes": "A Tetris-style game for one or two players; from its own documentation: K redefines the keys and C opens the configuration between games (click Save to keep them), player 1's keys are near the 2 key and player 2's near 2 on the keypad, Escape quits (not on a button). The default keys still need checking, so it uses the standard layout. Tested: the title (1 or 2 players, K redefine keys, C configuration) and the high-score/demo loop. Default keys read from the game's own Redefine Keys screen (K) and its Setup program.",
+  "notes": "A Tetris-style game for one or two players; from its own documentation: K redefines the keys and C opens the configuration between games (click Save to keep them), player 1's keys are near the 2 key and player 2's near 2 on the keypad, Escape quits (not on a button). The default keys still need checking, so it uses the standard layout. Tested: the title (1 or 2 players, K redefine keys, C configuration) and the high-score/demo loop. Default keys read from the game's own Redefine Keys screen (K) and its Setup program. Checked in play: Start begins a game, d-pad moves and drops pieces.",
   "sources": [
     {
       "what": "MAME Archimedes software list (bloxed)",
