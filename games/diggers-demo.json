@@ -3,12 +3,21 @@
   "title": "Diggers Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Select a digger, give orders, scroll the map, use the menus",
+      "mouse": "left"
+    },
+    {
+      "action": "Other mouse actions",
+      "mouse": "right"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -53,7 +62,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. A demo of Diggers, played with the mouse like the full game. Not checked in the emulator. On the pad the left stick moves the pointer, A and B are the buttons.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Diggers Demo (FR) (1994)(Millennium Interactive).zip",
@@ -68,7 +77,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1994,
   "publisher": "Millennium Interactive",
   "category": "game-demo"

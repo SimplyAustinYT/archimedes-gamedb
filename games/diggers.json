@@ -8,10 +8,18 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Select a digger, give orders, scroll the map, use the menus",
+      "mouse": "left"
+    },
+    {
+      "action": "Other mouse actions",
+      "mouse": "right"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -60,7 +68,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Played with the mouse (as on the Amiga and CD32, where reviews say it is controlled by mouse or joypad): pick a digger and give it orders from the icons. Not checked in the emulator. On the pad the left stick moves the pointer, A and B are the buttons.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -75,7 +83,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "requires": {
     "riscos": "3"
   },
