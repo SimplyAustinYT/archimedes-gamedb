@@ -83,7 +83,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Four-player bomb game (beta). The pad is player 3, the one the quick-start guide uses: d-pad moves, A (Right Ctrl) fires, B (Right Shift) switches weapon. On the title, press 1, 2 and 4 (or click them) to cross out the players you don't need. Controls from the game's own HTML help (keys table and quick guide).",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Four-player bomb game (beta). The pad is player 3, the one the quick-start guide uses: d-pad moves, A (Right Ctrl) fires, B (Right Shift) switches weapon. On the title, press 1, 2 and 4 (or click them) to cross out the players you don't need. Controls from the game's own HTML help (keys table and quick guide). Tested (December 2026): it stops with \"Tremor2 is only for use with RISC OS 3.5 or above\", so it needs a Risc PC.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tremor 2 (FR) Beta Version Issue 1 (1998)(Giles R C Morant).zip",
@@ -101,5 +101,8 @@
   "status": "from-manual",
   "year": 1998,
   "publisher": "Giles R C Morant",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

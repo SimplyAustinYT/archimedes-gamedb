@@ -32,7 +32,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 1464K to start up\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Chaos Engine, The - Demo (FR) ()(RCI).zip",
@@ -41,5 +41,6 @@
   ],
   "status": "unverified",
   "publisher": "RCI",
-  "category": "game-demo"
+  "category": "game-demo",
+  "machine": "a5000"
 }

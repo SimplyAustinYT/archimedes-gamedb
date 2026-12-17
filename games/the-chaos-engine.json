@@ -92,7 +92,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Default single-player keys; !CEConfig changes them. Escape is on no button. Controls from the game's own Controls file (R-Comp, 2000).",
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Default single-player keys; !CEConfig changes them. Escape is on no button. Controls from the game's own Controls file (R-Comp, 2000). Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 2048K to start up\".",
   "sources": [
     {
       "what": "LaunchBox Games Database: The Chaos Engine",
@@ -122,5 +122,6 @@
   "requires": {
     "riscos": "3+"
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

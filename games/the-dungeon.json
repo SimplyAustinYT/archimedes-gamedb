@@ -85,7 +85,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 1344K to start up\".",
   "sources": [
     {
       "what": "MAME Archimedes software list (dungeon)",
@@ -113,5 +113,6 @@
   },
   "publisher": "Fourth Dimension",
   "year": 1993,
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
