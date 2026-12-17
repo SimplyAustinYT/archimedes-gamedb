@@ -3,12 +3,99 @@
   "title": "Wolfenstein 3D Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
-    "joystick": []
+    "mouse": true,
+    "joystick": [
+      "acorn"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Forwards",
+      "key": "Up"
+    },
+    {
+      "action": "Backwards",
+      "key": "Down"
+    },
+    {
+      "action": "Turn left / right",
+      "key": "Left"
+    },
+    {
+      "action": "Slide (strafe): hold with left/right",
+      "key": "Alt"
+    },
+    {
+      "action": "Shoot",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Run (hold)",
+      "key": "Shift"
+    },
+    {
+      "action": "Open doors, use switches",
+      "key": "Space"
+    },
+    {
+      "action": "Knife",
+      "key": "1"
+    },
+    {
+      "action": "Pistol",
+      "key": "2"
+    },
+    {
+      "action": "Machine gun",
+      "key": "3"
+    },
+    {
+      "action": "Chain gun",
+      "key": "4"
+    },
+    {
+      "action": "Quick save",
+      "key": "F1"
+    },
+    {
+      "action": "Quick load",
+      "key": "F2"
+    },
+    {
+      "action": "Smaller window",
+      "key": "F7"
+    },
+    {
+      "action": "Larger window",
+      "key": "F8"
+    },
+    {
+      "action": "Pause (P again to resume)",
+      "key": "P"
+    },
+    {
+      "action": "Menu",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "righttrigger": "Ctrl",
+    "b": "Ctrl",
+    "a": "Space",
+    "lefttrigger": "Alt",
+    "leftshoulder": "Alt",
+    "rightshoulder": "Shift",
+    "x": "2",
+    "y": "3",
+    "rightstick": "4",
+    "leftstick": "1",
+    "start": "Escape"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +119,14 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. A demo of Wolfenstein 3D: the controls are the full game's (from its manual or tests), not checked in the demo itself.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Wolfenstein 3D Demo (FR) ()(Powerslave).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "Powerslave",
   "category": "game-demo"
 }

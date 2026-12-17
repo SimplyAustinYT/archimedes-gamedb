@@ -4,11 +4,33 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": []
+    "joystick": [
+      "a3010",
+      "rtfm"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move",
+      "joystick": "Stick"
+    },
+    {
+      "action": "Fire",
+      "joystick": "Fire"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "rtfm",
+    "mouse_stick": "right",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "b": "Joy Fire 2",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
@@ -43,7 +65,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. A demo of Inferno: the controls are the full game's (from its manual or tests), not checked in the demo itself.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Inferno Demo (FR) ()(Paradise)(includes VSyncx2).zip",
@@ -54,7 +76,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "Paradise",
   "category": "game-demo"
 }

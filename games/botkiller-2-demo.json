@@ -4,11 +4,55 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": []
+    "joystick": [
+      "a3010"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Use: shop, teleporter, button, terminal",
+      "key": "Shift"
+    },
+    {
+      "action": "Send the lift up (with Shift)",
+      "key": "'"
+    },
+    {
+      "action": "Send the lift down (with Shift)",
+      "key": "/"
+    },
+    {
+      "action": "Pause on",
+      "key": "F10"
+    },
+    {
+      "action": "Pause off",
+      "key": "F9"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "Shift",
+    "leftshoulder": "F10",
+    "rightshoulder": "F9",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +76,15 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. A demo of Botkiller 2: the controls are the full game's (from its manual or tests), not checked in the demo itself.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Botkiller 2 Demo (FR) ()(Artex Software).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "Artex Software",
-  "category": "game-demo"
+  "category": "game-demo",
+  "machine": "a3010"
 }
