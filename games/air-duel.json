@@ -3,12 +3,41 @@
   "title": "Air Duel",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Player 1: fire",
+      "key": "A"
+    },
+    {
+      "action": "Player 1: faster",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Player 2: turn left / right",
+      "key": "Keypad 2 / Keypad 3"
+    },
+    {
+      "action": "Player 2: fire",
+      "key": "Keypad Enter"
+    },
+    {
+      "action": "Menu: Play / Reset / Quit, change names",
+      "mouse": "left"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "A",
+    "b": "Ctrl"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +59,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested: it boots to its Player 1 / Player 2 menu with Play, Reset and Quit buttons, and a scrolling key guide.",
+  "notes": "Tested: boots to its Player 1 / Player 2 menu; the Play, Reset and Quit buttons are clicked with the mouse. Keys read from the game's own key table: player 1 turns with Z and X, fires with A and Ctrl makes the plane faster; player 2 turns with keypad 2 and 3 and fires with keypad Enter. On the pad: d-pad left/right turn, A fires, B is Ctrl (faster). Player 2 uses keypad keys, which a pad layout can't send, so player 2 plays on the keyboard. Quit on the menu is left to the mouse, not a button.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Air Duel (FR) (1991)(Liam Corner).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "year": 1991,
   "publisher": "Liam Corner",
   "category": "game"

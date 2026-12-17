@@ -3,12 +3,21 @@
   "title": "3D Bat n Ball Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start",
+      "key": "Any key"
+    },
+    {
+      "action": "Move the bat",
+      "mouse": "move"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +41,14 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: the title says press a key to start (it takes about 20 seconds to set up the screen) and the bat is moved with the mouse; the 3D court then plays. It needed a system sprite area for *SGET, which Archimedes' Box now gives it. On the pad the left stick moves the pointer (the bat), A is the left button and Start presses a key.",
   "sources": [
     {
       "what": "Archimedes Archive game list: 3D Bat n Ball Demo (FR) (1990)(Peter van der Ploeg).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "year": 1990,
   "publisher": "Peter van der Ploeg",
   "category": "game-demo"

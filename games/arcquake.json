@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the Quake data files.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the Quake data files. Tested on the 8MB A5000: it stops with \"SWI &65 not known\" (OS_ScreenMode, which only RISC OS 3.5 and later have), so it needs a Risc PC and doesn't run here.",
   "sources": [
     {
       "what": "Archimedes Archive game list: ArcQuake (FR) 1.00-1.01 (1997)(Peter Teichmann et al)(Requires demo or full Quake data files).zip",
@@ -61,5 +61,6 @@
   "status": "unverified",
   "year": 1997,
   "publisher": "Peter Teichmann et al",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000-8mb"
 }

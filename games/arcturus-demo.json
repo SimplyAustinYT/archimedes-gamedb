@@ -3,12 +3,37 @@
   "title": "Arcturus Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Skip the intro and credits",
+      "key": "Return"
+    },
+    {
+      "action": "Menu: Start Game, Define Keys, Demonstration",
+      "key": "Cursor keys and Return, or the mouse"
+    },
+    {
+      "action": "Map off / zoom 1 / zoom 2",
+      "key": "Ctrl+F1 / Ctrl+F2 / Ctrl+F3"
+    },
+    {
+      "action": "Pause (fire resumes)",
+      "key": "Ctrl+P"
+    },
+    {
+      "action": "Restart the level",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -53,7 +78,7 @@
       }
     ]
   },
-  "notes": "A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Oregan's Marble Madness-style gyroscope game. It needs more than 1312K free, so it runs on the A5000. Tested: the intro and credits play and Return gets to the menu (Start Game, Define Keys, Demonstration, Quit Game). The game can be played with keyboard, mouse or joystick; the movement keys are set on its Define Keys screen. Ctrl+Escape (back to the menu) is not put on the pad. On the pad: d-pad up/down and A (Return) work the menu; set the movement keys on Define Keys.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Arcturus Demo (1994)(Oregan Developments).zip",
@@ -64,8 +89,9 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1994,
   "publisher": "Oregan Developments",
-  "category": "game-demo"
+  "category": "game-demo",
+  "machine": "a5000"
 }

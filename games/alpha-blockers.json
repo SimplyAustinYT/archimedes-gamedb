@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menu: instructions / play / add-edit questions / exit",
+      "key": "1 / 2 / 3 / 4"
+    },
+    {
+      "action": "Player 1 buzzes in",
+      "key": "Z"
+    },
+    {
+      "action": "Player 2 buzzes in",
+      "key": "M"
+    },
+    {
+      "action": "Type an answer",
+      "key": "Letters, apostrophe and space, then Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "a": "Z",
+    "b": "M",
+    "start": "2",
+    "x": "1",
+    "y": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +51,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested: this copy stops at a BASIC error during start-up, so it doesn't run yet.",
+  "notes": "A two-player question-and-answer game. Its !BOOT is a BBC-style line (*CHAIN\"BLOCKSTART\") that the RISC OS command line can't run, so Archimedes' Box runs BlockStart itself. Tested: the menu (1 instructions, 2 play, 3 add/edit questions, 4 exit) appears. From the disc's instructions: player 1 presses Z and player 2 presses M to answer; answers are typed in capitals. On the pad: A is Z, B is M, Start chooses play (2), X the instructions (1), Y is Return. Answers still need the keyboard.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Alpha Blockers ()(Software Services).adf",
@@ -40,7 +62,10 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "publisher": "Software Services",
-  "category": "game"
+  "category": "game",
+  "boot": {
+    "run": "BlockStart"
+  }
 }
