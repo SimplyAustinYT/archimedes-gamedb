@@ -40,7 +40,7 @@
       }
     ]
   },
-  "notes": "U.S. Gold's Scrabble, a desktop game played with the mouse (the help is built in). Controller: the left stick moves the pointer, A is Select, B is Adjust, X is Menu. Tested: on the 2MB standard machine its memory helper has to shrink the font, sprite and RAM disc areas and the game doesn't open, so it runs on the 4MB A5000.",
+  "notes": "U.S. Gold's Scrabble, a desktop game played with the mouse (the help is built in). Controller: the left stick moves the pointer, A is Select, B is Adjust, X is Menu. Tested: the disc also holds !GrabMem, a memory helper whose message box stopped the game opening, so the game's own !Scrabble is started directly. It then asks for a word from the printed manual (copy check), typed on the keyboard.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -62,8 +62,12 @@
     "Scrabble - US Gold"
   ],
   "requires": {
-    "riscos": "3+"
+    "riscos": "3+",
+    "protection": "manual"
   },
   "category": "game",
-  "machine": "a5000"
+  "machine": "a5000",
+  "boot": {
+    "run": "!Scrabble"
+  }
 }
