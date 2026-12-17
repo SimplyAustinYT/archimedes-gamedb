@@ -3,15 +3,23 @@
   "title": "Flag Day",
   "year": 2001,
   "publisher": "Richard Hallas",
-  "input": {
-    "keyboard": true,
-    "mouse": true,
-    "joystick": []
-  },
-  "controls": [],
+  "input": "mouse",
+  "controls": [
+    {
+      "action": "Open a cell",
+      "mouse": "left"
+    },
+    {
+      "action": "Flag a cell",
+      "mouse": "right"
+    },
+    {
+      "action": "Search mode: switch Select between opening and flagging",
+      "mouse": "right"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +39,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Richard Hallas's desktop minesweeper (in RISC OS 4, 5 and 6). From minesweepergame.com: Select opens cells, Adjust flags them; in search mode Adjust switches Select between opening and flagging; no chording.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +48,12 @@
     {
       "what": "Archimedes Archive game list: Flag Day (FR) 4.02 (2001)(Richard Hallas).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Minesweeper Game Downloads: Flag Day by Richard Hallas (RISC OS)",
+      "url": "https://minesweepergame.com/download/game.php?id=133"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }
