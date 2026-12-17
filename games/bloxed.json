@@ -6,7 +6,24 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Redefine the keys (between games)",
+      "key": "K"
+    },
+    {
+      "action": "Configuration (backdrops, repeat rate)",
+      "key": "C"
+    },
+    {
+      "action": "Skip to the next high-score page",
+      "key": "Space"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -51,7 +68,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "A Tetris-style game for one or two players; from its own documentation: K redefines the keys and C opens the configuration between games (click Save to keep them), player 1's keys are near the 2 key and player 2's near 2 on the keypad, Escape quits (not on a button). The default keys still need checking, so it uses the standard layout.",
   "sources": [
     {
       "what": "MAME Archimedes software list (bloxed)",

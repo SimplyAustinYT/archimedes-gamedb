@@ -6,7 +6,16 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Answer the instructions question",
+      "key": "Y or N, then Return"
+    },
+    {
+      "action": "Type commands (north, get lamp, inventory ...)",
+      "key": "Keyboard"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,7 +39,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: Colossal Cave Adventure as a text game; it asks whether you want instructions, then takes typed commands (SAVE, RESTORE and QUIT work too). Best played with a keyboard; the controller's on-screen keyboard works for short words.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Adventure (FR) ()(et al).zip",

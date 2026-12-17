@@ -6,9 +6,40 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right flipper",
+      "key": "Left Shift / Right Shift"
+    },
+    {
+      "action": "Left / right of the second pair",
+      "key": "Caps Lock / Ctrl"
+    },
+    {
+      "action": "Left / right Alt",
+      "key": "Alt / Right Alt"
+    },
+    {
+      "action": "Space (centre key)",
+      "key": "Space"
+    },
+    {
+      "action": "Leave the key panel",
+      "key": "Any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "leftshoulder": "Shift",
+    "rightshoulder": "Right Shift",
+    "lefttrigger": "CapsLock",
+    "righttrigger": "Right Ctrl",
+    "x": "Alt",
+    "b": "Right Alt",
+    "a": "Space",
+    "start": "Space",
+    "dpleft": "Shift",
+    "dpright": "Right Shift"
   },
   "match": {
     "disc_apps": [],
@@ -61,7 +92,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Moving the mouse bumps (nudges) the table.",
+  "notes": "A pinball table (1990, Shibumi Soft). Its own Game Keys panel lists Shift and Shift, Caps and Ctrl, Alt, Space and Alt, laid out left and right like the table: the Shifts work the left and right flippers. Moving the mouse nudges the table. Controller: LB and RB (or the d-pad) are the left and right Shift, LT Caps Lock, RT Ctrl, X and B the two Alts, A Space.",
   "sources": [
     {
       "what": "JASPP game page: ArcPinball (1990) (Shibumi Soft): moving the mouse bumps the table",
@@ -80,7 +111,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "arcpinball"

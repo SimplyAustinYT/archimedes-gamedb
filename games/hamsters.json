@@ -4,10 +4,19 @@
   "machine": "a3010",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Title menu: start, high scores, options, back to the desktop",
+      "key": "Menu"
+    },
+    {
+      "action": "Start a game",
+      "key": "Space"
+    }
+  ],
   "pad": {},
   "match": {
     "disc_apps": [],
@@ -85,7 +94,7 @@
       }
     ]
   },
-  "notes": "Needs the A3010 or better. It waits on the icon bar; Archimedes' Box clicks its icon to start it.",
+  "notes": "Tested: the title menu has Start, Hi-scores, Options and Return to desktop, and Space starts level 1 (with a level password shown). The game's own keys are set in Options and still need checking.",
   "sources": [
     {
       "what": "Player report: needs the A3010, starts from its icon-bar icon",

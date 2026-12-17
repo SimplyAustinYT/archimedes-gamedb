@@ -6,7 +6,16 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick an adventure from the menu",
+      "key": "1 to 5"
+    },
+    {
+      "action": "Type commands (north, get, drop, inventory, look, examine ...)",
+      "key": "Keyboard"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -42,7 +51,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: Archimedes World's adventure system boots to a menu of five adventures (Mission to Moonbase XI, Castle Blackhurst, Lost in Kerala, Jungle Quest, Lost in Space) plus a builder and editor; the adventures take typed commands such as NORTH, GET, DROP, INVENTORY, LOOK and EXAMINE.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Adventure System, The (1990)(Graham I West).adf",
