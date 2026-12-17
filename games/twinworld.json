@@ -138,7 +138,7 @@
       }
     ]
   },
-  "notes": "Move with the d-pad or left stick (Z, X, ' and /); A jumps, B or RT fires, X chooses the bubble type, Y calls the merchant (once you have the flute), LB saves, Start pauses. Starts !TwinWorld through its !Run file, which sets the TwinWorld$Dir path the game needs (without it the game stops with 'Bad filename .ScreenPanel').",
+  "notes": "Move with the d-pad or left stick (Z, X, ' and /); A jumps, B or RT fires, X chooses the bubble type, Y calls the merchant (once you have the flute), LB saves, Start pauses. Starts !TwinWorld through its !Run file, which sets the TwinWorld$Dir path the game needs (without it the game stops with 'Bad filename .ScreenPanel'). Tested with a controller: the title menu works on the pad and a game starts and plays.",
   "sources": [
     {
       "what": "The game's key file (!TwinWorld.Keys) and Twin World Extras program on the disc (The Archimedes Archive)",
@@ -153,7 +153,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "boot": {
     "run": "!TwinWorld"
   },

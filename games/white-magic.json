@@ -97,7 +97,7 @@
       }
     ]
   },
-  "notes": "Z, X, ' and / run, Return fires and P uses a potion; 1 to 4 pick the Leprechaun, Enchanter, Titan or Warrior (X and Y on the pad give 1 and 2; 3 and 4 are on the on-screen keyboard). Copy pauses. E with Escape quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "Z, X, ' and / run, Return fires and P uses a potion; 1 to 4 pick the Leprechaun, Enchanter, Titan or Warrior (X and Y on the pad give 1 and 2; 3 and 4 are on the on-screen keyboard). Copy pauses. E with Escape quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested with a controller: Start (Space) starts and the level plays.",
   "sources": [
     {
       "what": "MAME Archimedes software list (whitemag)",
@@ -111,7 +111,7 @@
       "what": "White Magic's control keys screen on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "whitemag"

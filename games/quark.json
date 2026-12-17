@@ -73,7 +73,7 @@
       }
     ]
   },
-  "notes": "G, V, Z and X move, H fires and Space drops a mega bomb; F8 on the Quark logo starts with the last ships chosen (Start on the pad). Player 2 uses the cursor keys and Right Ctrl. F11 and F12 leave or end the game, so they aren't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "G, V, Z and X move, H fires and Space drops a mega bomb; F8 on the Quark logo starts with the last ships chosen (Start on the pad). Player 2 uses the cursor keys and Right Ctrl. F11 and F12 leave or end the game, so they aren't on the pad. Controls from the game's own instructions; not played through yet. Tested: it boots to its high scores and title loop; Start and A on the pad didn't start a game, so the start key still needs checking.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Quark",

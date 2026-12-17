@@ -178,7 +178,7 @@
       }
     ]
   },
-  "notes": "A flight sim (built with Simis FST) with four planes across five time zones. Fly with the left stick, which works as the mouse. RT fires the cannon, LT the selected missile. RB and LB open and close the throttle. A releases the wheel brakes (W), Y is the landing gear, X the air brakes, B the outside view. D-pad left and right drop chaff and flares, up picks an enemy target (VOR), down changes radar range. L3 is the autostabiliser, R3 the tower view, Start pauses. If the plane ignores the stick, the game is in key or joystick control: press Back for the on-screen keyboard and press Ctrl+M. It needs 2 MB or more, so it runs on the A5000. Keys come from the game's own instruction pages; the pad layout hasn't been tried yet.",
+  "notes": "A flight sim (built with Simis FST) with four planes across five time zones. Fly with the left stick, which works as the mouse. RT fires the cannon, LT the selected missile. RB and LB open and close the throttle. A releases the wheel brakes (W), Y is the landing gear, X the air brakes, B the outside view. D-pad left and right drop chaff and flares, up picks an enemy target (VOR), down changes radar range. L3 is the autostabiliser, R3 the tower view, Start pauses. If the plane ignores the stick, the game is in key or joystick control: press Back for the on-screen keyboard and press Ctrl+M. It needs 2 MB or more, so it runs on the A5000. Keys come from the game's own instruction pages; the pad layout hasn't been tried yet. Tested: it boots to its desktop window with a Play game button, picked with the mouse.",
   "sources": [
     {
       "what": "The game's own instruction pages (!TimeZone.text.4-6) and ZoneHelp on the disc",
