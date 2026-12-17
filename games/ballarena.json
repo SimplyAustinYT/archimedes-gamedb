@@ -8,15 +8,19 @@
   },
   "controls": [
     {
-      "action": "Start a one or two player game",
-      "key": "1 or 2"
+      "action": "Start a one or two player game (keypad)",
+      "key": "Keypad 1 / Keypad 2"
+    },
+    {
+      "action": "Then each player presses the keys they want to use (directions and fire/start)",
+      "key": "Any keys"
     }
   ],
   "pad": {
     "mode": "keys",
-    "x": "1",
-    "y": "2",
-    "start": "1"
+    "x": "Keypad 1",
+    "y": "Keypad 2",
+    "start": "Keypad 1"
   },
   "match": {
     "disc_apps": [],
@@ -56,7 +60,7 @@
       }
     ]
   },
-  "notes": "Tested: it only starts with its JFD start-up file (switched on here); without it it stops at the Supervisor prompt. The title says push 1 or 2 for the number of players. The in-game keys still need checking. Controller: Start or X is 1, Y is 2. Tested: the attract demo and winners table cycle.",
+  "notes": "Tested: it only starts with its JFD start-up file (switched on here); without it it stops at the Supervisor prompt. The title says push 1 or 2 for the number of players. The in-game keys still need checking. Controller: Start or X is 1, Y is 2. Tested: the attract demo and winners table cycle. The title asks for 1 or 2 on the keypad (from the disc's own text), so Start/X is Keypad 1 and Y is Keypad 2; after it a level appears. The game has its own key-choosing screens ('Please push key for: FIRE/START') for each player.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Ballarena",
