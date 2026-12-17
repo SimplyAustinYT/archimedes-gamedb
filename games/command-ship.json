@@ -59,7 +59,7 @@
       }
     ]
   },
-  "notes": "Flown with the mouse: Select is the tractor beam and gives orders, Menu thrusts, Adjust fires and Space shows the orders. On the pad the left stick moves the pointer, A is Select, B fires, X (or RT) thrusts and Y is Space. F12 leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested: on the 2MB standard machine it says it needs more memory, and on the 4MB A5000 it loads and then stops at an empty desktop, so it doesn't run yet.",
+  "notes": "Flown with the mouse: Select is the tractor beam and gives orders, Menu thrusts, Adjust fires and Space shows the orders. On the pad the left stick moves the pointer, A is Select, B fires, X (or RT) thrusts and Y is Space. F12 leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested (December 2026): on the 2MB machine it says it needs more memory, so it uses the 4MB A5000, where it now reaches the Select Mission map (the pointer is the ship; pointing at a node names it, such as Recall Ship and Stage Save). Starting a mission from the map didn't work in tests yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Command Ship",
@@ -88,5 +88,6 @@
   "requires": {
     "riscos": "3+"
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
