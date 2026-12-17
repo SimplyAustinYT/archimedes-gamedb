@@ -175,7 +175,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested: it stops with a message that it needs more screen memory than the machine has set aside, so it doesn't run yet.",
+  "notes": "Tested: it now starts (Archimedes' Box gives it the screen memory it checks for): the menu offers Begin a new game, Resume a saved game and Return to desktop, and the intro plays. Uses the standard layout until its own keys are checked. Tested: it stops with a message that it needs more screen memory than the machine has set aside, so it doesn't run yet.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Alone in the Dark",
