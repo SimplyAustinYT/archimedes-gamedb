@@ -9,15 +9,26 @@
   },
   "controls": [
     {
-      "action": "Title menu: start, high scores, options, back to the desktop",
-      "key": "Menu"
+      "action": "Title menu: move down / choose",
+      "key": "X / Return"
     },
     {
-      "action": "Start a game",
-      "key": "Space"
+      "action": "Start (Start is highlighted on the title) and leave the level screen",
+      "key": "Return"
+    },
+    {
+      "action": "Walk left / right",
+      "key": "Z / X"
     }
   ],
-  "pad": {},
+  "pad": {
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "start": "Return"
+  },
   "match": {
     "disc_apps": [],
     "dumps": [
@@ -94,7 +105,7 @@
       }
     ]
   },
-  "notes": "Tested: the title menu has Start, Hi-scores, Options and Return to desktop, and Space starts level 1 (with a level password shown). The game's own keys are set in Options and still need checking.",
+  "notes": "Tested: the title menu has Start, Hi-scores, Options and Return to desktop, and Space starts level 1 (with a level password shown). The game's own keys are set in Options and still need checking. Tested in play: Return starts and clears the level screen, Z and X walk left and right; the Options screen has no key list, and the jump/action keys are still to be found.",
   "sources": [
     {
       "what": "Player report: needs the A3010, starts from its icon-bar icon",
