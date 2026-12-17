@@ -105,7 +105,7 @@
       }
     ]
   },
-  "notes": "Tested: it asks for the pool data disc (insert disc 2 from the in-game disc menu, then click), then your name, then a menu of Demo, Practice, Match and Tournament; play is with the mouse (Select places the ball and plays, Adjust changes the view). Controller: the left stick moves the pointer, A is Select, B is Adjust.",
+  "notes": "Type your name and press Return, then pick Demo, Practice, Match or Tournament; play is with the mouse (Select places the ball and plays, Adjust changes the view). Controller: the left stick moves the pointer, A is Select, B is Adjust. Tested (December 2026): the main dump (sha1 9d5b0fc6...) goes straight to name entry; the menu and the match screen work from the pad's A. The two alternative dumps ([a], [a2]) stop at \"Please insert the pool data disc in drive :0 and click mouse\": they are program discs whose data disc isn't in any set, so use the main dump.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -120,7 +120,7 @@
       "url": "https://discmaster.textfiles.com/view/30824/APDL%20Sporting%20Games%20Collection.iso/!Install/DATA/066"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "suprpool",
