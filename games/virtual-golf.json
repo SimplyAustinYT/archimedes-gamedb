@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse in four steps: aim (X on the map sets the direction), club (move up/down), practice swings (hold X and move left/right to fine-aim) and the stroke. A goes to the next step, B goes back. For the stroke, move the left stick smoothly from right to left like a club head, without moving it up or down.",
+  "notes": "Played with the mouse in four steps: aim (X on the map sets the direction), club (move up/down), practice swings (hold X and move left/right to fine-aim) and the stroke. A goes to the next step, B goes back. For the stroke, move the left stick smoothly from right to left like a club head, without moving it up or down. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 1100K to start up\".",
   "sources": [
     {
       "what": "Virtual Golf manual, from JASPP's full archive of the game (Material folder)",
@@ -80,5 +80,6 @@
       "title": "Virtual Golf"
     }
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

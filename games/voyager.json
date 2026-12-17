@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"Unknown OS_ReadSysInfo call\" (a call added in RISC OS 3.5), so it needs a Risc PC.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Voyager (FR) ()(R A Swetman).zip",
@@ -39,5 +39,8 @@
   ],
   "status": "unverified",
   "publisher": "R A Swetman",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
