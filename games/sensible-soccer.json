@@ -117,7 +117,7 @@
       }
     ]
   },
-  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Tested with a controller: the game reads the joystick port, and pressing fire on the title asks for disc 2 (swap from the in-game disc menu; the whole set is offered first in the library). Tested with disc 1 alone: after the credits it asks for disc 2, so play needs the full set loaded. It reads the joystick.",
+  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Tested with a controller: the game reads the joystick port, and pressing fire on the title asks for disc 2 (swap from the in-game disc menu; the whole set is offered first in the library). Tested with disc 1 alone: after the credits it asks for disc 2, so play needs the full set loaded. It reads the joystick. Checked in play (December 2026): press fire on the title, swap to disc 2 when the disc picture asks, then the language screen (d-pad moves between the flags, A picks one) leads to the main menu (Options, Edit Teams, Friendly, Cup, League...), all worked from the pad. An earlier test that seemed to fail had swapped the disc before the game asked.",
   "sources": [
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
@@ -136,7 +136,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "sensoccr"
