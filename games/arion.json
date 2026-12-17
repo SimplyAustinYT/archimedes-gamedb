@@ -90,7 +90,7 @@
       }
     ]
   },
-  "notes": "A first-person dungeon game (from its help files): the numeric keypad moves (8 forward, 2 back, 4 and 6 turn, 5 waits or enters a shop, 7 and 1 climb ladders) and letters do the actions (i inventory, g get, d drop, c cast and so on). Controller: the d-pad moves and turns, A waits, RB and LB climb up and down, X gets, Y is the inventory, B lists equipment. The rest of the letters are on the on-screen keyboard. Tested: it stops with a screen-mode message (it wants a VGA mode), so it doesn't run yet.",
+  "notes": "A first-person dungeon game (from its help files): the numeric keypad moves (8 forward, 2 back, 4 and 6 turn, 5 waits or enters a shop, 7 and 1 climb ladders) and letters do the actions (i inventory, g get, d drop, c cast and so on). Controller: the d-pad moves and turns, A waits, RB and LB climb up and down, X gets, Y is the inventory, B lists equipment. The rest of the letters are on the on-screen keyboard. Tested: it stops with a screen-mode message (it wants a VGA mode), so it doesn't run yet. Tested: it starts with 'Do you want to restore an old character?': answer Y or N on the keyboard (or the on-screen keyboard).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Arion (FR) 1.00 (1994)(Michael Goarly).zip",
