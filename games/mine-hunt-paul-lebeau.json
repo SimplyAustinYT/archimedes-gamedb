@@ -3,15 +3,23 @@
   "title": "Mine Hunt - Paul LeBeau",
   "year": 1992,
   "publisher": "Paul LeBeau",
-  "input": {
-    "keyboard": true,
-    "mouse": true,
-    "joystick": []
-  },
-  "controls": [],
+  "input": "mouse",
+  "controls": [
+    {
+      "action": "Open a square",
+      "mouse": "left"
+    },
+    {
+      "action": "Chord (open the neighbours)",
+      "mouse": "Shift + left"
+    },
+    {
+      "action": "Flag / question mark",
+      "mouse": "right"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -44,7 +52,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Paul LeBeau's MineHunt (later included in RISC OS 3.5-3.71). From minesweepergame.com: Shift-click with Select chords; version 1.11 added chording with Adjust; flags and question marks can be placed.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -57,8 +65,12 @@
     {
       "what": "Archimedes Archive game list: Mine Hunt (FR) 1.10 (1994)(Paul LeBeau).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Minesweeper Game Downloads: MineHunt by Paul LeBeau (RISC OS 3, 1992)",
+      "url": "https://minesweepergame.com/download/game.php?id=121"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }
