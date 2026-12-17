@@ -97,7 +97,7 @@
       }
     ]
   },
-  "notes": "Mirror Image is played with the mouse: move the pointer and turn mirrors with Select and Adjust; Adjust also goes back in menus. The d-pad changes the camera, the right stick zooms, hold X to give up a level, LB pauses and RB carries on. Ctrl+Escape leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "Mirror Image is played with the mouse: move the pointer and turn mirrors with Select and Adjust; Adjust also goes back in menus. The d-pad changes the camera, the right stick zooms, hold X to give up a level, LB pauses and RB carries on. Ctrl+Escape leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested: on the 2MB standard machine it stops with \"Application needs at least 2000K to start up\", so it runs on the 4MB A5000.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Mirror Image and Merp",
@@ -112,5 +112,6 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

@@ -141,7 +141,7 @@
       }
     ]
   },
-  "notes": "Played with the keyboard: the game only reads a joystick after Ctrl+D and M in a level, so the pad sends its keys instead. The d-pad or left stick is Z, X, ' and / (left, right, jump, down) and A jumps; Start (Return) begins from the title screen. B or RT is Return and X is Space, for firing; which of them the game uses wasn't checked.",
+  "notes": "Played with the keyboard: the game only reads a joystick after Ctrl+D and M in a level, so the pad sends its keys instead. The d-pad or left stick is Z, X, ' and / (left, right, jump, down) and A jumps; Start (Return) begins from the title screen. B or RT is Return and X is Space, for firing; which of them the game uses wasn't checked. Tested with a controller: fire starts and play reads the joystick.",
   "sources": [
     {
       "what": "Played in Archimedes' Box: title screen and the first room, walking with Z and X and jumping with '; the cursor keys do nothing"
@@ -175,7 +175,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "mariarti",

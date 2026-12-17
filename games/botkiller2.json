@@ -82,7 +82,7 @@
       }
     ]
   },
-  "notes": "Z and X walk, Return fires and Shift uses things (shops, teleporters, buttons, terminals). Shift with ' or / sends a lift up or down: hold B and press up or down on the pad. LB pauses and RB carries on. Ctrl+Escape quits, so it isn't on the pad. JASPP says it needs 4096 KB of memory. Controls from the game's own instructions; not played through yet.",
+  "notes": "Z and X walk, Return fires and Shift uses things (shops, teleporters, buttons, terminals). Shift with ' or / sends a lift up or down: hold B and press up or down on the pad. LB pauses and RB carries on. Ctrl+Escape quits, so it isn't on the pad. JASPP says it needs 4096 KB of memory. Controls from the game's own instructions; not played through yet. Tested: the No-Intro JFD stops with \"FileCore does not understand this disc\" (and at an empty desktop with its JFD start-up file), so it doesn't run yet.",
   "sources": [
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",

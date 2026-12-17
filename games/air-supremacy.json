@@ -81,7 +81,7 @@
       }
     ]
   },
-  "notes": "Choose mouse control in the game's first menu. The left stick steers (springs back), RT goes forward, A also goes forward, B or RB shoots, LT reverses or stops the tank.",
+  "notes": "Choose mouse control in the game's first menu. The left stick steers (springs back), RT goes forward, A also goes forward, B or RB shoots, LT reverses or stops the tank. Tested with a controller: the menus work on the pad and a mission starts and flies.",
   "sources": [
     {
       "what": "LaunchBox Games Database: mouse controls (left button forward, right button shoot, middle reverse/stop, mouse turns and climbs)",
@@ -100,7 +100,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "machine": "a3010",
   "xref": {
     "mame": [

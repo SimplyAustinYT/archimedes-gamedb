@@ -183,7 +183,7 @@
       }
     ]
   },
-  "notes": "Turn with the left stick, A (or RB) fires, RT fires the engine (hold longer to go faster), LT or B brakes. For hyperspace, flick the left stick up.",
+  "notes": "Turn with the left stick, A (or RB) fires, RT fires the engine (hold longer to go faster), LT or B brakes. For hyperspace, flick the left stick up. Tested with a controller: the menu and the variations screen work on the pad.",
   "sources": [
     {
       "what": "Spheres of Chaos website: Tips (mouse turns, one button fires, one fires the engine, middle button or left Alt brakes, a quick push up is hyperspace)",
@@ -202,7 +202,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "spheres",

@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "A fruit machine: on the title screen the cursor keys move and Return chooses; in play click Select on the buttons (START, HIGHER, LOWER, STICK, TWIST) and Adjust holds reels. F12 goes back to the title screen. Controls from the game's own instructions; not played through yet.",
+  "notes": "A fruit machine: on the title screen the cursor keys move and Return chooses; in play click Select on the buttons (START, HIGHER, LOWER, STICK, TWIST) and Adjust holds reels. F12 goes back to the title screen. Controls from the game's own instructions; not played through yet. Tested with a controller: Start gets from the title into the fruit machine.",
   "sources": [
     {
       "what": "MAME Archimedes software list (fruitz)",
@@ -72,7 +72,7 @@
       "what": "Fruitz's instructions on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "fruitz"
