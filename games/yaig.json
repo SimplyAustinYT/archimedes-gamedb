@@ -6,9 +6,28 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire the laser",
+      "key": "Return"
+    },
+    {
+      "action": "Pause",
+      "key": "P, F, Delete or Copy"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "x": "P",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -34,7 +53,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Yet Another Invaders Game; keys from the program's own text: Z and X move, Return shoots, P (or F, Delete, Copy) pauses. Escape leaves the game, so it isn't on a button. Controller: the d-pad or left stick moves, A or RT shoots, X pauses.",
   "sources": [
     {
       "what": "MAME Archimedes software list (yaig)",
@@ -45,7 +64,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "yaig"

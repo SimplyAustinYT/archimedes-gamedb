@@ -6,9 +6,22 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Q / P"
+    },
+    {
+      "action": "Start",
+      "key": "Any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Q",
+    "dpright": "P",
+    "a": "Space",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +41,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "A 1K game; from its own title text: Q and P move left and right, any key starts. Controller: the d-pad or left stick is Q and P, A or Start starts.",
   "sources": [
     {
       "what": "Archimedes Archive game list: 1K Death Valley (FR) ()(Jeffrey Lee).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Jeffrey Lee",
   "category": "game"
 }

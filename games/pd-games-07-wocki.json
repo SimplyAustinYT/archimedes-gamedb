@@ -5,12 +5,25 @@
   "publisher": "Wocki",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Bandit: start",
+      "mouse": "Mouse button"
+    },
+    {
+      "action": "Bandit: instructions / player menu",
+      "key": "I / P"
+    },
+    {
+      "action": "MaxGammon and Star Trek",
+      "key": "Mouse and keyboard"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -34,14 +47,14 @@
       }
     ]
   },
-  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked.",
+  "notes": "A public-domain disc with Bandit (a fruit machine), MaxGammon and Star Trek. Bandit, from its title: a mouse button starts, I shows the instructions and P the player menu. Controller: the left stick moves the pointer, A is Select.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "tags": [
     "compilation"

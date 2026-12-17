@@ -5,12 +5,40 @@
   "publisher": "Wocki",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Sidewinder: left, right, up, down",
+      "key": "Z, X, \" (the ' key), ? (the / key)"
+    },
+    {
+      "action": "Sidewinder: fire",
+      "key": "Return"
+    },
+    {
+      "action": "Plumber: pick the next pipe from the top / finish the level",
+      "mouse": "Select / Menu"
+    },
+    {
+      "action": "Trench: fire your lasers, move the ship",
+      "mouse": "Any mouse button / Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "mouse_stick": "right",
+    "mouse_style": "pointer",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Menu",
+    "b": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
@@ -34,14 +62,14 @@
       }
     ]
   },
-  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked.",
+  "notes": "A public-domain disc (Connect 4, Explode, James Pond, Plumber, Sidewinder, Trench, Zelanites). From the games' own screens: Sidewinder moves with Z, X, \" and ? and fires with Return; Plumber and Trench use the mouse. Controller: the d-pad is Z, X, ' and /, A or RT is Return; the right stick moves the pointer, LT Select, B Adjust, RB Menu.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "tags": [
     "compilation"

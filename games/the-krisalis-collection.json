@@ -3,10 +3,26 @@
   "title": "The Krisalis Collection",
   "input": {
     "keyboard": true,
-    "mouse": false,
-    "joystick": []
+    "mouse": true,
+    "joystick": [
+      "a3010",
+      "rtfm"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start (Mad Professor Mariarti)",
+      "key": "Fire"
+    },
+    {
+      "action": "Define the keys while playing",
+      "key": "Ctrl+D"
+    },
+    {
+      "action": "Pick a joystick or key layout (1-6: A Z < > or \" ? Z X, fire on Space or Return)",
+      "key": "1 to 6"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -95,7 +111,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs.",
+  "notes": "Krisalis games disc. Mad Professor Mariarti, from its own screens: press fire to play, Ctrl+D defines the keys during the game; Krisalis' joystick set-up offers six key layouts (A/Z/</>, \"/?/Z/X or :/>/Z/X, with Space or Return to fire) and gives the A3010 joystick priority. Ctrl+Escape leaves the game, so it isn't on a button.",
   "sources": [
     {
       "what": "LaunchBox Games Database: The Krisalis Collection",
@@ -106,7 +122,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80449,

@@ -3,12 +3,33 @@
   "title": "Archery",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Aim the bow (below the target to shoot higher, and so on)",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Pull the string back",
+      "mouse": "Any mouse button"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Press a second mouse button too, then let go"
+    },
+    {
+      "action": "Watch a demo",
+      "key": "D"
+    },
+    {
+      "action": "Reset the high scores",
+      "key": "Ctrl+R"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +51,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "From the game's own instructions: move the bow with the mouse, press a mouse button to pull the string back, then press another one as well to fire; D shows a demo and Ctrl+R wipes the high scores. Controller: the left stick aims, hold A (Select) then press B (Adjust) to fire.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Archery (FR) (1990)(Tim Jones).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "Tim Jones",
   "category": "game"

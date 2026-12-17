@@ -8,10 +8,18 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Aim and play shots, place the ball, choose a colour group",
+      "mouse": "Select"
+    },
+    {
+      "action": "Change the view",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -89,7 +97,7 @@
       }
     ]
   },
-  "notes": "Pool from The Fourth Dimension, sold with Break 147 and played the same way: every choice is made with the mouse pointer in option boxes that light up when the pointer is over them. On the pad the left stick moves the pointer, A is Select, B is Adjust, X is Menu.",
+  "notes": "A pool game played with the mouse; from its own screens: Select places the ball and picks a colour group, Adjust changes the view. Controller: the left stick moves the pointer, A is Select, B is Adjust.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

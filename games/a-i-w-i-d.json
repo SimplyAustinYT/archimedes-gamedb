@@ -6,9 +6,27 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire the cannon",
+      "key": "Return"
+    },
+    {
+      "action": "Start",
+      "key": "Any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +48,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "From the game's own key screen: Z and X turn, Return fires the cannon, any key starts. Controller: the d-pad or left stick turns, A or RT fires.",
   "sources": [
     {
       "what": "Archimedes Archive game list: A.I.W.I.D (FR) (1989)(Stuart Cupit & Simon Cruse).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1989,
   "publisher": "Stuart Cupit & Simon Cruse",
   "category": "game"

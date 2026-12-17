@@ -3,10 +3,19 @@
   "title": "Aggressor - Macho Edition",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Change the keys at start-up (it asks: Are these keys O.K? Y/N)",
+      "key": "Y / N"
+    },
+    {
+      "action": "Options",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -29,7 +38,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Its keys can be redefined: at start-up it shows the current key settings (keys, Ctrl or the mouse buttons for left, right and fire) and asks whether to change them (Y/N); options can also be picked with the mouse. Uses the standard layout until its default keys are checked.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Aggressor - Macho Edition (1992)(Matt Black).adf",
@@ -40,7 +49,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Matt Black",
   "category": "game"

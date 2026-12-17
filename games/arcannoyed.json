@@ -6,9 +6,32 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Bat left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Double speed",
+      "key": "Hold Shift"
+    },
+    {
+      "action": "Launch a new ball",
+      "key": "Space"
+    },
+    {
+      "action": "Pause (any other key carries on)",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Space",
+    "b": "Shift",
+    "x": "P",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +53,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "An Arkanoid-style bat-and-ball game; keys from the game's own instruction screen: Z and X move the bat (hold Shift for double speed), Space lets a new ball go, P pauses. Controller: the d-pad or left stick moves the bat, A launches the ball, hold B for double speed, X pauses.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Arcannoyed (FR) (1990)(Mark Gillman).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "Mark Gillman",
   "category": "game"

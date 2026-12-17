@@ -3,10 +3,19 @@
   "title": "Deeva",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Redefine the keys (left, right, fire, pause)",
+      "mouse": "Mouse to pick each, then press the key"
+    },
+    {
+      "action": "Carry on",
+      "mouse": "Click the mouse"
+    }
+  ],
   "pad": {},
   "match": {
     "disc_apps": [],
@@ -44,9 +53,9 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "sprite_kb": 256,
-  "notes": "Reserves 256K of system sprite area at start, which fixes 'No memory in system sprite area'.",
+  "notes": "The game has its own key set-up screen (left, right, fire, pause): pick each with the mouse and press the key you want. Uses the standard layout until its default keys are checked.",
   "xref": {
     "mame": [
       "deeva"

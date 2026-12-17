@@ -6,9 +6,54 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Rotate left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Thrust",
+      "key": "Shift"
+    },
+    {
+      "action": "Fire (repeating)",
+      "key": "Return"
+    },
+    {
+      "action": "Fire (one shot)",
+      "key": "\\"
+    },
+    {
+      "action": "Hyperspace",
+      "key": "Alt"
+    },
+    {
+      "action": "Force materialisation",
+      "key": "Space"
+    },
+    {
+      "action": "Start the game",
+      "key": "Space"
+    },
+    {
+      "action": "Pause / carry on",
+      "key": "Ctrl"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Shift",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Shift",
+    "lefttrigger": "Shift",
+    "x": "\\",
+    "y": "Alt",
+    "leftshoulder": "Space",
+    "rightshoulder": "Ctrl",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +75,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "An Asteroids game; keys from its own help file: Z and X rotate, Shift thrusts, Return fires (\\ fires single shots), Alt jumps to hyperspace, Space starts and forces materialisation, Ctrl pauses. Escape abandons the game, so it isn't on a button. Controller: the d-pad turns (up thrusts), A or RT fires, B or LT thrusts, X single shot, Y hyperspace, LB materialise, RB pause, Start starts.",
   "sources": [
     {
       "what": "Archimedes Archive game list: AdAstra (FR) (1989)(Ray Loades-Bannon & Norwich Computer Services).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1989,
   "publisher": "Ray Loades-Bannon & Norwich Computer Services",
   "category": "game"
