@@ -6,9 +6,27 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play (from the title)",
+      "key": "Return"
+    },
+    {
+      "action": "Each player picks a LEFT and a RIGHT key when asked (turn your light cycle)",
+      "key": "Any keys"
+    },
+    {
+      "action": "Quit the game",
+      "key": "Ctrl+Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,7 +48,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested: it stops with \"Bad screen mode\" (it wants a higher-resolution mode than the emulated monitor offers), so it doesn't run yet.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): on the 2MB A3000 it stops with \"Bad screen mode\"; the A5000 shows its title and options. Keys from the game's own screens: Return plays, each player then presses the key they want for left and right (on the pad, press left and right on the d-pad when asked), Ctrl+Q quits. After Return it asks for the players' names ('only RETURN to go ahead'); in a pad test Return there didn't move on yet, so typing names on the keyboard may be needed.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tron (FR) 1.0 (1995)(Guido Steiner).zip",
@@ -40,5 +58,6 @@
   "status": "unverified",
   "year": 1995,
   "publisher": "Guido Steiner",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
