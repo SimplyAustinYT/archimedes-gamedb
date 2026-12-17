@@ -8,27 +8,16 @@
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Move the bat",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Begin, launch",
+      "mouse": "Any mouse button"
     }
   ],
   "pad": {
-    "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "template": "mouse-steering"
   },
   "match": {
     "disc_apps": [
@@ -50,7 +39,7 @@
       }
     ]
   },
-  "notes": "Tested: it stops with \"No room in sprite area\" and drops to the desktop, so it doesn't run yet on the standard set-up. Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Tested: runs (Archimedes' Box gives it the system sprite area it loads its pictures into); press a mouse button to begin, the bat follows the mouse. Controller: the left stick moves the bat like the mouse, A (Select) starts and plays.",
   "sources": [
     {
       "what": "Archimedes Archive game list (genre)",
@@ -65,6 +54,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "category": "game"
 }

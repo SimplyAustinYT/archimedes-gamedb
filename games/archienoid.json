@@ -6,9 +6,21 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play game / screen designer",
+      "key": "1 / 2"
+    },
+    {
+      "action": "Quit",
+      "key": "3"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "x": "1",
+    "y": "2",
+    "start": "1"
   },
   "match": {
     "disc_apps": [
@@ -30,7 +42,7 @@
       }
     ]
   },
-  "notes": "Tested: it stops with \"No memory in system sprite area\", so it doesn't run yet on the standard set-up. Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: runs (Archimedes' Box gives it the system sprite area it loads its pictures into). The menu: 1 Play game, 2 Screen designer, 3 Quit (not on a button). The bat keys still need checking. Controller: X is 1, Y is 2.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Archienoid (FR) (1987Keith McAlpine & A&B Computing).zip",
