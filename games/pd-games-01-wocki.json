@@ -5,12 +5,17 @@
   "publisher": "Wocki",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the game from the disc's window (E-Maze)",
+      "mouse": "Double-click Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -34,7 +39,7 @@
       }
     ]
   },
-  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: the disc opens a desktop window holding the E-Maze game (German); double-click it to start. Controller: the left stick moves the pointer, A is Select (twice quickly to open).",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",

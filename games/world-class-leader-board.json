@@ -5,13 +5,30 @@
   "publisher": "Krisalis Software",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Show the options",
+      "key": "Space"
+    },
+    {
+      "action": "Play golf / putting green / driving range",
+      "key": "P / G / R"
+    },
+    {
+      "action": "Exit",
+      "key": "E"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "mode": "keys",
+    "x": "P",
+    "y": "G",
+    "b": "R",
+    "start": "Space",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -50,7 +67,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Tested: Space on the title shows the options menu: P Play golf, G Putting green, R Driving range, E Exit (not on a button). The swing controls still need checking. Controller: X is P, Y is G, B is R, Start is Space.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

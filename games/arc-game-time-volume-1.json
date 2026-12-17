@@ -6,9 +6,16 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Next page",
+      "key": "Shift"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "a": "Shift",
+    "start": "Shift"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +36,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: a disc of game cheats and tips (Apocalypse, Chocks Away Extra Missions and others) shown as pages of text; Shift turns the page. Controller: A or Start is Shift.",
   "sources": [
     {
       "what": "Archimedes Archive game list: ARC 'Game Time' Volume 1 (1992)(Fourth Dimension).adf",

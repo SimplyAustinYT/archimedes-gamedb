@@ -3,12 +3,17 @@
   "title": "3D-Maze",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move through the maze (forward, back, turn)",
+      "mouse": "Arrow buttons in the window"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,7 +35,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: a desktop maze game in a window, with arrow buttons to step and turn and a move counter; played by clicking. Controller: the left stick moves the pointer, A is Select.",
   "sources": [
     {
       "what": "Archimedes Archive game list: 3D-Maze (FR) 1.02 (1993)(Barry Wickett & Archimedes World).zip",
