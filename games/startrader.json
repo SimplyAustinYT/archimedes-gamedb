@@ -24,6 +24,10 @@
     {
       "action": "Pick a planet, carry on",
       "mouse": "Mouse / Select"
+    },
+    {
+      "action": "Choose the character set at start",
+      "key": "1 or 2"
     }
   ],
   "pad": {
@@ -64,7 +68,7 @@
       }
     ]
   },
-  "notes": "A space trading game; from its own screens: the left mouse button rotates left, the right button rotates right, the middle button thrusts, and planets are picked with the mouse. Controller: d-pad left and right rotate, up or RT thrusts; the right stick moves the pointer, A is Select, B Adjust, Y Menu. Tested: this copy stops at a text error after loading, so it doesn't run yet.",
+  "notes": "A space trading game; from its own screens: the left mouse button rotates left, the right button rotates right, the middle button thrusts, and planets are picked with the mouse. Controller: d-pad left and right rotate, up or RT thrusts; the right stick moves the pointer, A is Select, B Adjust, Y Menu. Tested: it needs 256K of module area reserved (set here: it said \"Not enough memory in module area\" without it); it then asks for a character set (1 or 2) and starts.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -93,5 +97,6 @@
   "category": "game",
   "aliases": [
     "StarTrader"
-  ]
+  ],
+  "rma_kb": 256
 }

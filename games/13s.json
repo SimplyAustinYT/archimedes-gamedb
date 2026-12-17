@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested: this copy stops with an error box at start-up.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested: it stops with \"Not enough memory in module area\" while loading its 277K icon sprites (a 2010 desktop game written for later RISC OS), even with more module area reserved.",
   "sources": [
     {
       "what": "Archimedes Archive game list: 13s (FR) 1.00 (2010)(Kevin Wells).zip",
