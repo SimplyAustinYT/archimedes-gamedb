@@ -9,16 +9,16 @@
   },
   "controls": [
     {
-      "action": "Title menu: move down / choose",
-      "key": "X / Return"
+      "action": "Walk left / right",
+      "key": "Z / X"
     },
     {
-      "action": "Start (Start is highlighted on the title) and leave the level screen",
+      "action": "Use the hammer and jump (hold for a stronger blow)",
       "key": "Return"
     },
     {
-      "action": "Walk left / right",
-      "key": "Z / X"
+      "action": "Menus: up / down / choose",
+      "key": "Z / X / Return"
     }
   ],
   "pad": {
@@ -26,7 +26,10 @@
     "mouse_stick": "none",
     "dpleft": "Z",
     "dpright": "X",
+    "dpup": "Z",
+    "dpdown": "X",
     "a": "Return",
+    "righttrigger": "Return",
     "start": "Return"
   },
   "match": {
@@ -105,7 +108,7 @@
       }
     ]
   },
-  "notes": "Tested: the title menu has Start, Hi-scores, Options and Return to desktop, and Space starts level 1 (with a level password shown). The game's own keys are set in Options and still need checking. Tested in play: Return starts and clears the level screen, Z and X walk left and right; the Options screen has no key list, and the jump/action keys are still to be found.",
+  "notes": "Tested: the title menu has Start, Hi-scores, Options and Return to desktop, and Space starts level 1 (with a level password shown). The game's own keys are set in Options and still need checking. Tested in play: Return starts and clears the level screen, Z and X walk left and right. Keys from RISC World volume 5 issue 2's games pages: Return uses the hammer and jumps (hold for a stronger blow), and Z, X and Return work the menus. Checked in play: Return swings the hammer and jumps, scoring a hit.",
   "sources": [
     {
       "what": "Player report: needs the A3010, starts from its icon-bar icon",
@@ -122,9 +125,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 5 issue 2: games pages (Hamsters keys)",
+      "url": "https://discmaster.textfiles.com/view/RISCWORLD_VOL5.iso/HTML/ISSUE2/GAMES/INDEX.HTM"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "hamsters"
