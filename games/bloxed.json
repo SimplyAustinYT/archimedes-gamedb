@@ -8,24 +8,57 @@
   },
   "controls": [
     {
+      "action": "Player 1: move left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Player 1: turn",
+      "key": "Return"
+    },
+    {
+      "action": "Player 1: drop",
+      "key": "Right Shift"
+    },
+    {
+      "action": "Player 2: move left / right",
+      "key": "Q / W"
+    },
+    {
+      "action": "Player 2: turn / drop",
+      "key": "E / R"
+    },
+    {
+      "action": "Start 1 or 2 player game",
+      "key": "1 / 2"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
       "action": "Redefine the keys (between games)",
       "key": "K"
     },
     {
-      "action": "Configuration (backdrops, repeat rate)",
+      "action": "Configuration (backdrops, music)",
       "key": "C"
     },
     {
-      "action": "Skip to the next high-score page",
+      "action": "Skip to the next high-score screen",
       "key": "Space"
-    },
-    {
-      "action": "Quit",
-      "key": "Escape"
     }
   ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Return",
+    "dpdown": "Right Shift",
+    "a": "Return",
+    "b": "Right Shift",
+    "start": "1",
+    "x": "2",
+    "y": "P"
   },
   "match": {
     "disc_apps": [],
@@ -68,7 +101,7 @@
       }
     ]
   },
-  "notes": "A Tetris-style game for one or two players; from its own documentation: K redefines the keys and C opens the configuration between games (click Save to keep them), player 1's keys are near the 2 key and player 2's near 2 on the keypad, Escape quits (not on a button). The default keys still need checking, so it uses the standard layout. Tested: the title (1 or 2 players, K redefine keys, C configuration) and the high-score/demo loop.",
+  "notes": "A Tetris-style game for one or two players; from its own documentation: K redefines the keys and C opens the configuration between games (click Save to keep them), player 1's keys are near the 2 key and player 2's near 2 on the keypad, Escape quits (not on a button). The default keys still need checking, so it uses the standard layout. Tested: the title (1 or 2 players, K redefine keys, C configuration) and the high-score/demo loop. Default keys read from the game's own Redefine Keys screen (K) and its Setup program.",
   "sources": [
     {
       "what": "MAME Archimedes software list (bloxed)",
