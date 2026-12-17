@@ -75,14 +75,14 @@
       }
     ]
   },
-  "notes": "An Asteroids game; keys from its own help file: Z and X rotate, Shift thrusts, Return fires (\\ fires single shots), Alt jumps to hyperspace, Space starts and forces materialisation, Ctrl pauses. Escape abandons the game, so it isn't on a button. Controller: the d-pad turns (up thrusts), A or RT fires, B or LT thrusts, X single shot, Y hyperspace, LB materialise, RB pause, Start starts.",
+  "notes": "An Asteroids game; keys from its own help file: Z and X rotate, Shift thrusts, Return fires (\\ fires single shots), Alt jumps to hyperspace, Space starts and forces materialisation, Ctrl pauses. Escape abandons the game, so it isn't on a button. Controller: the d-pad turns (up thrusts), A or RT fires, B or LT thrusts, X single shot, Y hyperspace, LB materialise, RB pause, Start starts. Tested with a controller: Space starts and the ship plays.",
   "sources": [
     {
       "what": "Archimedes Archive game list: AdAstra (FR) (1989)(Ray Loades-Bannon & Norwich Computer Services).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1989,
   "publisher": "Ray Loades-Bannon & Norwich Computer Services",
   "category": "game"

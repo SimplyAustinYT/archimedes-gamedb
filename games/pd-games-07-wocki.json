@@ -47,14 +47,14 @@
       }
     ]
   },
-  "notes": "A public-domain disc with Bandit (a fruit machine), MaxGammon and Star Trek. Bandit, from its title: a mouse button starts, I shows the instructions and P the player menu. Controller: the left stick moves the pointer, A is Select.",
+  "notes": "A public-domain disc with Bandit (a fruit machine), MaxGammon and Star Trek. Bandit, from its title: a mouse button starts, I shows the instructions and P the player menu. Controller: the left stick moves the pointer, A is Select. Tested: the disc boots into Bandit; a click starts the fruit machine and it plays.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
   "tags": [
     "compilation"

@@ -100,7 +100,7 @@
       }
     ]
   },
-  "notes": "A Defender-style game: A and Z move up and down, Shift thrusts, Space turns round, Return fires, Tab drops a smart bomb and H is hyperspace. On the pad A fires, B thrusts, RB turns round, X is a smart bomb, Y hyperspace and LB pauses. F3 on the title screen changes the keys. Controls from the game's own instructions; not played through yet.",
+  "notes": "A Defender-style game: A and Z move up and down, Shift thrusts, Space turns round, Return fires, Tab drops a smart bomb and H is hyperspace. On the pad A fires, B thrusts, RB turns round, X is a smart bomb, Y hyperspace and LB pauses. F3 on the title screen changes the keys. Controls from the game's own instructions; not played through yet. Tested: the plain disc boot stops at Minerva's config utility (\"Config terminated by ERROR\", disc error 02); its JFD start-up file stops at a memory error, so it doesn't run yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Orion",

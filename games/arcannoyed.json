@@ -53,14 +53,14 @@
       }
     ]
   },
-  "notes": "An Arkanoid-style bat-and-ball game; keys from the game's own instruction screen: Z and X move the bat (hold Shift for double speed), Space lets a new ball go, P pauses. Controller: the d-pad or left stick moves the bat, A launches the ball, hold B for double speed, X pauses.",
+  "notes": "An Arkanoid-style bat-and-ball game; keys from the game's own instruction screen: Z and X move the bat (hold Shift for double speed), Space lets a new ball go, P pauses. Controller: the d-pad or left stick moves the bat, A launches the ball, hold B for double speed, X pauses. Tested with a controller: Space starts and the bat plays.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Arcannoyed (FR) (1990)(Mark Gillman).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1990,
   "publisher": "Mark Gillman",
   "category": "game"

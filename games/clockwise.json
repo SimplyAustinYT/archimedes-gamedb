@@ -18,8 +18,10 @@
     "dpright": "Right",
     "dpup": "Up",
     "dpdown": "Down",
-    "a": "Return",
-    "b": "Space"
+    "a": "Mouse Select",
+    "b": "Space",
+    "mouse_stick": "right",
+    "mouse_style": "pointer"
   },
   "match": {
     "disc_apps": [],
@@ -44,7 +46,7 @@
       }
     ]
   },
-  "notes": "An educational clock-reading maze (Greygum Software); its program reads the cursor keys to move between the clocks. Controller: the d-pad is the cursor keys, A is Return, B is Space.",
+  "notes": "An educational clock-reading maze (Greygum Software); its program reads the cursor keys to move between the clocks. Controller: the d-pad is the cursor keys, A is Return, B is Space. Tested: the title says Click the mouse to continue, so A is the mouse button and the right stick moves the pointer.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Clockwise",

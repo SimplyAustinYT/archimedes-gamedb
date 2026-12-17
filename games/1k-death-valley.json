@@ -41,14 +41,14 @@
       }
     ]
   },
-  "notes": "A 1K game; from its own title text: Q and P move left and right, any key starts. Controller: the d-pad or left stick is Q and P, A or Start starts.",
+  "notes": "A 1K game; from its own title text: Q and P move left and right, any key starts. Controller: the d-pad or left stick is Q and P, A or Start starts. Tested: the zip holds the program on its own (no !App folder); Archimedes' Box now runs it, and Q and P play.",
   "sources": [
     {
       "what": "Archimedes Archive game list: 1K Death Valley (FR) ()(Jeffrey Lee).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Jeffrey Lee",
   "category": "game"
 }
