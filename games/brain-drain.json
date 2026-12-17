@@ -33,7 +33,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it stops with \"Bad file name '.Compactor'\": a path variable it expects isn't set; still to be fixed.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it stops with \"Bad file name '.Compactor'\". Its !Run loads modules and sounds from a shared !GamesLib folder (<GamesLib$Dir>.Compactor, SetSpace, Sounds) that came with the original disc and isn't in this archive, so it needs that !GamesLib alongside it.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
