@@ -37,7 +37,10 @@
     "dpleft": "Z",
     "dpright": "X",
     "a": "A",
-    "b": "Ctrl"
+    "b": "Ctrl",
+    "mouse_stick": "right",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [
@@ -59,7 +62,7 @@
       }
     ]
   },
-  "notes": "Tested: boots to its Player 1 / Player 2 menu; the Play, Reset and Quit buttons are clicked with the mouse. Keys read from the game's own key table: player 1 turns with Z and X, fires with A and Ctrl makes the plane faster; player 2 turns with keypad 2 and 3 and fires with keypad Enter. On the pad: d-pad left/right turn, A fires, B is Ctrl (faster). Player 2 uses keypad keys, which a pad layout can't send, so player 2 plays on the keyboard. Quit on the menu is left to the mouse, not a button.",
+  "notes": "Tested: boots to its Player 1 / Player 2 menu; the Play, Reset and Quit buttons are clicked with the mouse. Keys read from the game's own key table: player 1 turns with Z and X, fires with A and Ctrl makes the plane faster; player 2 turns with keypad 2 and 3 and fires with keypad Enter. On the pad: d-pad left/right turn, A fires, B is Ctrl (faster). Player 2 uses keypad keys, which a pad layout can't send, so player 2 plays on the keyboard. Quit on the menu is left to the mouse, not a button. The Play / Reset / Quit menu is clicked with the mouse: right stick moves the pointer, RT clicks. Checked in play.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Air Duel (FR) (1991)(Liam Corner).zip",
