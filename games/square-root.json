@@ -6,9 +6,28 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start from the title",
+      "key": "Any key"
+    },
+    {
+      "action": "Move the piece round the board",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Drop the piece (to check)",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Space",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +48,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. The Aries collection disc auto-runs GamesWare's !Products advert first, so Archimedes' Box starts !SqRoute (the game) instead. Tested: the high-score title, then level 1 starts (score, time, password START, the next piece shown). Its keys are redefinable and stored in its Keys file; which keys do what isn't confirmed yet.",
+  "notes": "Tested: any key leaves the title and the cursor keys move the next piece round the centre of the board. Space is likely the drop key but isn't confirmed. On the pad: d-pad moves, A is Space.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Square Root (1994)(GamesWare)(Aries Collection Version).adf",
@@ -40,7 +59,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "year": 1994,
   "publisher": "GamesWare",
   "category": "game",

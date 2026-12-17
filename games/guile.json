@@ -7,24 +7,18 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Teleport: type the planet number",
+      "key": "Number keys, then Return"
+    },
+    {
+      "action": "Fly (mouse control, chosen in its options)",
+      "mouse": "move"
+    }
+  ],
   "pad": {
-    "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -98,7 +92,7 @@
       "Filer_Run adfs::0.$.!Guile"
     ]
   },
-  "notes": "Guile is packed with Computer Concepts' compressed filing system: !Cfs is started first, then !Guile, which opens the game's folder. The 1600K compilation disc has no !Cfs (its !Guile starts the game itself), so there !Guile is run on its own. Tested: it boots through its intro into the game. Tested again: the title, the teleport screen (type a planet number, then Return) and the cockpit appear. Its options include mouse or keys control.",
+  "notes": "Tested: the title, the teleport screen (type a planet number, then Return) and the cockpit appear. Its options offer mouse or keys; the mouse is the default. On the pad the left stick moves the pointer and A/B are the buttons. The flying keys aren't confirmed yet.",
   "status": "tested",
   "xref": {
     "mame": [

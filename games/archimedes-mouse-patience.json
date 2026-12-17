@@ -4,14 +4,22 @@
   "year": 1988,
   "publisher": "David Wilkins",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick a menu option, pick up and drop cards",
+      "mouse": "left"
+    },
+    {
+      "action": "Other options",
+      "mouse": "right"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +41,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested: the menu (Start game A, instructions, game B, music) and a game play with the mouse on the pad.",
+  "notes": "Tested: the menu (start game A, instructions, game B, music) and a game play with the mouse. On the pad the left stick moves the pointer, A and B are the left and right buttons.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
