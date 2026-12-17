@@ -70,7 +70,7 @@
       }
     ]
   },
-  "notes": "Tested: its JFD start-up file works (Space leaves the high-score table, then a menu: 1 Play game, 2 Set options, 3 Enter password, 4 Quit game, which isn't on a button). The game's own keys are set under 2 Set options and still need checking. Controller: Start or X picks 1 (play), Y options, B password, LB is Space. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't.",
+  "notes": "Tested: its JFD start-up file works (Space leaves the high-score table, then a menu: 1 Play game, 2 Set options, 3 Enter password, 4 Quit game, which isn't on a button). The game's own keys are set under 2 Set options and still need checking. Controller: Start or X picks 1 (play), Y options, B password, LB is Space. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't. Tested again: the menu, high scores and credits cycle; press Space on the high scores first, then 1 (Start) plays.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Cyber Ape",
@@ -81,7 +81,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "category": "game",
   "boot": {
     "jfd_startup": true

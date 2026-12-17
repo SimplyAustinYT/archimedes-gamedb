@@ -99,7 +99,7 @@
       }
     ]
   },
-  "notes": "Tested: disc 1 opens a menu (press 1 for Zarch, 2 for Master Break, 3 for Repton 2); Zarch starts with its demo, any key skips it. Each game keeps its own controls (see their own entries). Controller: X, Y and B are 1, 2 and 3; the d-pad is Z, X, ' and /.",
+  "notes": "Tested: disc 1 opens a menu (press 1 for Zarch, 2 for Master Break, 3 for Repton 2); Zarch starts with its demo, any key skips it. Each game keeps its own controls (see their own entries). Controller: X, Y and B are 1, 2 and 3; the d-pad is Z, X, ' and /. Tested: the Superior disc menu (1 Zarch, 2 Master Break, 3 Ravon 2) starts the chosen game.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Play it Again Sam 2",
@@ -114,7 +114,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 81480,
