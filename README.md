@@ -17,8 +17,10 @@ to use (public domain, CC0).
 
 ## What's in it
 
-About **3,800 entries**: games, playable demos, demos, applications,
-educational titles, magazine cover discs, collections, fonts and clip art.
+Nearly **3,900 entries** and **6,500 checksums**: about 830 games, 240
+magazine cover discs (Acorn User, Archimedes World, Acorn Computing and their
+specials), 2,400 applications, educational titles, demos, collections,
+CD-ROMs, fonts and clip art. Over 3,300 of them come with a controller layout.
 
 - **Checksums for recognising discs:** CRC32 and SHA-1 for every known copy,
   from TOSEC, No-Intro, MAME's software list, Redump and the Archimedes
@@ -31,6 +33,12 @@ educational titles, magazine cover discs, collections, fonts and clip art.
   so a game plays well with a modern controller.
 - **How to start it:** the machine it needs, its memory, which program on the
   disc to run, expansion cards, and games that install to a hard disc.
+- **CD-ROMs too:** Redump's checksums for the `.cue`/`.bin` dumps, with
+  layouts for CDs that open on the desktop (the pointer and the games' keys
+  on one pad).
+- **Which joystick interface a game reads** (the A3010's port, RTFM, Serial
+  Port), from [JASPP](https://jaspp.org.uk/)'s research, so layouts use the one the
+  game supports.
 
 Every entry says how far it has been checked: *tested* (played), *from the
 manual*, *from published sources*, or *not checked yet*.
@@ -69,3 +77,12 @@ published as a signed release. See [CONTRIBUTING.md](CONTRIBUTING.md) and
 
 Everything here is dedicated to the public domain under
 [CC0 1.0](LICENSE). Credit is welcome but not required.
+
+## Thanks
+
+This database stands on the work of the people who preserved these discs:
+[The Archimedes Archive](https://arcarc.nl/), [TOSEC](https://www.tosecdev.org/),
+[No-Intro](https://no-intro.org/), [Redump](http://redump.org/),
+[MAME](https://www.mamedev.org/)'s software lists and
+[JASPP](https://jaspp.org.uk/), the Archimedes Software Preservation Project.
+Checksums are facts about files; no software is included here.
