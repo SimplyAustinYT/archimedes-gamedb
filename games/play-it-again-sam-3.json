@@ -120,7 +120,7 @@
       }
     ]
   },
-  "notes": "Four games on two discs, each disc starting with a menu: X, Y, LB and RB press 1, 2, 3 and 4 to choose. Disc 1: Superior Golf (mouse), its course creator and copier, and Zelanites; disc 2: Letrouve (mouse) and Top Banana (keys). The right stick moves the pointer, RT is Select, LT Adjust and pressing the right stick is Menu (Superior Golf, Letrouve). The d-pad or left stick is Top Banana's Z, X, ' and /, A (and Start) is Return (throw, start) and B jumps. Tested: the two menus, Letrouve and Top Banana. Zelanites stops at \"I can't claim enough memory\" on every machine tried (A3000, A3010, A5000 4MB and 8MB): its loader removes most of RISC OS's modules first and something it needs isn't freed here.",
+  "notes": "Four games on two discs, each disc starting with a menu: X, Y, LB and RB press 1, 2, 3 and 4 to choose. Disc 1: Superior Golf (mouse), its course creator and copier, and Zelanites; disc 2: Letrouve (mouse) and Top Banana (keys). The right stick moves the pointer, RT is Select, LT Adjust and pressing the right stick is Menu (Superior Golf, Letrouve). The d-pad or left stick is Top Banana's Z, X, ' and /, A (and Start) is Return (throw, start) and B jumps. Tested: the two menus, Letrouve and Top Banana. Zelanites stops at \"I can't claim enough memory\" on every machine tried (A3000, A3010, A5000 4MB and 8MB): its loader removes most of RISC OS's modules first and something it needs isn't freed here. Tested again (December 2026): Zelanites from this menu (4) still stops at 'I can't claim enough memory' after its loader removes the modules; Zelanites on its own disc (Micro Power, 1991) does play.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Play it Again Sam 3",
