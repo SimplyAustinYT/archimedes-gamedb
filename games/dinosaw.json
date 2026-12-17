@@ -75,7 +75,7 @@
       }
     ]
   },
-  "notes": "Z and X walk and C jumps (keypad 1, 2 and 3 also work); walk off the right of a level to reach the next. Escape quits, so it isn't on the pad; !DinoKeys changes the keys. Controls from the game's own instructions; not played through yet.",
+  "notes": "Z and X walk and C jumps (keypad 1, 2 and 3 also work); walk off the right of a level to reach the next. Escape quits, so it isn't on the pad; !DinoKeys changes the keys. Controls from the game's own instructions; not played through yet. Tested with a controller: Start (Space) starts and Z/X/C play.",
   "sources": [
     {
       "what": "MAME Archimedes software list (dinosaw)",
@@ -93,7 +93,7 @@
       "what": "DinoSaw's !Help on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "dinosaw"

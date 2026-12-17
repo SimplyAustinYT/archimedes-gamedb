@@ -55,7 +55,7 @@
   ],
   "status": "from-manual",
   "sprite_kb": 256,
-  "notes": "The game has its own key set-up screen (left, right, fire, pause): pick each with the mouse and press the key you want. Uses the standard layout until its default keys are checked.",
+  "notes": "The game has its own key set-up screen (left, right, fire, pause): pick each with the mouse and press the key you want. Uses the standard layout until its default keys are checked. Tested: it boots to its menu (Make selection: Play game, Instructions, Re-define keys, High scores), picked with the mouse.",
   "xref": {
     "mame": [
       "deeva"

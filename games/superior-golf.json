@@ -10,6 +10,10 @@
   },
   "controls": [
     {
+      "action": "Title menu: play / create a course file / copy the supplied courses",
+      "key": "1 / 2 / 3"
+    },
+    {
       "action": "Aim and swing, buttons",
       "mouse": "Select"
     },
@@ -23,7 +27,10 @@
     }
   ],
   "pad": {
-    "template": "point-and-click"
+    "template": "point-and-click",
+    "x": "1",
+    "y": "2",
+    "b": "3"
   },
   "match": {
     "disc_apps": [],
@@ -54,7 +61,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: Select does everything on the control panel and the swing, while Menu and Adjust cycle through choices. Names are typed with the keyboard. Controls from the game's own instructions; not played through yet.",
+  "notes": "Played with the mouse: Select does everything on the control panel and the swing, while Menu and Adjust cycle through choices. Names are typed with the keyboard. Controls from the game's own instructions; not played through yet. Tested: the title menu is picked with 1 Play game, 2 Create course file, 3 Copy supplied courses (X, Y and B on the pad; B is no longer Adjust here).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

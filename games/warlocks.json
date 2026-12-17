@@ -130,7 +130,7 @@
       }
     ]
   },
-  "notes": "The demo's keys: Z and X walk, ' jumps and climbs ladders, Return fires the crossbow and P pauses. Controls from the game's own instructions; not played through yet.",
+  "notes": "The demo's keys: Z and X walk, ' jumps and climbs ladders, Return fires the crossbow and P pauses. Controls from the game's own instructions; not played through yet. Tested with a controller: Start and A get from the title into play, and the game reads the joystick interface the layout uses.",
   "sources": [
     {
       "what": "MAME Archimedes software list (warlocks)",
@@ -152,7 +152,7 @@
       "what": "Warlocks' demo instructions on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "warlocks"

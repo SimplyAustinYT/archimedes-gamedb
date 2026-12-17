@@ -98,8 +98,8 @@
       "Filer_Run adfs::0.$.!Guile"
     ]
   },
-  "notes": "Guile is packed with Computer Concepts' compressed filing system: !Cfs is started first, then !Guile, which opens the game's folder. The 1600K compilation disc has no !Cfs (its !Guile starts the game itself), so there !Guile is run on its own.",
-  "status": "unverified",
+  "notes": "Guile is packed with Computer Concepts' compressed filing system: !Cfs is started first, then !Guile, which opens the game's folder. The 1600K compilation disc has no !Cfs (its !Guile starts the game itself), so there !Guile is run on its own. Tested: it boots through its intro into the game.",
+  "status": "tested",
   "xref": {
     "mame": [
       "guile"

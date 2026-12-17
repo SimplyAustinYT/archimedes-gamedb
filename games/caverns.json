@@ -110,7 +110,7 @@
       }
     ]
   },
-  "notes": "A cave-flying game: Z and X turn, Shift thrusts, Return fires and Space picks up or drops things. On the pad left and right turn, up or B thrusts, A fires, X picks up, Y shows the map, LB pauses and RB carries on. Shift+Ctrl+Q quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "A cave-flying game: Z and X turn, Shift thrusts, Return fires and Space picks up or drops things. On the pad left and right turn, up or B thrusts, A fires, X picks up, Y shows the map, LB pauses and RB carries on. Shift+Ctrl+Q quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested with a controller: Space leaves the title and the high scores, and a game starts and plays.",
   "sources": [
     {
       "what": "MAME Archimedes software list (caverns)",
@@ -132,7 +132,7 @@
       "what": "Caverns' instructions screen on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "caverns"

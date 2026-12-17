@@ -64,14 +64,14 @@
       }
     ]
   },
-  "notes": "A public-domain disc with ArcRoids, ArchieMan, OddBall and Patience (from their help files). ArchieMan steers with Z, X, ' and /; OddBall's bat follows the mouse, the middle button picks a goodie and the left button uses it. Controller: the d-pad is Z, X, ' and /; the right stick moves the mouse, RT Select, LT Adjust, RB Menu.",
+  "notes": "A public-domain disc with ArcRoids, ArchieMan, OddBall and Patience (from their help files). ArchieMan steers with Z, X, ' and /; OddBall's bat follows the mouse, the middle button picks a goodie and the left button uses it. Controller: the d-pad is Z, X, ' and /; the right stick moves the mouse, RT Select, LT Adjust, RB Menu. Tested: the disc boots into Desktop ArchieMan and the d-pad steers it.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
   "tags": [
     "compilation"

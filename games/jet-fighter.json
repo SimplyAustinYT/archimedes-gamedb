@@ -30,6 +30,14 @@
     {
       "action": "Freeze the instructions",
       "key": "Shift"
+    },
+    {
+      "action": "Sound off / on",
+      "key": "Q / S"
+    },
+    {
+      "action": "Monitor type: mono / colour",
+      "key": "M / N"
     }
   ],
   "pad": {
@@ -104,7 +112,7 @@
       }
     ]
   },
-  "notes": "Jet-Man is flown with the mouse: Select thrusts, Adjust fires and Menu gives a hint where the fuel is (at the cost of some time). On the pad the left stick is the mouse, A thrusts, B fires, LB pauses and RB restarts. Escape abandons the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't.",
+  "notes": "Jet-Man is flown with the mouse: Select thrusts, Adjust fires and Menu gives a hint where the fuel is (at the cost of some time). On the pad the left stick is the mouse, A thrusts, B fires, LB pauses and RB restarts. Escape abandons the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't. Tested: the game's own instruction pages list P pause, O restart, Q and S sound off and on, M and N mono or colour monitor.",
   "sources": [
     {
       "what": "MAME Archimedes software list (jetfight)",
@@ -126,7 +134,7 @@
       "what": "Jet-Fighter's instructions screen on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "jetfight"

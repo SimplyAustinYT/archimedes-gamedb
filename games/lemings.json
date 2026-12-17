@@ -84,7 +84,7 @@
       }
     ]
   },
-  "notes": "Freeware by Tom Cooper, not Krisalis's Lemmings. Played with the mouse like Lemmings: pick a job and click on a leming. Any key but Escape starts the first level; Shift goes back to the main menu (X on the pad). Escape quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "Freeware by Tom Cooper, not Krisalis's Lemmings. Played with the mouse like Lemmings: pick a job and click on a leming. Any key but Escape starts the first level; Shift goes back to the main menu (X on the pad). Escape quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested with a controller: Start (Space) starts, the level plays with the pointer on the stick.",
   "sources": [
     {
       "what": "MAME Archimedes software list (lemings)",
@@ -110,7 +110,7 @@
       "what": "PD Lemings' !Help on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "lemings"

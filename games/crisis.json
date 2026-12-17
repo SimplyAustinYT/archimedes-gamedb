@@ -79,7 +79,7 @@
       }
     ]
   },
-  "notes": "Z, X, ' and / move and Return fires; 1 or 2 on the title screen starts a one- or two-player game. Player 2 uses 1, 2, 6, 3 and + (on the on-screen keyboard). Q quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "Z, X, ' and / move and Return fires; 1 or 2 on the title screen starts a one- or two-player game. Player 2 uses 1, 2, 6, 3 and + (on the on-screen keyboard). Q quits, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested with a controller (plain disc boot): Start (Space) leaves the title and the game plays. Its JFD start-up file fails (PLAYMOD not found), so it stays off.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Crisis",
@@ -93,6 +93,6 @@
       "what": "Crisis' title screen on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game"
 }
