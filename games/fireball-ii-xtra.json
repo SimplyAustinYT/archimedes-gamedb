@@ -133,7 +133,7 @@
       }
     ]
   },
-  "notes": "A bat-and-ball game played with the mouse or keys: Z and X move the bat, and V, B and N do what the three mouse buttons do. P pauses and O carries on. The right stick moves the mouse for those who prefer it. Controls from the game's own instructions; not played through yet.",
+  "notes": "A bat-and-ball game played with the mouse or keys: Z and X move the bat, and V, B and N do what the three mouse buttons do. P pauses and O carries on. The right stick moves the mouse for those who prefer it. Controls from the game's own instructions; not played through yet. Tested with a controller: Start gets from the key screen into play.",
   "sources": [
     {
       "what": "MAME Archimedes software list (firebal2)",
@@ -155,7 +155,7 @@
       "what": "Fireball II's instructions on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "firebal2",

@@ -44,7 +44,8 @@
     "dpup": "Joy Up",
     "dpdown": "Joy Down",
     "dpleft": "Joy Left",
-    "dpright": "Joy Right"
+    "dpright": "Joy Right",
+    "start": "1"
   },
   "match": {
     "disc_apps": [],
@@ -90,7 +91,7 @@
       }
     ]
   },
-  "notes": "Runs on the A3010 with its joystick port (the game loads Krisalis's A3010 joystick driver itself). Press X (F1) on the title screen to choose the joystick if it isn't already, then the d-pad moves and A fires. Y redefines keys.",
+  "notes": "Runs on the A3010 with its joystick port (the game loads Krisalis's A3010 joystick driver itself). Press X (F1) on the title screen to choose the joystick if it isn't already, then the d-pad moves and A fires. Y redefines keys. Tested: after the high scores it asks (1) 1 Player Game or (2) 2 Player Game: Start picks 1.",
   "sources": [
     {
       "what": "The game's !Read_Me and !Run on the disc (The Archimedes Archive): F1-F4, Esc; A3010, Serial and RTFM joysticks",

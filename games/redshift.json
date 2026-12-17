@@ -93,7 +93,7 @@
       }
     ]
   },
-  "notes": "The cursor keys move, Alt fires and Space is turbo; P pauses and 1 or 2 on the title screen starts. Escape abandons the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "The cursor keys move, Alt fires and Space is turbo; P pauses and 1 or 2 on the title screen starts. Escape abandons the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested with a controller: Start picks one player and the first world plays.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Redshift",
@@ -111,7 +111,7 @@
       "what": "Redshift's game controls screen on the disc (the arrows are drawn in the game's own font)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 82860,

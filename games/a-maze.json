@@ -39,14 +39,14 @@
       }
     ]
   },
-  "notes": "A sliding-maze board game for up to 4 players, played with the mouse (from its help file). Controller: the left stick moves the pointer, A is Select.",
+  "notes": "A sliding-maze board game for up to 4 players, played with the mouse (from its help file). Controller: the left stick moves the pointer, A is Select. Tested: clicking begins the game and the maze board appears (mouse on the pad's left stick).",
   "sources": [
     {
       "what": "Archimedes Archive game list: a-Maze (FR) 310.3a (1989)(A B Christie).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1989,
   "publisher": "A B Christie",
   "category": "game"
