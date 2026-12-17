@@ -6,9 +6,49 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Walk forward / back",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Jump",
+      "key": "Return"
+    },
+    {
+      "action": "Pause and in-game options",
+      "key": "P"
+    },
+    {
+      "action": "Use objects and the action buttons (bottom right); pick an inventory item first to drop or throw",
+      "mouse": "left"
+    },
+    {
+      "action": "Quit to the menu",
+      "key": "Ctrl+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "righttrigger": "Space",
+    "b": "Return",
+    "start": "P",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
@@ -226,7 +266,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Keys from RISC World (volume 5, issue 1): the keyboard moves and fights, the mouse uses objects and the action buttons; the right stick moves the pointer and LT clicks.",
   "sources": [
     {
       "what": "MAME Archimedes software list (darkwood)",
@@ -239,9 +279,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 5 issue 1, games pages (Darkwood keys)",
+      "url": "https://discmaster.textfiles.com/file/16380/RISCWORLD_VOL5.iso/HTML/ISSUE1/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "darkwood"

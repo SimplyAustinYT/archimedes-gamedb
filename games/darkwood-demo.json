@@ -6,9 +6,49 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Walk forward / back",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Jump",
+      "key": "Return"
+    },
+    {
+      "action": "Pause and in-game options",
+      "key": "P"
+    },
+    {
+      "action": "Use objects and the action buttons (bottom right); pick an inventory item first to drop or throw",
+      "mouse": "left"
+    },
+    {
+      "action": "Quit to the menu",
+      "key": "Ctrl+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "righttrigger": "Space",
+    "b": "Return",
+    "start": "P",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
@@ -30,14 +70,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Keys from RISC World (volume 5, issue 1): the keyboard moves and fights, the mouse uses objects and the action buttons; the right stick moves the pointer and LT clicks. (The demo is taken to use the full game's keys.)",
   "sources": [
     {
       "what": "Archimedes Archive game list: Darkwood Demo (FR) (1995)(Eclipse).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 5 issue 1, games pages (Darkwood keys)",
+      "url": "https://discmaster.textfiles.com/file/16380/RISCWORLD_VOL5.iso/HTML/ISSUE1/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1995,
   "publisher": "Eclipse",
   "category": "game-demo"
