@@ -6,9 +6,15 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start the game on the title",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -51,7 +57,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested: this copy is the hard disc installer (it asks to continue, Y/N, and needs 1.2MB free on a hard disc), not the game itself.",
+  "notes": "Runs !RawPower from disc 1 (the disc also has an installer) on the 4MB A5000: on 2MB it stops with \"Application needs at least 1400K\". Tested (December 2026) with both No-Intro discs: it asks \"Please insert disc 2 into any drive\"; swap from the in-game disc menu and it loads to the title, where Return starts the game (a side-on beat-'em-up). Its in-game keys aren't confirmed yet; the release notes say they can't be redefined.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Raw Power",
