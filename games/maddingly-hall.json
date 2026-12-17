@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "A text adventure: you type what to do (GO NORTH, TAKE KEY) and press Return, so it's best played with a keyboard; on a controller, Back opens the on-screen keyboard. Shift shows the next page of text. Controls from the game's own instructions; not played through yet. Tested: it boots to its story text (a text adventure).",
+  "notes": "A text adventure: you type what to do (GO NORTH, TAKE KEY) and press Return, so it's best played with a keyboard; on a controller, Back opens the on-screen keyboard. Shift shows the next page of text. Controls from the game's own instructions; not played through yet. Tested: it boots to its story text (a text adventure). Tested: the opening text pages turn on the pad.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Maddingly Hall",
@@ -61,7 +61,7 @@
       "what": "Maddingly Hall's own screens on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 82901,

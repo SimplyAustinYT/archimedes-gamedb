@@ -78,7 +78,7 @@
       }
     ]
   },
-  "notes": "Z, X, ' and / move, Return drops a block and Q gives up the level. On the title screen 1 plays and 2 asks for a password (X on the pad); 3 leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested: a click or Space on the title picture goes to the stage screen (Press space to continue), and Space carries on into the level menu: Start is Space.",
+  "notes": "Z, X, ' and / move, Return drops a block and Q gives up the level. On the title screen 1 plays and 2 asks for a password (X on the pad); 3 leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested: a click or Space on the title picture goes to the stage screen (Press space to continue), and Space carries on into the level menu: Start is Space. Tested: the menu answers the pad and it asks for a password.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Cascade",
@@ -92,6 +92,6 @@
       "what": "Cascade's instructions on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game"
 }

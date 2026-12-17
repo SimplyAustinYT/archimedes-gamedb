@@ -16,7 +16,9 @@
       "mouse": "Click the mouse"
     }
   ],
-  "pad": {},
+  "pad": {
+    "template": "point-and-click"
+  },
   "match": {
     "disc_apps": [],
     "dumps": [
@@ -53,9 +55,9 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "sprite_kb": 256,
-  "notes": "The game has its own key set-up screen (left, right, fire, pause): pick each with the mouse and press the key you want. Uses the standard layout until its default keys are checked. Tested: it boots to its menu (Make selection: Play game, Instructions, Re-define keys, High scores), picked with the mouse.",
+  "notes": "The game has its own key set-up screen (left, right, fire, pause): pick each with the mouse and press the key you want. Uses the standard layout until its default keys are checked. Tested: it boots to its menu (Make selection: Play game, Instructions, Re-define keys, High scores), picked with the mouse. On the pad the right stick moves the pointer and A clicks for the menus.",
   "xref": {
     "mame": [
       "deeva"

@@ -70,7 +70,7 @@
       }
     ]
   },
-  "notes": "A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program.",
+  "notes": "A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program. Tested: it stops with \"File 'System:Modules.Toolbox.Toolbox' not found\": it needs Acorn's Toolbox modules.",
   "sources": [
     {
       "what": "Archimedes Archive list: StrongGuard 3.00 (1996)(ARM Club).zip",

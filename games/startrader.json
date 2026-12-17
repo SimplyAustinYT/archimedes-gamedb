@@ -41,7 +41,9 @@
     "x": "Mouse Select",
     "b": "Mouse Adjust",
     "y": "Mouse Menu",
-    "righttrigger": "Mouse Menu"
+    "righttrigger": "Mouse Menu",
+    "start": "Y",
+    "leftshoulder": "1"
   },
   "match": {
     "disc_apps": [],
@@ -68,7 +70,7 @@
       }
     ]
   },
-  "notes": "A space trading game; from its own screens: the left mouse button rotates left, the right button rotates right, the middle button thrusts, and planets are picked with the mouse. Controller: d-pad left and right rotate, up or RT thrusts; the right stick moves the pointer, A is Select, B Adjust, Y Menu. Tested: it needs 256K of module area reserved (set here: it said \"Not enough memory in module area\" without it); it then asks for a character set (1 or 2) and starts.",
+  "notes": "A space trading game; from its own screens: the left mouse button rotates left, the right button rotates right, the middle button thrusts, and planets are picked with the mouse. Controller: d-pad left and right rotate, up or RT thrusts; the right stick moves the pointer, A is Select, B Adjust, Y Menu. Tested: it needs 256K of module area reserved (set here: it said \"Not enough memory in module area\" without it); it then asks for a character set (1 or 2) and starts. Tested: a click (or 1) picks the character set, then it asks \"Do you want sound effects (Y/N)?\": Start on the pad answers Y and the left shoulder picks set 1.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -83,7 +85,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "startrdr"

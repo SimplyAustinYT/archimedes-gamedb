@@ -61,7 +61,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: Select does everything on the control panel and the swing, while Menu and Adjust cycle through choices. Names are typed with the keyboard. Controls from the game's own instructions; not played through yet. Tested: the title menu is picked with 1 Play game, 2 Create course file, 3 Copy supplied courses (X, Y and B on the pad; B is no longer Adjust here).",
+  "notes": "Played with the mouse: Select does everything on the control panel and the swing, while Menu and Adjust cycle through choices. Names are typed with the keyboard. Controls from the game's own instructions; not played through yet. Tested: the title menu is picked with 1 Play game, 2 Create course file, 3 Copy supplied courses (X, Y and B on the pad; B is no longer Adjust here). Tested: the title menu answers 1 / 2 / 3 (X, Y and B on the pad).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -75,7 +75,7 @@
       "what": "Superior Golf's instructions on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "suprgolf"

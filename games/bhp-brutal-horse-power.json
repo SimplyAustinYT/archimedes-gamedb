@@ -128,7 +128,7 @@
       }
     ]
   },
-  "notes": "Uses keyboard type 1 (F1 on the title screen picks it; F2 is type 2). On the pad the d-pad steers and moves through menus, A accelerates, B brakes, RB and LB change gear up and down, Y looks behind, X backs out of a menu, Start chooses and RT pauses. Keys 1-4 change the camera. Ctrl+Escape leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested: the No-Intro JFD stops with a missing-file error at start-up (and at an empty desktop with its JFD start-up file), so it doesn't run yet.",
+  "notes": "Uses keyboard type 1 (F1 on the title screen picks it; F2 is type 2). On the pad the d-pad steers and moves through menus, A accelerates, B brakes, RB and LB change gear up and down, Y looks behind, X backs out of a menu, Start chooses and RT pauses. Keys 1-4 change the camera. Ctrl+Escape leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested: the No-Intro JFD stops with a missing-file error at start-up (and at an empty desktop with its JFD start-up file), so it doesn't run yet. Tested: it stops with \"File 'System:modules.toolbox.window' not found\": it needs Acorn's Toolbox modules in !System, which Archimedes' Box doesn't supply yet.",
   "sources": [
     {
       "what": "LaunchBox Games Database: BHP: Brutal Horse Power",

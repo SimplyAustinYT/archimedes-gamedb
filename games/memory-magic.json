@@ -64,7 +64,7 @@
       }
     ]
   },
-  "notes": "An educational spelling and memory quiz (from its read-me): answers are typed and entered with Return; spaces before or after an answer count as part of it. Ctrl+R wipes the high scores and stops the program. Best played with a keyboard. Tested: it boots past the credits to its game menu.",
+  "notes": "An educational spelling and memory quiz (from its read-me): answers are typed and entered with Return; spaces before or after an answer count as part of it. Ctrl+R wipes the high scores and stops the program. Best played with a keyboard. Tested: it boots past the credits to its game menu. Tested: the menu appears and is used with the mouse.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -83,6 +83,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game"
 }

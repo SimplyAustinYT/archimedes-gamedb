@@ -59,7 +59,7 @@
       }
     ]
   },
-  "notes": "A text adventure written with ALPS: type what to do and press Return, or click words on the screen to build a command (the mouse is on the left stick, A clicks). Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the game's own instructions; not played through yet. Tested: it boots to its function-key command screen (a text adventure: type commands or use the F-key words).",
+  "notes": "A text adventure written with ALPS: type what to do and press Return, or click words on the screen to build a command (the mouse is on the left stick, A clicks). Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the game's own instructions; not played through yet. Tested: it boots to its function-key command screen (a text adventure: type commands or use the F-key words). Tested: the text screen and command line come up; commands are typed.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Plague Planet (1988)(Philip Hawthorne & Alpine Software).zip",
@@ -77,7 +77,7 @@
       "what": "Plague Planet's instructions on the disc (ALPS adventure system, version 2.1)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1988,
   "publisher": "Philip Hawthorne & Alpine Software",
   "category": "game"

@@ -91,7 +91,7 @@
       }
     ]
   },
-  "notes": "Runs on the A3010 with its joystick port (the game loads Krisalis's A3010 joystick driver itself). Press X (F1) on the title screen to choose the joystick if it isn't already, then the d-pad moves and A fires. Y redefines keys. Tested: after the high scores it asks (1) 1 Player Game or (2) 2 Player Game: Start picks 1.",
+  "notes": "Runs on the A3010 with its joystick port (the game loads Krisalis's A3010 joystick driver itself). Press X (F1) on the title screen to choose the joystick if it isn't already, then the d-pad moves and A fires. Y redefines keys. Tested: after the high scores it asks (1) 1 Player Game or (2) 2 Player Game: Start picks 1. Tested: the top scores and the 1 player / 2 player menu appear, and the game reads the joystick.",
   "sources": [
     {
       "what": "The game's !Read_Me and !Run on the disc (The Archimedes Archive): F1-F4, Esc; A3010, Serial and RTFM joysticks",
@@ -106,7 +106,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "machine": "a3010",
   "xref": {
     "mame": [
