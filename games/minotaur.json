@@ -6,9 +6,51 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start: load a saved game / design (start) a new one",
+      "key": "L / D"
+    },
+    {
+      "action": "New game: maze size (Return for the standard 30), then save it? Y/N",
+      "key": "Return, Y / N"
+    },
+    {
+      "action": "Walk forward / back",
+      "key": "Up / Down"
+    },
+    {
+      "action": "Turn",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Run like hell",
+      "key": "Space"
+    },
+    {
+      "action": "Load or save a game",
+      "key": "Ctrl+S"
+    },
+    {
+      "action": "Move and turn by clicking the arrows on the panel",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Space",
+    "x": "L",
+    "y": "D",
+    "start": "D",
+    "righttrigger": "Mouse Select",
+    "b": "Return",
+    "leftshoulder": "N",
+    "rightshoulder": "Y"
   },
   "match": {
     "disc_apps": [],
@@ -67,7 +109,7 @@
       }
     ]
   },
-  "notes": "Tested: with the No-Intro JFD it stops at \"File 'Banner' not found\" (and on a blank screen with its JFD start-up file, which patches the BASIC game by typing into it); doesn't run yet. Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Looked into further (December 2026): the disc is in ADFS's old L format (256-byte sectors) and its JFD start-up file loads BANNER, patches it, then types BASIC patches into the game with function keys. Archimedes' Box now types those keys properly, and BASIC starts, but loading the game program (MINOM) stops partway through the disc, so it still doesn't run. Tested again (December 2026): no longer hangs; the patched BASIC program now stops with 'Not in a procedure at line 2660'.",
+  "notes": "Tested: with the No-Intro JFD it stops at \"File 'Banner' not found\" (and on a blank screen with its JFD start-up file, which patches the BASIC game by typing into it); doesn't run yet. Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Looked into further (December 2026): the disc is in ADFS's old L format (256-byte sectors) and its JFD start-up file loads BANNER, patches it, then types BASIC patches into the game with function keys. Archimedes' Box now types those keys properly, and BASIC starts, but loading the game program (MINOM) stops partway through the disc, so it still doesn't run. Tested again (December 2026): no longer hangs; the patched BASIC program now stops with 'Not in a procedure at line 2660'. Checked in play (December 2026, with the L-format disc fix): any key on the title, D designs a new maze, Return takes the standard size 30, N skips saving it, and the d-pad walks the 3D maze. Controls read from the game's own BASIC program.",
   "sources": [
     {
       "what": "MAME Archimedes software list (minotaur)",
@@ -86,7 +128,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "minotaur"
@@ -99,5 +141,8 @@
   },
   "publisher": "Minerva",
   "year": 1987,
-  "category": "game"
+  "category": "game",
+  "boot": {
+    "jfd_startup": true
+  }
 }
