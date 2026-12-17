@@ -14,6 +14,10 @@
       "key": "Keyboard"
     },
     {
+      "action": "Leave the title picture; accept the disc boxes (after swapping)",
+      "key": "Return"
+    },
+    {
       "action": "Windows, menus, the map and pictures",
       "mouse": "Mouse"
     },
@@ -86,7 +90,7 @@
       }
     ]
   },
-  "notes": "Magnetic Scrolls' Alice adventure with its own windowed screen: commands are typed, the windows and menus use the mouse. Tested: it boots and asks for disk TWO straight after the title, so all four discs are needed (swap from the in-game disc menu). Controller: the left stick moves the pointer, A is Select, B Adjust; typing needs the on-screen keyboard or a real one. Tested: after the title picture it asks for another disc of the set, so play needs the full set loaded.",
+  "notes": "Magnetic Scrolls' Alice adventure with its own windowed screen: commands are typed, the windows and menus use the mouse. Controller: the left stick moves the pointer, A is Select, B Adjust; typing needs the on-screen keyboard or a real one. Tested (December 2026) with all four discs: Return leaves the title picture, it asks for disk \"TWO\"; swap from the in-game disc menu and press Return for OK. Disc two loads, the Wonderland window opens at the River Bank, and typed commands such as LOOK work.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -97,7 +101,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "requires": {
     "riscos": "3"
   },
