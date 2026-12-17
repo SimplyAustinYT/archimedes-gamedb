@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type what to do (a text adventure with a language parser), then press Return",
+      "key": "Keyboard"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,7 +35,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Controls from Wikipedia's The Pawn article (lists the Archimedes; play is through its text parser).",
   "sources": [
     {
       "what": "LaunchBox Games Database: The Pawn",
@@ -43,9 +48,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Wikipedia: The Pawn (video game) - platforms and text parser",
+      "url": "https://en.wikipedia.org/wiki/The_Pawn_(video_game)"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "launchbox": {
       "id": 80481,
