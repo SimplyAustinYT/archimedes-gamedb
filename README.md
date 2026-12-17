@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SimplyAustinYT/ArchimedesBox/main/assets/archimedesbox-256.png" width="120" alt="The Archimedes' Box logo">
+  <img src="assets/archimedesbox-256.png" width="120" alt="The Archimedes' Box logo">
 </p>
 
 <h1 align="center">Archimedes game database</h1>
