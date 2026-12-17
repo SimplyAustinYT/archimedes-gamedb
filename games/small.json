@@ -12,27 +12,55 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Rotate left / right 90 degrees",
+      "key": "Z / X"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Move forward one square",
+      "key": "Space"
+    },
+    {
+      "action": "Fire (hold for continuous)",
+      "key": "Return"
+    },
+    {
+      "action": "Drop bomb (joystick: pull back + fire)",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Pause / resume",
+      "key": "P"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "Q"
+    },
+    {
+      "action": "Internal speaker on / off",
+      "key": "S"
+    },
+    {
+      "action": "Title: start / start with a password",
+      "key": "Space / Return"
+    },
+    {
+      "action": "Abort game",
+      "key": "Escape"
     }
   ],
   "machine": "a3010",
   "pad": {
-    "mode": "a3010",
-    "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Space",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Ctrl",
+    "start": "Space",
+    "y": "P",
+    "x": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -72,7 +100,7 @@
       }
     ]
   },
-  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Tested: the title (Space to play, F to enter a password) and play start; it reads the joystick.",
+  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Tested: the title (Space to play, F to enter a password) and play start; it reads the joystick. Keys from the game's own !Help file. Checked in play: Start begins, up moves forward, d-pad turns.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
