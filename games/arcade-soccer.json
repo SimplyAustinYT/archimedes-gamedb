@@ -3,10 +3,19 @@
   "title": "Arcade Soccer",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menus: teams, keyboard or joystick, formation",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "F1 / F2"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,7 +39,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "From the game's own screens: the set-up menus (select teams, keyboard or joystick for each player, formation) are worked with the mouse; F1 pauses and F2 carries on. The in-match keys still need checking.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Arcade Soccer",
@@ -45,7 +54,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 420620,

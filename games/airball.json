@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start",
+      "key": "Any key"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,7 +35,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: Press any key leaves the welcome box and the standard layout moves the ball. Its own keys still need writing down.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Airball (FR) 1.0 ()(Ed Scio & Mike Edwards).zip",

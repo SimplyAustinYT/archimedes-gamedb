@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +35,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: Space starts (Press space to start) and the standard layout plays it: the ship turns and fires. The exact key list still needs writing down.",
   "sources": [
     {
       "what": "Archimedes Archive game list: ArcRoids (FR) ()(Steve Turnbull).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "publisher": "Steve Turnbull",
   "category": "game"
 }

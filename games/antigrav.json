@@ -6,9 +6,38 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Thrust",
+      "key": "Return"
+    },
+    {
+      "action": "Super thrust",
+      "key": "\" (the ' key)"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    },
+    {
+      "action": "Pause / enter a password",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Return",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "'",
+    "x": "P",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +57,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "From the game's own instructions: Z and X steer, Return thrusts, \" (the ' key) is super thrust, Space starts, P pauses or takes a four-letter level password. Controller: the d-pad steers (up thrusts), A or RT thrusts, B super thrust, X P, Start Space.",
   "sources": [
     {
       "what": "Archimedes Archive game list: AntiGrav (FR) 2.0 ()(The Raj).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "The Raj",
   "category": "game"
 }

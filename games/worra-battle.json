@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pause / resume",
+      "key": "F3 / F4"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,7 +35,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "From the game's own text: F3 pauses and F4 resumes. The other keys still need checking.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Worra Battle",
@@ -45,7 +50,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80504,
