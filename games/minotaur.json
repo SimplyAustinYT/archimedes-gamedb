@@ -67,7 +67,7 @@
       }
     ]
   },
-  "notes": "Tested: with the No-Intro JFD it stops at \"File 'Banner' not found\" (and on a blank screen with its JFD start-up file, which patches the BASIC game by typing into it); doesn't run yet. Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Tested: with the No-Intro JFD it stops at \"File 'Banner' not found\" (and on a blank screen with its JFD start-up file, which patches the BASIC game by typing into it); doesn't run yet. Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Looked into further (December 2026): the disc is in ADFS's old L format (256-byte sectors) and its JFD start-up file loads BANNER, patches it, then types BASIC patches into the game with function keys. Archimedes' Box now types those keys properly, and BASIC starts, but loading the game program (MINOM) stops partway through the disc, so it still doesn't run.",
   "sources": [
     {
       "what": "MAME Archimedes software list (minotaur)",
