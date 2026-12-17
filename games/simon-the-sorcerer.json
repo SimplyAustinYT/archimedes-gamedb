@@ -281,7 +281,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A clicks (pick a verb such as Walk to or Look at, then click on the scene), B or Start skips a scene. The keys for music, sound and text speed are listed but left off the pad. The manual in the archive is the PC one, so the keys may differ slightly on the Archimedes. The 1995 CD-ROM is the demo version (listed on its own: Simon the Sorcerer CD-ROM demo).",
+  "notes": "Played with the mouse: the left stick moves the pointer, A clicks (pick a verb such as Walk to or Look at, then click on the scene), B or Start skips a scene. The keys for music, sound and text speed are listed but left off the pad. The manual in the archive is the PC one, so the keys may differ slightly on the Archimedes. The 1995 CD-ROM is the demo version (listed on its own: Simon the Sorcerer CD-ROM demo). Tested from the CD: it boots into the game with the verb panel and plays with the mouse.",
   "sources": [
     {
       "what": "Simon the Sorcerer manual (Adventure Soft/Gamesware, 1994): Using the mouse and keyboard, Starting to play",
@@ -300,7 +300,7 @@
       "url": "http://redump.org/discs/system/arch/"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "requires": {
     "protection": "manual"
   },

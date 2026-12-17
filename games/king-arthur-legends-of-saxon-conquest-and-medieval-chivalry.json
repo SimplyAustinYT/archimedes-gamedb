@@ -55,7 +55,7 @@
       }
     ]
   },
-  "notes": "Educational software. Uses the standard layout until its own controls are checked.",
+  "notes": "Educational software. Uses the standard layout until its own controls are checked. Tested: the folder has only the .cue file, not the .bin it points to, so the CD drive comes up empty.",
   "sources": [
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
