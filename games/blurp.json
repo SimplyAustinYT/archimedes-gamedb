@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1500K to start up\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Blurp (FR) ()(Rich Talbot-Watkins & Matthew Godbolt).zip",
@@ -39,5 +39,6 @@
   ],
   "status": "unverified",
   "publisher": "Rich Talbot-Watkins & Matthew Godbolt",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

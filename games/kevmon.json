@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. A Simon-style memory game: repeat the sequence of lights by clicking the coloured buttons. Controls from the game's help page.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A Simon-style memory game: repeat the sequence of lights by clicking the coloured buttons. Controls from the game's help page. On a standard machine it stops with \"Not enough memory in module area\", so it reserves 256K of module area.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Kevmon (FR) 1.02 (2012)(Kevin Wells).zip",
@@ -60,5 +60,6 @@
   "status": "from-manual",
   "year": 2012,
   "publisher": "Kevin Wells",
-  "category": "game"
+  "category": "game",
+  "rma_kb": 256
 }

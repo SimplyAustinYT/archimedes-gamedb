@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 800K to start up\".",
   "sources": [
     {
       "what": "MAME Archimedes software list (kaptkonf)",
@@ -78,5 +78,6 @@
   "aliases": [
     "Kaptain Konflict"
   ],
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

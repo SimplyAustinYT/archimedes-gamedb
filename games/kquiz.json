@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop quiz (multiple choice and true/false, by category and difficulty), ten questions a game. Controls from the game's help page.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop quiz (multiple choice and true/false, by category and difficulty), ten questions a game. Controls from the game's help page. Tested (December 2026): it stops with \"Bad version number passed to Wimp_Initialise\", so it needs a Risc PC.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -60,5 +60,8 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
