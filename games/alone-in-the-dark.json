@@ -207,7 +207,7 @@
       }
     ]
   },
-  "notes": "Tested: it starts (Archimedes' Box gives it the screen memory it checks for), the menu offers Begin a new game, Resume a saved game and Return to desktop, and the pad moves through it and starts the intro. Keys are those of the game's manual, which the Acorn addendum keeps (it only changes the menu and the parameters screen): cursor keys move, Space does the current action, Return opens the inventory, Escape the parameters screen (save, load, options). On the pad: d-pad moves, A is Space, B is Return, Start is Escape.",
+  "notes": "Tested: it starts (Archimedes' Box gives it the screen memory it checks for), the menu offers Begin a new game, Resume a saved game and Return to desktop, and the pad moves through it and starts the intro. Keys are those of the game's manual, which the Acorn addendum keeps (it only changes the menu and the parameters screen): cursor keys move, Space does the current action, Return opens the inventory, Escape the parameters screen (save, load, options). On the pad: d-pad moves, A is Space, B is Return, Start is Escape. Checked in play (December 2026): B (Return) on Begin a new game, A through the intro, left and A choose the character, the d-pad's right turns the story pages, then the d-pad walks the character round the attic.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Alone in the Dark",
@@ -218,7 +218,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1995,
   "publisher": "Krisalis Software",
   "category": "game",
