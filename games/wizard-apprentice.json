@@ -3,7 +3,7 @@
   "title": "Wizard Apprentice",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
   "controls": [],
@@ -66,8 +66,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
+  "notes": "Fantasia's 1997 Risc PC game: it needs a Risc PC (1MB VRAM, 640x512 256-colour modes added to the Risc PC's monitor file, about 3.5MB of free RAM, and its !Install run first to put files in the hard disc's !Boot), so it can't run on the Archimedes machines this emulator covers; Archimedes' Box says so before trying. The CD holds !WizApp, !Install and !Extract. Played with the mouse in its menus.",
   "sources": [
+    {
+      "what": "The CD's own !X-ReadMe and !Help (what it needs, how it's installed)"
+    },
     {
       "what": "Archimedes Archive game list: Wizard Apprentice (1997)(Fantasia).iso.zip",
       "url": "https://arcarc.nl/games.html"
