@@ -67,7 +67,7 @@
       }
     ]
   },
-  "notes": "Tested on the A5000 (it needs more than 1464K free, so the 1MB-2MB standard machines stop with \"Application needs at least 1464K\"): title, options, level select and play all work. Keys read from the game's program: Z and X move, / jumps (all three can be redefined in the options), the cursor keys move through the menus and Left/Right change an option, Space or Return chooses, P pauses and B switches the background off and on. F1-F3 are cheat switches and aren't mapped. On the pad: d-pad left/right move (up/down for the menus), A jumps, B is Return, Start is Space, X pauses, Y toggles the background.",
+  "notes": "Tested on the A5000 (it needs more than 1464K free, so the 1MB-2MB standard machines stop with \"Application needs at least 1464K\"): title, options, level select and play all work. Keys read from the game's program: Z and X move, / jumps (all three can be redefined in the options), the cursor keys move through the menus and Left/Right change an option, Space or Return chooses, P pauses and B switches the background off and on. F1-F3 are cheat switches and aren't mapped. On the pad: d-pad left/right move (up/down for the menus), A jumps, B is Return, Start is Space, X pauses, Y toggles the background. Re-checked: B (Return) skips the demo, picks START, 1 PLAYER and the level; d-pad moves, A jumps.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Super Snail",
