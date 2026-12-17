@@ -44,7 +44,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it now starts from the archive but stops with \"File 'TilesFontMenu=-1' not found\": its files are kept in ArcFS archives inside the folder, so it needs ArcFS running.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

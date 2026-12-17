@@ -85,7 +85,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 1344K to start up\".",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 1344K to start up\". Tested (December 2026): it starts and reaches its title menu (Start game, Restore, Quit) on the A5000.",
   "sources": [
     {
       "what": "MAME Archimedes software list (dungeon)",
