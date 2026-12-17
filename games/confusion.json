@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "Tested: it starts by asking whether you want sound (press Y or N); with its JFD start-up file switched off it stops there with \"Escape at line 130\" after other keys, so answer with Y or N first. Uses the standard layout until its own keys are checked. Tested: Y or N answers the sound question (Start or A on the pad is Y), then loading its sound effect modules stops with \"Not enough memory in module area at line 190\"; with more module area reserved the next module (GAMEM) stops with \"Bad parameters\", so it doesn't run yet.",
+  "notes": "Tested: it starts by asking whether you want sound (press Y or N); with its JFD start-up file switched off it stops there with \"Escape at line 130\" after other keys, so answer with Y or N first. Uses the standard layout until its own keys are checked. Tested (December 2026): it plays now. It needed a bigger module area (768K) for its four sample-voice modules, a 96K sprite area, and \"*CH.\" (RISC OS 2's short form of ChannelVoice, which RISC OS 3 reads as ChangeDynamicArea) mapped back to ChannelVoice, which Archimedes' Box now does for every game. Y answers the sound question (Start or A on the pad), then Space starts a game from the title.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Confusion",
@@ -54,6 +54,8 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
-  "category": "game"
+  "status": "tested",
+  "category": "game",
+  "rma_kb": 768,
+  "sprite_kb": 96
 }
