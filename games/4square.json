@@ -3,12 +3,29 @@
   "title": "4Square",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drag a tile to the board, or onto another tile to swap them",
+      "mouse": "Select drag"
+    },
+    {
+      "action": "Show which tiles fit an empty square",
+      "mouse": "Select on the square"
+    },
+    {
+      "action": "Show which tiles fit a placed tile",
+      "mouse": "Shift + Select"
+    },
+    {
+      "action": "New game and board size",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +47,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "A desktop tile puzzle played with the mouse (from its help file): drag tiles from the store on the right to the board on the left so touching numbers match. Controller: the left stick moves the pointer and A is Select (hold A to drag), X is Menu.",
   "sources": [
     {
       "what": "Archimedes Archive game list: 4Square (FR) 1.03 (1995)(D Salt).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "D Salt",
   "category": "game"

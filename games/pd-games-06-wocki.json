@@ -5,12 +5,35 @@
   "publisher": "Wocki",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Zap the Red Weirdos: left, right, up, down",
+      "key": "Z, X, ', /"
+    },
+    {
+      "action": "Zap the Red Weirdos: fire",
+      "key": "Return"
+    },
+    {
+      "action": "Desktop games on the disc",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "start": "Return",
+    "mouse_stick": "right",
+    "mouse_style": "pointer",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
@@ -34,14 +57,14 @@
       }
     ]
   },
-  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked.",
+  "notes": "A public-domain disc (Burst Pipe, a golf demo, Space Invaders, Zap the Red Weirdos from Mars and Changhai). Zap, from its help file: Z, X, ' and / move, Return fires, Escape quits (so it isn't on a button). Controller: the d-pad is Z, X, ' and /, A is Return; the right stick moves the pointer with RT and LT as Select and Adjust for the desktop games.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "tags": [
     "compilation"

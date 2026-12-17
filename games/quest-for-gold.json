@@ -120,7 +120,7 @@
       }
     ]
   },
-  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Played with the A3010's joystick port (the d-pad or left stick moves, A or RT fires, B is a second fire button). Tested so far: it boots and loops its intro (sports clip, credits, title) with S toggling the sound and Escape quitting; Space, Return, F1, the mouse buttons and the joystick fire button didn't leave the intro in tests, so how the event menu is reached is still being checked. Its own JFD start-up file doesn't work here: leave jfd_startup off.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

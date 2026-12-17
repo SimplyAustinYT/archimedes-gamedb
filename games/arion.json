@@ -6,9 +6,69 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Forward / back",
+      "key": "Keypad 8 / 2"
+    },
+    {
+      "action": "Turn left / right",
+      "key": "Keypad 4 / 6"
+    },
+    {
+      "action": "Wait a turn, enter a shop",
+      "key": "Keypad 5"
+    },
+    {
+      "action": "Up / down a ladder",
+      "key": "Keypad 7 / 1"
+    },
+    {
+      "action": "Inventory / equipment",
+      "key": "I / Shift+L"
+    },
+    {
+      "action": "Get, drop an item",
+      "key": "G / D"
+    },
+    {
+      "action": "Examine",
+      "key": "Shift+E"
+    },
+    {
+      "action": "Hold, let go",
+      "key": "H / Shift+L"
+    },
+    {
+      "action": "Wear, take off, use worn item",
+      "key": "W / T / Shift+U"
+    },
+    {
+      "action": "Use an item, eat, drink",
+      "key": "U / E / S"
+    },
+    {
+      "action": "Cast a spell",
+      "key": "C"
+    },
+    {
+      "action": "Save / load the game",
+      "key": "Ctrl+S / Ctrl+L"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Keypad 8",
+    "dpdown": "Keypad 2",
+    "dpleft": "Keypad 4",
+    "dpright": "Keypad 6",
+    "a": "Keypad 5",
+    "rightshoulder": "Keypad 7",
+    "leftshoulder": "Keypad 1",
+    "x": "G",
+    "y": "I",
+    "b": "L",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +90,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "A first-person dungeon game (from its help files): the numeric keypad moves (8 forward, 2 back, 4 and 6 turn, 5 waits or enters a shop, 7 and 1 climb ladders) and letters do the actions (i inventory, g get, d drop, c cast and so on). Controller: the d-pad moves and turns, A waits, RB and LB climb up and down, X gets, Y is the inventory, B lists equipment. The rest of the letters are on the on-screen keyboard.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Arion (FR) 1.00 (1994)(Michael Goarly).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1994,
   "publisher": "Michael Goarly",
   "category": "game"

@@ -6,9 +6,59 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Keypad 4 / 5"
+    },
+    {
+      "action": "Jump, jump left, jump right",
+      "key": "Keypad 8 / 7 / 9"
+    },
+    {
+      "action": "Crouching guard",
+      "key": "Keypad 2"
+    },
+    {
+      "action": "Punch",
+      "key": "O"
+    },
+    {
+      "action": "Kick",
+      "key": "P"
+    },
+    {
+      "action": "Low punch",
+      "key": "L"
+    },
+    {
+      "action": "Low kick",
+      "key": ";"
+    },
+    {
+      "action": "Jump kick",
+      "key": "I"
+    },
+    {
+      "action": "Standing guard",
+      "key": "["
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Keypad 4",
+    "dpright": "Keypad 5",
+    "dpup": "Keypad 8",
+    "dpdown": "Keypad 2",
+    "a": "O",
+    "b": "P",
+    "x": "L",
+    "y": ";",
+    "rightshoulder": "I",
+    "leftshoulder": "[",
+    "righttrigger": "Keypad 9",
+    "lefttrigger": "Keypad 7",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +80,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "A beat-'em-up (from its help file): the numeric keypad moves (4 left, 5 right, 8 jump, 7 and 9 jump left and right, 2 crouching guard); O punches, P kicks, L and ; are the low punch and kick, I the jump kick and [ the standing guard. Only one key works at a time. Controller: the d-pad moves (down guards), A punch, B kick, X low punch, Y low kick, RB jump kick, LB standing guard, LT and RT jump left and right.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Archi Fighters (FR) 1.66B ()(Cyber Soft).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Cyber Soft",
   "category": "game"
 }

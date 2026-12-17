@@ -3,12 +3,69 @@
   "title": "Abuse",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Walk left / right",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Jump",
+      "key": "Up"
+    },
+    {
+      "action": "Aim",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Select"
+    },
+    {
+      "action": "Special power",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Choose a weapon",
+      "key": "1 to 7"
+    },
+    {
+      "action": "Next weapon",
+      "key": "Insert, Home or Page Up"
+    },
+    {
+      "action": "Pause / carry on",
+      "key": "P / Return"
+    },
+    {
+      "action": "Show the keys",
+      "key": "F1"
+    },
+    {
+      "action": "Game menu",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "mouse_style": "pointer",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Up",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Insert",
+    "leftshoulder": "Home",
+    "x": "1",
+    "y": "2",
+    "b": "3",
+    "start": "P",
+    "leftstick": "Return"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +101,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
+  "notes": "From its help file: the cursor keys walk and jump, the mouse aims, Select fires and Adjust uses the special power; 1-7 pick weapons and Insert cycles them, P pauses and Return carries on. Controller: the d-pad or left stick walks (up or A jumps), the right stick aims, RT fires, LT is the special power, RB and LB cycle weapons, X, Y and B pick weapons 1-3, Start pauses, pressing the left stick carries on. Needs a Risc PC with a StrongARM, which this emulator doesn't cover yet; F12 goes back to the desktop, so it isn't on a button.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Abuse",
@@ -59,7 +116,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 79725,

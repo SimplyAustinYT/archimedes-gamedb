@@ -5,10 +5,23 @@
   "publisher": "Cambridge International Software",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type your answers",
+      "key": "Keyboard"
+    },
+    {
+      "action": "Enter",
+      "key": "Return"
+    },
+    {
+      "action": "Reset the high score table (the program then has to be reloaded)",
+      "key": "Ctrl+R"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -51,7 +64,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "An educational spelling and memory quiz (from its read-me): answers are typed and entered with Return; spaces before or after an answer count as part of it. Ctrl+R wipes the high scores and stops the program. Best played with a keyboard.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -70,6 +83,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

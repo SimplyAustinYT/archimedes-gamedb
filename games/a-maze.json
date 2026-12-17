@@ -3,12 +3,21 @@
   "title": "a-Maze",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Push the spare tile in at the edge of the maze, then pick where to move",
+      "mouse": "Select"
+    },
+    {
+      "action": "Choose players, treasures and options on the set-up screen",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +39,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "A sliding-maze board game for up to 4 players, played with the mouse (from its help file). Controller: the left stick moves the pointer, A is Select.",
   "sources": [
     {
       "what": "Archimedes Archive game list: a-Maze (FR) 310.3a (1989)(A B Christie).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1989,
   "publisher": "A B Christie",
   "category": "game"

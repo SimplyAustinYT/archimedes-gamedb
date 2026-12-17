@@ -8,9 +8,37 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Space Taxi: left / right / thrust up",
+      "key": "Z / X / '"
+    },
+    {
+      "action": "Space Taxi: fire",
+      "key": "Return"
+    },
+    {
+      "action": "Glider II player 1: left, right, up, down, fire",
+      "key": "Z, X, F, C, G"
+    },
+    {
+      "action": "Glider II player 2: left, right, up, down, fire",
+      "key": "1, 2, 6, 3, +"
+    },
+    {
+      "action": "Infinite Mass: menus, password, editor",
+      "mouse": "Menu / Select / Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "G",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -34,14 +62,14 @@
       }
     ]
   },
-  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked.",
+  "notes": "A public-domain disc with three games (from their help files). Space Taxi: Z, X and ' steer, Return fires (or an Acorn joystick). Glider II is two players only: player 1 Z X F C and G to fire, player 2 1 2 6 3 and + to fire. Infinite Mass is a desktop puzzle; its menus are on the mouse. Controller: the d-pad is Z, X, ' and /, A is Return (Space Taxi's fire).",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "tags": [
     "compilation"

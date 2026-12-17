@@ -3,12 +3,29 @@
   "title": "3D 0s and Xs",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Place a counter (or clear the grid when the game is over)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Take back the last counter",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Main menu",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Hint",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +47,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "A desktop game played with the mouse (from its help file): Select places a counter, Adjust takes the last one back, Menu opens the game's menu and Space gives a hint. Controller: the left stick moves the pointer, A is Select, B Adjust, X Menu, LB Space.",
   "sources": [
     {
       "what": "Archimedes Archive game list: 3D Os and Xs (FR) 4.51 (1990)(A Thoukydides).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "A Thoukydides",
   "aliases": [

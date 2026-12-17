@@ -5,12 +5,39 @@
   "publisher": "Wocki",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Moonquake player 1: left, right, up, down, bomb",
+      "key": "Z, X, F, C, G"
+    },
+    {
+      "action": "Moonquake player 2: left, right, up, down, bomb",
+      "key": "Keypad 1, 2, 6, 3, +"
+    },
+    {
+      "action": "MineHunt and Minesweeper: uncover a square",
+      "mouse": "Select"
+    },
+    {
+      "action": "Filler",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "F",
+    "dpdown": "C",
+    "a": "G",
+    "mouse_stick": "right",
+    "mouse_style": "pointer",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu"
   },
   "match": {
     "disc_apps": [],
@@ -34,14 +61,14 @@
       }
     ]
   },
-  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked.",
+  "notes": "A public-domain disc with Filler, MineHunt, Minesweeper and Moonquake (from their help files). Moonquake: player 1 Z X F C and G to bomb, player 2 keypad 1 2 6 3 and + to bomb. The mine games are played with the mouse. Controller: the d-pad is player 1's Z, X, F and C, A bombs; the right stick moves the pointer, RT Select, LT Adjust, RB Menu.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "tags": [
     "compilation"

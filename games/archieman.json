@@ -6,9 +6,34 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Pause, resume or abandon",
+      "mouse": "Menu on the game window"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +55,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "A desktop Pac-Man (from its help file): Z, X, ' and / steer; Menu on the game window pauses or abandons, Select resumes. Controller: the d-pad or left stick steers.",
   "sources": [
     {
       "what": "Archimedes Archive game list: ArchieMan (FR) 1.00 (1991)(Robert Armes & Mark Syms).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1991,
   "publisher": "Robert Armes & Mark Syms",
   "category": "game"
