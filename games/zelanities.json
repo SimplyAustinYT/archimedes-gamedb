@@ -29,7 +29,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested: this disc opens to the desktop with a tool on the icon bar; the game is started from the disc's window.",
+  "notes": "Uses the standard layout until its own keys are checked. Tested: this disc opens to the desktop with a tool on the icon bar; the game is started from the disc's window. The game is packed in an ArcFS 0.30 archive (Zelanites) on the disc: ArcFS starts and puts its icon on the icon bar; click it, open the Zelanites archive and double-click !Zelanites. Starting it automatically from inside the archive didn't work (that early ArcFS isn't an image filing system).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Zelanites (1991)(Micro Power).adf",
