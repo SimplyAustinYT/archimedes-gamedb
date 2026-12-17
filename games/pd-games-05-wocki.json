@@ -5,12 +5,21 @@
   "publisher": "Wocki",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the disc's programs and choose from its menus",
+      "mouse": "Select (double-click to run)"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Menu (middle button)"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -34,7 +43,7 @@
       }
     ]
   },
-  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked. Tested: the disc boots into Atomix's intro. Tested: the first program (Atomix, in German) starts its intro.",
+  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked. Tested: the disc boots into Atomix's intro. Tested: the first program (Atomix, in German) starts its intro. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",

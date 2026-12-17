@@ -9,7 +9,16 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the disc's programs and choose from its menus",
+      "mouse": "Select (double-click to run)"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Menu (middle button)"
+    }
+  ],
   "pad": {
     "template": "point-and-click"
   },
@@ -48,7 +57,7 @@
       }
     ]
   },
-  "notes": "A system disc from Acorn or a RISC OS distribution. Uses the standard layout until its own controls are checked.",
+  "notes": "A system disc from Acorn or a RISC OS distribution. Uses the standard layout until its own controls are checked. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",

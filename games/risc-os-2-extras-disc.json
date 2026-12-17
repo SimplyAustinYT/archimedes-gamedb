@@ -12,7 +12,16 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the disc's programs and choose from its menus",
+      "mouse": "Select (double-click to run)"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Menu (middle button)"
+    }
+  ],
   "pad": {
     "template": "point-and-click"
   },
@@ -34,7 +43,7 @@
       }
     ]
   },
-  "notes": "Acorn's Extras disc that came with RISC OS 2.00 machines. Opens on the desktop with the disc's window.",
+  "notes": "Acorn's Extras disc that came with RISC OS 2.00 machines. Opens on the desktop with the disc's window. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
   "sources": [
     {
       "what": "The Archimedes Archive's RISC OS discs (ROMS/OS): checksums worked out from the files themselves",

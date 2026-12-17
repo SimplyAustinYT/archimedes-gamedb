@@ -12,7 +12,16 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the disc's programs and choose from its menus",
+      "mouse": "Select (double-click to run)"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Menu (middle button)"
+    }
+  ],
   "pad": {
     "template": "point-and-click"
   },
@@ -34,7 +43,7 @@
       }
     ]
   },
-  "notes": "An Acorn development disc of NewDesk from RISC OS 3.22n (1993), the work that led towards RISC OS 3.5. Opens on the desktop with the disc's window.",
+  "notes": "An Acorn development disc of NewDesk from RISC OS 3.22n (1993), the work that led towards RISC OS 3.5. Opens on the desktop with the disc's window. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
   "sources": [
     {
       "what": "The Archimedes Archive's RISC OS discs (ROMS/OS): checksums worked out from the files themselves",

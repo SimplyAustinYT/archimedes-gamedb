@@ -6,10 +6,18 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the disc's programs and choose from its menus",
+      "mouse": "Select (double-click to run)"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Menu (middle button)"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -70,7 +78,7 @@
       }
     ]
   },
-  "notes": "A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program. Tested: it stops with \"File 'System:Modules.Toolbox.Toolbox' not found\": it needs Acorn's Toolbox modules.",
+  "notes": "A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program. Tested: it stops with \"File 'System:Modules.Toolbox.Toolbox' not found\": it needs Acorn's Toolbox modules. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
   "sources": [
     {
       "what": "Archimedes Archive list: StrongGuard 3.00 (1996)(ARM Club).zip",
