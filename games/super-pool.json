@@ -16,6 +16,14 @@
     {
       "action": "Change the view",
       "mouse": "Adjust"
+    },
+    {
+      "action": "Menu: Demo / Practice / Match / Tournament",
+      "mouse": "Select"
+    },
+    {
+      "action": "Enter your name",
+      "key": "Keyboard, then Return"
     }
   ],
   "pad": {
@@ -97,7 +105,7 @@
       }
     ]
   },
-  "notes": "A pool game played with the mouse; from its own screens: Select places the ball and picks a colour group, Adjust changes the view. Controller: the left stick moves the pointer, A is Select, B is Adjust.",
+  "notes": "Tested: it asks for the pool data disc (insert disc 2 from the in-game disc menu, then click), then your name, then a menu of Demo, Practice, Match and Tournament; play is with the mouse (Select places the ball and plays, Adjust changes the view). Controller: the left stick moves the pointer, A is Select, B is Adjust.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

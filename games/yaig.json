@@ -53,7 +53,7 @@
       }
     ]
   },
-  "notes": "Yet Another Invaders Game; keys from the program's own text: Z and X move, Return shoots, P (or F, Delete, Copy) pauses. Escape leaves the game, so it isn't on a button. Controller: the d-pad or left stick moves, A or RT shoots, X pauses.",
+  "notes": "Tested: this copy stops with \"File 'System:Modules.Memalloc' not found\"; the copy on PD Games 04 carries the module inside !YAIG and is the one to play. Yet Another Invaders Game; keys from the program's own text: Z and X move, Return shoots, P (or F, Delete, Copy) pauses. Escape leaves the game, so it isn't on a button. Controller: the d-pad or left stick moves, A or RT shoots, X pauses.",
   "sources": [
     {
       "what": "MAME Archimedes software list (yaig)",

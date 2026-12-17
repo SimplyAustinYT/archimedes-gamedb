@@ -3,12 +3,30 @@
   "title": "Play it Again Sam 2",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Disc 1 menu: Zarch / Master Break / Repton 2",
+      "key": "1 / 2 / 3"
+    },
+    {
+      "action": "Skip Zarch's demo",
+      "key": "Any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "x": "1",
+    "y": "2",
+    "b": "3",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -81,7 +99,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs.",
+  "notes": "Tested: disc 1 opens a menu (press 1 for Zarch, 2 for Master Break, 3 for Repton 2); Zarch starts with its demo, any key skips it. Each game keeps its own controls (see their own entries). Controller: X, Y and B are 1, 2 and 3; the d-pad is Z, X, ' and /.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Play it Again Sam 2",
