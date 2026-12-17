@@ -6,9 +6,63 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Select",
+      "key": "Space"
+    },
+    {
+      "action": "Play (1-4 players)",
+      "key": "1-4"
+    },
+    {
+      "action": "Define controls",
+      "key": "D"
+    },
+    {
+      "action": "High scores",
+      "key": "H"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Sound on/off",
+      "key": "S"
+    },
+    {
+      "action": "Quit the game in progress",
+      "key": "Q"
+    },
+    {
+      "action": "Quit X-Run",
+      "key": "Ctrl+Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "Space",
+    "start": "1",
+    "back": "P",
+    "y": "S"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +83,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): on RISC OS 3 it stops with \"!RunImage: sound initialisation error [3]\". Why: to find its six sample voices (die, end, pill, shot, start, xplode) it reads each voice slot's name with Sound_InstallVoice 0 and only accepts a slot when R1 comes back 0. RISC OS 3 leaves R1 unchanged on that call, so it never finds them. It was written for RISC OS 2 (1990) and needs the RISC OS 2 machine, which can't start games by itself yet.",
+  "notes": "Keys from the title screen: Z/X left and right, ' and / up and down, Return fires, Space selects, 1-4 starts a game for that many players, P pauses. Q (quit the game) and Ctrl+Q (quit X-Run) are on no button. Needs RISC OS 2: on RISC OS 3 it stops with \"sound initialisation error [3]\", because it finds its sample voices with Sound_InstallVoice 0 and expects R1 = 0 back, which RISC OS 3 doesn't give. Tested (December 2026) on the RISC OS 2 A3000: it starts by itself, shows its title and plays (1 starts, Z/X move, Return fires).",
   "sources": [
     {
       "what": "Archimedes Archive game list: X-Run 1.2 (1990)(H Rogers).adf",
@@ -38,10 +92,14 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "X-Run's own title screen (controls list)"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "year": 1990,
   "publisher": "H Rogers",
-  "category": "game"
+  "category": "game",
+  "machine": "a3000-ro2"
 }
