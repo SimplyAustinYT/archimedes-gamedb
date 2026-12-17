@@ -29,7 +29,7 @@
       }
     ]
   },
-  "notes": "Tested: the TOSEC copy (1.2) stops with \"Unknown sound instrument error\" and drops to the desktop, so it doesn't run yet. Uses the standard layout until its own keys are checked. Tested: it stops with \"!RunImage: sound initialisation error [3]\" after loading its sample voice modules, so it doesn't run yet. Not caused by the number of sound channels (tried with 8) or the *CH. abbreviation.",
+  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): on RISC OS 3 it stops with \"!RunImage: sound initialisation error [3]\". Why: to find its six sample voices (die, end, pill, shot, start, xplode) it reads each voice slot's name with Sound_InstallVoice 0 and only accepts a slot when R1 comes back 0. RISC OS 3 leaves R1 unchanged on that call, so it never finds them. It was written for RISC OS 2 (1990) and needs the RISC OS 2 machine, which can't start games by itself yet.",
   "sources": [
     {
       "what": "Archimedes Archive game list: X-Run 1.2 (1990)(H Rogers).adf",
