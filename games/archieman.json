@@ -55,14 +55,14 @@
       }
     ]
   },
-  "notes": "A desktop Pac-Man (from its help file): Z, X, ' and / steer; Menu on the game window pauses or abandons, Select resumes. Controller: the d-pad or left stick steers.",
+  "notes": "A desktop Pac-Man (from its help file): Z, X, ' and / steer; Menu on the game window pauses or abandons, Select resumes. Controller: the d-pad or left stick steers. Tested with a controller: the d-pad steers and the game plays to the high-score table.",
   "sources": [
     {
       "what": "Archimedes Archive game list: ArchieMan (FR) 1.00 (1991)(Robert Armes & Mark Syms).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1991,
   "publisher": "Robert Armes & Mark Syms",
   "category": "game"
