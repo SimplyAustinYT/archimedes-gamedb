@@ -8,12 +8,29 @@
   },
   "controls": [
     {
+      "action": "Play game",
+      "key": "F1"
+    },
+    {
+      "action": "Quit game",
+      "key": "F2"
+    },
+    {
       "action": "Pause / resume",
       "key": "F3 / F4"
+    },
+    {
+      "action": "Sound / view",
+      "key": "F5 / F6"
     }
   ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "start": "F1",
+    "x": "F3",
+    "y": "F4",
+    "leftshoulder": "F5",
+    "rightshoulder": "F6"
   },
   "match": {
     "disc_apps": [
@@ -35,7 +52,7 @@
       }
     ]
   },
-  "notes": "From the game's own text: F3 pauses and F4 resumes. The other keys still need checking.",
+  "notes": "Tested: its title lists F1 Play game, F2 Quit game, F3 Pause, F4 Resume, F5 and F6 sound and view. The flying keys still need checking. Controller: Start is F1, X pauses, Y resumes, LB and RB are F5 and F6 (F2 quits, so it isn't on a button).",
   "sources": [
     {
       "what": "LaunchBox Games Database: Worra Battle",
@@ -50,7 +67,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "unverified",
   "xref": {
     "launchbox": {
       "id": 80504,

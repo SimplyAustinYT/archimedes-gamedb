@@ -565,7 +565,7 @@
       }
     ]
   },
-  "notes": "The Angband roguelike (several versions): every command is a single key, movement on the numeric keypad's direction keys, Ctrl + a direction tunnels; the game's own help screens list the rest. Best played with a keyboard.",
+  "notes": "The Angband roguelike (several versions): every command is a single key, movement on the numeric keypad's direction keys, Ctrl + a direction tunnels; the game's own help screens list the rest. Best played with a keyboard. Tested: this copy stops with a file-not-found error at start-up.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Angband (FR) 2.7.8 Release 2 (1995)(Ben Harrison & Kevin Bracey et al).zip",
