@@ -1,0 +1,44 @@
+{
+  "id": "archimedes-world-vol-15-issue-2",
+  "title": "Archimedes World Vol.15 Issue 2",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Archimedes World/archimedes_world_volume_15_issue_2_scp.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e046f35d",
+        "sha1": "d632e60cf73e0d33161cd7240bd3bd4bbe7c21c0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

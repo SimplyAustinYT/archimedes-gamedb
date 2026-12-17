@@ -1,0 +1,45 @@
+{
+  "id": "acorn-computing-megadisk-november-1994",
+  "title": "Acorn Computing MegaDisk (November 1994)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1994,
+  "publisher": "Acorn Computing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn Computing/1994/1994 11.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1ad46a65",
+        "sha1": "bc8213538122620e2a8dba3caabdbd9abfee6f4e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

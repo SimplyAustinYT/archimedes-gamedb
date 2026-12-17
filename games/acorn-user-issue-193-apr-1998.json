@@ -1,0 +1,59 @@
+{
+  "id": "acorn-user-issue-193-apr-1998",
+  "title": "Acorn User Issue 193 (Apr 1998)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1998,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/1998/AU 1998-04 A.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "ee7ff6b3",
+        "sha1": "8922962127fb44eb27fe14566aafa6a1f8a17d15",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Magazine Discs/Acorn User/1998/AU 1998-04 B.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d71e13ef",
+        "sha1": "147c6b76c95a234291392a7ee8a0e847d8dc8349",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

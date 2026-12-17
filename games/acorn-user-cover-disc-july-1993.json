@@ -1,0 +1,45 @@
+{
+  "id": "acorn-user-cover-disc-july-1993",
+  "title": "Acorn User Cover Disc (July 1993)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1993,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/1993/AU 1993-07.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "dd678ce9",
+        "sha1": "6aa135b88dc1bae99176e30864bfe9c0529950c5",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

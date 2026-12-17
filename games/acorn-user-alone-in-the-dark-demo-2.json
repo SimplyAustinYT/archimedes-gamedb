@@ -1,0 +1,45 @@
+{
+  "id": "acorn-user-alone-in-the-dark-demo-2",
+  "title": "Acorn User: Alone in The Dark Demo 2",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1996,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/Acorn User - Alone in The Dark Demo 2 (1996).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f39f00d2",
+        "sha1": "5e01b95d42d4c4371792929cd03e360321cf443b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

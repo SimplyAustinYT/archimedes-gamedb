@@ -1,0 +1,46 @@
+{
+  "id": "acorn-user-issue-177-jan-1997",
+  "title": "Acorn User Issue 177 (Jan 1997)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1997,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/1997/AU 1997-01 B.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0f4d8010",
+        "sha1": "c776ceed33aef2ceebeebf354314c5a4537feff9",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "acorn-user-issue-180-apr-1997",
+  "title": "Acorn User Issue 180 (Apr 1997)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1997,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/1997/AU 1997-04 A.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "cf91d5c7",
+        "sha1": "ab3cb636e64a2dbf323ad45a0ee7cf4d3742860f",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Magazine Discs/Acorn User/1997/AU 1997-04 B.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "49c9d5fb",
+        "sha1": "a626a2a35ea5f7ec9ef3c98d0f7139dd800ad16a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

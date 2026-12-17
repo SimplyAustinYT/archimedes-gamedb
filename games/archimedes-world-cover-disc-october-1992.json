@@ -1,0 +1,45 @@
+{
+  "id": "archimedes-world-cover-disc-october-1992",
+  "title": "Archimedes World Cover Disc (October 1992)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1992,
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Archimedes World/1992/AW-1992-10.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "8a841fbe",
+        "sha1": "ba4fba871b820b858ac2a172378ab2e9da44d3e0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "archimedes-world-vol-15-issue-13",
+  "title": "Archimedes World Vol.15 Issue 13",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Archimedes World/archimedes_world_volume_15_issue_13_scp.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "9345a411",
+        "sha1": "467ff0451771863f5aa9aa5b488fd93e3d5547ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

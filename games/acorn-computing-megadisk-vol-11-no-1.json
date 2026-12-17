@@ -36,6 +36,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Magazine Discs/Acorn Computing/1993/1993 03 Mega Disk.adf",
+        "format": "adf",
+        "size": 803840,
+        "crc32": "dc50230f",
+        "sha1": "90cc1342a0fb0816e00984a07dbfb8cd16c870fd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -44,6 +57,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
     }
   ],
   "status": "unverified",

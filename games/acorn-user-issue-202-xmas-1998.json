@@ -1,0 +1,45 @@
+{
+  "id": "acorn-user-issue-202-xmas-1998",
+  "title": "Acorn User Issue 202 (Xmas 1998)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1998,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/1998/AU 1998-13 (Christmas).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "c335f5b4",
+        "sha1": "3b8cdd41573da95c9f9b745fc8ab95726742a6ad",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "acorn-user-subscriber-disc-october-1992",
+  "title": "Acorn User Subscriber Disc (October 1992)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1992,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/1992 (Subscriber Discs)/AU 1992-10.adl",
+        "format": "adl",
+        "size": 655360,
+        "crc32": "6c5a9eaa",
+        "sha1": "e9d13adf98903a2acd6804cc09c0dd41daa61f32",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

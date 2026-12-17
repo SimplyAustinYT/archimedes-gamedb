@@ -1,0 +1,45 @@
+{
+  "id": "acorn-user-issue-176-xmas-1996",
+  "title": "Acorn User Issue 176 (Xmas 1996)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1996,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/1996/AU 1996-Xmas.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d8b026e8",
+        "sha1": "0b7572a65b3dd89e5e21177dd6d0244d38ef2b59",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

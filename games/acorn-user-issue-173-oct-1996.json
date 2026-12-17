@@ -1,0 +1,59 @@
+{
+  "id": "acorn-user-issue-173-oct-1996",
+  "title": "Acorn User Issue 173 (Oct 1996)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1996,
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/1996/AU 1996-10 A.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "f6c55087",
+        "sha1": "b85edd597e1dbf1697fd7a5c445a6319a7553ed8",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Magazine Discs/Acorn User/1996/AU 1996-10 B.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e73b3e5b",
+        "sha1": "5e9035042095ddc002de56d50f3111879a3e5de0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

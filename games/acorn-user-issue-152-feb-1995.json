@@ -36,6 +36,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Magazine Discs/Acorn User/1995/AU 1995-02.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "b796554a",
+        "sha1": "55284e9009439d39fbde5a94ddd4429fd686eb33",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -44,6 +57,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
     }
   ],
   "status": "unverified",

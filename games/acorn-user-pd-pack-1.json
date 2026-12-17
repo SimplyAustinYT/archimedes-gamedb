@@ -1,0 +1,44 @@
+{
+  "id": "acorn-user-pd-pack-1",
+  "title": "Acorn User: PD Pack 1",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "publisher": "Acorn User",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn User/Acorn User - PD Pack 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0dac62ef",
+        "sha1": "fa8aa15ec1923478a0d036cc69129730eba6b4e1",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

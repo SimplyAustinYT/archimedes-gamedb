@@ -36,6 +36,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Magazine Discs/Acorn Computing/1992/1992 11 Mega Disk.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "4d939116",
+        "sha1": "a17124b2b34904fcf6b6ed7207b760e7bc9ba6ba",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -44,6 +57,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
     }
   ],
   "status": "unverified",

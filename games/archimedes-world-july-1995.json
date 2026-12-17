@@ -36,6 +36,33 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Magazine Discs/Archimedes World/1995/AW-1995-07-Disc1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "88399337",
+        "sha1": "22bece788947c4056971fb0ce991c7b707f3f430",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Magazine Discs/Archimedes World/1995/AW-1995-07-Disc2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "53719afb",
+        "sha1": "a2ac6616ffe67ad14d5d063eb39a579d63d49e1e",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
       }
     ]
   },
@@ -44,6 +71,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
     }
   ],
   "status": "unverified",

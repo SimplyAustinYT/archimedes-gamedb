@@ -1,0 +1,58 @@
+{
+  "id": "acorn-computing-megadisk-december-1994",
+  "title": "Acorn Computing MegaDisk (December 1994)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1994,
+  "publisher": "Acorn Computing",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Acorn Computing/1994/1994 12 disc 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "1c396406",
+        "sha1": "6dcc6e41f03bc651ae11f45c458d6cbfa3aaccfa",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Magazine Discs/Acorn Computing/1994/1994 12.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "e312245c",
+        "sha1": "b2d6efb29207927fe405ad06a37d96ecf73c4106",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

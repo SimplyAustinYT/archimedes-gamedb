@@ -36,6 +36,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "Magazine Discs/Acorn User/1994/AU 1994-12.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "37ca32a0",
+        "sha1": "1bdde40bc1b86de0eca07dade3cfc463c979a820",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -44,6 +57,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
     }
   ],
   "status": "unverified",

@@ -1,0 +1,59 @@
+{
+  "id": "archimedes-world-cover-disc-march-1996",
+  "title": "Archimedes World Cover Disc (March 1996)",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "year": 1996,
+  "publisher": "Archimedes World",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Archimedes World/1996/AW-1996-03-Disc 1.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "0fe25616",
+        "sha1": "2fdcc9cc878b4411a97884290bd97922e170c58b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Magazine Discs/Archimedes World/1996/AW-1996-03-Disc 2.adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "5cd3426a",
+        "sha1": "7b6f67f8fd9d617502426f2a2d27aef168449b56",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "A magazine cover disc. Uses the standard layout until its own controls are checked.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}
