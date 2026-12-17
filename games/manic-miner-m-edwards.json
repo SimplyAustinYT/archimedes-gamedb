@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"Shared C library is out of date\", so it needs the newer SharedCLibrary from the RISC OS System resources in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Manic Miner (FR) 2.0 ()(M Edwards).zip",

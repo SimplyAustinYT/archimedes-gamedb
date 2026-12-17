@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Desktop Mastermind, playable with the mouse or the keyboard. Controls from the game's interactive help messages.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Desktop Mastermind, playable with the mouse or the keyboard. Controls from the game's interactive help messages. Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

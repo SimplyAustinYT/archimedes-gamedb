@@ -115,7 +115,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Darren Salt's Manic Miner for RISC OS: collect the keys to open the exit before the air runs out. Escape and F12 aren't on the pad. Controls from the game's !Help file.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Darren Salt's Manic Miner for RISC OS: collect the keys to open the exit before the air runs out. Escape and F12 aren't on the pad. Controls from the game's !Help file. Tested (December 2026): it stops with \"Shared C library is out of date\", so it needs the newer SharedCLibrary from the RISC OS System resources in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Manic Miner (FR) 1.6.3 (2006)(Darren Salt).zip",
