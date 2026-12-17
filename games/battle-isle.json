@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. An unfinished strategy game: the island map is scrolled with L, R, U and D or by clicking the large arrows, and hexes are chosen with the mouse. Controls from the game's !Help file.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. An unfinished strategy game: the island map is scrolled with L, R, U and D or by clicking the large arrows, and hexes are chosen with the mouse. Controls from the game's !Help file. Needs the 4MB A5000: on the 2MB machine it stops with \"BattleIsle error report: Bad screen mode\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Battle Isle (FR) 0.17 (1995)(Robert R Chasmer & Simon P Forey).zip",
@@ -56,5 +56,6 @@
   "status": "from-manual",
   "year": 1995,
   "publisher": "Robert R Chasmer & Simon P Forey",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

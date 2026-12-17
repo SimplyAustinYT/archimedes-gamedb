@@ -37,7 +37,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc. Space Battle for two players, each with a group of keys at their end of the keyboard; fire, cloak and hyperspace use energy. The help file shows the two key groups but not which key does what. Controls from the game's !Help file.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc. Space Battle for two players, each with a group of keys at their end of the keyboard; fire, cloak and hyperspace use energy. The help file shows the two key groups but not which key does what. Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'System:modules.MemAlloc' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Battle (FR) (1990)(Mike Williams)(Requires MemAlloc).zip",
