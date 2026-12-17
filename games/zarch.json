@@ -95,7 +95,7 @@
       }
     ]
   },
-  "notes": "Flown with the mouse, like Lander: the left stick tilts the ship and springs back to the middle. RT thrusts, A or LT fires, RB drops a smart bomb (where Lander has hover). Very sensitive: small stick movements. Tested: it boots straight into Zarch's demo.",
+  "notes": "Flown with the mouse, like Lander: the left stick tilts the ship and springs back to the middle. RT thrusts, A or LT fires, RB drops a smart bomb (where Lander has hover). Very sensitive: small stick movements. Tested: it boots straight into Zarch's demo. Checked in play (December 2026): the left stick steers, RT thrusts and the landscape scrolls with the ship.",
   "sources": [
     {
       "what": "Everygamegoing review: handles like Lander, same fire and thrust buttons, hover replaced by a smart bomb",
@@ -118,7 +118,7 @@
       "url": ""
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "zarch",

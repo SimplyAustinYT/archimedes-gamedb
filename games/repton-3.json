@@ -141,7 +141,7 @@
       }
     ]
   },
-  "notes": "Z, X, ' and / move Repton (the Archimedes' keys for the BBC version's Z, X, * and ?), M shows the map and Escape loses a life when you're trapped. Space plays from the 'story so far' screen; P asks for a screen's password. On the pad the d-pad moves, Y is the map, X loses a life and B enters a password. Keys checked by logging what the game reads in play; the jobs are from the Repton 3 instructions. Tested: the title asks for 1 (the game) or 2 (the editor): LB and RB on the pad.",
+  "notes": "Z, X, ' and / move Repton (the Archimedes' keys for the BBC version's Z, X, * and ?), M shows the map and Escape loses a life when you're trapped. Space plays from the 'story so far' screen; P asks for a screen's password. On the pad the d-pad moves, Y is the map, X loses a life and B enters a password. Keys checked by logging what the game reads in play; the jobs are from the Repton 3 instructions. Tested: the title asks for 1 (the game) or 2 (the editor): LB and RB on the pad. Checked in play (December 2026): LB (1) picks the game, Start (Space) plays, the d-pad moves Repton.",
   "sources": [
     {
       "what": "Repton 3 instructions (Electron/BBC)",
@@ -163,7 +163,7 @@
       "what": "Keys read by the Archimedes version in play, logged in Archimedes' Box (ABOX_LOG_KEYS): Z, X, ', /, M, Escape, R, P, S, Q, Space, Copy, Tab"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "repton3",
