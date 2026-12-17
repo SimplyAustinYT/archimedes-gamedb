@@ -8,11 +8,15 @@
   },
   "controls": [
     {
-      "action": "Enter a command",
+      "action": "Type a command, then send it",
       "key": "Return"
     },
     {
-      "action": "Pick a word on the screen",
+      "action": "Load saved function key settings? (first screen)",
+      "key": "Y / N"
+    },
+    {
+      "action": "Build a command from the word bar (TAKE, DROP, INV, EXAM, LOOK, arrows, YES/NO, Del) or from words in the text",
       "mouse": "Select"
     }
   ],
@@ -59,7 +63,7 @@
       }
     ]
   },
-  "notes": "A text adventure written with ALPS: type what to do and press Return, or click words on the screen to build a command (the mouse is on the left stick, A clicks). Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the game's own instructions; not played through yet. Tested: it boots through its credits to the title.",
+  "notes": "A text adventure written with ALPS: type what to do and press Return, or click words in the bar at the bottom or in the text to build a command (the mouse is on the left stick, A clicks). Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Tested: the slowed-down title sequence runs for about two and a half minutes before 'Roll call, 6 am'; then it asks whether to load saved function key settings (press N the first time), and typed commands such as LOOK work in the briefing room.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Cops - An Interactive Story",
@@ -77,6 +81,6 @@
       "what": "Cops' instructions on the disc (ALPS adventure system)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game"
 }
