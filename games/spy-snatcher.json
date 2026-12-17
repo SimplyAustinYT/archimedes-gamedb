@@ -52,7 +52,7 @@
       }
     ]
   },
-  "notes": "A text adventure: press Back (Select) for the on-screen keyboard to type commands, and A for Return. Start (Shift) clears the title screens. When the game asks to 'Insert database disc', ignore it and press Start. Type SAVE to save; don't use the names d, Name or Title for saves. B deletes a letter. Tested: after the title it asks for the database disc (press Shift to carry on): swap discs from the in-game disc menu. Tested: Shift leaves the title, then it asks for the database disc (press Shift once it's in).",
+  "notes": "A text adventure: press Back (Select) for the on-screen keyboard to type commands, and A for Return. Start (Shift) clears the title screens. When the game asks to 'Insert database disc', ignore it and press Start. Type SAVE to save; don't use the names d, Name or Title for saves. B deletes a letter. Tested: after the title it asks for the database disc (press Shift to carry on): swap discs from the in-game disc menu. Tested: Shift leaves the title, then it asks for the database disc (press Shift once it's in). Checked in play (December 2026): Shift past the title and the database disc prompt, then the game starts ('Welcome, agent number...') and takes typed answers.",
   "sources": [
     {
       "what": "Topologika: Archimedes Adventure Games, introduction (1992)",
@@ -63,7 +63,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80426,
