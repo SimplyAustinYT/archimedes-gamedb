@@ -6,7 +6,16 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "In-game menu",
+      "key": "G"
+    },
+    {
+      "action": "Start a level; switch to the second character",
+      "key": "Space"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +39,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Controls as the full Wizard's Apprentice (RISC World volume 7, issue 2): direction keys move (not named), G opens the in-game menu, Space starts a level or switches character.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Wizards Apprentice - Demo (FR) 0.3 (1998)(Fantasia).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 7 issue 2: 4th Dimension/platform games feature (Wizard Apprentice: G menu, Space)",
+      "url": "https://discmaster.textfiles.com/file/16382/RISCWORLD_VOL7.iso/HTML/ISSUE2/4DGAME/INDEX.HTM"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1998,
   "publisher": "Fantasia",
   "category": "game-demo"
