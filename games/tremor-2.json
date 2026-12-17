@@ -6,9 +6,48 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left / right / up / down",
+      "key": "Z / X / F / C"
+    },
+    {
+      "action": "Player 1: select / fire",
+      "key": "` / G"
+    },
+    {
+      "action": "Player 2: left / right / up / down",
+      "key": ", / . / ' / /"
+    },
+    {
+      "action": "Player 2: select / fire",
+      "key": "M / \\"
+    },
+    {
+      "action": "Player 3: move",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Player 3: switch weapon / fire",
+      "key": "Right Shift / Right Ctrl"
+    },
+    {
+      "action": "Player 4: left / right / up / down",
+      "key": "Keypad 1 / 2 / 6 / 3"
+    },
+    {
+      "action": "Player 4: select / fire",
+      "key": "Keypad . / Keypad +"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Right Ctrl",
+    "b": "Right Shift"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +83,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Four-player bomb game (beta). The pad is player 3, the one the quick-start guide uses: d-pad moves, A (Right Ctrl) fires, B (Right Shift) switches weapon. On the title, press 1, 2 and 4 (or click them) to cross out the players you don't need. Controls from the game's own HTML help (keys table and quick guide).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tremor 2 (FR) Beta Version Issue 1 (1998)(Giles R C Morant).zip",
@@ -53,9 +92,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Tremor II HelpInHTML keys_table and quick guide (Giles R C Morant, 1998)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1998,
   "publisher": "Giles R C Morant",
   "category": "game"

@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": ": / >"
+    },
+    {
+      "action": "Draw (with a direction)",
+      "key": "Return"
+    },
+    {
+      "action": "Lose a life / quit to menu / quit to desktop",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": ":",
+    "dpdown": ">",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -46,7 +68,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Qix-style game: Z/X left and right, : up, > down; hold Return with a direction to draw. Escape is on no button. (The older scrolling text gives ; and . for up and down; the 3.6+ !Help gives : and >.) Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Styx (FR) 2.5 Demo ()(Tom Cooper).zip",
@@ -55,9 +77,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Styx !Help, version 3.6+ (Tom Cooper)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Tom Cooper",
   "category": "game"
 }

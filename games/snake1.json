@@ -6,9 +6,27 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "K / M"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "K",
+    "dpdown": "M",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +48,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Snake: eat the cabbages, avoid the rocks and yourself. Controls from the game's own title screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Snake1 (FR) ()(L Thake et al).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Snake1's title screen",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "L Thake et al",
   "category": "game"
 }

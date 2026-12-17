@@ -3,12 +3,39 @@
   "title": "SokoBas",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the bulldozer",
+      "key": "Cursor keys (or click Select beside it)"
+    },
+    {
+      "action": "Undo a move",
+      "key": "U"
+    },
+    {
+      "action": "Retry the level",
+      "key": "R"
+    },
+    {
+      "action": "Previous / next level",
+      "key": "< / >"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "x": "U",
+    "y": "R",
+    "lb": "<",
+    "rb": ">",
+    "mouse_stick": "right",
+    "lefttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +57,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Sokoban on the desktop: cursor keys (or Select clicks to the side of the bulldozer) move; U undoes, R retries, < and > skip levels. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: SokoBas (FR) 1.4 (1995)(Ado).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "SokoBas !Help (Ado, 1995)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "Ado",
   "category": "game"

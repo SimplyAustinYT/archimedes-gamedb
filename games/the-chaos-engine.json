@@ -6,9 +6,58 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menu / shop screens: move / select",
+      "key": "Cursor keys / Return"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "; / ."
+    },
+    {
+      "action": "Fire",
+      "key": "'"
+    },
+    {
+      "action": "Special",
+      "key": "Return"
+    },
+    {
+      "action": "Special swap",
+      "key": "Space"
+    },
+    {
+      "action": "Cycle player 1 / player 2 special",
+      "key": "Left Shift / Right Shift"
+    },
+    {
+      "action": "Two players: player 1 Z X F C, fire G, special T",
+      "key": "Keyboard"
+    },
+    {
+      "action": "Two players: player 2 keypad 1 2 6 3, fire +, special -",
+      "key": "Keypad"
+    },
+    {
+      "action": "Quit the game / to the desktop from the menu",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": ";",
+    "dpdown": ".",
+    "a": "'",
+    "b": "Return",
+    "x": "Space",
+    "lb": "Shift"
   },
   "match": {
     "disc_apps": [],
@@ -43,7 +92,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Default single-player keys; !CEConfig changes them. Escape is on no button. Controls from the game's own Controls file (R-Comp, 2000).",
   "sources": [
     {
       "what": "LaunchBox Games Database: The Chaos Engine",
@@ -56,9 +105,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Chaos Engine Extras/Controls (R-Comp Interactive install disc)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 81737,

@@ -4,11 +4,39 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": []
+    "joystick": [
+      "rtfm"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    },
+    {
+      "action": "RTFM joystick",
+      "joystick": "Joystick"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +58,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Keys can't be redefined, but an RTFM joystick interface works. Escape is on no button. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Zap! (FR) ()(Jonathon Whelan).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Zap! !Help (Jonathon Whelan)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Jonathon Whelan",
   "category": "game"
 }

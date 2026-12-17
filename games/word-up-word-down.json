@@ -3,12 +3,29 @@
   "title": "Word Up Word Down",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Rack, board and option icons",
+      "mouse": "Click"
+    },
+    {
+      "action": "Stop the help display",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Options menu",
+      "key": "Escape"
+    },
+    {
+      "action": "Bonus game: move the trampoline",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -34,7 +51,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Requires RiscOS 2.xx",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Requires RiscOS 2.xx 3D word-building board game played with the mouse; Escape opens the options menu. Controls from the game's own on-screen help.",
   "sources": [
     {
       "what": "MAME Archimedes software list (wordupdn)",
@@ -43,9 +60,13 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Word Up Word Down on-screen help (Gem Electronics, 1988)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "wordupdn"

@@ -3,12 +3,58 @@
   "title": "Tank Attack",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Rotate left / right",
+      "key": "Z / X (or mouse left / right)"
+    },
+    {
+      "action": "Forwards",
+      "key": "' (or Menu)"
+    },
+    {
+      "action": "Backwards",
+      "key": "/ (or Select)"
+    },
+    {
+      "action": "Fire",
+      "key": "Return (or Adjust)"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    },
+    {
+      "action": "Views: internal, external, external rear, tracking, zoom",
+      "key": "F1 / F2 / F3 / F4 / F5"
+    },
+    {
+      "action": "Rotate the camera",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Start",
+      "key": "Space or click"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "x": "P",
+    "start": "Space",
+    "lb": "F1",
+    "rb": "F2"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +76,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. 3D tank game: Z/X rotate, ' forwards, / backwards, Return fires (or the mouse: move to rotate, Menu forwards, Select backwards, Adjust fires); P pauses; F1-F5 change the view and the cursor keys turn the camera. Escape (quit) is on no button. Controls from the game's own key screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tank Attack (FR) ()(Norma Major).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Tank Attack's control keys screen (Run2, Norma Major)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Norma Major",
   "category": "game"
 }

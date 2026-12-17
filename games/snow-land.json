@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Jump",
+      "key": "Return"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    },
+    {
+      "action": "Instructions",
+      "key": "I"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "start": "Space",
+    "y": "I"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +52,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Platform game: Z/X move, Return jumps, Space starts, I shows the instructions. Controls from the game's own title screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Snow Land (FR) 1.10 ()(Matthew Wilson).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Snow Land's title screen (Matthew Wilson)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Matthew Wilson",
   "category": "game"
 }

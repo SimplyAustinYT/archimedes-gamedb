@@ -8,23 +8,91 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Rotate",
+      "key": "Z / X"
+    },
+    {
+      "action": "Speed up / slow down",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Nearest target / previous / next",
+      "key": "T / R / Y"
+    },
+    {
+      "action": "Next missile type / fire missile",
+      "key": "N / M"
+    },
+    {
+      "action": "Hyperspace gate / docking request",
+      "key": "H / D"
+    },
+    {
+      "action": "Status screen / messages",
+      "key": "F1 / F2"
+    },
+    {
+      "action": "Energy to shields / shots / engine",
+      "key": "- / + / Backspace"
+    },
+    {
+      "action": "Maps: close / medium / system",
+      "key": "F9 / F10 / F11"
+    },
+    {
+      "action": "Subspace jump",
+      "key": "J"
+    },
+    {
+      "action": "Eject cargo",
+      "key": "Tab"
+    },
+    {
+      "action": "Auto-pilot / autotracker / attractor / ECM",
+      "key": "S / C / A / E"
+    },
+    {
+      "action": "Cloak on / off",
+      "key": "Q / W"
+    }
+  ],
   "machine": "a5000",
   "pad": {
-    "template": "mouse-steering"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "M",
+    "x": "T",
+    "y": "N",
+    "lb": "R",
+    "rb": "Y",
+    "start": "F1"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet. Space trading and combat (VOTI). Pad: d-pad rotates and sets speed, A fires, B fires a missile, X/LB/RB choose targets, Y changes missile, Start shows status. Menus and the ship shop use the mouse. Controls from the demo's own Keys document.",
   "sources": [
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "SunBurst demo Docs/Keys (Visions of the Impossible, 1998)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "3+"
   },

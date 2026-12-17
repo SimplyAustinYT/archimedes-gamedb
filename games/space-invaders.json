@@ -3,12 +3,42 @@
   "title": "Space Invaders",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left",
+      "mouse": "Select (left button)"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Menu (middle button)"
+    },
+    {
+      "action": "Move right",
+      "mouse": "Adjust (right button)"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S"
+    },
+    {
+      "action": "Quit",
+      "key": "Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Mouse Select",
+    "dpright": "Mouse Adjust",
+    "a": "Mouse Menu",
+    "x": "P",
+    "y": "S"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +58,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Invaders played with the three mouse buttons: left moves left, right moves right, middle fires; P pauses, S toggles sound. Q (quit) is on no button. Controls from the game's own title screen and its key handler.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Space Invaders (FR) (1990)(Chris Payne).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Space Invaders' title screen and key code (Chris Payne, 1990)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "Chris Payne",
   "category": "game"

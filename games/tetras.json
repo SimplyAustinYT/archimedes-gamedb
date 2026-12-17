@@ -6,9 +6,35 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left player: up / down",
+      "key": "A / Z"
+    },
+    {
+      "action": "Left player: rotate / drop",
+      "key": "X / C"
+    },
+    {
+      "action": "Right player: up / down",
+      "key": "4 / /"
+    },
+    {
+      "action": "Right player: rotate / drop",
+      "key": ". / ,"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "A",
+    "dpdown": "Z",
+    "a": "X",
+    "b": "C",
+    "x": "P"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +54,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Two-player falling-blocks game where the pieces move sideways. Pad is the left player: d-pad up/down moves, A rotates, B drops, X pauses. Run TETRAS -HELP for command-line options. Controls from the game's own Info file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tetras (FR) 1.25 Revision I (1995)(Andrew Bolt).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Tetras' Info file (Andrew Bolt, 1995)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "Andrew Bolt",
   "category": "game"

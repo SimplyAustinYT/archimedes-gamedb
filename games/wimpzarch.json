@@ -3,12 +3,30 @@
   "title": "WimpZarch",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Original Zarch keys",
+      "key": "As Zarch"
+    },
+    {
+      "action": "Freeze the game",
+      "key": "Right Alt"
+    },
+    {
+      "action": "Pointer back to the middle (launch vertically)",
+      "key": "Right Shift"
+    },
+    {
+      "action": "Back to the desktop (full screen)",
+      "key": "Left Alt"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left"
   },
   "match": {
     "disc_apps": [
@@ -30,13 +48,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs Zarch.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs Zarch. A desktop front end that runs Zarch in a window; it asks for the original Zarch disc first. All Zarch's keys work when its window is selected (click inside it). Controls from WimpZarch's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: WimpZarch (FR) 1.07 ()()(Requies Zarch).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "WimpZarch !Help",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

@@ -63,5 +63,10 @@
     }
   ],
   "status": "unverified",
-  "category": "game"
+  "category": "game",
+  "boot": {
+    "run": "!RawPower"
+  },
+  "machine": "a5000",
+  "rma_kb": 128
 }

@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Forwards / backwards",
+      "key": "' / ?"
+    },
+    {
+      "action": "Fire cannon",
+      "key": "Return"
+    },
+    {
+      "action": "Start",
+      "key": "Any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +52,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tank game: Z/X turn, ' forwards, ? backwards, Return fires. Controls from the game's own title screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Warrior Tank (FR) ()(Stuary Cupit & Simon Cruse).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Warrior Tank's title screen (Stuart Cupit & Simon Cruse)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Stuary Cupit & Simon Cruse",
   "category": "game"
 }

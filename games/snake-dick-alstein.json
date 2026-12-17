@@ -3,12 +3,47 @@
   "title": "Snake - Dick Alstein",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Enter the game",
+      "mouse": "Click the icon-bar icon"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    },
+    {
+      "action": "Speed",
+      "key": "1-9"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Quit the game / back to the desktop",
+      "key": "Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "start": "Space",
+    "x": "S"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +63,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Snake that eats mice. Space starts, 1-9 set the speed, S toggles sound; in play Z/X left and right, ' up, / down. Q (quit) is on no button. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Snake (FR) ()(Dick Alstein).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Snake's !Help (Dick Alstein)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Dick Alstein",
   "category": "game"
 }

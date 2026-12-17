@@ -6,9 +6,33 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1 (red): turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Player 2 (yellow): turn left / right",
+      "key": "< / >"
+    },
+    {
+      "action": "Player 3 (green): turn left / right",
+      "key": "Cursor left / right"
+    },
+    {
+      "action": "New duel",
+      "key": "Space or click"
+    },
+    {
+      "action": "Quit",
+      "key": "Ctrl+Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +54,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Two-to-four-player light-cycle game on the desktop. Pad is player 1. Ctrl+Q (quit) is on no button. Controls from the game's own help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Swerve (FR) (1992)(Jason Williams).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Swerve !Help003/!Help004 (Jason Williams, 1992)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Jason Williams",
   "category": "game"

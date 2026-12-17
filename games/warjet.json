@@ -3,12 +3,83 @@
   "title": "WarJet",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Fly (stick)",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Zero the mouse (on the runway)",
+      "key": "Z"
+    },
+    {
+      "action": "Engine on / off",
+      "key": "E"
+    },
+    {
+      "action": "Full / idle power",
+      "key": "Shift+= / Shift+-"
+    },
+    {
+      "action": "Landing gear / airbrakes",
+      "key": "L / B"
+    },
+    {
+      "action": "Rudder / nosewheel left / right",
+      "key": "< / >"
+    },
+    {
+      "action": "Cannon",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Rockets",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Select rocket system",
+      "key": "Backspace"
+    },
+    {
+      "action": "Designate target",
+      "key": "Return"
+    },
+    {
+      "action": "Flares / chaff",
+      "key": "F / C"
+    },
+    {
+      "action": "Autostabilisers / radar range",
+      "key": "A / /"
+    },
+    {
+      "action": "Views: outside, missile, tower",
+      "key": "V / M / O"
+    },
+    {
+      "action": "Pause / fast time",
+      "key": "P / X"
+    },
+    {
+      "action": "Waypoints / airports",
+      "key": "; / 0-6"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "righttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu",
+    "a": "Return",
+    "lb": "<",
+    "rb": ">",
+    "x": "F",
+    "y": "C",
+    "b": "Backspace",
+    "start": "P"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +101,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Jet combat flight simulator over Scotland: the mouse is the stick (zero it with Z on the runway), Adjust fires the cannon, Menu fires rockets. Pad: left stick flies, RT cannon, RB rockets, A designates, B selects rockets, X flares, Y chaff, LB/RB rudder, Start pauses. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: WarJet (FR) (1993)(David Woods).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "WarJet !Help (David Woods, 1993)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "David Woods",
   "category": "game"

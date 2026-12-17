@@ -3,12 +3,33 @@
   "title": "Warfare",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Aim (pointer round the ship)",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Select (left button)"
+    },
+    {
+      "action": "Less power",
+      "mouse": "Menu (middle button)"
+    },
+    {
+      "action": "More power",
+      "mouse": "Adjust (right button)"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "righttrigger": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +51,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Two-player artillery game in space; players take turns with the mouse. Pad: left stick aims, A fires, RT more power, LT less power. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Warfare (FR) (1994)(Robery Taylor).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Warfare !Help (Robert Taylor, 1994)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1994,
   "publisher": "Robery Taylor",
   "category": "game"

@@ -3,18 +3,59 @@
   "title": "Zelanites: The Onslaught",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start box: click OK",
+      "mouse": "Select"
+    },
+    {
+      "action": "Start (title)",
+      "key": "Space"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "P"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S / Q"
+    },
+    {
+      "action": "Speaker on / off",
+      "key": "F1 / F2"
+    },
+    {
+      "action": "Self-destruct / exit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "start": "Space",
+    "y": "P",
+    "lefttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Micro Power's 1991 Zelanites, the same game as the 'Zelanities' entry (its controls were checked in play there). Escape is on no button. Controls from the Zelanites entry's tested keys.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Zelanites: The Onslaught",
@@ -23,9 +64,13 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS2",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Zelanites (1991, Micro Power) as tested in Archimedes' Box (Zelanities entry)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80507,

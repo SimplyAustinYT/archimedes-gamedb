@@ -8,10 +8,22 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Throw the dice",
+      "mouse": "Click 'Throw'"
+    },
+    {
+      "action": "Hold dice (ticked dice are held)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Score (click a space on the scorecard)",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +45,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Desktop Yahtzee for 1-4 players. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +54,12 @@
     {
       "what": "Archimedes Archive game list: Yahtzee (FR) 1.01a (1993)(Angelos tou Thanatou).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Yahtzee! !Help (Angelos tou Thanatou, 1993)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

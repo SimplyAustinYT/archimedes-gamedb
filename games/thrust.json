@@ -3,12 +3,36 @@
   "title": "Thrust",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn the ship",
+      "mouse": "Mouse left / right"
+    },
+    {
+      "action": "Thrust",
+      "mouse": "Select"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Shield / take fuel / pick up the sphere (hold)",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "righttrigger": "Mouse Adjust",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Menu"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +54,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Played entirely with the mouse: move it left and right to turn, Select thrusts, Adjust fires, Menu raises the shield, takes fuel nearby, or picks up the sphere if held while flying away from it. Needs 2MB and a 50Hz 320x256 screen. Controller: left stick turns, A (or LT) thrusts, B (or RT) fires, X (or RB) shield/fuel/tow. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Thrust (FR) (1997)(Richard Atterer).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Thrust's !Help (Richard Atterer, 1997)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Richard Atterer",
   "category": "game"

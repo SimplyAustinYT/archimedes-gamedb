@@ -6,9 +6,30 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Weak laser",
+      "key": "Space"
+    },
+    {
+      "action": "Strong laser",
+      "key": "Return"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Space",
+    "b": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +51,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Vertical shoot-'em-up; watch the laser temperature bars. Escape is on no button. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Z (FR) ()(Jeffrey Lee).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Z !Help (Jeffrey Lee)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Jeffrey Lee",
   "category": "game"
 }

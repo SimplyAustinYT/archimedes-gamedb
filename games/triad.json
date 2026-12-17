@@ -3,12 +3,25 @@
   "title": "Triad",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the board",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Move a piece (to a highlighted square)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Menu: New Board, Options",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +43,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Desktop board game for two (or against the computer): click the icon-bar icon to show the board, then Select a highlighted square to move. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Triad (FR) 3.01 (1992)(Philip Berresford).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Triad's !Help (Philip Berresford, 1992)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Philip Berresford",
   "category": "game"

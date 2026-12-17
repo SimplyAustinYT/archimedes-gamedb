@@ -3,12 +3,29 @@
   "title": "Super Foul Egg",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menu screen: players, difficulty, keys",
+      "mouse": "Click"
+    },
+    {
+      "action": "Drive the pointer from the keyboard",
+      "key": "Cursor keys and Return"
+    },
+    {
+      "action": "Back to the menu screen",
+      "key": "Escape"
+    },
+    {
+      "action": "Quit the game",
+      "key": "Ctrl+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +45,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Puyo-style egg game for one or two players (or computer). Each player's keys (or joystick J0/J1) are shown and changed on the menu screen. Ctrl+Escape (quit) is on no button. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Super Foul Egg (FR) (1996) (Visions of the ImpossibleI).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Super Foul Egg !Help (Visions of the Impossible, 1996)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Visions of the ImpossibleI",
   "category": "game"

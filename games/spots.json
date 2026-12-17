@@ -3,12 +3,29 @@
   "title": "Spots",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose one of your spots and move it",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Set a spot to player / computer / off",
+      "mouse": "Select on it (menu screen)"
+    },
+    {
+      "action": "Change a player's difficulty",
+      "mouse": "Menu on it (menu screen)"
+    },
+    {
+      "action": "Quit the game (in the menu: leave)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +47,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Strategy game for up to four spots. Escape is on no button. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Spots (FR) 1.5 ()({Patrick Hinrichs).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Spots !Help (Patrick Hinrichs)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "{Patrick Hinrichs",
   "category": "game"
 }

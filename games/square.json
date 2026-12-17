@@ -3,12 +3,21 @@
   "title": "Square",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Make your move",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "New game",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +39,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Board game against the computer: use the mouse to show your move; Space starts a new game. Controls from the game's own !Help and screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Square (FR) 2 ()(Mike Williams).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Square's !Help (Mike Williams)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Mike Williams",
   "category": "game"
 }

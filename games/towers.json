@@ -3,12 +3,21 @@
   "title": "Towers",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move cards (drag a card or group to a column, suit pile or free place)",
+      "mouse": "Select drag"
+    },
+    {
+      "action": "Menu: Undo, Auto Move and more",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +53,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Desktop patience game: drag cards with the mouse; Towers moves groups if there are enough free places. Undo and Auto Move are on the menu. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Towers (FR) 1.00 (1992)(D T Michaelides).zip",
@@ -53,9 +62,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Towers' !Help (Danius T. Michaelides, 1992)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "D T Michaelides",
   "category": "game"

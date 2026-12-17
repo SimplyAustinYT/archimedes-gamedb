@@ -3,12 +3,21 @@
   "title": "Strip Poker",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose an opponent (click PLAY)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Choose cards to change, then click DONE",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +38,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. Poker against a computer opponent, played with the mouse. Controls from the game's own on-screen prompts.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Strip Poker ()(J M Faber).adf",
@@ -38,9 +47,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Strip Poker's on-screen prompts (J M Faber)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "J M Faber",
   "category": "game"
 }

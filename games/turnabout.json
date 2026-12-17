@@ -3,12 +3,17 @@
   "title": "TurnAbout",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Make your move (you play red)",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +35,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Three-way board game against two computer players; first to 500 points wins. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: TurnAbout (FR) 2 ()(Mike Williams).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "TurnAbout's !Help (Mike Williams)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Mike Williams",
   "category": "game"
 }

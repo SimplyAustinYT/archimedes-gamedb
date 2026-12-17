@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "One / two players",
+      "key": "Cursor left / right"
+    },
+    {
+      "action": "Start game / level",
+      "key": "Space"
+    },
+    {
+      "action": "Move left / right",
+      "key": "Cursor left / right"
+    },
+    {
+      "action": "Jump (tap) / leap (hold)",
+      "key": "Cursor up"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "a": "Up",
+    "b": "Space",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -47,7 +74,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "MAME Archimedes software list (ggianas)",
@@ -60,9 +87,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Great Giana Sisters !Help",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "ggianas"

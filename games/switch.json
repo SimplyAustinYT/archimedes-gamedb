@@ -3,12 +3,37 @@
   "title": "Switch",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Title options (level, difficulty)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Move the bottom row left / right (end arrows)",
+      "mouse": "Select / Adjust"
+    },
+    {
+      "action": "Swap the counters either side",
+      "mouse": "Select on a counter"
+    },
+    {
+      "action": "Replace a counter from above",
+      "mouse": "Adjust on a counter"
+    },
+    {
+      "action": "Back to the options screen",
+      "key": "Escape"
+    },
+    {
+      "action": "Back to RISC OS",
+      "key": "Shift+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -42,7 +67,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Counter-matching puzzle played with the mouse. Escape and Shift+Escape are on no button. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Switch (FR) (1993)(Soft Rock Software)(31).zip",
@@ -51,9 +76,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Switch !Help (Soft Rock Software, 1993)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Soft Rock Software",
   "category": "game"

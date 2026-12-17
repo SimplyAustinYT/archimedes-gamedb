@@ -6,9 +6,33 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move (player 1 left/right, player 2 up/down)",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Take a piece",
+      "key": "Return"
+    },
+    {
+      "action": "Fast / normal mode (hold)",
+      "key": "Q / A"
+    },
+    {
+      "action": "Quit the present game",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Return",
+    "rightshoulder": "Q",
+    "leftshoulder": "A"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +54,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc. Two-player number-collecting game: player 1 moves only left/right and player 2 only up/down, picking the highest numbers. Escape is on no button. Controls from the game's own help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: WhichWay (FR) ()(R R Chasmer)(Requires Memalloc).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "WhichWay HELP (R R Chasmer)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "R R Chasmer",
   "category": "game"
 }

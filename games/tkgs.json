@@ -6,9 +6,39 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: forward / backward",
+      "key": "Q / A"
+    },
+    {
+      "action": "Player 1: rotate left / right",
+      "key": "E / R"
+    },
+    {
+      "action": "Player 1: fire",
+      "key": "Caps Lock"
+    },
+    {
+      "action": "Player 2: forward / backward",
+      "key": "' / /"
+    },
+    {
+      "action": "Player 2: rotate left / right",
+      "key": "M / ,"
+    },
+    {
+      "action": "Player 2: fire",
+      "key": "Alt"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Q",
+    "dpdown": "A",
+    "dpleft": "E",
+    "dpright": "R",
+    "a": "Caps Lock"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +74,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Comes in two parts: keep both files together.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Comes in two parts: keep both files together. The Killing Game Show 1.00 (two-part release). Its !Help says the main program replaces any keys chosen on the title with this test set. Pad is player 1. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: TKGS (FR) 1.00 - Part 1 (1996)(Nicholas Kingsley)(Requries Part2).zip",
@@ -53,9 +83,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "TKGS !Help (Nicholas Kingsley, 1996)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Nicholas Kingsley",
   "category": "game"

@@ -8,10 +8,30 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drag numbers from the setup window to cells",
+      "mouse": "Select drag"
+    },
+    {
+      "action": "Fill in singles",
+      "mouse": "Adjust on a cell"
+    },
+    {
+      "action": "Cell menu (remove, gain caret to type)",
+      "mouse": "Menu on a cell"
+    },
+    {
+      "action": "Undo / redo",
+      "mouse": "Select / Adjust on the undo button"
+    },
+    {
+      "action": "Type into a cell (after Gain caret)",
+      "key": "Keyboard and cursor keys"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +53,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Sudoku construction and solving on the desktop, mostly by dragging with the mouse. Controls from the game's own !Help and messages.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +62,12 @@
     {
       "what": "Archimedes Archive game list: Sudoku12 (FR) 1.06 (2015)(Jan de Boer).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Sudoku12 !Help and Messages (Jan de Boer, 2015)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

@@ -3,12 +3,44 @@
   "title": "Staka",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the block in the cage",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Rotate clockwise",
+      "mouse": "Select (left button)"
+    },
+    {
+      "action": "Roll forwards",
+      "mouse": "Adjust (right button)"
+    },
+    {
+      "action": "Drop (practice: lower one layer)",
+      "mouse": "Menu (middle button)"
+    },
+    {
+      "action": "Start the normal game",
+      "mouse": "Menu (middle button)"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "righttrigger": "Mouse Menu",
+    "start": "Mouse Menu",
+    "y": "P"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +62,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. 3D falling-blocks game played with the mouse: move it to place the block, left button rotates, right button rolls, middle drops; P pauses. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Staka (FR) (1992)(Ian Palmer).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Staka !Help (Ian Palmer, 1992)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Ian Palmer",
   "category": "game"

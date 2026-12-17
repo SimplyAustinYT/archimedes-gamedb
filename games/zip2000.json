@@ -3,12 +3,25 @@
   "title": "Zip2000",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type commands and press Return",
+      "key": "Keyboard"
+    },
+    {
+      "action": "Line editing / history",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Start a story",
+      "mouse": "Double-click a Z-code story file"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +41,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Zip 2000 is an Infocom/Inform Z-code interpreter (it plays text adventures, it isn't one itself): double-click a story file to start it, then type. Controls from Zip 2000's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Zip2000 (FR) 1.31 (1998)(Kevin Bracey).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Zip 2000 !Help (Kevin Bracey, 1998)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1998,
   "publisher": "Kevin Bracey",
   "category": "game"

@@ -3,12 +3,21 @@
   "title": "Triple3",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play (click the board)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Menu: New game (choose who starts), reset totals",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +39,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Desktop dice-and-pegs game against the computer; each game starts from the New game menu item. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Triple3 (FR) 1.00 (1993)(Tony Houghton).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Triple3's !Help (Tony Houghton, 1993)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Tony Houghton",
   "category": "game"

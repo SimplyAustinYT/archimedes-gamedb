@@ -3,12 +3,29 @@
   "title": "Trench",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the ship and sights",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Fire lasers",
+      "mouse": "Any mouse button"
+    },
+    {
+      "action": "Menu options",
+      "mouse": "Click"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "righttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +47,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Trench run shoot-'em-up played with the mouse: moving it moves the ship and the sights, any button fires. Controls from the game's own instruction screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Trench (FR) (1992)(Matthew Draper).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Trench's instruction screen (Matthew Draper, 1992)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Matthew Draper",
   "category": "game"

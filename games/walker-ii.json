@@ -3,12 +3,33 @@
   "title": "Walker II",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: up / down / left / right",
+      "key": "Q / A / E / R"
+    },
+    {
+      "action": "Player 2: up / down / left / right",
+      "key": "' / / / M / ,"
+    },
+    {
+      "action": "Joystick (player 1 port 0, player 2 port 1)",
+      "joystick": "Atari-style joystick"
+    },
+    {
+      "action": "Title screen options",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Q",
+    "dpdown": "A",
+    "dpleft": "E",
+    "dpright": "R"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +51,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Two-player walker game; the title screen uses the mouse. Joysticks need the joystick module loaded. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Walker II (FR) 2.10 (1995)(Nicholas Kingsley).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Walker 2 !Help (Nicholas Kingsley, 1995)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "Nicholas Kingsley",
   "category": "game"

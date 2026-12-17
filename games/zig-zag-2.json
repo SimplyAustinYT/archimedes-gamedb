@@ -6,9 +6,25 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Up",
+      "key": "Return"
+    },
+    {
+      "action": "Atom bomb (50 of)",
+      "key": "Tab"
+    },
+    {
+      "action": "Next screen",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "a": "Return",
+    "b": "Tab",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +46,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Dodge the stars and the outer lines, and go through the gap. Controls from the game's own instruction screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Zig Zag 2 (FR) 1.01i (1995)(R R Chasmer & Dean Swift).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Zig Zag 2 instruction screen (R R Chasmer & Dean Swift, 1995)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "R R Chasmer & Dean Swift",
   "category": "game"

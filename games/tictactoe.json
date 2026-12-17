@@ -8,10 +8,22 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick up a marble, then drop it in a hole",
+      "mouse": "Select"
+    },
+    {
+      "action": "Start a game",
+      "key": "Space"
+    },
+    {
+      "action": "Run the program",
+      "key": "F1"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +45,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Marble noughts and crosses: move the pointer to the green marble and click Select, then click Select over a hole to drop it. Space starts a game. Controls from the game's own instruction screen.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +54,12 @@
     {
       "what": "Archimedes Archive game list: TicTacToe (FR) 2 (1988)(P A Prewett).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "TicTacToe's instruction screen (P A Prewett, 1988)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

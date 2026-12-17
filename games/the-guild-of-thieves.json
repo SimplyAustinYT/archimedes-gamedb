@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type commands (go north, take, examine ...) and press Return",
+      "key": "Keyboard"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -47,7 +52,7 @@
       }
     ]
   },
-  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. A Magnetic Scrolls text adventure: everything is typed. On a controller, Back opens the on-screen keyboard. Controls from what the game is (an interactive-fiction text adventure).",
   "sources": [
     {
       "what": "MAME Archimedes software list (guildthvs)",
@@ -60,9 +65,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Wikipedia: The Guild of Thieves (Magnetic Scrolls text adventure)",
+      "url": "https://en.wikipedia.org/wiki/The_Guild_of_Thieves"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "guildthvs"

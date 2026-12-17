@@ -6,9 +6,37 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "\" / ?"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "P / Space"
+    },
+    {
+      "action": "While paused: sound off / on",
+      "key": "Q / S"
+    },
+    {
+      "action": "While paused: lose a life (if trapped by a rock)",
+      "key": "R"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "\"",
+    "dpdown": "?",
+    "x": "P",
+    "b": "Space",
+    "y": "R"
   },
   "match": {
     "disc_apps": [],
@@ -28,13 +56,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Maze game: collect coloured keys to open doors and find the crowns. Keys as its help says, 'the usual BBC keys': Z/X left and right, \" up, ? down; P pauses and, while paused, Q/S switch sound off/on, R loses a life if a rock has trapped you, Space unpauses. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tutenkhamen's Tomb (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Tutenkhamen's Tomb !Help",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

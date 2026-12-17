@@ -3,12 +3,25 @@
   "title": "Trynth",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose a planet",
+      "mouse": "Select"
+    },
+    {
+      "action": "Send ships: drag the ship count to the destination planet",
+      "mouse": "Select drag"
+    },
+    {
+      "action": "Next side / next turn",
+      "mouse": "Pane buttons or menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +57,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Desktop space strategy for 2-13 sides: Select a planet, set the number of ships and drag it to the target planet; Next Side and Next Turn are on the pane or menu. Controls from the game's own manual.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Trynth (FR) 0.19 (1993)(David Jones).zip",
@@ -53,9 +66,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Trynth Manual (David Jones, 1994)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "David Jones",
   "category": "game"

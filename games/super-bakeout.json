@@ -3,12 +3,17 @@
   "title": "Super Bakeout",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Switch a belt's direction / eject a cake",
+      "mouse": "Click the switch next to the belt"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +35,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Bakery puzzle: click the switches beside the conveyor belts to route cakes to fillings, toppings and boxes. Controls from the game's own !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Super Bakeout (FR) ()(Jeffrey Lee).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Super Bakeout !Help (Jeffrey Lee)",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Jeffrey Lee",
   "category": "game"
 }
