@@ -6,15 +6,66 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Shot power up / down",
+      "key": "Up / Down"
+    },
+    {
+      "action": "Move the barrel",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Change weapon",
+      "key": "Keypad + / -"
+    },
+    {
+      "action": "Change warhead / ammunition",
+      "key": "Shift + Keypad + / -"
+    },
+    {
+      "action": "Change utility / use it",
+      "key": "+ / - and Backspace"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Skip your turn",
+      "key": "Escape"
+    },
+    {
+      "action": "Missile display / battery charge / parachutes",
+      "key": "D / C / P"
+    },
+    {
+      "action": "Parachute opening distance",
+      "key": "Page Up / Page Down"
+    },
+    {
+      "action": "Dashboard: pick a tank for its details",
+      "mouse": "left"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Space",
+    "righttrigger": "Space",
+    "x": "Keypad +",
+    "y": "Keypad -",
+    "lefttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Turn-based artillery game. Keys from RISC World's games pages (its freeware re-release of TANKS): cursor keys set power and aim, Space fires, keypad +/- choose the weapon; the dashboard is clicked with the mouse. Escape only skips a turn. Pad: d-pad aims, A fires, X/Y change weapon, right stick and LT for the dashboard.",
   "sources": [
     {
       "what": "LaunchBox Games Database: T.A.N.K.S.",
@@ -23,9 +74,13 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "RISC World volume 5 issue 5 games pages: TANKS keys and mouse",
+      "url": "https://discmaster.textfiles.com/file/16380/RISCWORLD_VOL5.iso/HTML/ISSUE5/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "launchbox": {
       "id": 80438,

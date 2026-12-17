@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Dig left / dig right",
+      "key": "Left Alt / Right Alt"
+    },
+    {
+      "action": "Start / pause",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "x": "Alt",
+    "b": "Right Alt",
+    "leftshoulder": "Alt",
+    "rightshoulder": "Right Alt",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +57,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Darren Salt's Lode Runner-style game. Keys from RISC World's games pages: Z/X left and right, ' and / up and down, left/right Alt dig left/right, Space starts and pauses. Pad: d-pad moves, LB/X dig left, RB/B dig right, Start is Space.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Scavenger (FR) 1.4.2 (2001)(Darren Salt).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 4 issue 5 games pages: Scavenger keys",
+      "url": "https://discmaster.textfiles.com/file/11289/Risc World Words - Complete RISC World 1 to 6.iso/HTML/VOLUME4/ISSUE5/GAMES/INDEX.HTM"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 2001,
   "publisher": "Darren Salt",
   "category": "game"
