@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick up an item",
+      "key": "P"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -14,7 +19,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "From RISC World (volume 6, issue 5): three rotate keys and a run-forward key, P picks up; the other keys aren't named, so the pad is still the standard one.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Demons Lair",
@@ -23,9 +28,13 @@
     {
       "what": "MAME Archimedes list notes (acorn-gaming.org.uk database): RiscOS3+",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "RISC World volume 6 issue 5, 4th Dimension adventure CD (Demon's Lair)",
+      "url": "https://discmaster.textfiles.com/file/11289/Risc World Words - Complete RISC World 1 to 6.iso/HTML/VOLUME6/ISSUE5/ADVENT/INDEX.HTM"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "launchbox": {
       "id": 75040,

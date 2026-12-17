@@ -8,10 +8,46 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Steer",
+      "mouse": "Move left / right"
+    },
+    {
+      "action": "Clutch",
+      "mouse": "Select"
+    },
+    {
+      "action": "Brake",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Accelerator",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Gear up (manual gearbox)",
+      "key": "Up"
+    },
+    {
+      "action": "Gear down (manual gearbox)",
+      "key": "Down"
+    }
+  ],
   "machine": "a5000",
   "pad": {
-    "template": "mouse-steering"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "righttrigger": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu",
+    "a": "Mouse Select",
+    "rightshoulder": "Mouse Select",
+    "mouse_style": "steer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "template": "mouse-steering",
+    "dpleft": "none",
+    "dpright": "none"
   },
   "match": {
     "disc_apps": [],
@@ -32,7 +68,7 @@
       }
     ]
   },
-  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet. Extra tracks for E-Type, driven the same way: the mouse steers, Select is the clutch, Menu the brake, Adjust the accelerator, and the up/down arrows change gear (RISC World volume 6, issue 2).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -45,9 +81,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 6 issue 2, 4th Dimension racing games CD (E-Type: left button clutch, middle brake, right accelerator, up/down arrows change gear)",
+      "url": "https://discmaster.textfiles.com/file/16381/RISCWORLD_VOL6.iso/HTML/ISSUE2/4DRACE/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "requires": {
     "riscos": "2+"
   },

@@ -6,22 +6,62 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Steer",
+      "mouse": "Move left / right"
+    },
+    {
+      "action": "Clutch",
+      "mouse": "Select"
+    },
+    {
+      "action": "Brake",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Accelerator",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Gear up (manual gearbox)",
+      "key": "Up"
+    },
+    {
+      "action": "Gear down (manual gearbox)",
+      "key": "Down"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "righttrigger": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu",
+    "a": "Mouse Select",
+    "rightshoulder": "Mouse Select",
+    "mouse_style": "steer",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "template": "mouse-steering",
+    "dpleft": "none",
+    "dpright": "none"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs.",
+  "notes": "It is a compilation of several games on one set of discs. E-Type and its extras: the mouse steers, Select is the clutch, Menu the brake, Adjust the accelerator, and the up/down arrows change gear (RISC World volume 6, issue 2).",
   "sources": [
     {
       "what": "LaunchBox Games Database: E-Type Compendium",
       "url": "https://gamesdb.launchbox-app.com/games/details/79812-e-type-compendium"
+    },
+    {
+      "what": "RISC World volume 6 issue 2, 4th Dimension racing games CD (E-Type: left button clutch, middle brake, right accelerator, up/down arrows change gear)",
+      "url": "https://discmaster.textfiles.com/file/16381/RISCWORLD_VOL6.iso/HTML/ISSUE2/4DRACE/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "launchbox": {
       "id": 79812,
