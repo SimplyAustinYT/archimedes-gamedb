@@ -3,12 +3,17 @@
   "title": "Mah-Jong Patience",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick matching free tiles",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -35,7 +40,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Tested: a desktop Mahjong patience that starts straight into a layout (plain boot; its JFD start-up file leaves an empty screen, so it stays off). Played with the mouse. Controller: the left stick moves the pointer, A is Select.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Mah-Jong Patience",

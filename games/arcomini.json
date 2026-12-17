@@ -12,9 +12,14 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Set the game and scenario, then click the board",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -43,7 +48,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own controls are checked.",
+  "notes": "Tested: the same sliding-maze game as ArcOmnibus (8-Maze), played with the mouse. Controller: the left stick moves the pointer, A is Select.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",

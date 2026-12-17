@@ -3,12 +3,21 @@
   "title": "Omar Sharif's Bridge",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose the bidding system (ACOL or 5 card majors)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Bid and play cards, accept or refuse suggestions",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -35,7 +44,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Tested: a bridge game played with the mouse: it asks which bidding system to use (ACOL or five-card majors), then you bid and play by clicking. Controller: the left stick moves the pointer, A is Select.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Omar Sharif's Bridge",
