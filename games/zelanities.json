@@ -6,9 +6,50 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start box: click OK",
+      "mouse": "Select"
+    },
+    {
+      "action": "Start (title)",
+      "key": "Space"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "P"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S / Q"
+    },
+    {
+      "action": "Speaker on / off",
+      "key": "F1 / F2"
+    },
+    {
+      "action": "Self-destruct / exit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "start": "Space",
+    "y": "P",
+    "lefttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +70,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested: this disc opens to the desktop with a tool on the icon bar; the game is started from the disc's window. The game is packed in an ArcFS 0.30 archive (Zelanites) on the disc: ArcFS starts and puts its icon on the icon bar; click it, open the Zelanites archive and double-click !Zelanites. Starting it automatically from inside the archive didn't work (that early ArcFS isn't an image filing system).",
+  "notes": "The game is packed in an ArcFS archive on the disc; Archimedes' Box unpacks it to the game's hard disc folder the first time and runs it from there. Its first box asks to close the desktop: click OK (right stick moves the pointer, LT clicks). Keys from the game's own screen: Z/X move, Return fires, P pauses, Space starts; Escape self-destructs and exits, so it isn't on the pad. Checked in play (December 2026): OK on its start box, Space starts, Z/X move, Return fires.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Zelanites (1991)(Micro Power).adf",
@@ -40,11 +81,15 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "year": 1991,
   "publisher": "Micro Power",
   "aliases": [
     "Zelanites"
   ],
-  "category": "game"
+  "category": "game",
+  "install": "discs",
+  "boot": {
+    "run": "!Zelanites"
+  }
 }
