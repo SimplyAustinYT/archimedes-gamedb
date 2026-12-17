@@ -39,7 +39,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Minerva's maze game; it needs Minerva's GamesLib. Keys from the program's own key handler.",
+  "notes": "Uses the standard layout until its own keys are checked. Minerva's maze game; it needs Minerva's GamesLib. Keys from the program's own key handler. Tested (December 2026): it stops with \"Bad file name '.Compactor'\": a path variable it expects isn't set; still to be fixed.",
   "sources": [
     {
       "what": "Archimedes Archive game list: DeadEnd (1989)(Minerva Software).zip",
