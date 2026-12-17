@@ -3,51 +3,20 @@
   "title": "U.I.M.",
   "year": 1989,
   "publisher": "4th Dimension",
-  "input": {
-    "keyboard": true,
-    "mouse": true,
-    "joystick": []
-  },
+  "input": "mouse",
   "controls": [
     {
-      "action": "Climb (pull back) / dive (push) / rotate (left, right)",
-      "mouse": "Move"
+      "action": "Start from the title / choose a cockpit icon",
+      "mouse": "left"
     },
     {
-      "action": "Less speed",
-      "mouse": "Select"
-    },
-    {
-      "action": "Fire",
-      "mouse": "Menu"
-    },
-    {
-      "action": "More speed",
-      "mouse": "Adjust"
-    },
-    {
-      "action": "Mouse control",
-      "key": "M"
-    },
-    {
-      "action": "Joystick control",
-      "key": "J"
-    },
-    {
-      "action": "Pause",
-      "key": "Scroll Lock"
+      "action": "Alien network map",
+      "key": "F1"
     }
   ],
   "machine": "a5000",
   "pad": {
-    "template": "mouse-steering",
-    "righttrigger": "Mouse Menu",
-    "a": "Mouse Menu",
-    "rightshoulder": "Mouse Adjust",
-    "leftshoulder": "Mouse Select",
-    "lefttrigger": "Mouse Select",
-    "b": "none",
-    "x": "none"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -81,7 +50,7 @@
       }
     ]
   },
-  "notes": "Flown with the mouse: the left stick climbs (pull back), dives (push) and rotates (left/right), springing back to the middle. RT or A fires (the middle button), RB speeds up and LB slows down. M picks mouse control (the default), J a joystick. Function keys follow the Archimedes key strip: the manual's BBC numbers plus one. Pause is Scroll Lock, on the on-screen keyboard. Runs on the faster A5000 for a smoother picture. Tested: this copy stops with a file-not-found error at start-up.",
+  "notes": "Tested: boots to the globe title; a mouse click goes to the Submarine Status screen and F1 shows the Alien Network map. The cockpit is driven by clicking its icons, so the pad uses the point-and-click layout.",
   "sources": [
     {
       "what": "U.I.M. manual, from JASPP's full archive of the game (Material folder)",
