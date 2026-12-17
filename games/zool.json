@@ -141,7 +141,7 @@
       }
     ]
   },
-  "notes": "Move with the d-pad or left stick (Z, X, ' and /). A jumps (up), B or RT fires, Start pauses, X switches the sound between none, music and effects. The game also reads an A3010 or RTFM joystick. The original disc asks for a code from the code wheel that came in the box before the game starts: if Zool seems to hang at start-up, that check is what it is waiting for (MAME notes it too).",
+  "notes": "Move with the d-pad or left stick (Z, X, ' and /). A jumps (up), B or RT fires, Start pauses, X switches the sound between none, music and effects. The game also reads an A3010 or RTFM joystick. The original disc asks for a code from the code wheel that came in the box before the game starts: if Zool seems to hang at start-up, that check is what it is waiting for (MAME notes it too). Tested: it boots to its copy-protection screen (\"Please enter the code for window A1\"), which needs the code card from the box.",
   "sources": [
     {
       "what": "The game's readme on disc 1 (The Archimedes Archive): keys and joystick support",

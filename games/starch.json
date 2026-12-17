@@ -71,7 +71,7 @@
       }
     ]
   },
-  "notes": "You play Dave (the keyboard); Harry is played by the computer unless you switch him on the player screen. The d-pad moves Dave: K and L left and right, ] and ' to the back and the front of the room. A is Space, which picks up and drops the washing and starts the game from the title and player screens. Start pauses (P) and B carries on (O): while paused the game only listens for O. These keys were found by running the game and logging which keys it reads (Space, K, L, ], ', P; O while paused; F11 and F12 are left off the pad). The disc's !Boot changes the machine's settings (CMOS) before the game loads.",
+  "notes": "You play Dave (the keyboard); Harry is played by the computer unless you switch him on the player screen. The d-pad moves Dave: K and L left and right, ] and ' to the back and the front of the room. A is Space, which picks up and drops the washing and starts the game from the title and player screens. Start pauses (P) and B carries on (O): while paused the game only listens for O. These keys were found by running the game and logging which keys it reads (Space, K, L, ], ', P; O while paused; F11 and F12 are left off the pad). The disc's !Boot changes the machine's settings (CMOS) before the game loads. Tested with a controller: Start (Space) starts level 1 and the pad plays.",
   "sources": [
     {
       "what": "MAME Archimedes software list (starch)",
@@ -86,7 +86,7 @@
       "url": ""
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "starch"
