@@ -6,33 +6,52 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": [
-      "a3010",
-      "rtfm"
-    ]
+    "joystick": []
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Roll left",
+      "key": "Z"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Roll right",
+      "key": "X"
+    },
+    {
+      "action": "Return (action key the game reads in play)",
+      "key": "Return"
+    },
+    {
+      "action": "Start game (title screen)",
+      "key": "Space"
+    },
+    {
+      "action": "Enter a password (title screen)",
+      "key": "P"
+    },
+    {
+      "action": "Back to level 1 (title screen)",
+      "key": "R"
+    },
+    {
+      "action": "Sound on/off",
+      "key": "Q"
     }
   ],
   "pad": {
-    "mode": "rtfm",
+    "mode": "keys",
     "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "dpleft": "Z",
+    "dpright": "X",
+    "leftshoulder": "Z",
+    "rightshoulder": "X",
+    "a": "Return",
+    "b": "Return",
+    "x": "Q",
+    "y": "P",
+    "start": "Space",
+    "righttrigger": "Return",
+    "lefttrigger": "R"
   },
   "match": {
     "disc_apps": [],
@@ -53,7 +72,7 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Keyboard game. The JASPP list marks it as having no joystick support, so it is set up on keys from the game's own code: Z and X roll the sphere left and right (it bounces on its own), Return is the other key the game reads during play. On the title screen Space starts, P enters a password, R goes back to level 1 and Q turns the sound on or off. Tab quits the game on its title screen, so it is not on any button. Tested: Space starts, Z and X steer the sphere.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -66,9 +85,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Read from the game disc itself (the keys its program checks), and played in Archimedes' Box",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "requires": {
     "riscos": "3+"
   },
