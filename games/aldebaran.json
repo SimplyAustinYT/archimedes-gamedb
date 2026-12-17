@@ -3,12 +3,25 @@
   "title": "Aldebaran",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Leave the title",
+      "mouse": "Select"
+    },
+    {
+      "action": "Give orders: click the icons on the command panel",
+      "mouse": "Select"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -48,7 +61,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Tested: it boots to its title; Start and A on the pad didn't start a game, so the start key still needs checking. Click, Space, Return, 1, F1 and Z didn't leave the title in tests either.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Tested (December 2026): a mouse Select click leaves the title (after its intro tune) and the game opens with its command panel of icons, so it's played with the mouse (its disc has desktop windows for player, scores, status and preferences); the pad uses the point-and-click layout.",
   "sources": [
     {
       "what": "MAME Archimedes software list (aldebaran)",
