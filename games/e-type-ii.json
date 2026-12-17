@@ -15,13 +15,50 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "E-Type II (1994) (The Fourth Dimension) F1014101.jfd",
+        "format": "jfd",
+        "size": 481586,
+        "crc32": "0643de68",
+        "sha1": "63e35ffc891901631da807df2f9ddc1e42e455a8",
+        "source": "JASP",
+        "disc": 1,
+        "lists": [],
+        "listed_as": {
+          "JASP": "F1014101"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "E-Type II (1994) (The Fourth Dimension) F1014102.jfd",
+        "format": "jfd",
+        "size": 440656,
+        "crc32": "525c95cd",
+        "sha1": "4d7453fe32eec7b9c3f675e3e12568822c8b646a",
+        "source": "JASP",
+        "disc": 2,
+        "lists": [],
+        "listed_as": {
+          "JASP": "F1014102"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
   },
   "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet.",
   "sources": [
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
       "url": "https://forums.jaspp.org.uk/forum/viewforum.php?f=25"
+    },
+    {
+      "what": "JASP's preserved originals of E-Type II (F1014101, F1014102): checksums worked out from the files",
+      "url": "https://jaspp.org.uk/"
     }
   ],
   "status": "unverified",
