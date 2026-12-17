@@ -59,7 +59,7 @@
       }
     ]
   },
-  "notes": "A puzzle game played with the mouse: you program three robot spiders or steer them directly. The left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu. The d-pad is the cursor keys, LB is Return and Start is Space. Tested: after the title (Space) it asks you to type your name, then Return.",
+  "notes": "A puzzle game played with the mouse: you program three robot spiders or steer them directly. The left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu. The d-pad is the cursor keys, LB is Return and Start is Space. Tested: after the title (Space) it asks you to type your name, then Return. Checked from the pad (December 2026): Start on the title, LB (Return) on an empty name gives a made-up one, then the pointer and A pick Play Game, Standard Game and a tower on the Choose Tower screen.",
   "sources": [
     {
       "what": "Centre for Computing History: Tower of Babel (Archimedes)",
@@ -74,7 +74,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "requires": {
     "ram_kb": 4096
   },
