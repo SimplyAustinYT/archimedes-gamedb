@@ -71,7 +71,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Z/X left and right, ' up, / down; P pauses, Space starts a new game or the next level. Ctrl+Escape (exit) is on no button. Controls from the game's own !Help. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Z/X left and right, ' up, / down; P pauses, Space starts a new game or the next level. Ctrl+Escape (exit) is on no button. Controls from the game's own !Help. Tested (December 2026): it starts by itself and reaches its title or game screen. Checked in play (December 2026): Space starts a game and the snake follows Z/X and the score goes up.",
   "sources": [
     {
       "what": "Archimedes Archive game list: SnakePit (FR) 2.00 (1995)(Darren Salt).zip",
@@ -86,7 +86,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1995,
   "publisher": "Darren Salt",
   "category": "game"
