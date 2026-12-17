@@ -102,7 +102,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: point at a block and press Select to push it left or Adjust to push it right. Space pauses and offers to carry on, retry the level or give up. On the pad the left stick moves the pointer, A is Select and B is Adjust. Controls from the game's own instructions; not played through yet. Tested: it boots to its start box and waits for a mouse click (A on the pad). It then asks for the levels disc (\"Please enter levels disc and click on icon\"): the levels are on this same disc (its levels folder), so just click the yellow icon (A on the pad with the pointer on it).",
+  "notes": "Played with the mouse: point at a block and press Select to push it left or Adjust to push it right. Space pauses and offers to carry on, retry the level or give up. On the pad the left stick moves the pointer, A is Select and B is Adjust. Controls from the game's own instructions; not played through yet. Tested: it boots to its start box and waits for a mouse click (A on the pad). It then asks for the levels disc (\"Please enter levels disc and click on icon\"): the levels are on this same disc (its levels folder), so just click the yellow icon (A on the pad with the pointer on it). Tested (December 2026): with the pointer's tip inside the yellow icon a click loads the levels (\"Enigma Standard Levels\") and another click carries on to the game.",
   "sources": [
     {
       "what": "MAME Archimedes software list (enigma)",
@@ -120,7 +120,7 @@
       "what": "Enigma's instructions on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "enigma",
