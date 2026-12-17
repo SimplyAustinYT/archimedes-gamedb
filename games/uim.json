@@ -3,20 +3,55 @@
   "title": "U.I.M.",
   "year": 1989,
   "publisher": "4th Dimension",
-  "input": "mouse",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
   "controls": [
     {
-      "action": "Start from the title / choose a cockpit icon",
-      "mouse": "left"
+      "action": "Leave the title",
+      "mouse": "Click"
     },
     {
-      "action": "Alien network map",
-      "key": "F1"
+      "action": "Climb (pull back) / dive (push) / rotate (left, right)",
+      "mouse": "Move"
+    },
+    {
+      "action": "Less speed",
+      "mouse": "Select"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Menu"
+    },
+    {
+      "action": "More speed",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Mouse control",
+      "key": "M"
+    },
+    {
+      "action": "Joystick control",
+      "key": "J"
+    },
+    {
+      "action": "Pause",
+      "key": "Scroll Lock"
     }
   ],
   "machine": "a5000",
   "pad": {
-    "template": "point-and-click"
+    "template": "mouse-steering",
+    "righttrigger": "Mouse Menu",
+    "a": "Mouse Menu",
+    "rightshoulder": "Mouse Adjust",
+    "leftshoulder": "Mouse Select",
+    "lefttrigger": "Mouse Select",
+    "b": "none",
+    "x": "none"
   },
   "match": {
     "disc_apps": [],
@@ -50,7 +85,7 @@
       }
     ]
   },
-  "notes": "Tested: boots to the globe title; a mouse click goes to the Submarine Status screen and F1 shows the Alien Network map. The cockpit is driven by clicking its icons, so the pad uses the point-and-click layout.",
+  "notes": "Flown with the mouse: the left stick climbs (pull back), dives (push) and rotates (left/right), springing back to the middle. RT or A fires (the middle button), RB speeds up and LB slows down. M picks mouse control (the default), J a joystick. Function keys follow the Archimedes key strip: the manual's BBC numbers plus one. Pause is Scroll Lock, on the on-screen keyboard. Runs on the faster A5000 for a smoother picture. Tested: a click leaves the globe title for the Submarine Status screen and F1 shows the Alien Network map (it needed the floppy as the current folder, now set for HFE discs too).",
   "sources": [
     {
       "what": "U.I.M. manual, from JASPP's full archive of the game (Material folder)",

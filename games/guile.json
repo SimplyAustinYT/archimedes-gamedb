@@ -92,7 +92,7 @@
       "Filer_Run adfs::0.$.!Guile"
     ]
   },
-  "notes": "Tested: the title, the teleport screen (type a planet number, then Return) and the cockpit appear. Its options offer mouse or keys; the mouse is the default. On the pad the left stick moves the pointer and A/B are the buttons. The flying keys aren't confirmed yet.",
+  "notes": "Guile is packed with Computer Concepts' compressed filing system: !Cfs is started first, then !Guile, which opens the game's folder. The 1600K compilation disc has no !Cfs (its !Guile starts the game itself), so there !Guile is run on its own. Tested: the title, the teleport screen (type a planet number, then Return) and the cockpit appear. Its options offer mouse or keys; the mouse is the default. On the pad the left stick moves the pointer and A/B are the buttons. The flying keys aren't confirmed yet.",
   "status": "tested",
   "xref": {
     "mame": [
