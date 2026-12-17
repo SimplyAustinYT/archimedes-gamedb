@@ -48,7 +48,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): on the 2MB A3000 it stops with \"Bad screen mode\"; the A5000 shows its title and options. Keys from the game's own screens: Return plays, each player then presses the key they want for left and right (on the pad, press left and right on the d-pad when asked), Ctrl+Q quits. After Return it asks for the players' names ('only RETURN to go ahead'); in a pad test Return there didn't move on yet, so typing names on the keyboard may be needed.",
+  "notes": "Freeware. Needs the A5000 (on the 2MB A3000 it stops with \"Bad screen mode\"). Keys from the game's own screens: Return plays; \"Please enter your names (only RETURN to go ahead)\": type at least one player's name and press Return after each (Back opens the on-screen keyboard on a pad), then Return on an empty line goes ahead; each player then presses the key they want for left and right (on the pad, press left and right on the d-pad when asked). Ctrl+Q quits. Tested (December 2026): name entry and the \"Enter your LEFT key\" step work; an empty Return before any name is typed is ignored.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tron (FR) 1.0 (1995)(Guido Steiner).zip",
