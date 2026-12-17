@@ -29,7 +29,7 @@
       }
     ]
   },
-  "notes": "Tested: the TOSEC copy (1.2) stops with \"Unknown sound instrument error\" and drops to the desktop, so it doesn't run yet. Uses the standard layout until its own keys are checked. Tested: it stops with \"!RunImage: sound initialisation error [3]\" after loading its sample voice modules, so it doesn't run yet.",
+  "notes": "Tested: the TOSEC copy (1.2) stops with \"Unknown sound instrument error\" and drops to the desktop, so it doesn't run yet. Uses the standard layout until its own keys are checked. Tested: it stops with \"!RunImage: sound initialisation error [3]\" after loading its sample voice modules, so it doesn't run yet. Not caused by the number of sound channels (tried with 8) or the *CH. abbreviation.",
   "sources": [
     {
       "what": "Archimedes Archive game list: X-Run 1.2 (1990)(H Rogers).adf",
