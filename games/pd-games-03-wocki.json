@@ -62,14 +62,14 @@
       }
     ]
   },
-  "notes": "A public-domain disc (Connect 4, Explode, James Pond, Plumber, Sidewinder, Trench, Zelanites). From the games' own screens: Sidewinder moves with Z, X, \" and ? and fires with Return; Plumber and Trench use the mouse. Controller: the d-pad is Z, X, ' and /, A or RT is Return; the right stick moves the pointer, LT Select, B Adjust, RB Menu. Tested: the disc boots into Connect 4 in a desktop window (mouse).",
+  "notes": "A public-domain disc (Connect 4, Explode, James Pond, Plumber, Sidewinder, Trench, Zelanites). From the games' own screens: Sidewinder moves with Z, X, \" and ? and fires with Return; Plumber and Trench use the mouse. Controller: the d-pad is Z, X, ' and /, A or RT is Return; the right stick moves the pointer, LT Select, B Adjust, RB Menu. Tested: the disc boots into Connect 4 in a desktop window (mouse). Tested: the first program opens Connect Four in a desktop window, played with the mouse.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
   "tags": [
     "compilation"

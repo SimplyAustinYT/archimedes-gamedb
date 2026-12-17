@@ -62,14 +62,14 @@
       }
     ]
   },
-  "notes": "A public-domain disc with three games (from their help files). Space Taxi: Z, X and ' steer, Return fires (or an Acorn joystick). Glider II is two players only: player 1 Z X F C and G to fire, player 2 1 2 6 3 and + to fire. Infinite Mass is a desktop puzzle; its menus are on the mouse. Controller: the d-pad is Z, X, ' and /, A is Return (Space Taxi's fire). Tested: the disc boots into Glider II's options screen (mouse: set the options, then PLAY).",
+  "notes": "A public-domain disc with three games (from their help files). Space Taxi: Z, X and ' steer, Return fires (or an Acorn joystick). Glider II is two players only: player 1 Z X F C and G to fire, player 2 1 2 6 3 and + to fire. Infinite Mass is a desktop puzzle; its menus are on the mouse. Controller: the d-pad is Z, X, ' and /, A is Return (Space Taxi's fire). Tested: the disc boots into Glider II's options screen (mouse: set the options, then PLAY). Tested: the first program shows its options screen (Play and Quit buttons) for the mouse.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
   "tags": [
     "compilation"
