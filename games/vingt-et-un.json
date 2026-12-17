@@ -3,15 +3,35 @@
   "title": "Vingt et Un",
   "year": 2002,
   "publisher": "Ian Macfarlane",
-  "input": {
-    "keyboard": true,
-    "mouse": true,
-    "joystick": []
-  },
-  "controls": [],
+  "input": "mouse",
+  "controls": [
+    {
+      "action": "Start the game / step through the instructions",
+      "mouse": "left"
+    },
+    {
+      "action": "Back to the start of the instructions",
+      "mouse": "right"
+    },
+    {
+      "action": "Peek at a card: drag up from the middle of its bottom edge",
+      "mouse": "left (drag)"
+    },
+    {
+      "action": "Bet: drag a chip to the stake pool",
+      "mouse": "left (drag)"
+    },
+    {
+      "action": "Stick: click the dealer's cards",
+      "mouse": "left"
+    },
+    {
+      "action": "Twist: click the next card",
+      "mouse": "left"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +51,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Ian Macfarlane's desktop pontoon game, played entirely with the mouse (from RISC World's games pages). Quit from the icon-bar menu.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +60,12 @@
     {
       "what": "Archimedes Archive game list: Vingt et Un (FR) 0.23 - Abridged Freeware varions (2002)(Ian Macfarlane).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 3 issue 4 games pages: Vingt et Un (mouse controls)",
+      "url": "https://discmaster.textfiles.com/file/16378/RISCWORLD_VOL3.iso/HTML/ISSUE4/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }
