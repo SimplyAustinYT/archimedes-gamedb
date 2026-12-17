@@ -95,7 +95,7 @@
       }
     ]
   },
-  "notes": "No manual or key list could be found, so these keys were read from the game's own code: it checks Z, X, full stop, slash and Right Shift together (the fighting keys), and Space, P, O, Q, 1, Left Shift and Ctrl elsewhere. D-pad left and right are Z and X, A is full stop, B is slash, X is Right Shift, Y is Left Shift, Start is Space, LB is 1, RB is Ctrl, LT is O and RT is P. Q is left off the pad in case it quits. Which key does which move hasn't been checked yet.",
+  "notes": "Tested: it boots into the gym and plays. No manual or key list could be found, so these keys were read from the game's own code: it checks Z, X, full stop, slash and Right Shift together (the fighting keys), and Space, P, O, Q, 1, Left Shift and Ctrl elsewhere. D-pad left and right are Z and X, A is full stop, B is slash, X is Right Shift, Y is Left Shift, Start is Space, LB is 1, RB is Ctrl, LT is O and RT is P. Q is left off the pad in case it quits. Which key does which move hasn't been checked yet.",
   "sources": [
     {
       "what": "Keyboard checks decoded from the game's code (!Boxing.!BOXING, The Archimedes Archive copy)",
