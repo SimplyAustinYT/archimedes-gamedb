@@ -50,7 +50,7 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet. Tested: any key leaves the title, then the menu (1 two players, 2 against the computer, 3 demonstration).",
   "sources": [
     {
       "what": "Archimedes Archive game list (genre)",
@@ -65,6 +65,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "category": "game"
 }

@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Tested: it boots to its mouse-driven management screen. Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Tested: it boots to its mouse-driven management screen. Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet. Tested: boots to the management screen of icons, used with the mouse.",
   "sources": [
     {
       "what": "Archimedes Archive game list (genre)",
@@ -73,7 +73,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "leedsutd"

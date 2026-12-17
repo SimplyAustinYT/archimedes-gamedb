@@ -13,7 +13,10 @@
     }
   ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "start": "Y",
+    "a": "Y",
+    "b": "N"
   },
   "match": {
     "disc_apps": [],
@@ -40,7 +43,7 @@
       }
     ]
   },
-  "notes": "Tested: it starts by asking whether you want sound (press Y or N); with its JFD start-up file switched off it stops there with \"Escape at line 130\" after other keys, so answer with Y or N first. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: it starts by asking whether you want sound (press Y or N); with its JFD start-up file switched off it stops there with \"Escape at line 130\" after other keys, so answer with Y or N first. Uses the standard layout until its own keys are checked. Tested: Y or N answers the sound question (Start or A on the pad is Y), then loading its sound effect modules stops with \"Not enough memory in module area at line 190\"; with more module area reserved the next module (GAMEM) stops with \"Bad parameters\", so it doesn't run yet.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Confusion",

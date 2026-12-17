@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Tested: the title asks for a language (E English, F French, G German, I Italian, S Spanish); the management screens are mouse-driven. Controller: the left stick moves the pointer, A is Select, B Adjust.",
+  "notes": "Tested: the title asks for a language (E English, F French, G German, I Italian, S Spanish); the management screens are mouse-driven. Controller: the left stick moves the pointer, A is Select, B Adjust. Tested again: it waits on the language choice; press E for English (the pad doesn't send it).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -60,7 +60,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "worldbox"

@@ -48,7 +48,7 @@
       }
     ]
   },
-  "notes": "Tested: the same sliding-maze game as ArcOmnibus (8-Maze), played with the mouse. Controller: the left stick moves the pointer, A is Select.",
+  "notes": "Tested: the same sliding-maze game as ArcOmnibus (8-Maze), played with the mouse. Controller: the left stick moves the pointer, A is Select. Tested: \"Click here to begin\", then the A-Maze board plays with the mouse.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
@@ -63,7 +63,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "arcomini"

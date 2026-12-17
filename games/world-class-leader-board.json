@@ -67,7 +67,7 @@
       }
     ]
   },
-  "notes": "Tested: Space on the title shows the options menu: P Play golf, G Putting green, R Driving range, E Exit (not on a button). The swing controls still need checking. Controller: X is P, Y is G, B is R, Start is Space.",
+  "notes": "Tested: Space on the title shows the options menu: P Play golf, G Putting green, R Driving range, E Exit (not on a button). The swing controls still need checking. Controller: X is P, Y is G, B is R, Start is Space. Tested: the options menu and the first hole appear.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -82,7 +82,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "wcleaderb"

@@ -39,14 +39,14 @@
       }
     ]
   },
-  "notes": "Tested: the disc opens a desktop window holding the E-Maze game (German); double-click it to start. Controller: the left stick moves the pointer, A is Select (twice quickly to open).",
+  "notes": "Tested: the disc opens a desktop window holding the E-Maze game (German); double-click it to start. Controller: the left stick moves the pointer, A is Select (twice quickly to open). Tested: the disc opens its window of programs on the desktop.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "category": "game",
   "tags": [
     "compilation"

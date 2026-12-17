@@ -40,7 +40,7 @@
       }
     ]
   },
-  "notes": "Tested: a desktop Mahjong patience that starts straight into a layout (plain boot; its JFD start-up file leaves an empty screen, so it stays off). Played with the mouse. Controller: the left stick moves the pointer, A is Select.",
+  "notes": "Tested: a desktop Mahjong patience that starts straight into a layout (plain boot; its JFD start-up file leaves an empty screen, so it stays off). Played with the mouse. Controller: the left stick moves the pointer, A is Select. Tested: the tile layout opens in a desktop window and is played with the mouse.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Mah-Jong Patience",
@@ -55,7 +55,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80072,

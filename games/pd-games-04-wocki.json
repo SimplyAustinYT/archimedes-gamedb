@@ -34,14 +34,14 @@
       }
     ]
   },
-  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked. Tested: the disc boots straight into Colossal Cave Adventure (the other games are picked from the disc's window).",
+  "notes": "A disc of public domain games put together by Wocki. Uses the standard layout until its own keys are checked. Tested: the disc boots straight into Colossal Cave Adventure (the other games are picked from the disc's window). Tested: the first program (Adventure) starts and asks whether you want instructions.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "category": "game",
   "tags": [
     "compilation"

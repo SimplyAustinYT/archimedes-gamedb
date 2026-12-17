@@ -39,14 +39,14 @@
       }
     ]
   },
-  "notes": "Tested: Colossal Cave Adventure as a text game; it asks whether you want instructions, then takes typed commands (SAVE, RESTORE and QUIT work too). Best played with a keyboard; the controller's on-screen keyboard works for short words.",
+  "notes": "Tested: Colossal Cave Adventure as a text game; it asks whether you want instructions, then takes typed commands (SAVE, RESTORE and QUIT work too). Best played with a keyboard; the controller's on-screen keyboard works for short words. Tested: asks whether you want instructions, then the text adventure starts; commands are typed.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Adventure (FR) ()(et al).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "publisher": "et al",
   "category": "game"
 }

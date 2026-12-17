@@ -72,7 +72,7 @@
       }
     ]
   },
-  "notes": "Tested: a sliding-maze board game (8-Maze) on its own screen, played with the mouse: set the game and scenario, then click the board to begin. Controller: the left stick moves the pointer, A is Select.",
+  "notes": "Tested: a sliding-maze board game (8-Maze) on its own screen, played with the mouse: set the game and scenario, then click the board to begin. Controller: the left stick moves the pointer, A is Select. Tested: \"Click here to begin\", then the A-Maze board plays with the mouse.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
@@ -87,7 +87,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "arcomni",

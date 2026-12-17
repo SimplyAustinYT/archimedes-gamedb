@@ -44,7 +44,7 @@
       }
     ]
   },
-  "notes": "Tested: the disc opens a desktop window of card and casino games (Banker, Blackjack, BJ Gammon, Black Jacks, Roulette and more); double-click one to play. Played with the mouse: the left stick moves the pointer, A is Select (press twice quickly to open), B is Adjust.",
+  "notes": "Tested: the disc opens a desktop window of card and casino games (Banker, Blackjack, BJ Gammon, Black Jacks, Roulette and more); double-click one to play. Played with the mouse: the left stick moves the pointer, A is Select (press twice quickly to open), B is Adjust. Tested: the disc opens its window of casino games (Fruit machine, Roulette, Blackjack and more), started by double-clicking.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Casino",
@@ -59,7 +59,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80397,

@@ -42,14 +42,14 @@
       }
     ]
   },
-  "notes": "Tested: runs (Archimedes' Box gives it the system sprite area it loads its pictures into). The menu: 1 Play game, 2 Screen designer, 3 Quit (not on a button). The bat keys still need checking. Controller: X is 1, Y is 2.",
+  "notes": "Tested: runs (Archimedes' Box gives it the system sprite area it loads its pictures into). The menu: 1 Play game, 2 Screen designer, 3 Quit (not on a button). The bat keys still need checking. Controller: X is 1, Y is 2. Tested: the menu (1 play, 2 screen designer, 3 quit) and play start.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Archienoid (FR) (1987Keith McAlpine & A&B Computing).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "year": 1987,
   "category": "game"
 }

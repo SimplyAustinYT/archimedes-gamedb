@@ -44,7 +44,7 @@
       }
     ]
   },
-  "notes": "Tested: a bridge game played with the mouse: it asks which bidding system to use (ACOL or five-card majors), then you bid and play by clicking. Controller: the left stick moves the pointer, A is Select.",
+  "notes": "Tested: a bridge game played with the mouse: it asks which bidding system to use (ACOL or five-card majors), then you bid and play by clicking. Controller: the left stick moves the pointer, A is Select. Tested: the start-up dialogue and the bridge table's options window appear, used with the mouse.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Omar Sharif's Bridge",
@@ -59,7 +59,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80086,
