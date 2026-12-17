@@ -6,9 +6,26 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Number of players: the Player < / > icons",
+      "mouse": "left"
+    },
+    {
+      "action": "Edit a player's name: click Player n",
+      "mouse": "left"
+    },
+    {
+      "action": "Choose a horse (1-6) and an each-way or win bet: click the icons beside the cash",
+      "mouse": "left"
+    },
+    {
+      "action": "Start the race once everyone has bet",
+      "mouse": "left"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,13 +47,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A desktop horse-racing betting game (Ian Hamilton) played with the mouse; from RISC World (volume 5, issue 4).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Horses (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 5 issue 4, games pages (Horses)",
+      "url": "https://discmaster.textfiles.com/file/16380/RISCWORLD_VOL5.iso/HTML/ISSUE4/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }

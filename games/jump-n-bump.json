@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Dott: left / jump / right",
+      "key": "A / W / D"
+    },
+    {
+      "action": "Jiffy: left / jump / right",
+      "key": "Left / Up / Right"
+    },
+    {
+      "action": "Fizz: left / jump / right",
+      "key": "J / I / L"
+    },
+    {
+      "action": "Mijji: left / jump / right",
+      "key": "Keypad 4 / 8 / 6"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "A",
+    "dpright": "D",
+    "dpup": "W",
+    "a": "W"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +52,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Up to four players on one keyboard; keys from RISC World (volume 5, issue 6). The pad plays Dott (A, W, D).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Jump n Bump (FR) 1.50 (2005)(The Really Small Software Company et al).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 5 issue 6, games pages (Jump'n'Bump keys)",
+      "url": "https://discmaster.textfiles.com/file/16380/RISCWORLD_VOL5.iso/HTML/ISSUE6/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 2005,
   "publisher": "The Really Small Software Company et al",
   "category": "game"

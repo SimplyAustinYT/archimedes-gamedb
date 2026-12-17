@@ -8,6 +8,10 @@
   },
   "controls": [
     {
+      "action": "Paddle and almost everything else",
+      "mouse": "mouse"
+    },
+    {
       "action": "Quick help",
       "key": "H / F1"
     },
@@ -37,7 +41,7 @@
     }
   ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -59,7 +63,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from the LBreakout2 manual (Keys section); H or F1 shows the in-game help with the paddle controls.",
+  "notes": "Freeware. Keys from the LBreakout2 manual (Keys section); H or F1 shows the in-game help with the paddle controls. RISC World (volume 6, issue 1) says almost everything is controlled with the mouse.",
   "sources": [
     {
       "what": "Archimedes Archive game list: LBreakout2 (FR) 2.5.1 (2005)(The Really Small Software Company et al).zip",
@@ -68,6 +72,10 @@
     {
       "what": "LBreakout2 manual (lgames)",
       "url": "https://lgames.sourceforge.io/LBreakout2/manual"
+    },
+    {
+      "what": "RISC World volume 6 issue 1, games pages (LBreakout2: mouse)",
+      "url": "https://discmaster.textfiles.com/file/16381/RISCWORLD_VOL6.iso/HTML/ISSUE1/GAMES/INDEX.HTM?html=true"
     }
   ],
   "status": "from-reference",
