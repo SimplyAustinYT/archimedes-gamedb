@@ -90,7 +90,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. An unfinished 3D tank game released as a demo. Steered with the mouse; Select drives forward, Menu backwards, Adjust shoots. Needs the 3d_Utils module and 2MB. Adjust+Menu+Select or Q quits practice, so they aren't on the pad. Controls from the game's !Help (the list F12 shows while driving).",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. An unfinished 3D tank game released as a demo. Steered with the mouse; Select drives forward, Menu backwards, Adjust shoots. Needs the 3d_Utils module and 2MB. Adjust+Menu+Select or Q quits practice, so they aren't on the pad. Controls from the game's !Help (the list F12 shows while driving). Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 864K to start up\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Mercenary (FR) (1994)(Micheal Grimminck).zip",
@@ -103,5 +103,6 @@
   "status": "from-manual",
   "year": 1994,
   "publisher": "Micheal Grimminck",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

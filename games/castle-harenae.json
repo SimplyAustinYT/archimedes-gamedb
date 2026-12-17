@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"File 'System:modules.CallASWI' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Castle Harenae (FR) 1.01 (2000)(The Flying Pig).zip",

@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A golf putting simulation (based on a Scientific American article): everything is done by clicking Select on the on-screen menus (Putt ball, Speed -/+, Aim <<</>>>), and courses can be edited. Controls from the game's instructions (!GolfInst Text).",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A golf putting simulation (based on a Scientific American article): everything is done by clicking Select on the on-screen menus (Putt ball, Speed -/+, Aim <<</>>>), and courses can be edited. Controls from the game's instructions (!GolfInst Text). Tested (December 2026): it stops with \"File 'System:modules.MemAlloc' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
