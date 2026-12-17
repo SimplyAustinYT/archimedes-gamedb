@@ -108,7 +108,7 @@
       }
     ]
   },
-  "notes": "Z and X walk and ' jumps (checked by running the game). Logging the keys the game reads while playing shows only Z, X, ' and Space (plus Escape, 1, 2 and 3), so Space is its fourth key, for Enter or Down; / and Return, which were guessed before, aren't read at all. The title screen's 1 lets you set all five keys yourself (Up or Jump, Down, Left, Right, Enter). On the pad: d-pad moves (down is Space), A jumps, B is Space, Start starts a game (2), X is the tutorial (3), Y defines keys (1). The alternate copy ([a]) has a !Boot that names a file missing from its disc, so RISC OS shows \"not found\" as it starts: press A (Return) and the game goes on. Tested: this copy stops with a file-not-found error box at start-up.",
+  "notes": "Z and X walk and ' jumps (checked by running the game). Logging the keys the game reads while playing shows only Z, X, ' and Space (plus Escape, 1, 2 and 3), so Space is its fourth key, for Enter or Down; / and Return, which were guessed before, aren't read at all. The title screen's 1 lets you set all five keys yourself (Up or Jump, Down, Left, Right, Enter). On the pad: d-pad moves (down is Space), A jumps, B is Space, Start starts a game (2), X is the tutorial (3), Y defines keys (1). The alternate copy ([a]) has a !Boot that names a file missing from its disc, so Archimedes' Box starts the game program itself with the memory its !Run asks for (384K, a 96K sprite area and a 320K screen). Tested: the alternate copy reaches the title and 2 starts play at The Main Gate.",
   "sources": [
     {
       "what": "Talisman (Minerva 1989) run in Archimedes' Box: title menu, define-keys screen, Z/X/' tried in game, and the keys the game reads logged (OS_Byte 129) on the title and in play (December 2026)",
@@ -127,7 +127,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "talisman",
@@ -141,5 +141,13 @@
   },
   "publisher": "Minerva",
   "year": 1989,
-  "category": "game"
+  "category": "game",
+  "boot": {
+    "commands": [
+      "WimpSlot -min 384K -max 384K",
+      "Dir adfs::0.$.!Talisman",
+      "Run adfs::0.$.!Talisman.Talisman"
+    ]
+  },
+  "sprite_kb": 96
 }

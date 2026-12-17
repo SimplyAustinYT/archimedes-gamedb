@@ -147,8 +147,9 @@ def entry_problems(entry, filename=None):
             p.append("boot.commands must be a list of lines")
         else:
             for c in cmds:
-                if not re.fullmatch(r"(Set|SetEval|Run|Filer_Run|Filer_Boot|Filer_OpenDir|Dir) [A-Za-z0-9 $:._!<>/-]+", c):
-                    p.append("boot.commands line not allowed: %r (Set, SetEval, Run, Filer_Run, Filer_Boot, Filer_OpenDir or Dir of the floppy only)" % c)
+                if not (re.fullmatch(r"(Set|SetEval|Run|Filer_Run|Filer_Boot|Filer_OpenDir|Dir) [A-Za-z0-9 $:._!<>/-]+", c) or
+                        re.fullmatch(r"WimpSlot( -(min|max) [0-9]{1,5}[Kk])+", c)):
+                    p.append("boot.commands line not allowed: %r (Set, SetEval, Run, Filer_Run, Filer_Boot, Filer_OpenDir or Dir of the floppy only, or WimpSlot -min/-max sizes)" % c)
             if len("\n".join(cmds)) > 1000:
                 p.append("boot.commands too long")
     if entry.get("category", "game") not in CATEGORIES:
