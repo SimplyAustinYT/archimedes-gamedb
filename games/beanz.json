@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Player 1: rotate left / right",
+      "key": "A / S"
+    },
+    {
+      "action": "Player 2: left / right",
+      "key": "2 / 3"
+    },
+    {
+      "action": "Player 2: rotate left / right",
+      "key": "5 / 6"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "x": "A",
+    "b": "S",
+    "a": "S"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +52,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A two-player falling-beans puzzle (player 2 can be the computer). The pad plays player 1. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Beanz (FR) 1.0 ()(ARM'd & Dangerous).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Beanz 1.0 !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "ARM'd & Dangerous",
   "category": "game"
 }

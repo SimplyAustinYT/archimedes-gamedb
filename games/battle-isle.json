@@ -3,10 +3,23 @@
   "title": "Battle Isle",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Scroll the map",
+      "key": "L / R / U / D"
+    },
+    {
+      "action": "Scroll the map",
+      "mouse": "Click the large arrows"
+    },
+    {
+      "action": "Choose a map hex, buttons and icons",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +43,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. An unfinished strategy game: the island map is scrolled with L, R, U and D or by clicking the large arrows, and hexes are chosen with the mouse. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Battle Isle (FR) 0.17 (1995)(Robert R Chasmer & Simon P Forey).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Battle Isle 0.17 !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "Robert R Chasmer & Simon P Forey",
   "category": "game"

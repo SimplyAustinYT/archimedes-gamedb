@@ -6,9 +6,51 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the block",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Turn about the x / y / z axis",
+      "key": "Q / W / E"
+    },
+    {
+      "action": "Drop fast",
+      "key": "Space"
+    },
+    {
+      "action": "Start",
+      "key": "Return"
+    },
+    {
+      "action": "Pieces set / level",
+      "key": "A-D / 0-9"
+    },
+    {
+      "action": "High scores",
+      "key": "H"
+    },
+    {
+      "action": "Pause in a game",
+      "key": "Escape"
+    },
+    {
+      "action": "Quit (title screen)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Space",
+    "x": "Q",
+    "y": "W",
+    "b": "E",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +71,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. 3D Tetris (German instructions). Escape pauses during a game and quits from the title, so it isn't on the pad. Controls from the game's BlockDoc file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Block Out (1994)(Uffenkamp Computer Systeme).adf",
@@ -38,9 +80,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Block Out BlockDoc (German instructions) on the disc, The Archimedes Archive"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1994,
   "publisher": "Uffenkamp Computer Systeme",
   "category": "game"

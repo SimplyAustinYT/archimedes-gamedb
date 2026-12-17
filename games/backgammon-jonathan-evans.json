@@ -4,14 +4,22 @@
   "year": 1992,
   "publisher": "Jonathan Evans",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play (the panel and the board)",
+      "mouse": "Mouse buttons"
+    },
+    {
+      "action": "Carry on after a message",
+      "mouse": "Any mouse button"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +41,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Played with the mouse: the program reads mouse presses on its panel and board, and its messages say \"Press any button\". Controls from the program's own code and messages.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +50,11 @@
     {
       "what": "Archimedes Archive game list: Backgammon (FR) (1992)(Jonathan Evans).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Backgammon (Jonathan Evans) BASIC program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

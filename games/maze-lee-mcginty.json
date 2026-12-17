@@ -2,13 +2,26 @@
   "id": "maze-lee-mcginty",
   "title": "Maze - Lee McGinty",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Set up the maze (size, difficulty)",
+      "mouse": "Menu on the icon-bar icon"
+    },
+    {
+      "action": "Create the maze",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Move the red dot (point to the side to move that way)",
+      "mouse": "Mouse pointer"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +41,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A maze played entirely on the icon bar: set it up from the icon-bar menu, click Select on the icon to build it, then steer the red dot by moving the pointer towards the side you want to go; find the green square. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Maze (FR) 1.1 (1991)(Lee McGinty).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Maze (Lee McGinty): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1991,
   "publisher": "Lee McGinty",
   "category": "game"

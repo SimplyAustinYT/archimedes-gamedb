@@ -6,9 +6,49 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play (title)",
+      "key": "1"
+    },
+    {
+      "action": "Play from the highest screen reached",
+      "key": "2"
+    },
+    {
+      "action": "Sound off / on",
+      "key": "3"
+    },
+    {
+      "action": "High scores",
+      "key": "4"
+    },
+    {
+      "action": "Back to RISC OS (title)",
+      "key": "9"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Quit the game",
+      "key": "Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "start": "1",
+    "x": "2",
+    "y": "3"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +84,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Soft Rock Software's escape game: collect everything, then the keys, while the guards chase you. 9 (back to RISC OS) and Q (quit the game) are on no button. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Escape from Exeria 2 (FR) (1996)(Soft Rock Software)(31).zip",
@@ -53,9 +93,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Escape from Exeria 2 !Help file (Soft Rock Software)",
+      "url": "http://www.softrock.co.uk/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Soft Rock Software",
   "category": "game"

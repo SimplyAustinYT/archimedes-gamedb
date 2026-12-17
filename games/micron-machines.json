@@ -6,9 +6,24 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menus and driving",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "start": "Return",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +45,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A small overhead racing demo: the cursor keys make the menu selections and drive the car; Escape quits, so it isn't on the pad. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Micron Machines (FR) (2005)(Jeffrey Lee).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Micron Machines (Jeffrey Lee, 2005): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2005,
   "publisher": "Jeffrey Lee",
   "category": "game"

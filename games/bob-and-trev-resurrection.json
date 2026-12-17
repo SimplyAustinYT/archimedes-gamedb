@@ -6,7 +6,52 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move (8 directions)",
+      "key": "Y K U / H L / B J N"
+    },
+    {
+      "action": "Fire / fight in a direction",
+      "key": "f / F + direction"
+    },
+    {
+      "action": "Open / close a door",
+      "key": "o / c + direction"
+    },
+    {
+      "action": "Move without fighting",
+      "key": "m + direction"
+    },
+    {
+      "action": "Inventory",
+      "key": "i"
+    },
+    {
+      "action": "Drop / eat / drink / read / wield",
+      "key": "d / e / q / r / w + item letter"
+    },
+    {
+      "action": "Wear / take off armour",
+      "key": "W / T + item letter"
+    },
+    {
+      "action": "Load or unload ammo / cook / unwield",
+      "key": "L / C / H"
+    },
+    {
+      "action": "Up / down stairs",
+      "key": "< / >"
+    },
+    {
+      "action": "Identify a symbol",
+      "key": "/ then . on the place"
+    },
+    {
+      "action": "Save and quit / quit",
+      "key": "S / Q"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -42,7 +87,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A BBC BASIC roguelike (7DRL 2007) that runs in RISC OS's BASIC; movement uses the yuhjklbn keys round a centre. Typed commands, so it isn't set up for a pad. Controls from the game's !ReadMe file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bob and Trev - Resurrection (FR) (2007)(Jeffrey Lee).zip",
@@ -51,9 +96,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Bob and Trev: Resurrection !ReadMe (Jeffrey Lee, 2007), Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2007,
   "publisher": "Jeffrey Lee",
   "category": "game"

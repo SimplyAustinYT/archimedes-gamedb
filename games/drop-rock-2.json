@@ -6,9 +6,50 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play (title)",
+      "key": "F1"
+    },
+    {
+      "action": "Choose the starting screen (title)",
+      "key": "F2"
+    },
+    {
+      "action": "Sound off / on (title)",
+      "key": "F3"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Start each screen, carry on after losing a life",
+      "key": "Space"
+    },
+    {
+      "action": "Lose the current life",
+      "key": "F12"
+    },
+    {
+      "action": "Back to RISC OS (title)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "start": "F1",
+    "x": "F2",
+    "y": "F3"
   },
   "match": {
     "disc_apps": [],
@@ -42,7 +83,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Soft Rock Software's Boulder Dash-style game: collect the keys to open the safes. Escape on the title returns to RISC OS, so it isn't on the pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Drop Rock 2 (FR) (1992)(Soft Rock Software)(31).zip",
@@ -51,9 +92,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Drop Rock 2 !Help file (Soft Rock Software)",
+      "url": "http://www.softrock.co.uk/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Soft Rock Software",
   "category": "game"

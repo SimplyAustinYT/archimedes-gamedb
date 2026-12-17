@@ -6,9 +6,58 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move",
+      "key": "Cursor keys (or keypad 4, 6, 8, 2)"
+    },
+    {
+      "action": "Fire",
+      "key": "F1"
+    },
+    {
+      "action": "Pause",
+      "key": "Space"
+    },
+    {
+      "action": "Music on / off",
+      "key": "F7"
+    },
+    {
+      "action": "All sound on / off",
+      "key": "F9"
+    },
+    {
+      "action": "One or two players (title)",
+      "key": "N"
+    },
+    {
+      "action": "Save the last game (title)",
+      "key": "F8"
+    },
+    {
+      "action": "Faster / slower",
+      "key": "+ / -"
+    },
+    {
+      "action": "Back to the title, then to the desktop",
+      "key": "F10"
+    },
+    {
+      "action": "Quit straight to the desktop",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "F1",
+    "start": "Space",
+    "x": "N",
+    "y": "F7"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +79,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Andrew Jenner's remake of the 1983 PC game. On the Acorn version Escape leaves straight to the desktop without saving the game, so it isn't on the pad; F10 goes back to the title. Controls from the game's !Help and !Help(PC) files.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Digger (FR) (1998)().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Digger's own !Help and !Help(PC) files (Acorn port, 1998)",
+      "url": "http://www.digger.org"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1998,
   "category": "game"
 }

@@ -6,7 +6,16 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1's keys (move, fire, cloak, hyperspace)",
+      "key": "Q W / A S D / Z X C"
+    },
+    {
+      "action": "Player 2's keys",
+      "key": "Keypad 7 8 / 4 5 6 / 1 2 3"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -28,14 +37,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc. Space Battle for two players, each with a group of keys at their end of the keyboard; fire, cloak and hyperspace use energy. The help file shows the two key groups but not which key does what. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Battle (FR) (1990)(Mike Williams)(Requires MemAlloc).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Battle (Mike Williams) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "Mike Williams",
   "category": "game"

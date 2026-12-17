@@ -3,10 +3,23 @@
   "title": "Fugitive's Quest",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command, then send it",
+      "key": "Return"
+    },
+    {
+      "action": "Pick a command with the mouse",
+      "mouse": "Mouse button"
+    },
+    {
+      "action": "Start the game",
+      "key": "Any key"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -42,7 +55,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. Robico text adventure: commands are typed (letters, Delete, Return) or picked with the mouse. Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the program's own input routine and prompts (\"Press any key to start the game\").",
   "sources": [
     {
       "what": "Archimedes Archive game list: Fugitive's Quest (1989)(Robico).adf",
@@ -51,9 +64,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Fugitive's Quest (Robico, 1989): its AdvQ program"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1989,
   "publisher": "Robico",
   "category": "game"

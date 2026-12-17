@@ -6,9 +6,30 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move sideways",
+      "key": "1 / 3"
+    },
+    {
+      "action": "Turn",
+      "key": "2"
+    },
+    {
+      "action": "Drop",
+      "key": "Space"
+    },
+    {
+      "action": "Change the keys",
+      "mouse": "Menu > New keys"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "1",
+    "dpright": "3",
+    "dpup": "2",
+    "a": "Space"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +65,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Acorn's desktop falling-blocks game; the keys can be changed from its menu (New keys). Default keys from the program's own key table.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Blocks (FR) (1991)(Acorn Computers).zip",
@@ -53,9 +74,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Blocks 0.13 (Acorn) !RunImage key table and Messages, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1991,
   "publisher": "Acorn Computers",
   "category": "game"

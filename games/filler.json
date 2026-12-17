@@ -8,10 +8,36 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left player: cursor left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Left player: take the chosen colour",
+      "key": "C"
+    },
+    {
+      "action": "Right player: cursor left / right",
+      "key": "1 / 2"
+    },
+    {
+      "action": "Right player: take the chosen colour",
+      "key": "3"
+    },
+    {
+      "action": "Game mode (two players, against the computer, demo)",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "C",
+    "leftshoulder": "1",
+    "rightshoulder": "2",
+    "righttrigger": "3"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +59,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A two-player colour-filling game (or against the computer); the mode is set from the menu. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +68,11 @@
     {
       "what": "Archimedes Archive game list: Filler (FR) 1.13 (1992)(Sennov & Sirotin).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Filler 1.13 (Sennov & Sirotin) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

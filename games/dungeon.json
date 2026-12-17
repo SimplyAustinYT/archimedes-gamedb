@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command, then send it",
+      "key": "Return"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -31,7 +36,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. The Infocom/MIT Dungeon (Zork) text adventure: every command is a line of text ended with Return; only the first six letters of each word count. Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive list: Dungeon (FR) V1 (1991)(Infocom & Micheal Foot).zip",
@@ -40,9 +45,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Dungeon V1 (Michael Foot's port) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "year": 1991,
   "publisher": "Infocom & Micheal Foot",

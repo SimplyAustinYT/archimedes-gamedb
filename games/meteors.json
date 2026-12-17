@@ -6,9 +6,28 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Rotate left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Accelerate",
+      "key": "Shift"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "b": "Shift",
+    "righttrigger": "Return",
+    "dpup": "Shift"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +49,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Acorn's Asteroids-style game: shoot the meteors without colliding with them; small ones score more. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Meteors (FR) x.xx ()(Acorn Computers).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Meteors (Acorn, Neil Raine): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Acorn Computers",
   "category": "game"
 }

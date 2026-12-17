@@ -6,9 +6,42 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Roll the object left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Roll the object up / down",
+      "key": "\" / /"
+    },
+    {
+      "action": "Swap between the ball and the box",
+      "key": "Tab"
+    },
+    {
+      "action": "Time trial (main menu)",
+      "key": "T"
+    },
+    {
+      "action": "Screen mode and sprites (main menu)",
+      "key": "O"
+    },
+    {
+      "action": "Quit the current game",
+      "key": "F12"
+    },
+    {
+      "action": "Quit",
+      "key": "Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpdown": "/",
+    "a": "Tab"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +61,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Puzzle: collect the clear balls with the dark ball, using the dark box as a movable wall. Up is the \" key, which is left off the pad's d-pad. F12 and Q quit, so they aren't on the pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: DStar (FR) 1.03 ()(Archifishal Software).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "DStar 1.03 (Archifishal Software) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Archifishal Software",
   "category": "game"
 }

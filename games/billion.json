@@ -8,7 +8,20 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start today's game",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Choose a game (today's, now's, by number)",
+      "mouse": "Menu on the icon-bar icon"
+    },
+    {
+      "action": "Type a command (NORTH, LOOK, GET DRILL ...)",
+      "key": "Keyboard, then Return"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -33,7 +46,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A text adventure in a desktop window, with a different adventure for every game number: Select on the icon-bar icon starts today's game, Menu picks another; commands are one or two words. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +55,11 @@
     {
       "what": "Archimedes Archive game list: Billion (FR) 1.01 (1990)(Willian Tunstall-Pedoe).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Billion 1.01 !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

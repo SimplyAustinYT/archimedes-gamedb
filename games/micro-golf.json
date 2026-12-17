@@ -4,14 +4,26 @@
   "year": 1989,
   "publisher": "Paul Vigay",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menus: Play course, Set objects, Edit course, Save, Load, Quit",
+      "mouse": "Select"
+    },
+    {
+      "action": "Putt ball / Speed - and + / Aim <<< and >>>",
+      "mouse": "Select on the menu"
+    },
+    {
+      "action": "Place bunkers and rough",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +43,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A golf putting simulation (based on a Scientific American article): everything is done by clicking Select on the on-screen menus (Putt ball, Speed -/+, Aim <<</>>>), and courses can be edited. Controls from the game's instructions (!GolfInst Text).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +52,11 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MicroGolf (Paul Vigay, 1990): the instructions in !GolfInst"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

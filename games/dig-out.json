@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start",
+      "key": "Space"
+    },
+    {
+      "action": "Pause / restart",
+      "key": "P"
+    },
+    {
+      "action": "Sound off / on",
+      "key": "Q / W"
+    },
+    {
+      "action": "Lose the current life",
+      "key": "Escape"
+    },
+    {
+      "action": "Quit the current game",
+      "key": "Break"
+    },
+    {
+      "action": "Move",
+      "key": "the four keys shown in the title scrolltext (set in its JoyFile)"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "start": "Space",
+    "x": "P"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +57,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Collect all the apples on each level; push rocks onto the monsters. The title's scrolling text lists the keys: Space starts, P pauses and restarts, Q and W turn the sound off and on, Escape loses the current life and Break quits the game; the four movement keys are shown there too. Q on the title returns to the desktop. The disc also has a level designer (!LevMake) used with the mouse. Controls from the game's Instruct file and title scrolltext.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Dig Out (FR) ()(Carl Shaw).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Dig Out's own Instruct file and title scrolltext (archive copy, Carl Shaw)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Carl Shaw",
   "category": "game"
 }

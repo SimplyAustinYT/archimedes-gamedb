@@ -4,14 +4,30 @@
   "year": 1993,
   "publisher": "Duncan Cobb",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Roll for the start",
+      "mouse": "Click 'Move:'"
+    },
+    {
+      "action": "Choose who starts",
+      "mouse": "Click 'Play:' or 'Comp:'"
+    },
+    {
+      "action": "Enter a move: the point's letter, then the die to use",
+      "mouse": "Select"
+    },
+    {
+      "action": "Level of play (1-4) and other options",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +49,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Played in a desktop window with the mouse: click 'Move:' to roll for the start (or 'Play:'/'Comp:' to pick who starts), then click the letter of the point to move and the die to use. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +58,11 @@
     {
       "what": "Archimedes Archive game list: BackGammon (FR) 1.27 (1993)(Duncan Cobb).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "BackGammon 1.27 (Duncan Cobb) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

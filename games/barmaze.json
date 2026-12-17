@@ -6,9 +6,22 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X (or the cursor keys)"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / / (or the cursor keys)"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +41,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Collect all the treasure to reach the next level; BM_Design on the same disc is a screen designer. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: BarMaze (FR) (1990)(Nigel Batten & Keith Batten).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "BarMaze !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "Nigel Batten & Keith Batten",
   "category": "game"

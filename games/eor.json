@@ -6,9 +6,32 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the hero",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Single-step a replay",
+      "key": "Space"
+    },
+    {
+      "action": "Stop a replay or single-stepping",
+      "key": "Return"
+    },
+    {
+      "action": "Open other heroes' windows, save and load",
+      "mouse": "Menu on the icon-bar icon"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Space",
+    "b": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +51,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A desktop maze game: steer each hero round the maze in its own window with the arrow keys, collect the coins and find the exit through six levels. Needs a recent shared C library in System:. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: EOR (FR) 0.0 (1991)(C T Stretch).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "EOR 0.0 (C T Stretch) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1991,
   "publisher": "C T Stretch",
   "category": "game"

@@ -3,12 +3,41 @@
   "title": "Mice",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick a weapon (right of the screen) and place it on the level",
+      "mouse": "Mouse Select"
+    },
+    {
+      "action": "Scroll the level",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Jump to a place on the map (top right)",
+      "mouse": "Click on the map"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "High scores",
+      "mouse": "Click the top of the main menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "righttrigger": "Mouse Select",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "start": "P"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +59,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Kill all the mice on each level by picking weapons with the mouse and placing them on the playing area. Needs the ABCLibrary module in !System. Controls from the game's !Help and Instructions.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Mice (FR) (1998)(VOTI).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MICE (Visions of the Impossible, 1998): the game's own Docs.!Help and Instruc files"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1998,
   "publisher": "VOTI",
   "category": "game"

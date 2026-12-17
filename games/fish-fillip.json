@@ -6,9 +6,28 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the rectangle round the grid",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Turn over the selected card",
+      "key": "Keypad 0"
+    },
+    {
+      "action": "Shuffle the cards (hold) / continue",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Keypad 0",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +49,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A two-player card-pairing game. Before play, hold Space to shuffle (the longer, the better mixed). Controls from the game's own instruction screens.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Fish (1989)(Fillip).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Fish (Fillip, 1989): instruction screens in its program"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1989,
   "publisher": "Fillip",
   "category": "game"

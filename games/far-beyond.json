@@ -6,9 +6,37 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "4 / 6 or cursor left / right"
+    },
+    {
+      "action": "Rotate the piece",
+      "key": "5, 8 or cursor up"
+    },
+    {
+      "action": "Drop the piece",
+      "key": "2, Space or cursor down"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Space",
+    "start": "P",
+    "y": "S"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +58,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A falling-colours puzzle (line up blocks of the same colour). Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Far Beyond (FR) 1.00 (1991)(Moa's Arc).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Far Beyond 1.00 (Moa's Arc) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1991,
   "publisher": "Moa's Arc",
   "category": "game"

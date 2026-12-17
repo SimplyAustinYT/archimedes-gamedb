@@ -6,9 +6,49 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play from screen 1 (title)",
+      "key": "Space"
+    },
+    {
+      "action": "Enter a password (title)",
+      "key": "P"
+    },
+    {
+      "action": "Sound off / on (title)",
+      "key": "S"
+    },
+    {
+      "action": "Back to RISC OS (title)",
+      "key": "X"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Start each screen, carry on after losing a life",
+      "key": "Space"
+    },
+    {
+      "action": "Quit the game",
+      "key": "Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "start": "Space",
+    "y": "S"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +84,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Soft Rock Software's arcade puzzle. X on the title returns to RISC OS (in play it moves right). Q quits the game, so it isn't on the pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Floopy (FR) (1993)(Soft Rock Software)(31).zip",
@@ -53,9 +93,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Floopy !Help file (Soft Rock Software)",
+      "url": "http://www.softrock.co.uk/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Soft Rock Software",
   "requires": {

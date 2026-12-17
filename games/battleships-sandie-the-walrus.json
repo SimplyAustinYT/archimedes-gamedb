@@ -2,13 +2,34 @@
   "id": "battleships-sandie-the-walrus",
   "title": "Battleships - Sandie the Walrus",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the board",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "New game, firepower and skill level",
+      "mouse": "Menu over the board"
+    },
+    {
+      "action": "Place a ship across / down",
+      "mouse": "Select / Adjust on the grid"
+    },
+    {
+      "action": "Fire at a square",
+      "mouse": "Select"
+    },
+    {
+      "action": "Cancel a salvo",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +65,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Click Select on the icon-bar icon to show the board and choose New Game from the Menu; Select places a ship left to right and Adjust places it downwards, then Select fires at a square. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Battleships (FR) 0.20 (1990)(Sandie the Walrus).zip",
@@ -53,9 +74,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Battleships 1.00 (Sandie the Walrus) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "Sandie the Walrus",
   "category": "game"

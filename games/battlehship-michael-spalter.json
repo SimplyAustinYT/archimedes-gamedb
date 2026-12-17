@@ -6,9 +6,23 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the cursor",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Place a ship / choose a square",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +42,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. \"Move cursor and press RETURN to place\": the cursor keys move round the grid and Return places. Controls from the program's own key handler and prompts.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Battleships (FR) (1987)(Michael Spalter).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Battleships (Michael Spalter) BASIC program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1987,
   "publisher": "Michael Spalter",
   "category": "game"

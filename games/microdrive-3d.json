@@ -2,13 +2,30 @@
   "id": "microdrive-3d",
   "title": "MicroDrive 3D",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Select a course",
+      "mouse": "Select (left button)"
+    },
+    {
+      "action": "Course overview",
+      "mouse": "Adjust (right button)"
+    },
+    {
+      "action": "Load a new course disc (in drive 0)",
+      "key": "Space"
+    },
+    {
+      "action": "Aim and take the shot",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -53,7 +70,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. A 3D golf game played with the mouse: the course screen says use the left button to select a course, the right button for an overview, or Space after putting a new course disc in drive 0. Controls from the game's own screens (its GOLF program).",
   "sources": [
     {
       "what": "MAME Archimedes software list (microdrv)",
@@ -62,9 +79,12 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "MicroDrive (CIS, 1990): the text its GOLF program puts on screen"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "microdrv"

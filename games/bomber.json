@@ -3,12 +3,24 @@
   "title": "Bomber",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drop a bomb",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Lower the undercarriage",
+      "key": "L"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "a": "Mouse Adjust",
+    "righttrigger": "Mouse Adjust",
+    "b": "L"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +42,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Flatten the buildings, then lower the undercarriage with L at the right moment to land. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bomber (FR) ()(Richard Whincup).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Bomber 1.01 (Richard Whincup) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Richard Whincup",
   "category": "game"
 }

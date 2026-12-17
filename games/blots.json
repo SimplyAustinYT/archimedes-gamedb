@@ -6,9 +6,38 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Blue Blot: move",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Blue Blot: blow up",
+      "key": "Tab + ~"
+    },
+    {
+      "action": "Red Blot: left / right / up / down",
+      "key": "A / D / W / S"
+    },
+    {
+      "action": "Red Blot: blow up",
+      "key": "Backspace + \\"
+    },
+    {
+      "action": "Title: high scores / level key / start",
+      "key": "H / K / any other key"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +59,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Get both Blots out of each screen by moving bombs and boulders; one player controls both. The pad moves Blue Blot; Escape quits, so it isn't on the pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Blots (FR) (1992)(Martin Bright).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Blots 1.00 !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Martin Bright",
   "category": "game"

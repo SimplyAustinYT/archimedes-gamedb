@@ -6,7 +6,28 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "* / ? (the : and / keys)"
+    },
+    {
+      "action": "Fire a bomb",
+      "key": "Return"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S / Q"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +51,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Controls from the game's loading screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Blimp (FR) ()(Owen Richardson & Robert Chamsmer).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Blimp+ LOAD program (its instruction screen), Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Owen Richardson & Robert Chamsmer",
   "category": "game"
 }

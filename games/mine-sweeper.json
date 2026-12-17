@@ -4,14 +4,30 @@
   "year": 1994,
   "publisher": "Peter J Burwood",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start a game / options",
+      "mouse": "Select / Menu on the icon-bar icon"
+    },
+    {
+      "action": "Uncover a tile",
+      "mouse": "Select"
+    },
+    {
+      "action": "Tick (flag) a tile",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "New game",
+      "mouse": "Click the face"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +47,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Minesweeper in a desktop window. Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +56,11 @@
     {
       "what": "Archimedes Archive game list: Mine Sweeper (FR) 1.00 (1994)(Peter J Burwood).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "!MineSweep (Peter Burwood): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

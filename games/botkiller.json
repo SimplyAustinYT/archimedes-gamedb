@@ -6,9 +6,41 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Walk left / right",
+      "key": "Z / X (or the cursor keys)"
+    },
+    {
+      "action": "Jump",
+      "key": "' (or cursor up)"
+    },
+    {
+      "action": "Pick up / activate",
+      "key": "/ (or cursor down)"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Lose a life",
+      "key": "Q"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "a": "'",
+    "x": "/",
+    "b": "Return",
+    "righttrigger": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +62,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Escape quits and Q loses a life, so neither is on the pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Botkiller (FR) (1998)(Artex Software).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Botkiller (Artex Software) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1998,
   "publisher": "Artex Software",
   "category": "game"

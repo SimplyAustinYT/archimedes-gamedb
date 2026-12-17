@@ -6,9 +6,47 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left / right / up / down / drop bomb",
+      "key": "Z / X / F / C / G"
+    },
+    {
+      "action": "Player 2",
+      "key": "Keypad 1 / 2 / 6 / 3 / +"
+    },
+    {
+      "action": "Player 3",
+      "key": "M / , / ; / . / '"
+    },
+    {
+      "action": "Player 4",
+      "key": "] / \\ / Insert / Delete / Home"
+    },
+    {
+      "action": "Player 5",
+      "key": "Cursor keys / Return"
+    },
+    {
+      "action": "Player 6",
+      "key": "F2 / 2 / W / Q / S"
+    },
+    {
+      "action": "Back to the main menu",
+      "key": "Escape"
+    },
+    {
+      "action": "Leave the game",
+      "key": "Ctrl+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "F",
+    "dpdown": "C",
+    "a": "G"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +68,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A Bomberman-style game for up to six players on one keyboard (joysticks can be chosen in the Keys menu). Each player selects themselves with their own keys on the player screen. The pad plays player 1; Escape and Ctrl+Escape are left off it. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: BOMB (FR) 1.00 (1996)(Visions of the Impossible).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "BOMB 1.00 !Help file (Visions of the Impossible), Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Visions of the Impossible",
   "category": "game"

@@ -3,12 +3,72 @@
   "title": "Mercenary",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "mouse": "Mouse left / right"
+    },
+    {
+      "action": "Look up / down",
+      "mouse": "Mouse up / down"
+    },
+    {
+      "action": "Forward",
+      "mouse": "Select"
+    },
+    {
+      "action": "Backward",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Shoot",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Up / down",
+      "key": "Alt + mouse up / down"
+    },
+    {
+      "action": "No weapon / 7.62 mm gun / Swingfire",
+      "key": "1 / 2 / 3"
+    },
+    {
+      "action": "Change view",
+      "key": "Keypad 4, 6, 2, 8"
+    },
+    {
+      "action": "Toggle flying / driving",
+      "key": "Space"
+    },
+    {
+      "action": "Local map / info / options",
+      "key": "F1 / F5 / F11"
+    },
+    {
+      "action": "Views: normal / top / target",
+      "key": "F7 / F8 / F10"
+    },
+    {
+      "action": "Show the controls",
+      "key": "F12"
+    },
+    {
+      "action": "Toggle wireframe / objects / display",
+      "key": "W / O / D"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "righttrigger": "Mouse Adjust",
+    "lefttrigger": "Mouse Menu",
+    "y": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +90,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. An unfinished 3D tank game released as a demo. Steered with the mouse; Select drives forward, Menu backwards, Adjust shoots. Needs the 3d_Utils module and 2MB. Adjust+Menu+Select or Q quits practice, so they aren't on the pad. Controls from the game's !Help (the list F12 shows while driving).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Mercenary (FR) (1994)(Micheal Grimminck).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Mercenary (Michel Grimminck): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1994,
   "publisher": "Micheal Grimminck",
   "category": "game"

@@ -4,14 +4,26 @@
   "year": 2004,
   "publisher": "Xavier Educational & Little Yellow Moon",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the main window",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Place or move a goat",
+      "mouse": "Select on a point"
+    },
+    {
+      "action": "New game / Help",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +43,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop board game: click Select on the icon-bar icon to open the board, then Select on a point to place or move a goat; Menu offers New Game. Controls from the game's Messages (help) file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +52,11 @@
     {
       "what": "Archimedes Archive game list: Baka Chal (FR) 1.02 (2004)(Xavier Educational & Little Yellow Moon).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Baka Chal 1.02 Messages file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }
