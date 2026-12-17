@@ -6,22 +6,44 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command",
+      "key": "Return"
+    },
+    {
+      "action": "Save / restore your position: type SAVE or RESTORE",
+      "key": "Return"
+    },
+    {
+      "action": "Clear the title screens, continue after a disc prompt",
+      "key": "Shift"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Return",
+    "b": "Backspace",
+    "start": "Shift",
+    "y": "Shift"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "A typed text adventure (Topologika): type commands and press Return; SAVE and RESTORE keep your position; a Shift key clears the title screens. On a controller, Back (Select) opens the on-screen keyboard. From Topologika's note for its Archimedes adventures.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Avon",
       "url": "https://gamesdb.launchbox-app.com/games/details/79753-avon"
+    },
+    {
+      "what": "Topologika's note for its Archimedes adventure games (typed commands, save/restore, Shift)",
+      "url": "https://www.mocagh.org/acornsoft/topologika-note.pdf"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "launchbox": {
       "id": 79753,

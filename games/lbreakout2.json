@@ -6,7 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Quick help",
+      "key": "H / F1"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Restart level",
+      "key": "R"
+    },
+    {
+      "action": "Warp to the next level (AddOn levelsets)",
+      "key": "W"
+    },
+    {
+      "action": "Change animation level",
+      "key": "A"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S"
+    },
+    {
+      "action": "Full screen / window",
+      "key": "F"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +59,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Keys from the LBreakout2 manual (Keys section); H or F1 shows the in-game help with the paddle controls.",
   "sources": [
     {
       "what": "Archimedes Archive game list: LBreakout2 (FR) 2.5.1 (2005)(The Really Small Software Company et al).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "LBreakout2 manual (lgames)",
+      "url": "https://lgames.sourceforge.io/LBreakout2/manual"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 2005,
   "publisher": "The Really Small Software Company et al",
   "category": "game"

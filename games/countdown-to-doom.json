@@ -6,9 +6,27 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command",
+      "key": "Return"
+    },
+    {
+      "action": "Save / restore your position: type SAVE or RESTORE",
+      "key": "Return"
+    },
+    {
+      "action": "Clear the title screens, continue after a disc prompt",
+      "key": "Shift"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Return",
+    "b": "Backspace",
+    "start": "Shift",
+    "y": "Shift"
   },
   "match": {
     "disc_apps": [],
@@ -34,7 +52,7 @@
       }
     ]
   },
-  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest.",
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. A typed text adventure (Topologika): type commands and press Return; SAVE and RESTORE keep your position; a Shift key clears the title screens. On a controller, Back (Select) opens the on-screen keyboard. From Topologika's note for its Archimedes adventures.",
   "sources": [
     {
       "what": "MAME Archimedes software list (ctodoom)",
@@ -43,9 +61,13 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Topologika's note for its Archimedes adventure games (typed commands, save/restore, Shift)",
+      "url": "https://www.mocagh.org/acornsoft/topologika-note.pdf"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "ctodoom"
