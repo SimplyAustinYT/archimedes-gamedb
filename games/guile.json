@@ -98,7 +98,7 @@
       "Filer_Run adfs::0.$.!Guile"
     ]
   },
-  "notes": "Guile is packed with Computer Concepts' compressed filing system: !Cfs is started first, then !Guile, which opens the game's folder. The 1600K compilation disc has no !Cfs (its !Guile starts the game itself), so there !Guile is run on its own. Tested: it boots through its intro into the game.",
+  "notes": "Guile is packed with Computer Concepts' compressed filing system: !Cfs is started first, then !Guile, which opens the game's folder. The 1600K compilation disc has no !Cfs (its !Guile starts the game itself), so there !Guile is run on its own. Tested: it boots through its intro into the game. Tested again: the title, the teleport screen (type a planet number, then Return) and the cockpit appear. Its options include mouse or keys control.",
   "status": "tested",
   "xref": {
     "mame": [
