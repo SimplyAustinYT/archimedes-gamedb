@@ -32,7 +32,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least ...K to start up\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Sun Burst - Demo (FR) (1998)(VOTI).zip",
@@ -45,5 +45,6 @@
   "requires": {
     "riscos": "3+"
   },
-  "category": "game-demo"
+  "category": "game-demo",
+  "machine": "a5000"
 }

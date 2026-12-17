@@ -35,7 +35,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Bakery puzzle: click the switches beside the conveyor belts to route cakes to fillings, toppings and boxes. Controls from the game's own !Help.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Bakery puzzle: click the switches beside the conveyor belts to route cakes to fillings, toppings and boxes. Controls from the game's own !Help. Tested (December 2026): it stops with \"File 'System:modules.clib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Super Bakeout (FR) ()(Jeffrey Lee).zip",
