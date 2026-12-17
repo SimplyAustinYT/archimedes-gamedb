@@ -73,7 +73,7 @@
       }
     ]
   },
-  "notes": "Z and X steer and Return flaps. Player 2 shares Z and X and flaps with the left Alt; a third player uses keypad 4 and 6. Controls from the game's own instructions; not played through yet. Tested: the No-Intro JFD stops with \"FileCore does not understand this disc\", so it doesn't run yet.",
+  "notes": "Z and X steer and Return flaps. Player 2 shares Z and X and flaps with the left Alt; a third player uses keypad 4 and 6. Controls from the game's own instructions; not played through yet. Tested: the No-Intro JFD stops with \"FileCore does not understand this disc\", so it doesn't run yet. It's a high-density disc whose track 0 has sectors missing, so only ADFFS itself can start it (see RESEARCH.md in Archimedes' Box).",
   "sources": [
     {
       "what": "LaunchBox Games Database: Flying High",
