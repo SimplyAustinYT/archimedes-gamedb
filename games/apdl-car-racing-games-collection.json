@@ -1,0 +1,50 @@
+{
+  "id": "apdl-car-racing-games-collection",
+  "title": "APDL Car Racing Games Collection",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "APDL Car Racing Games Collection.iso.zip: APDL Car Racing Games Collection.iso",
+        "format": "iso",
+        "size": 13869056,
+        "crc32": "def88677",
+        "sha1": "776f0802e955e70abdfa36bb8e5648cd1c09c054",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "A collection of car racing games on one CD-ROM (Stunt Racer 2000, Saloon Cars, Powerband, E-Type, E-Type 2, Drifter and U.I.M.): Archimedes' Box opens it on the desktop, and you choose a game from its window. Its games are also listed on their own where the database knows them.",
+  "sources": [
+    {
+      "what": "Archimedes Archive list: APDL Car Racing Games Collection.iso.zip",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/games.html"
+    }
+  ],
+  "status": "unverified",
+  "category": "collection",
+  "tags": [
+    "compilation",
+    "cd-rom"
+  ]
+}
