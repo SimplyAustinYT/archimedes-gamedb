@@ -100,7 +100,7 @@
       }
     ]
   },
-  "notes": "Steer the serpent with Z, X, ' and /; Space stops it and F4 pauses. The instructions list Z as right and X as left, which looks like a slip; R on the main screen changes the keys. Ctrl+Escape leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "Steer the serpent with Z, X, ' and /; Space stops it and F4 pauses. The instructions list Z as right and X as left, which looks like a slip; R on the main screen changes the keys. Ctrl+Escape leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested with a controller: Start gets from the title into play.",
   "sources": [
     {
       "what": "MAME Archimedes software list (serpents)",
@@ -122,7 +122,7 @@
       "what": "Serpents' instructions on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "serpents"

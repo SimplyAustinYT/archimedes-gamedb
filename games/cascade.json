@@ -78,7 +78,7 @@
       }
     ]
   },
-  "notes": "Z, X, ' and / move, Return drops a block and Q gives up the level. On the title screen 1 plays and 2 asks for a password (X on the pad); 3 leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "Z, X, ' and / move, Return drops a block and Q gives up the level. On the title screen 1 plays and 2 asks for a password (X on the pad); 3 leaves the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested: it boots to its title picture; pressing 1 at once didn't start, so the start still needs checking.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Cascade",
