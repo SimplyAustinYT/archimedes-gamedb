@@ -93,7 +93,7 @@
       }
     ]
   },
-  "notes": "Bullfrog's squad strategy game on CD, installed from its !SynInstal (from its read-me); played with the mouse. Controller: the left stick moves the pointer, A is Select, B is Adjust. Needs a Risc PC. Tested: the floppy is only the installer for the CD; it needs the Syndicate+ CD.",
+  "notes": "Bullfrog's squad strategy game on CD, installed from its !SynInstal (from its read-me); played with the mouse. Controller: the left stick moves the pointer, A is Select, B is Adjust. Needs a Risc PC. Tested: the floppy is only the installer for the CD; it needs the Syndicate+ CD. Tested: it stops with \"File 'System:modules.toolbox.toolbox' not found\": this version needs Acorn's Toolbox modules in !System, which Archimedes' Box doesn't supply yet.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

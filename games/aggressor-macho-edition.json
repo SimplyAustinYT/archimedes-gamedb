@@ -38,7 +38,7 @@
       }
     ]
   },
-  "notes": "Its keys can be redefined: at start-up it shows the current key settings (keys, Ctrl or the mouse buttons for left, right and fire) and asks whether to change them (Y/N); options can also be picked with the mouse. Uses the standard layout until its default keys are checked. Tested: it boots past its disc message (Space) to the title and high scores.",
+  "notes": "Its keys can be redefined: at start-up it shows the current key settings (keys, Ctrl or the mouse buttons for left, right and fire) and asks whether to change them (Y/N); options can also be picked with the mouse. Uses the standard layout until its default keys are checked. Tested: it boots past its disc message (Space) to the title and high scores. Tested: Space past the disc message, then the title and high-score table cycle.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Aggressor - Macho Edition (1992)(Matt Black).adf",
@@ -49,7 +49,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1992,
   "publisher": "Matt Black",
   "category": "game"

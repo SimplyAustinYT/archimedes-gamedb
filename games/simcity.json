@@ -78,7 +78,7 @@
       }
     ]
   },
-  "notes": "A RISC OS desktop game played with the mouse: the left stick moves the pointer, A is Select (build, pick tools), B is Adjust (an icon's second choice, such as the nuclear rather than coal power plant; held near the edge of the city or map it scrolls), X is Menu. Pause and the speeds are in the game's own menu. F12 (the command line) is on no button. Tested: it boots to its New City box (name and difficulty), played with the mouse.",
+  "notes": "A RISC OS desktop game played with the mouse: the left stick moves the pointer, A is Select (build, pick tools), B is Adjust (an icon's second choice, such as the nuclear rather than coal power plant; held near the edge of the city or map it scrolls), X is Menu. Pause and the speeds are in the game's own menu. F12 (the command line) is on no button. Tested: it boots to its New City box (name and difficulty), played with the mouse. Tested: it starts on the desktop with its start-up window (new city, load, scenario) for the mouse.",
   "sources": [
     {
       "what": "Sim City manual (Krisalis, 1993)",
@@ -101,7 +101,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "simcity"

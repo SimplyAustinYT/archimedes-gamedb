@@ -57,14 +57,14 @@
       }
     ]
   },
-  "notes": "A public-domain disc (Burst Pipe, a golf demo, Space Invaders, Zap the Red Weirdos from Mars and Changhai). Zap, from its help file: Z, X, ' and / move, Return fires, Escape quits (so it isn't on a button). Controller: the d-pad is Z, X, ' and /, A is Return; the right stick moves the pointer with RT and LT as Select and Adjust for the desktop games. Tested: the disc boots into Burst Pipe (The Crazy Inventor), whose title lists its keys (F1 instructions, then fire or Space to play).",
+  "notes": "A public-domain disc (Burst Pipe, a golf demo, Space Invaders, Zap the Red Weirdos from Mars and Changhai). Zap, from its help file: Z, X, ' and / move, Return fires, Escape quits (so it isn't on a button). Controller: the d-pad is Z, X, ' and /, A is Return; the right stick moves the pointer with RT and LT as Select and Adjust for the desktop games. Tested: the disc boots into Burst Pipe (The Crazy Inventor), whose title lists its keys (F1 instructions, then fire or Space to play). Tested: the first program (The Essay Inventor) starts: I for instructions, H for the high scores, Space to play.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
   "tags": [
     "compilation"
