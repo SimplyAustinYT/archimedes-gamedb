@@ -22,6 +22,10 @@
     {
       "action": "Act at the right moment (shoot, dig, pick up, throw)",
       "key": "Return"
+    },
+    {
+      "action": "Choose your class: professional / amateur",
+      "key": "1 / 2"
     }
   ],
   "pad": {
@@ -35,7 +39,10 @@
     "righttrigger": "Return",
     "b": "Joy Fire 1",
     "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "rightshoulder": "Mouse Adjust",
+    "start": "Return",
+    "x": "1",
+    "y": "2"
   },
   "match": {
     "disc_apps": [],
@@ -102,7 +109,7 @@
       }
     ]
   },
-  "notes": "Each event needs the right move at the right moment: walk, duck (down) or press Return (A or RT), for example hold Return to fire at the Indian with the tomahawk, or press it when a gunslinger's gun glints. The d-pad or left stick moves through the A3010's joystick port; B is the joystick's fire. Once every task on a level is done, a shaman appears: avoid him to go on. The copy check asks for something from the manual. The joystick side hasn't been checked yet. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't. Tested: the title then \"Choose your class\" (1 professional, 2 amateur).",
+  "notes": "Each event needs the right move at the right moment: walk, duck (down) or press Return (A or RT), for example hold Return to fire at the Indian with the tomahawk, or press it when a gunslinger's gun glints. The d-pad or left stick moves through the A3010's joystick port; B is the joystick's fire. Once every task on a level is done, a shaman appears: avoid him to go on. The copy check asks for something from the manual. The joystick side hasn't been checked yet. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't. Tested: the title then \"Choose your class\" (1 professional, 2 amateur). Pad checked: Start (Return) on the title opens Choose your class, X (1) picks Professional and the game starts. 2 (Amateur, Y) did not respond in our test.",
   "sources": [
     {
       "what": "JASPP game page: Cartoon Line part one (1991) (Eterna): walkthrough of the key events",
