@@ -195,10 +195,38 @@
           "freeware",
           "unlisted"
         ]
+      },
+      {
+        "name": "Stunt Racer 2000 (1993) (The Fourth Dimension) F1035101.jfd",
+        "format": "jfd",
+        "size": 500064,
+        "crc32": "521fc98a",
+        "sha1": "9b5ee9d6afd847d0c8579b54330985c402314afd",
+        "source": "JASPP",
+        "disc": 1,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Stunt Racer 2000 (1993) (The Fourth Dimension) F1035102.jfd",
+        "format": "jfd",
+        "size": 519620,
+        "crc32": "aec0e12e",
+        "sha1": "47151dee89ca12b354954910b7102e3ec09dbf82",
+        "source": "JASPP",
+        "disc": 2,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Starts !Sr2000 from the disc (the disc also holds Drivers and Recorder folders). Tested with disc 2 alone (disc 1 isn't in this collection): auto-start can't find !Sr2000, which is on disc 1.",
+  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button); the menus use the mouse (right stick moves the pointer, LT is Select). Starts !Sr2000 from disc 1. Tested (December 2026) with the JASPP discs F1035101/F1035102: it shows \"Please insert disc two\"; swap from the in-game disc menu and press Space, and it reads disc 2 and opens the main menu. A race hasn't been played through yet.",
   "sources": [
     {
       "what": "Stunt Racer 2000 manual, from JASPP's full archive of the game (Material folder)",
@@ -229,7 +257,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "boot": {
     "run": "!Sr2000"
   },
