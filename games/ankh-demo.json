@@ -6,7 +6,20 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Conversation speed",
+      "key": "F1-F4"
+    },
+    {
+      "action": "Black background behind info text on / off",
+      "key": "F5 / F6"
+    },
+    {
+      "action": "Quit demo",
+      "key": "F12"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -45,7 +58,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Keys from the demo's own !Help (8MB RAM and 1MB VRAM, Risc PC 640x400 mode).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Ankh Demo (FR) 1 (1998)(Artex Software).zip",
@@ -56,7 +69,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1998,
   "publisher": "Artex Software",
   "category": "game-demo"

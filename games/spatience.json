@@ -3,15 +3,23 @@
   "title": "Spatience",
   "year": 1992,
   "publisher": "J Horsnell",
-  "input": {
-    "keyboard": true,
-    "mouse": true,
-    "joystick": []
-  },
-  "controls": [],
+  "input": "mouse",
+  "controls": [
+    {
+      "action": "Move cards: drag them",
+      "mouse": "left"
+    },
+    {
+      "action": "Send clicked cards to the best place (ClickFly)",
+      "mouse": "right"
+    },
+    {
+      "action": "Menus",
+      "mouse": "middle"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -57,7 +65,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested: this copy stops with an error box at start-up (its help needs !StrongHelp; the game itself still needs checking).",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested: this copy stops with an error box at start-up (its help needs !StrongHelp; the game itself still needs checking). Controls from the game's own StrongHelp manual: cards are dragged with Select; Adjust-click moves them automatically when ClickFly is on.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -76,6 +84,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }
