@@ -40,5 +40,8 @@
   "status": "unverified",
   "year": 2010,
   "publisher": "Kevin Wells",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
