@@ -137,8 +137,10 @@ def entry_problems(entry, filename=None):
                 if k in ("mode", "mouse_stick", "mouse_style", "mouse_speed", "template") or not isinstance(v, str) or v not in KEYS:
                     p.append("pad2 only gives keyboard keys for buttons ('%s')" % k)
     boot = entry.get("boot", {})
-    if not isinstance(boot, dict) or set(boot) - {"run", "commands"}:
-        p.append("boot may only have run and commands")
+    if not isinstance(boot, dict) or set(boot) - {"run", "commands", "click_icon", "jfd_startup"}:
+        p.append("boot may only have run, commands, click_icon and jfd_startup")
+    elif any(k in boot and not isinstance(boot[k], bool) for k in ("click_icon", "jfd_startup")):
+        p.append("boot.click_icon and boot.jfd_startup must be true or false")
     elif "commands" in boot:
         cmds = boot["commands"]
         if not isinstance(cmds, list) or not cmds or not all(isinstance(c, str) for c in cmds):

@@ -3,12 +3,57 @@
   "title": "Play it Again Sam 3",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Disc 1 menu: Superior Golf / course creator / courses copier / Zelanites; disc 2 menu: Letrouve / Top Banana",
+      "key": "1, 2, 3, 4"
+    },
+    {
+      "action": "Top Banana: left",
+      "key": "Z"
+    },
+    {
+      "action": "Top Banana: right",
+      "key": "X"
+    },
+    {
+      "action": "Top Banana: jump",
+      "key": "'"
+    },
+    {
+      "action": "Top Banana: down",
+      "key": "/"
+    },
+    {
+      "action": "Top Banana: throw, start",
+      "key": "Return"
+    },
+    {
+      "action": "Superior Golf, Letrouve: everything (Letrouve: Select starts, Menu options, Adjust high scores)",
+      "mouse": "Pointer, Select, Menu, Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "mouse_style": "pointer",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "'",
+    "x": "1",
+    "y": "2",
+    "leftshoulder": "3",
+    "rightshoulder": "4",
+    "start": "Return",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightstick": "Mouse Menu"
   },
   "match": {
     "disc_apps": [],
@@ -75,7 +120,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs.",
+  "notes": "Four games on two discs, each disc starting with a menu: X, Y, LB and RB press 1, 2, 3 and 4 to choose. Disc 1: Superior Golf (mouse), its course creator and copier, and Zelanites; disc 2: Letrouve (mouse) and Top Banana (keys). The right stick moves the pointer, RT is Select, LT Adjust and pressing the right stick is Menu (Superior Golf, Letrouve). The d-pad or left stick is Top Banana's Z, X, ' and /, A (and Start) is Return (throw, start) and B jumps. Tested: the two menus, Letrouve and Top Banana. Zelanites stops at \"I can't claim enough memory\" on every machine tried (A3000, A3010, A5000 4MB and 8MB): its loader removes most of RISC OS's modules first and something it needs isn't freed here.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Play it Again Sam 3",
@@ -90,7 +135,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80095,

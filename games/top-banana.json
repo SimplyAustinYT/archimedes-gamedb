@@ -6,30 +6,45 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": [
-      "rtfm"
-    ]
+    "joystick": []
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Left",
+      "key": "Z"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Jump / up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Throw (fire)",
+      "key": "Return"
+    },
+    {
+      "action": "Start from the title / high scores",
+      "key": "Return"
     }
   ],
   "pad": {
-    "mode": "rtfm",
+    "mode": "keys",
     "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "'",
+    "righttrigger": "Return",
+    "start": "Return",
     "lefttrigger": "Mouse Select",
     "rightshoulder": "Mouse Adjust"
   },
@@ -81,7 +96,7 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Keyboard game, tested: Z and X walk left and right, ' jumps (/ down), Return throws and starts the game from the title. The d-pad or left stick is Z, X, ' and /, A (or RT) throws, B jumps, Start starts. On Play It Again Sam 3 (disc 2, press 2).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -96,7 +111,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "mame": [
       "topbanan",
