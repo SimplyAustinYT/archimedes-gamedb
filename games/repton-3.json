@@ -48,6 +48,10 @@
     {
       "action": "Sound off",
       "key": "Q"
+    },
+    {
+      "action": "Title: the game / the editor",
+      "key": "1 / 2"
     }
   ],
   "pad": {
@@ -59,7 +63,9 @@
     "y": "M",
     "x": "Escape",
     "b": "P",
-    "start": "Space"
+    "start": "Space",
+    "leftshoulder": "1",
+    "rightshoulder": "2"
   },
   "match": {
     "disc_apps": [],
@@ -135,7 +141,7 @@
       }
     ]
   },
-  "notes": "Z, X, ' and / move Repton (the Archimedes' keys for the BBC version's Z, X, * and ?), M shows the map and Escape loses a life when you're trapped. Space plays from the 'story so far' screen; P asks for a screen's password. On the pad the d-pad moves, Y is the map, X loses a life and B enters a password. Keys checked by logging what the game reads in play; the jobs are from the Repton 3 instructions.",
+  "notes": "Z, X, ' and / move Repton (the Archimedes' keys for the BBC version's Z, X, * and ?), M shows the map and Escape loses a life when you're trapped. Space plays from the 'story so far' screen; P asks for a screen's password. On the pad the d-pad moves, Y is the map, X loses a life and B enters a password. Keys checked by logging what the game reads in play; the jobs are from the Repton 3 instructions. Tested: the title asks for 1 (the game) or 2 (the editor): LB and RB on the pad.",
   "sources": [
     {
       "what": "Repton 3 instructions (Electron/BBC)",

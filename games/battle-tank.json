@@ -46,6 +46,10 @@
     {
       "action": "Title: change the keys",
       "key": "K"
+    },
+    {
+      "action": "Choose the difficulty",
+      "key": "1 to 3"
     }
   ],
   "pad": {
@@ -62,7 +66,10 @@
     "righttrigger": "Space",
     "leftshoulder": "G",
     "rightshoulder": "L",
-    "start": "P"
+    "start": "P",
+    "x": "1",
+    "y": "2",
+    "b": "3"
   },
   "match": {
     "disc_apps": [],
@@ -102,7 +109,7 @@
       }
     ]
   },
-  "notes": "Driven like a real tank, one track on each stick: push the left stick up or down to drive the left track (H and N), and the right stick for the right track (K and M). Both up drives forwards; one up and one down spins on the spot. Left and right on either stick (or LB and RB) turn the turret, and A or RT fires. Start plays from the title screen. Keys can be changed with K on the title screen; these are the defaults.",
+  "notes": "Driven like a real tank, one track on each stick: push the left stick up or down to drive the left track (H and N), and the right stick for the right track (K and M). Both up drives forwards; one up and one down spins on the spot. Left and right on either stick (or LB and RB) turn the turret, and A or RT fires. Start plays from the title screen. Keys can be changed with K on the title screen; these are the defaults. Tested: after the title it asks Select Difficulty 1-3 (X, Y and B on the pad).",
   "sources": [
     {
       "what": "LaunchBox Games Database: Battle Tank",
