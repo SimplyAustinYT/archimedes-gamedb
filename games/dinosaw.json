@@ -75,7 +75,7 @@
       }
     ]
   },
-  "notes": "Z and X walk and C jumps (keypad 1, 2 and 3 also work); walk off the right of a level to reach the next. Escape quits, so it isn't on the pad; !DinoKeys changes the keys. Controls from the game's own instructions; not played through yet. Tested with a controller: Start (Space) starts and Z/X/C play.",
+  "notes": "Z and X walk and C jumps (keypad 1, 2 and 3 also work); walk off the right of a level to reach the next. Escape quits, so it isn't on the pad; !DinoKeys changes the keys. Controls from the game's own instructions; not played through yet. Tested with a controller: Start (Space) starts and Z/X/C play. RISC World (volume 6, issue 5) lists the same player 1 keys and adds a second player on Keypad 1 / 2 / 3 (left, right, jump), with Print switching between 1 and 2 players.",
   "sources": [
     {
       "what": "MAME Archimedes software list (dinosaw)",
@@ -91,6 +91,10 @@
     },
     {
       "what": "DinoSaw's !Help on the disc"
+    },
+    {
+      "what": "RISC World volume 6 issue 5, games pages (DinoSaw keys)",
+      "url": "https://discmaster.textfiles.com/file/16381/RISCWORLD_VOL6.iso/HTML/ISSUE5/GAMES/INDEX.HTM?html=true"
     }
   ],
   "status": "tested",

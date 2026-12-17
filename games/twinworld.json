@@ -138,7 +138,7 @@
       }
     ]
   },
-  "notes": "Move with the d-pad or left stick (Z, X, ' and /); A jumps, B or RT fires, X chooses the bubble type, Y calls the merchant (once you have the flute), LB saves, Start pauses. Starts !TwinWorld through its !Run file, which sets the TwinWorld$Dir path the game needs (without it the game stops with 'Bad filename .ScreenPanel'). Tested with a controller: the title menu works on the pad and a game starts and plays.",
+  "notes": "Move with the d-pad or left stick (Z, X, ' and /); A jumps, B or RT fires, X chooses the bubble type, Y calls the merchant (once you have the flute), LB saves, Start pauses. Starts !TwinWorld through its !Run file, which sets the TwinWorld$Dir path the game needs (without it the game stops with 'Bad filename .ScreenPanel'). Tested with a controller: the title menu works on the pad and a game starts and plays. RISC World (volume 7, issue 2) adds that the down key also enters doors.",
   "sources": [
     {
       "what": "The game's key file (!TwinWorld.Keys) and Twin World Extras program on the disc (The Archimedes Archive)",
@@ -151,6 +151,10 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 7 issue 2, 4th Dimension games CD (Wizard Apprentice, Twinworld)",
+      "url": "https://discmaster.textfiles.com/file/16382/RISCWORLD_VOL7.iso/HTML/ISSUE2/4DGAME/INDEX.HTM"
     }
   ],
   "status": "tested",
