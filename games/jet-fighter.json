@@ -104,7 +104,7 @@
       }
     ]
   },
-  "notes": "Jet-Man is flown with the mouse: Select thrusts, Adjust fires and Menu gives a hint where the fuel is (at the cost of some time). On the pad the left stick is the mouse, A thrusts, B fires, LB pauses and RB restarts. Escape abandons the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet.",
+  "notes": "Jet-Man is flown with the mouse: Select thrusts, Adjust fires and Menu gives a hint where the fuel is (at the cost of some time). On the pad the left stick is the mouse, A thrusts, B fires, LB pauses and RB restarts. Escape abandons the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't.",
   "sources": [
     {
       "what": "MAME Archimedes software list (jetfight)",
@@ -139,5 +139,8 @@
   },
   "publisher": "Minerva",
   "year": 1988,
-  "category": "game"
+  "category": "game",
+  "boot": {
+    "jfd_startup": true
+  }
 }

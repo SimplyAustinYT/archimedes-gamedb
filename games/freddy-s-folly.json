@@ -6,9 +6,43 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the gun",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Fire",
+      "key": "0 next to the cursor keys (Keypad 0)"
+    },
+    {
+      "action": "Bring the gun out of its shelter",
+      "key": "Left"
+    },
+    {
+      "action": "Change the difficulty",
+      "key": "D"
+    },
+    {
+      "action": "Read how the game works",
+      "key": "L"
+    },
+    {
+      "action": "Leave the title",
+      "key": "Any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Keypad 0",
+    "righttrigger": "Keypad 0",
+    "x": "L",
+    "y": "D",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -54,7 +88,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "From the game's own instruction screens: the cursor keys move the gun, the 0 key beside them fires, Left brings the gun out of its shelter, D changes the difficulty and L explains the rules. Controller: the d-pad moves the gun, A or RT fires, X is L, Y is D, Start is Space (any key leaves the title).",
   "sources": [
     {
       "what": "MAME Archimedes software list (fredfolly)",
@@ -69,7 +103,7 @@
       "url": "https://github.com/videogame-archive/dat-catalog"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "fredfolly"

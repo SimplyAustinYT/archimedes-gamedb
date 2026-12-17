@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Answer the sound question at start-up",
+      "key": "Y or N"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -35,7 +40,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: it starts by asking whether you want sound (press Y or N); with its JFD start-up file switched off it stops there with \"Escape at line 130\" after other keys, so answer with Y or N first. Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Confusion",

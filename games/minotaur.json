@@ -67,7 +67,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Tested: with the No-Intro JFD it stops at \"File 'Banner' not found\" (and on a blank screen with its JFD start-up file, which patches the BASIC game by typing into it); doesn't run yet. Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
   "sources": [
     {
       "what": "MAME Archimedes software list (minotaur)",

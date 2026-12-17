@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't.",
   "sources": [
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
@@ -83,5 +83,8 @@
       "title": "Tactic"
     }
   },
-  "category": "game"
+  "category": "game",
+  "boot": {
+    "jfd_startup": true
+  }
 }

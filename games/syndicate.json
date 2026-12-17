@@ -8,10 +8,22 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Select agents and move them",
+      "mouse": "Select"
+    },
+    {
+      "action": "Fire weapons",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Game menus",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -81,7 +93,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Bullfrog's squad strategy game on CD, installed from its !SynInstal (from its read-me); played with the mouse. Controller: the left stick moves the pointer, A is Select, B is Adjust. Needs a Risc PC.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -96,7 +108,7 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "3+"
   },

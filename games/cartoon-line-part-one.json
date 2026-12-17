@@ -102,7 +102,7 @@
       }
     ]
   },
-  "notes": "Each event needs the right move at the right moment: walk, duck (down) or press Return (A or RT), for example hold Return to fire at the Indian with the tomahawk, or press it when a gunslinger's gun glints. The d-pad or left stick moves through the A3010's joystick port; B is the joystick's fire. Once every task on a level is done, a shaman appears: avoid him to go on. The copy check asks for something from the manual. The joystick side hasn't been checked yet.",
+  "notes": "Each event needs the right move at the right moment: walk, duck (down) or press Return (A or RT), for example hold Return to fire at the Indian with the tomahawk, or press it when a gunslinger's gun glints. The d-pad or left stick moves through the A3010's joystick port; B is the joystick's fire. Once every task on a level is done, a shaman appears: avoid him to go on. The copy check asks for something from the manual. The joystick side hasn't been checked yet. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't.",
   "sources": [
     {
       "what": "JASPP game page: Cartoon Line part one (1991) (Eterna): walkthrough of the key events",
@@ -132,5 +132,8 @@
   "aliases": [
     "Cartoon Line part one"
   ],
-  "machine": "a3010"
+  "machine": "a3010",
+  "boot": {
+    "jfd_startup": true
+  }
 }

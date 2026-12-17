@@ -3,12 +3,60 @@
   "title": "Swarm",
   "input": {
     "keyboard": true,
-    "mouse": false,
-    "joystick": []
+    "mouse": true,
+    "joystick": [
+      "acorn"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Fly the jet-packer",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Shoot (hold and let go for a spray)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Smart bomb",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Keyboard: left, right, up, down",
+      "key": "Z, X, @ (the ' key), ? (the / key)"
+    },
+    {
+      "action": "Keyboard: fire / bomb",
+      "key": "Return / Space"
+    },
+    {
+      "action": "Start a game with the keyboard",
+      "key": "Space"
+    },
+    {
+      "action": "Freeze",
+      "key": "Tab"
+    },
+    {
+      "action": "Abort the game / back to the desktop",
+      "key": "Escape / Ctrl+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Mouse Select",
+    "righttrigger": "Mouse Select",
+    "b": "Mouse Adjust",
+    "lefttrigger": "Mouse Adjust",
+    "x": "Return",
+    "y": "Tab",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +78,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "A Crystal Quest-style shooter played with the mouse (from its help file): the mouse flies, Select shoots (hold it for a spray) and Adjust drops a bomb; Z, X, @ and ? with Return and Space also work, Tab freezes. Controller: the left stick flies the ship like the mouse, A or RT shoots, B or LT bombs, Y freezes, Start starts. Escape aborts the game, so it isn't on a button. Needs 4MB.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Swarm (FR) 1.05a ()(Matthew Bloch).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Matthew Bloch",
   "category": "game"
 }
