@@ -6,7 +6,16 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Forward / back",
+      "key": "Up / Down"
+    },
+    {
+      "action": "Steer and aim (as the reviewer played it)",
+      "mouse": "mouse"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -29,7 +38,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
+  "notes": "Needs a Risc PC (StrongARM), which this emulator does not cover yet. From the Iconbar review of R-Comp's Descent: the reviewer played with the mouse in one hand and the keyboard in the other, the cursor keys moving forward and back; every key can be remapped (two per action). The other default keys aren't named, so the pad is still the standard one.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Descent",
@@ -42,9 +51,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Iconbar: Review - Descent",
+      "url": "https://www.iconbar.com/Review_-_Descent/news1038.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "launchbox": {
       "id": 80631,
