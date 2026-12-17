@@ -103,7 +103,7 @@
       }
     ]
   },
-  "notes": "Pinball, played with the mouse buttons (the game's default): LT/LB flip the left flippers, RT/RB the right, A (or d-pad down) launches the ball, B nudges the table. Start plays the selected table, X chooses another, Y sets the number of players, d-pad up pauses. Escape (quit the game) and F12 (desktop) are on no button. Tested: on the 2MB standard machine it stops with \"Application needs at least ...K to start up\", so it runs on the 4MB A5000. Tested on the A5000: it starts and asks for disc 2 (swap from the in-game disc menu). Tested on the A5000: it asks \"Please insert disc 2 and press Space\", so play needs the full set loaded.",
+  "notes": "Pinball, played with the mouse buttons (the game's default): LT/LB flip the left flippers, RT/RB the right, A (or d-pad down) launches the ball, B nudges the table. Start plays the selected table, X chooses another, Y sets the number of players, d-pad up pauses. Escape (quit the game) and F12 (desktop) are on no button. Needs the 4MB A5000 (on 2MB it stops with \"Application needs at least ...K to start up\"). Tested (December 2026) with both discs: it asks \"Please insert disc 2 and press Space\"; after swapping from the in-game disc menu, B (Space) loads the table, Start begins a game, A launches the ball and LT/RT work the flippers.",
   "sources": [
     {
       "what": "Silver Ball manual, from JASPP's full archive of the game (Material folder)",
@@ -122,7 +122,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80419,
