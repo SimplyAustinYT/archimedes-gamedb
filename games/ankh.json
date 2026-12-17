@@ -257,7 +257,7 @@
       }
     ]
   },
-  "notes": "A point-and-click adventure (from its help file): F1-F4 set how fast the conversations go. F12 quits straight away, so it isn't on a button. Controller: the left stick moves the pointer, A is Select, B is Adjust.",
+  "notes": "A point-and-click adventure (from its help file): F1-F4 set how fast the conversations go. F12 quits straight away, so it isn't on a button. Controller: the left stick moves the pointer, A is Select, B is Adjust. Tested: on the 2MB standard machine it stops with \"Application needs at least 1800K to start up\", so it runs on the 4MB A5000.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -293,5 +293,6 @@
   "aliases": [
     "Ankh"
   ],
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
