@@ -278,61 +278,10 @@
         "flags": [
           "good"
         ]
-      },
-      {
-        "name": "Simon The Sorcerer (1995)(Gamesware)).iso",
-        "format": "iso",
-        "size": 262471680,
-        "crc32": "a79cd492",
-        "sha1": "7d0b2117472738f0cc39de1429a7fc2079d70c19",
-        "source": "The Archimedes Archive",
-        "disc": 1,
-        "cdrom": true,
-        "lists": [],
-        "listed_as": {},
-        "flags": [
-          "unlisted"
-        ]
-      },
-      {
-        "name": "Simon the Sorcerer CD: Simon the Sorcerer (UK).bin",
-        "format": "bin",
-        "size": 301432320,
-        "crc32": "19908f17",
-        "sha1": "b4574e516425a4cb5652ee027e36886865714723",
-        "source": "Redump",
-        "cdrom": true,
-        "lists": [
-          "Redump"
-        ],
-        "listed_as": {
-          "Redump": "Simon the Sorcerer (UK)"
-        },
-        "flags": [
-          "good"
-        ]
-      },
-      {
-        "name": "Simon the Sorcerer (UK).cue",
-        "format": "cue",
-        "size": 112,
-        "crc32": "994b39f9",
-        "sha1": "586ebff5a730d39f06462bbb4645d61fd9a1e7ba",
-        "source": "Redump",
-        "cdrom": true,
-        "lists": [
-          "Redump"
-        ],
-        "listed_as": {
-          "Redump": "Simon the Sorcerer (UK)"
-        },
-        "flags": [
-          "good"
-        ]
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A clicks (pick a verb such as Walk to or Look at, then click on the scene), B or Start skips a scene. The keys for music, sound and text speed are listed but left off the pad. The manual in the archive is the PC one, so the keys may differ slightly on the Archimedes.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A clicks (pick a verb such as Walk to or Look at, then click on the scene), B or Start skips a scene. The keys for music, sound and text speed are listed but left off the pad. The manual in the archive is the PC one, so the keys may differ slightly on the Archimedes. The 1995 CD-ROM is the demo version (listed on its own: Simon the Sorcerer CD-ROM demo).",
   "sources": [
     {
       "what": "Simon the Sorcerer manual (Adventure Soft/Gamesware, 1994): Using the mouse and keyboard, Starting to play",

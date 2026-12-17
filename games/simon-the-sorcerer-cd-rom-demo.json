@@ -1,0 +1,129 @@
+{
+  "id": "simon-the-sorcerer-cd-rom-demo",
+  "title": "Simon the Sorcerer CD-ROM demo",
+  "category": "game-demo",
+  "tags": [
+    "demo",
+    "cd-rom",
+    "adventure"
+  ],
+  "year": 1995,
+  "publisher": "GamesWare",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Walk to / use the verb on what's under the pointer",
+      "mouse": "Select"
+    },
+    {
+      "action": "Skip a scene or a line of speech",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Music on/off",
+      "key": "M"
+    },
+    {
+      "action": "Sound effects on/off",
+      "key": "S"
+    },
+    {
+      "action": "Faster text",
+      "key": "F1"
+    },
+    {
+      "action": "Normal text speed",
+      "key": "F2"
+    },
+    {
+      "action": "Slower text",
+      "key": "F3"
+    }
+  ],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Mouse Adjust",
+    "leftshoulder": "none"
+  },
+  "boot": {
+    "run": "!STS_CDDem"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Simon The Sorcerer (1995)(Gamesware)).iso",
+        "format": "iso",
+        "size": 262471680,
+        "crc32": "a79cd492",
+        "sha1": "7d0b2117472738f0cc39de1429a7fc2079d70c19",
+        "source": "The Archimedes Archive",
+        "disc": 1,
+        "cdrom": true,
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      },
+      {
+        "name": "Simon the Sorcerer CD: Simon the Sorcerer (UK).bin",
+        "format": "bin",
+        "size": 301432320,
+        "crc32": "19908f17",
+        "sha1": "b4574e516425a4cb5652ee027e36886865714723",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Simon the Sorcerer (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      },
+      {
+        "name": "Simon the Sorcerer (UK).cue",
+        "format": "cue",
+        "size": 112,
+        "crc32": "994b39f9",
+        "sha1": "586ebff5a730d39f06462bbb4645d61fd9a1e7ba",
+        "source": "Redump",
+        "cdrom": true,
+        "lists": [
+          "Redump"
+        ],
+        "listed_as": {
+          "Redump": "Simon the Sorcerer (UK)"
+        },
+        "flags": [
+          "good"
+        ]
+      }
+    ]
+  },
+  "notes": "GamesWare's CD-ROM of Simon the Sorcerer: a fully working demo (all the full game's features, a selection of its puzzles), with speech. It starts by itself; the game sits on the icon bar and is clicked for you. The full game was unlocked with a disc GamesWare sent buyers of the CD, which isn't on the CD. Played with the mouse, as the full game: the left stick moves the pointer, A clicks, B or Start skips a scene.",
+  "sources": [
+    {
+      "what": "Played in Archimedes' Box: starts by itself from the CD on an A5000, and the pad's left stick and A walk Simon across the first scene"
+    },
+    {
+      "what": "The CD's own !ReadMe and !Help (demo version, how to start it)"
+    },
+    {
+      "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
+      "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "The Archimedes Archive's .iso of the same CD: its data track (checked to match the Redump dump)",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "tested"
+}
