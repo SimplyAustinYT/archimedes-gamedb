@@ -201,7 +201,7 @@ drag; after that the installed copy runs.
 `"install": "discs"` is for games split over several discs whose halves
 join up on the hard disc (the Alone in the Dark demo): the first time,
 Archimedes' Box copies every disc of the set into the game's hard disc
-folder itself, then runs the joined-up application from there.
+folder itself, then runs the joined-up application from there. An ArcFS or Spark archive on the disc is unpacked into that folder too, so a game packed in one (Zelanites) runs from the hard disc.
 
 **Fast loading:** an entry can suggest `"fast_load": "always"`, `"startup"`
 (only past RISC OS starting: for games with loading music or animations)
