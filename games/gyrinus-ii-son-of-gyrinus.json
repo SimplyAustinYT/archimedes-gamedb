@@ -219,7 +219,7 @@
       }
     ]
   },
-  "notes": "Z and X walk, Shift jumps and Return fires once you have a weapon; jump into ? blocks from below for bonuses. Escape quits the game, so it isn't on the pad. Controls from the game's own instructions; not played through yet. Tested: fire on the title asks for disk TWO; swap from the in-game disc menu (the library offers the 2-disc set first). Tested: the title, then it asks for disc two, so play needs the full set loaded. Tested again (December 2026) with both discs (Tom Cooper 1 of 2 and 2 of 2): after the swap, 'Insert disk TWO then press SPACE' doesn't respond to Space (pad or keyboard) and no disc read follows, so it doesn't get past disc 2 yet.",
+  "notes": "Z and X walk, Shift jumps and Return fires once you have a weapon; jump into ? blocks from below for bonuses. Escape quits the game, so it isn't on the pad. Controls from the game's own instructions. Space on the title starts; it then asks for disk TWO: change discs from the in-game menu (Guide button), then hold Space for a moment (the prompt checks it once a frame, so a very quick tap can be missed). The library offers the 2-disc set first. Tested (December 2026, Archimedes' Box 0.2.0-dev with the disc-swap fix): with both discs it loads level 1 from disc two and Z/X walk.",
   "sources": [
     {
       "what": "MAME Archimedes software list (gyrinus2)",
@@ -237,7 +237,7 @@
       "what": "Son of Gyrinus' instructions on disc 1 (version 3.5)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "gyrinus2",
