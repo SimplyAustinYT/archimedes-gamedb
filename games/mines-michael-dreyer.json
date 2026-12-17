@@ -4,14 +4,26 @@
   "year": 1995,
   "publisher": "Michael Dreyer",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open a square",
+      "mouse": "Select (left button)"
+    },
+    {
+      "action": "Mark / unmark a mine",
+      "mouse": "Adjust (right button) on a closed square"
+    },
+    {
+      "action": "Open the rest round a number whose mines are all marked",
+      "mouse": "Adjust on an open square"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +43,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Minesweeper (German !Help). Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +52,11 @@
     {
       "what": "Archimedes Archive game list: Mines (FR) 2.00 (1995)(Michael Dreyer).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Mines! (Michael Dreyer, 1995): the game's own !Help file (German)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

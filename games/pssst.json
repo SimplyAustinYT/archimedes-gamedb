@@ -6,9 +6,45 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X (also O / P or Q / W)"
+    },
+    {
+      "action": "Down / up",
+      "key": "' / / (also A / Q or E / R)"
+    },
+    {
+      "action": "Fire",
+      "key": "Return (also Space or T)"
+    },
+    {
+      "action": "Pause / resume",
+      "key": "F1 / F2"
+    },
+    {
+      "action": "Lose a life",
+      "key": "Escape"
+    },
+    {
+      "action": "Abandon game",
+      "key": "Ctrl+Escape"
+    },
+    {
+      "action": "TV / VGA-like resolution",
+      "key": "F7 / F8"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpdown": "'",
+    "dpup": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "start": "F1"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +66,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A remake of the Spectrum game: spray the bugs to protect the plant. Three key sets can be chosen (the RISC OS default is Z, X, ', /, Return). Escape and Ctrl+Escape aren't on the pad. Controls from the game's ReadMe.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Pssst (FR) 1.10 (2000)(Darren Salt).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Pssst 1.10 (Darren Salt, 2000): the game's ReadMe"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2000,
   "publisher": "Darren Salt",
   "category": "game"

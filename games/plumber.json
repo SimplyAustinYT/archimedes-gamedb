@@ -2,13 +2,18 @@
   "id": "plumber",
   "title": "Plumber",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start",
+      "mouse": "Click the mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +35,17 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. Its title screen says 'Click mouse to play'. Controls from the game's own screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Plumber ()(Andrew S J Innes).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Plumber (Andrew S J Innes): its title screen text"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Andrew S J Innes",
   "category": "game"
 }

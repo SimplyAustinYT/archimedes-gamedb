@@ -6,9 +6,37 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the piece left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Rotate",
+      "key": "Space"
+    },
+    {
+      "action": "Drop",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "P"
+    },
+    {
+      "action": "Change keys / options (start of game)",
+      "key": "D / O"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Space",
+    "dpup": "Space",
+    "b": "Ctrl",
+    "dpdown": "Ctrl",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +56,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A falling-block puzzle from Archimedes World. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Reaction (FR) 2.1 (1993)(Gareth Moore).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Reaction 2.1 (Gareth Moore, Archimedes World 1993): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Gareth Moore",
   "category": "game"

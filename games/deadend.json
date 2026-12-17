@@ -6,9 +6,18 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Up / down / left / right",
+      "key": "Q / A / O / P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Q",
+    "dpdown": "A",
+    "dpleft": "O",
+    "dpright": "P"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +39,17 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. Minerva's maze game; it needs Minerva's GamesLib. Keys from the program's own key handler.",
   "sources": [
     {
       "what": "Archimedes Archive game list: DeadEnd (1989)(Minerva Software).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "DeadEnd (Minerva Software) BASIC program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1989,
   "publisher": "Minerva Software",
   "category": "game"

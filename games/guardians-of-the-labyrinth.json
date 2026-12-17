@@ -6,9 +6,52 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play maze 1-6 (title)",
+      "key": "1-6"
+    },
+    {
+      "action": "Sound off / on",
+      "key": "S"
+    },
+    {
+      "action": "Load a saved game (title)",
+      "key": "L"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Map (press again to carry on)",
+      "key": "M"
+    },
+    {
+      "action": "Save the game",
+      "key": "Shift"
+    },
+    {
+      "action": "Quit the game",
+      "key": "Q"
+    },
+    {
+      "action": "Back to the title / desktop",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "x": "M",
+    "y": "S"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +87,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Soft Rock Software maze game: collect all the keys to open the exit. Q and Escape aren't on the pad. Controls from the game's !Help file and title scrolltext.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Guardians of the Labyrinth (FR) (1991)(Soft Rock Software)(31).zip",
@@ -53,9 +96,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Guardians of the Labyrinth !Help file and ScrollText (Soft Rock Software)",
+      "url": "http://www.softrock.co.uk/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1991,
   "publisher": "Soft Rock Software",
   "category": "game"

@@ -3,12 +3,30 @@
   "title": "Jet Set Willy - Darren Salt",
   "input": {
     "keyboard": true,
-    "mouse": false,
-    "joystick": []
+    "mouse": true,
+    "joystick": [
+      "a3010"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Jump",
+      "key": "Return"
+    },
+    {
+      "action": "Joystick (A3010, port 1 - the left one)",
+      "joystick": "Joystick"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +62,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Darren Salt's Jet Set Willy for RISC OS, with a room editor (used with the mouse). An A3010 joystick in port 1 can be used instead of the keys. Controls from the game's Help text.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Jet Set Willy (FR) 1.43b (1996)(Darren Salt).zip",
@@ -53,9 +71,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Jet Set Willy 1.43d (Darren Salt) !Help (UK Help.txt)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Darren Salt",
   "category": "game"

@@ -6,9 +6,26 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "\" / /"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +47,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Collect the treasure and kill the monsters by pushing barrels. Escape quits, so it isn't on the pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Castle of Terror (FR) (1992)(Mike Williams).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Castles of Terror (Mike Williams) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Mike Williams",
   "aliases": [

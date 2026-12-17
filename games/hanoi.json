@@ -8,10 +8,14 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move a tile: drag it to another stack",
+      "mouse": "Select (drag)"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +37,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Desktop Tower of Hanoi: drag a tile onto another stack (another tile, the black bar or the white background). Controls from the game's !Help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +46,11 @@
     {
       "what": "Archimedes Archive game list: Hanoi (FR) 1.03 (1993)(D Salt).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Hanoi 1.03 (D Salt) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

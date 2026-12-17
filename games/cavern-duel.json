@@ -3,12 +3,45 @@
   "title": "Cavern Duel",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1 (top): left / right / up / down / fire",
+      "key": "Z / X / F / C / G"
+    },
+    {
+      "action": "Player 2 (bottom)",
+      "key": "Keypad 1 / 2 / 6 / 3 / +"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S / Q"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "Delete / Copy"
+    },
+    {
+      "action": "Back to the main menu",
+      "key": "Tab"
+    },
+    {
+      "action": "Skip the intro, main menu",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "F",
+    "dpdown": "C",
+    "a": "G",
+    "righttrigger": "G",
+    "x": "Delete",
+    "y": "Copy"
   },
   "match": {
     "disc_apps": [],
@@ -58,7 +91,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A two-player cavern battle. Tab returns to the main menu and resets the game, so it isn't on the pad. The pad plays player 1. Controls from the game's Documents.!Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Cavern Duel (FR) - Demo 1.05 (1997)(Graeme Scott & Stephen Scott).zip",
@@ -67,9 +100,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Cavern Duel 1.22 Documents !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Graeme Scott & Stephen Scott",
   "category": "game"

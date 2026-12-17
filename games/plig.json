@@ -6,9 +6,40 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Move up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S"
+    },
+    {
+      "action": "Password (menu screens)",
+      "key": "P"
+    },
+    {
+      "action": "Give up",
+      "key": "Escape"
+    },
+    {
+      "action": "Quit",
+      "key": "Ctrl+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "y": "S",
+    "x": "P"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +75,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Collect all the goodies on each level within the time limit. Escape (give up / quit) isn't on the pad. Controls from the game's help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Plig (FR) 1.02 (1997)(Skullsoft).zip",
@@ -53,9 +84,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Plig 1.10 (Skullsoft, 1997): the game's help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Skullsoft",
   "category": "game"

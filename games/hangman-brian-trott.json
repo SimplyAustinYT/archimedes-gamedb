@@ -8,10 +8,18 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick a letter from the box",
+      "mouse": "Select"
+    },
+    {
+      "action": "Quit (resets the machine)",
+      "mouse": "Select on the quit box"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +39,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Hangman with easy and hard word lists: pick the letters with the mouse. Escape is disabled; the quit box resets the machine. Controls from the game's ReadMe.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +48,11 @@
     {
       "what": "Archimedes Archive game list: Hangman (FR) (1989)(Brian Trott).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Hangman (Brian Trott, 1989) ReadMe"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

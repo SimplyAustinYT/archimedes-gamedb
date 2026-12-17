@@ -4,14 +4,30 @@
   "year": 2020,
   "publisher": "Steve Fryatt",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the game",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Turn over a card",
+      "mouse": "Select"
+    },
+    {
+      "action": "New game",
+      "mouse": "Menu over the board, 'New game'"
+    },
+    {
+      "action": "Choices / statistics",
+      "mouse": "Icon-bar menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -47,7 +63,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Pelmanism against the computer in a desktop window. Controls from the game's help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -60,8 +76,11 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Pairs 0.37 (Steve Fryatt, 2020): the !Help/ReadMe file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

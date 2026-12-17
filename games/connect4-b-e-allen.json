@@ -5,10 +5,19 @@
   "publisher": "B E Allen & Les Hurst",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drop a counter in a column",
+      "key": "Number keys"
+    },
+    {
+      "action": "Resign",
+      "key": "R"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -31,7 +40,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. \"Press a number or 'R' to resign\". Controls from the program's own prompts.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +49,11 @@
     {
       "what": "Archimedes Archive game list: Connect4 (FR) (1988)(B E Allen & Les Hurst).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Connect4 (B E Allen & Les Hurst) BASIC program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }

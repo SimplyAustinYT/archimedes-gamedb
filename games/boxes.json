@@ -3,12 +3,21 @@
   "title": "Boxes",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Set up the game (grid size, players, names)",
+      "key": "Keyboard, Return for the defaults"
+    },
+    {
+      "action": "Draw a line between two dots",
+      "mouse": "Point and click Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +37,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Dots and boxes for two or more people (no computer player), in mode 12 outside the desktop. Controls from the game's ReadMe.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Boxes (FR) 0.01 (FR) (1992)(Steve Fryatt).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Boxes 0.01 ReadMe (Steve Fryatt, 1992), Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Steve Fryatt",
   "category": "game"

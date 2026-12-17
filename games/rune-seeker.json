@@ -6,9 +6,20 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Change keys",
+      "key": "K"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +55,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Collect the runes and coins on each level. The game shows 'Z - Left X - Right' and lets you set your own keys with K; the other keys aren't named, so only left and right are listed. Controls from the game's own screens (text in its program).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Rune Seeker (FR) 1.08 (2006)(Paul Vigay)(26bit version).zip",
@@ -53,9 +64,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Rune Seeker 1.08 (Paul Vigay, 2006): the key text in its !RunImage"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2006,
   "publisher": "Paul Vigay",
   "category": "game"

@@ -4,14 +4,26 @@
   "year": 2021,
   "publisher": "T Swanborough",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the game window",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Game-play details",
+      "mouse": "Click the i (information) icon"
+    },
+    {
+      "action": "Change values / enter a guess",
+      "mouse": "Click + / - and Enter"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +45,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop code-breaking game. Controls from the game's !Help file and window buttons.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +54,11 @@
     {
       "what": "Archimedes Archive game list: Decrypt (FR) 1.02 (2021)(T Swanborough).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Decrypt 1.02 (Terry Swanborough) !Help file and program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

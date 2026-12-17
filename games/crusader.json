@@ -6,9 +6,53 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right / up / down",
+      "key": "Z / X / ' / /"
+    },
+    {
+      "action": "Thrust left / right",
+      "key": "Left Alt / Right Alt"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Smart bomb",
+      "key": "Space"
+    },
+    {
+      "action": "Start / instructions",
+      "key": "Space / I"
+    },
+    {
+      "action": "Password / pause",
+      "key": "P"
+    },
+    {
+      "action": "Quit while playing",
+      "key": "Q + F12"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Space",
+    "leftshoulder": "Alt",
+    "rightshoulder": "Right Alt",
+    "start": "Space",
+    "x": "P"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +74,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Ace Crusader, a scrolling shoot-'em-up from Archimedes World. Escape and Q+F12 quit, so they aren't on the pad. Controls from the game's own control screens.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Crusader (FR) 1.1 (1993)(Steve O'Leary & Archimedes World).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Crusader 1.1 (Steve O'Leary) program's Flight Controls and Game Controls screens, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Steve O'Leary & Archimedes World",
   "category": "game"

@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menus: choose an item",
+      "key": "Cursor up / down"
+    },
+    {
+      "action": "Select a menu item",
+      "key": "Return or Space"
+    },
+    {
+      "action": "Move and push",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Pause",
+      "key": "Stop pressing the cursor keys"
+    },
+    {
+      "action": "Abandon the level (retry or quit)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +56,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. A Sokoban-style kids' puzzle game with 25 levels. Escape isn't on the pad. Controls from the game's help file.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Pushy",
@@ -42,9 +69,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Pushy (FishNet Software, 1995): the game's help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80101,

@@ -3,12 +3,25 @@
   "title": "Invader",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left",
+      "mouse": "Pointer over the red box"
+    },
+    {
+      "action": "Move right",
+      "mouse": "Pointer over the green box"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +43,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Desktop Invader: move by holding the pointer over the red (left) or green (right) box, and click Select to fire. Controls from the game's ReadMe.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invader (FR) 1.1 ()(Ian Wilson).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Invader 1.1 (Ian Wilson) ReadMe"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Ian Wilson",
   "category": "game"
 }

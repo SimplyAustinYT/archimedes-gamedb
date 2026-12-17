@@ -6,9 +6,47 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start (title screen)",
+      "key": "Space"
+    },
+    {
+      "action": "Move the road piece left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Rotate",
+      "key": "Space"
+    },
+    {
+      "action": "Plunge to the bottom",
+      "key": "/"
+    },
+    {
+      "action": "Pause / resume",
+      "key": "P / O"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S / Q"
+    },
+    {
+      "action": "Back to the title (in game) / quit (title)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Space",
+    "dpup": "Space",
+    "dpdown": "/",
+    "b": "/",
+    "start": "Space",
+    "x": "P",
+    "y": "O"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +68,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Build a road from the bottom-left start to the finish with falling road pieces. Escape isn't on the pad. Controls from the game's instructions.",
   "sources": [
     {
       "what": "Archimedes Archive game list: RoadHog (FR) (1992)(Michael Cook).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Roadhog (Michael Cook, 1992): the game's instructions file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Michael Cook",
   "category": "game"

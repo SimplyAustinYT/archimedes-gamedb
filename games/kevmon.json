@@ -3,12 +3,29 @@
   "title": "Kevmon",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the game window",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Show / repeat the sequence",
+      "mouse": "Start button"
+    },
+    {
+      "action": "Repeat the sequence",
+      "mouse": "Click the coloured buttons"
+    },
+    {
+      "action": "Normal (4) or Expert (8) buttons",
+      "mouse": "Radio buttons"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +47,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A Simon-style memory game: repeat the sequence of lights by clicking the coloured buttons. Controls from the game's help page.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Kevmon (FR) 1.02 (2012)(Kevin Wells).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Kevmon 1.02 (Kevin Wells) help page (index.html)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2012,
   "publisher": "Kevin Wells",
   "category": "game"

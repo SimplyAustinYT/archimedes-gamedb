@@ -8,10 +8,37 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Bowling: start the run-up / fielder throws",
+      "mouse": "Left button"
+    },
+    {
+      "action": "Batting: leg side / straight / off side",
+      "mouse": "Left / centre / right button"
+    },
+    {
+      "action": "Run (after a shot)",
+      "mouse": "A different button from the one that hit"
+    },
+    {
+      "action": "Move a fielder",
+      "mouse": "Point at him, then the centre button where he goes"
+    },
+    {
+      "action": "Graphic or text screens",
+      "key": "G / T"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "x": "Mouse Menu",
+    "b": "Mouse Adjust",
+    "lefttrigger": "Mouse Select",
+    "righttrigger": "Mouse Adjust",
+    "leftshoulder": "Mouse Menu"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +60,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Cricket against the computer. On the pad A is the left button, X the centre and B the right. Controls from the game's own instruction screens.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +69,11 @@
     {
       "what": "Archimedes Archive game list: Cricket Challenge (FR) 2.5 (1995)(D Carter).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Cricket Challenge 2.5 (D Carter) instruction screens in the program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

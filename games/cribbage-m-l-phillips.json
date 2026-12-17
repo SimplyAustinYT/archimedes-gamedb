@@ -4,14 +4,26 @@
   "year": 1991,
   "publisher": "M L Phillips",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play a card",
+      "mouse": "Select on it"
+    },
+    {
+      "action": "Turn a card over without playing it",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Options",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +43,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. All card selections are made with the mouse; if a card only turns over, keep clicking. Controls from the game's Help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +52,11 @@
     {
       "what": "Archimedes Archive game list: Cribbage (FR) 3.0 (1991)(M L Phillips).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Cribbage 3.0 (M L Phillips) Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

@@ -3,12 +3,39 @@
   "title": "Brix2",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Release the catch",
+      "key": "Return"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "P / O"
+    },
+    {
+      "action": "Music / bleeps on or off",
+      "key": "F1 / F2"
+    },
+    {
+      "action": "Control screen: start / easy / normal / hard / password / quit",
+      "key": "S / E / N / H / P / Q (or click)"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "start": "S",
+    "x": "P",
+    "y": "O"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +57,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc. Mike Williams' breakout game (needs MemAlloc). Controls from the game's own Help program.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Brix2 (FR) ()(Mike Williams)(Requires MemAlloc).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Brix 2.0 (Mike Williams) Help program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Mike Williams",
   "category": "game"
 }

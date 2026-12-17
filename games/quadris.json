@@ -6,7 +6,20 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start a game",
+      "mouse": "Click the icon-bar icon"
+    },
+    {
+      "action": "Left / right / turn / drop",
+      "key": "Keys set in the Options window"
+    },
+    {
+      "action": "Give up",
+      "key": "Escape"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +43,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A Tetris game whose keys are all user-defined in its Options window, so there's no fixed layout. Controls from the game's help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Quadris (FR) 1.1 (1996)(Graham Hick).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Quadris 1.1 (Graham Hick, 1996): the game's help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Graham Hick",
   "category": "game"

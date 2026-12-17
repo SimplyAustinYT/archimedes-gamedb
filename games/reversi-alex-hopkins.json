@@ -4,14 +4,30 @@
   "year": 1989,
   "publisher": "Alex Hopkins",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the board",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Place a counter",
+      "mouse": "Click a square"
+    },
+    {
+      "action": "Options (colour, players)",
+      "mouse": "Menu over the board"
+    },
+    {
+      "action": "Make the computer move",
+      "mouse": "Click the COMPUTER button"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -44,7 +60,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Reversi in a desktop window against the Archimedes or another player. Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -57,8 +73,11 @@
     {
       "what": "Archimedes Archive game list: Reversi (FR) 1.20 (1989)(Alex Hopkins).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Reversi (Alex Hopkins, 1989): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

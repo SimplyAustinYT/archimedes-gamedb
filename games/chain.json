@@ -2,13 +2,18 @@
   "id": "chain",
   "title": "Chain",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Place a piece and use the panel's icons",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +49,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Chain Reaction for 2 to 4 players (any can be the computer, set on the player control panel). All control is via the mouse. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Chain (FR) 0.01 ()(Steve Bosman).zip",
@@ -53,9 +58,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Chain (Steve Bosman) !help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Steve Bosman",
   "category": "game"
 }

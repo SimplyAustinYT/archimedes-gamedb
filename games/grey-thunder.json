@@ -3,12 +3,33 @@
   "title": "Grey Thunder",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "\" / ?"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Open the player status window (start)",
+      "mouse": "Select on the icon-bar icon"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpdown": "/",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +51,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A side-scrolling shooter that plays in its own icon-bar window. Click Select on the icon-bar icon to start; closing the status window halts the game (there's no pause). The up key is the \" key, left off the d-pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Grey Thnder (FR) 1.03 (1994)(Colin McEwan).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Grey Thunder 1.03 (Colin McEwan) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1994,
   "publisher": "Colin McEwan",
   "aliases": [

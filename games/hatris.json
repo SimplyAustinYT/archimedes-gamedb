@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left / right",
+      "key": "Cursor left / right"
+    },
+    {
+      "action": "Drop",
+      "key": "Cursor down"
+    },
+    {
+      "action": "Swap the dropping hats",
+      "key": "Space"
+    },
+    {
+      "action": "Use a fireball",
+      "key": "F"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpdown": "Down",
+    "a": "Space",
+    "b": "F",
+    "start": "P"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +71,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Hatris: stack hats of the same kind to clear them. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Hatris (FR) 0.01 ()(Joeri De Winter).zip",
@@ -53,9 +80,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Hatris 0.30 (Joeri De Winter) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Joeri De Winter",
   "category": "game"
 }

@@ -2,13 +2,26 @@
   "id": "cluster",
   "title": "Cluster",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Make a move",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "New game (after the end)",
+      "mouse": "Click the icon-bar icon or the game window"
+    },
+    {
+      "action": "Board size",
+      "mouse": "Menu > New game"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +43,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A desktop territory game against the computer. Use the mouse to indicate your move. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Cluster (FR) 2.00 (1993)(Mike Williams & D Salt).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Cluster 2.00 (Mike Williams & D Salt) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Mike Williams & D Salt",
   "category": "game"

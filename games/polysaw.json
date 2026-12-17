@@ -4,14 +4,38 @@
   "year": 1992,
   "publisher": "Graham Jones",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the main window",
+      "mouse": "Click the icon-bar icon"
+    },
+    {
+      "action": "Start a game",
+      "mouse": "Drag a board file into the window"
+    },
+    {
+      "action": "Move a Polymo",
+      "mouse": "Pick it up with Select near its centre"
+    },
+    {
+      "action": "Rotate a Polymo",
+      "mouse": "Pick it up with Select near an end or corner"
+    },
+    {
+      "action": "Flip a Polymo",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Save / editor tools",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +57,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A jigsaw-style puzzle: fit the grey Polymos into the board. Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +66,11 @@
     {
       "what": "Archimedes Archive game list: PolySaw (FR) 1.10 (1992)(Graham Jones).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "PolySaw 1.10 (Graham Jones, 1992): the game's !Help.HelpText"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

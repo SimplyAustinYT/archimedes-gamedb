@@ -6,9 +6,37 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Start / continue",
+      "key": "Space"
+    },
+    {
+      "action": "Begin a round",
+      "key": "Return"
+    },
+    {
+      "action": "Quit to the desktop",
+      "key": "Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "start": "Space",
+    "b": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +58,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Paul Vigay's 1983 BBC game, converted in 1993: a series of mini-challenges crossing the park from the bottom right to the top left. Q quits to the desktop, so it isn't on the pad. Controls from the game's own screens (text in its program).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Nightmare Park (FR) (1995)(Paul Vigay).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Nightmare Park (Paul Vigay): the key lists and prompts in its !RunImage"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "Paul Vigay",
   "category": "game"

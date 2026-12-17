@@ -8,10 +8,30 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start the game",
+      "mouse": "Select or Adjust on the icon-bar icon"
+    },
+    {
+      "action": "Place an atom on your hex",
+      "mouse": "Select"
+    },
+    {
+      "action": "Remove one of your atoms (ends your turn)",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Players (2-4), New game",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Back to the desktop, game kept",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -37,7 +57,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A chain-reaction strategy game for 2-4 players on a hex board. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -46,9 +66,12 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Hex Atoms (BitBox, 1992) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "hexatoms"

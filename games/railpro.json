@@ -7,10 +7,22 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Train / signal / point information, switch a point",
+      "mouse": "Select"
+    },
+    {
+      "action": "Reverse a stopped train / set a signal to orange",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Keyboard options list",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -101,7 +113,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A railway signalling game played with the mouse (Menu shows the keyboard options in the text field). Controls from the game's instructions.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -118,8 +130,11 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RailPro 1.4: the game's instructions file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

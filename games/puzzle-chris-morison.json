@@ -4,14 +4,30 @@
   "year": 1994,
   "publisher": "Chris Morison",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the puzzle window",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Picture viewer",
+      "mouse": "Adjust on the icon-bar icon"
+    },
+    {
+      "action": "Menu (Shuffle, Timer, Pictures, Width...)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Slide a block",
+      "mouse": "Click it"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +47,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A sliding picture puzzle in a desktop window, with a choice of pictures and sizes. Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +56,11 @@
     {
       "what": "Archimedes Archive game list: Puzzle (FR) 3.18 (1994)(Chris Morison).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Puzzle 3.18 (Chris Morison, 1994): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

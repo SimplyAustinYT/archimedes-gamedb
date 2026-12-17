@@ -3,12 +3,29 @@
   "title": "Daleks",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Sonic screwdriver (kill daleks next to you, once a level)",
+      "key": "S"
+    },
+    {
+      "action": "Teleport",
+      "key": "T"
+    },
+    {
+      "action": "Last stand",
+      "key": "L"
+    },
+    {
+      "action": "New game and options",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +61,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Turn-based Daleks in a desktop window: each turn move to an adjacent cell or stay still, teleport, use the sonic screwdriver or make a last stand. Controls from the game's !Help and ST_Daleks files (they don't name the movement keys).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Daleks (FR) 3.30 (1992)(Cy Booker).zip",
@@ -53,9 +70,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Daleks 3.40 (Cy Booker) !Help and ST_Daleks files, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Cy Booker",
   "category": "game"

@@ -6,9 +6,27 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "\" or ' / ? or /"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +48,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Collect the cakes while Mr Bakewell's men chase you. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Cakedash (FR) 4.00b (1997)(Jaded Software).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Cake Dash 4.00b (Jaded Software) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Jaded Software",
   "category": "game"

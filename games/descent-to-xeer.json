@@ -2,13 +2,27 @@
   "id": "descent-to-xeer",
   "title": "Descent to Xeer",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drop a bomb",
+      "mouse": "Left button"
+    },
+    {
+      "action": "Fire a rocket",
+      "mouse": "Right button"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "lefttrigger": "Mouse Select",
+    "righttrigger": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +44,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Bomb your way down to the planet Xeer; fuel is shown by the red line on the left. Controls from the game's own instruction screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Descent to Xeer (FR) (1988)(D J Holden).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Descent to Xeer (D J Holden, 1988) instruction screen in the program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1988,
   "publisher": "D J Holden",
   "category": "game"

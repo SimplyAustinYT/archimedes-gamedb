@@ -3,10 +3,27 @@
   "title": "Descent 2",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "List of keyboard commands (in game)",
+      "key": "F1"
+    },
+    {
+      "action": "Game options (in game)",
+      "key": "F2"
+    },
+    {
+      "action": "Choose the input device (Controls menu)",
+      "key": "Space"
+    },
+    {
+      "action": "Customise keys and buttons",
+      "key": "Options > Controls > Customize"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +47,17 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. The RISC OS port of Descent II: keyboard, mouse or joystick, all set in the Controls menu and stored in the pilot file. Controls from the manual on the disc (Docs.Manual).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Descent 2 (1998) (RCI).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Descent 2 (RCI, 1998) Docs/Manual.txt, Archimedes Archive copy of the game"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1998,
   "publisher": "RCI",
   "category": "game"

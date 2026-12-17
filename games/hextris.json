@@ -3,12 +3,48 @@
   "title": "Hextris",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Rotate anticlockwise / clockwise",
+      "key": "' / /"
+    },
+    {
+      "action": "Drop",
+      "key": "Space"
+    },
+    {
+      "action": "Help on / off",
+      "key": "H"
+    },
+    {
+      "action": "Pause (click in the window to carry on)",
+      "key": "P"
+    },
+    {
+      "action": "Mouse control: move / rotate / drop",
+      "mouse": "Mouse; Select / Adjust / Menu"
+    },
+    {
+      "action": "Open the window, start",
+      "mouse": "Select on the icon-bar icon, then in the window"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "start": "P",
+    "y": "H"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +66,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Hexagonal Tetris in a desktop window, with keyboard or mouse control (Options > Control). These are the default keys; they can be changed in Options > Control > Keys. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Hextris (FR) 0.20 (1992)(Mads Meisner-Jensen).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Hextris 0.20 (Mads Meisner-Jensen) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1992,
   "publisher": "Mads Meisner-Jensen",
   "category": "game"

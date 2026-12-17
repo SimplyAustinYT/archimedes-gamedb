@@ -5,10 +5,23 @@
   "publisher": "Dee-Kay Systems & EP",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Take control: status report or move a locomotive",
+      "key": "Space, then the locomotive number"
+    },
+    {
+      "action": "Back to the simulation without a move",
+      "key": "Return"
+    },
+    {
+      "action": "Move",
+      "key": "Type the two-letter code of the new location"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -33,7 +46,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A rail traffic control simulation of Penzance: press Space, enter the locomotive or HST number, then the two-letter code of where it should go. Needs WindOpen and GraphTask. Controls from the game's help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +55,11 @@
     {
       "what": "Archimedes Archive game list: Penzance Traffic Control (FR) (2005)(Dee-Kay Systems & EP)(Requires WindOpen)(Requires GraphTask).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Penzance Traffic Control: the help file in the application"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

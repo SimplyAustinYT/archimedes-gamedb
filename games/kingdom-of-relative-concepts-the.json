@@ -6,7 +6,24 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command, then send it",
+      "key": "Return"
+    },
+    {
+      "action": "Frequent commands",
+      "key": "Function keys (shown along the bottom of the screen)"
+    },
+    {
+      "action": "Talk to a character",
+      "key": "SAY \"...\" (TO name)"
+    },
+    {
+      "action": "List the commands",
+      "key": "HELP"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -28,13 +45,16 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. KORC text/graphics adventures (several parts; start with KORC1). Commands are typed and several can be strung together. Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the disc's Instructions file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Kingdom of Relative Concepts, The.zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The Kingdom of Relative Concepts: Read Me Instructns file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

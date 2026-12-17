@@ -6,9 +6,32 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Jump",
+      "key": "Return"
+    },
+    {
+      "action": "Fire carrots",
+      "key": "Space"
+    },
+    {
+      "action": "Options (title page)",
+      "key": "O, then 1 / 2 / 3"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "dpup": "Return",
+    "b": "Space",
+    "righttrigger": "Space"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +67,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs both discs (levels are on disc 2). Controls from the game's help text.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bunny Race (FR) 1.01 (1997)(Phillip Mellor)(Requires Disc 2).zip",
@@ -53,9 +76,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Bunny Race 1.01 (Philip Mellor) !Help helptext, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Phillip Mellor",
   "category": "game"

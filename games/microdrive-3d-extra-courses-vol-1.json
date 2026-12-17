@@ -2,26 +2,38 @@
   "id": "microdrive-3d-extra-courses-vol-1",
   "title": "MicroDrive 3D Extra Courses Vol 1",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Use the courses",
+      "key": "Put the disc in drive 0 at MicroDrive's course screen and press Space"
+    },
+    {
+      "action": "Select a course / overview",
+      "mouse": "Select / Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. A course disc for MicroDrive 3D, not a game on its own: MicroDrive's course screen says to load a course disc in drive 0 and press Space. Controls from MicroDrive's own screens (its GOLF program).",
   "sources": [
     {
       "what": "LaunchBox Games Database: MicroDrive 3D Extra Courses Vol 1",
       "url": "https://gamesdb.launchbox-app.com/games/details/80113-microdrive-3d-extra-courses-vol-1"
+    },
+    {
+      "what": "MicroDrive (CIS, 1990): the course-disc prompt in its GOLF program"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80113,

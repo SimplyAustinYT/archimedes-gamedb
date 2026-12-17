@@ -4,14 +4,22 @@
   "year": 1990,
   "publisher": "P B Fairbrother",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose a card",
+      "mouse": "Point at it and press a mouse button"
+    },
+    {
+      "action": "New game",
+      "mouse": "Click the mouse"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +39,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Five-card cribbage, in Play or Play & Learn mode. Controls from the program's own prompts.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +48,11 @@
     {
       "what": "Archimedes Archive game list: Cribbage (FR) (1990)(P B Fairbrother).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Cribbage (P B Fairbrother) BASIC program and !Help, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }

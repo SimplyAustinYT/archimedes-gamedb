@@ -4,14 +4,26 @@
   "year": 1990,
   "publisher": "D A Pedder",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the knight to a square",
+      "mouse": "Click the square"
+    },
+    {
+      "action": "Play again",
+      "mouse": "Select (left button)"
+    },
+    {
+      "action": "Leave",
+      "mouse": "Any other button at the end"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +45,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A knight's tour puzzle on a chessboard, played with the mouse. Controls from the game's own screen text and program.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +54,11 @@
     {
       "what": "Archimedes Archive game list: OneKnight (1990)(D A Pedder).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "OneKnight (D A Pedder, 1990): its GAME program"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

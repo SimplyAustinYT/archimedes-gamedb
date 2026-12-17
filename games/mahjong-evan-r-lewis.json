@@ -8,10 +8,26 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play",
+      "mouse": "Select"
+    },
+    {
+      "action": "Information pages",
+      "key": "I and N together"
+    },
+    {
+      "action": "End after this hand",
+      "key": "E and N together"
+    },
+    {
+      "action": "Let the computer play your hand / take it back",
+      "key": "A and U / H and U together"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +49,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Four-player Mah-Jong against computer players, played almost entirely with Select. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +58,11 @@
     {
       "what": "Archimedes Archive game list: MahJong (FR) (1998)(Evan R Lewis).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MahJong (Evan R Lewis, 1998) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

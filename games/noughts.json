@@ -8,10 +8,34 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the game",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Place your symbol",
+      "mouse": "Select on a square"
+    },
+    {
+      "action": "Place your symbol (keyboard; click the window first)",
+      "key": "Keypad 1-9"
+    },
+    {
+      "action": "New game after a win or draw",
+      "key": "Select on the window, Return or Escape"
+    },
+    {
+      "action": "Choices (players, computer opponents)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Manual",
+      "key": "F1"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +57,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Noughts and crosses in the desktop against people or computer players. Controls from the game's ReadMe.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +66,11 @@
     {
       "what": "Archimedes Archive game list: Noughts (FR) 1.67 (2003)(Christopher Bazley).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Noughts 1.67 (Chris Bazley, 2003): Resources.UK.ReadMe"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

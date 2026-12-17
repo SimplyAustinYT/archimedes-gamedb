@@ -2,13 +2,34 @@
   "id": "automine",
   "title": "Automine",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Clear a square",
+      "mouse": "Select"
+    },
+    {
+      "action": "Flag / mark / unflag",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Clear the square and its unflagged neighbours",
+      "mouse": "Select + Adjust"
+    },
+    {
+      "action": "New game / new game with the automatic player",
+      "mouse": "Select / Adjust on the mine in the display"
+    },
+    {
+      "action": "Bring the window to the front",
+      "mouse": "Select on the icon-bar icon"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +49,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A desktop minesweeper with an automatic player. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Automine (FR) 1.61 ()(Musus Umbra).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Automine 1.61 (Musus Umbra) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Musus Umbra",
   "category": "game"
 }

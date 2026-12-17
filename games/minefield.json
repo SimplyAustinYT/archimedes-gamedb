@@ -3,14 +3,26 @@
   "title": "MineField",
   "year": 1993,
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start from the title",
+      "mouse": "Click the mouse"
+    },
+    {
+      "action": "Dig with the spade / place a flag (pick Flag bottom right first)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Remove a flag",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -32,7 +44,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Find the bombs in a 5x6 field: dig with the spade and use the range panel to work out where the bombs are, then flag them. Controls from the game's !Help and its title screen (\"Click mouse to start\").",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -41,8 +53,11 @@
     {
       "what": "Archimedes Archive game list: MineField (FR) (1993)().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MineField (Matthew Lucas, 1993): the game's own !Help file and title screen"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

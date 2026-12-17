@@ -8,10 +8,34 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the game window",
+      "mouse": "Click the icon-bar icon"
+    },
+    {
+      "action": "Full-screen mode",
+      "mouse": "Menu on the icon or window, 'Full screen'"
+    },
+    {
+      "action": "Back to the desktop from full screen",
+      "key": "F12"
+    },
+    {
+      "action": "Pick a slot and enter a name",
+      "key": "Click, type, then Enter"
+    },
+    {
+      "action": "Change the team offered",
+      "mouse": "Click the arrows beside the panel"
+    },
+    {
+      "action": "Save a game",
+      "mouse": "Icon-bar menu, Save"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -90,7 +114,7 @@
       }
     ]
   },
-  "notes": "Football management from Gremlin, played by pointing and clicking through menus and tables. On the pad the left stick moves the pointer, A is Select, B is Adjust, X is Menu.",
+  "notes": "Football management from Gremlin, played by pointing and clicking through menus and tables. On the pad the left stick moves the pointer, A is Select, B is Adjust, X is Menu. Gremlin's football management game, played with the mouse in a window or full screen. Controls from the game's manual (HTML in the application).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -119,6 +143,9 @@
     {
       "what": "Wikipedia: Premier Manager, Acorn Archimedes release 1994",
       "url": "https://en.wikipedia.org/wiki/Premier_Manager_(video_game)"
+    },
+    {
+      "what": "Premier Manager (Gremlin): the manual included with the game"
     }
   ],
   "status": "from-reference",

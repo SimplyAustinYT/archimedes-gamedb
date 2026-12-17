@@ -8,10 +8,30 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Take / drop a card or a row of cards",
+      "mouse": "Select (left button)"
+    },
+    {
+      "action": "Change the card on the stock",
+      "mouse": "Menu (middle button)"
+    },
+    {
+      "action": "Put a card on its stack",
+      "mouse": "Adjust (right button)"
+    },
+    {
+      "action": "Computer plays",
+      "key": "Escape"
+    },
+    {
+      "action": "Abort the game",
+      "key": "Tab"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +53,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Patience played with the three mouse buttons. Escape makes the computer play and Tab aborts. Controls from the game's own instruction screen.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +62,11 @@
     {
       "what": "Archimedes Archive game list: Patience (FR) (1988)(J M Faber).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Patience (J M Faber, 1988): the instruction screen in its program"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

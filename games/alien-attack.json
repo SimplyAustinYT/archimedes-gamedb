@@ -6,9 +6,22 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "A / S"
+    },
+    {
+      "action": "Fire, and start",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "A",
+    "dpright": "S",
+    "a": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -34,7 +47,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. An Archimedes World cover-disc shoot-'em-up. Controls from the game's own title screen.",
   "sources": [
     {
       "what": "MAME Archimedes software list (alienatt)",
@@ -43,9 +56,12 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Alien Attack (Archimedes World) program's keyboard controls screen, The Archimedes Archive disc image"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "alienatt"

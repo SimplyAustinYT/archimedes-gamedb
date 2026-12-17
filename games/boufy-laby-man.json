@@ -6,9 +6,32 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Boufy: start / appear after a teleport",
+      "key": "Space"
+    },
+    {
+      "action": "Boufy: steer the snake",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Laby Man: move through the maze",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Laby Man: show the map (costs moves)",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Space",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +51,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Two small games on one disc: Boufy, a snake game ported from the MSX, and Laby Man, a maze game. Controls from the games' !Help files.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Boufy & Laby Man (FR) ()(André Timmermans).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Boufy and Laby_Man !Help files (André Timmermans), Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "André Timmermans",
   "category": "game"
 }

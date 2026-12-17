@@ -6,7 +6,28 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command, then send it",
+      "key": "Return"
+    },
+    {
+      "action": "Examine / Look / Inventory",
+      "key": "X / L / I"
+    },
+    {
+      "action": "Go south",
+      "key": "S"
+    },
+    {
+      "action": "Examine",
+      "key": "F8"
+    },
+    {
+      "action": "Music on / off",
+      "key": "SOUND"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +51,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A Red Dwarf text adventure with 155 rooms; one-letter abbreviations and function keys for common commands, SAVE and LOAD games. Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Kryten98 (FR) 2.1 (1998)(Andew Titman).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Kryten98 2.1 (Andrew Titman) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1998,
   "publisher": "Andew Titman",
   "category": "game"

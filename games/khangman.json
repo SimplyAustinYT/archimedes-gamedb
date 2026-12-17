@@ -8,10 +8,26 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the game window",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "New game",
+      "mouse": "New Game button"
+    },
+    {
+      "action": "Guess a letter",
+      "mouse": "Click a letter"
+    },
+    {
+      "action": "Change the word list",
+      "mouse": "Menu button"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +49,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Hangman with selectable and home-made word lists: click the letters. Controls from the game's help page.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +58,11 @@
     {
       "what": "Archimedes Archive game list: kHangman (FR) 1.01 (2021)(Kevin Wells).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "kHangman 1.01 (Kevin Wells) help page (index.html)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

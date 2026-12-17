@@ -2,26 +2,46 @@
   "id": "microdrive-3d-world-edition",
   "title": "MicroDrive 3D World Edition",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Select a course",
+      "mouse": "Select (left button)"
+    },
+    {
+      "action": "Course overview",
+      "mouse": "Adjust (right button)"
+    },
+    {
+      "action": "Load a new course disc (in drive 0)",
+      "key": "Space"
+    },
+    {
+      "action": "Aim and take the shot",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. The World Edition of MicroDrive 3D golf, played with the mouse; its course screen gives the same instructions as the original (left button selects a course, right button shows an overview, Space after putting a course disc in drive 0). Controls from the game's own screens (its GOLF program).",
   "sources": [
     {
       "what": "LaunchBox Games Database: MicroDrive 3D World Edition",
       "url": "https://gamesdb.launchbox-app.com/games/details/80114-microdrive-3d-world-edition"
+    },
+    {
+      "what": "MicroDrive World Edition (No-Intro disc 1): the text its GOLF program puts on screen"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80114,

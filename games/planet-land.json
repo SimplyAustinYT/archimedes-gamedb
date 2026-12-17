@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Thrust up / left / right",
+      "key": "Keys you choose at the start"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +35,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A lander game: the program asks you to press your own keys for thrusting up, left and right before play, so there's no fixed layout. Leave the disc in the drive. Controls from the game's own set-up screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Planet Land (FR) (1990)(Stuart Tyrrell).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "PlanetLand (Stuart Tyrrell, 1990): the set-up screen in its program"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "Stuart Tyrrell",
   "category": "game"

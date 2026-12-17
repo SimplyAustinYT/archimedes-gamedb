@@ -6,9 +6,26 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Special weapon",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "b": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +47,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. An unfinished Space Invaders variant (Popcorn library demo). Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Hive (FR) 0.01 ()(Matthew Bloch).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Hive 0.01 (Matthew Bloch) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Matthew Bloch",
   "category": "game"
 }

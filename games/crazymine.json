@@ -2,13 +2,26 @@
   "id": "crazymine",
   "title": "CrazyMine",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Clear a cell",
+      "mouse": "Select"
+    },
+    {
+      "action": "Query / unquery a cell",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Leave the program",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +43,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A 3D minesweeper. Its help says flags are set and cleared with a mouse button too (it names Select again). Escape exits at any time. Controls from the game's !Help file and screens.",
   "sources": [
     {
       "what": "Archimedes Archive game list: CrazyMine (FR) 0.01 (1994)().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "CrazyMine 0.01 !Help file and program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1994,
   "category": "game"
 }

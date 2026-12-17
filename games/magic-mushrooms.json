@@ -6,9 +6,40 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Jump",
+      "key": "Return"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "P"
+    },
+    {
+      "action": "Music on / off",
+      "key": "M"
+    },
+    {
+      "action": "Sound effects on / off",
+      "key": "S"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "start": "P",
+    "x": "M",
+    "y": "S"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +61,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the TimPlayer module.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the TimPlayer module. Martin Bazley's platform game (needs TimPlayer for music). Escape quits, so it isn't on the pad. The level designer uses the mouse. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Magic Mushrooms (FR) ()(Martin Bazley)(Requires TimPlayer).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Magic Mushrooms (Martin Bazley) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Martin Bazley",
   "category": "game"
 }

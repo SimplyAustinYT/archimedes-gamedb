@@ -6,9 +6,21 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +42,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A small machine-code Space Invaders. Controls from its BASIC source, which defines the keys as \"Z X RETURN\" for left, right and fire.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invaders (FR) ()(R R Chasmer).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Invaders (R R Chasmer): its source program"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "R R Chasmer",
   "category": "game"
 }

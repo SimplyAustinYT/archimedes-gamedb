@@ -6,9 +6,23 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Thrust",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "dpup": "Return",
+    "righttrigger": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +44,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc. Fly a spacecraft around Chicago and its caverns, refuelling on the 23 landing pads. Needs the MemAlloc module. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Navigator (FR) ()(Mike Williams)(Requires MemAlloc).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Navigator (Mike Williams): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Mike Williams",
   "category": "game"
 }

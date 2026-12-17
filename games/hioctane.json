@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Autodriver on / off for each player",
+      "key": "1, 2, Q, W"
+    },
+    {
+      "action": "Turn left / right (players 1 and 2)",
+      "key": "A / S, H / J"
+    },
+    {
+      "action": "Faster / slower (players 1 and 2)",
+      "key": "D / C, K / M"
+    },
+    {
+      "action": "Map (one player), moved with the cursor keys",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "A",
+    "dpright": "S",
+    "dpup": "D",
+    "dpdown": "C",
+    "a": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +52,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A top-down racing demo for several players. The help lists the keys player by player in pairs. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: HiOctane (FR) (1994)(Frank Isidor).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "HiOctane (Frank Isidor, 1994) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1994,
   "publisher": "Frank Isidor",
   "category": "game"

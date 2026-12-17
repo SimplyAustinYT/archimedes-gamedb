@@ -3,12 +3,25 @@
   "title": "LineOf5",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start first",
+      "mouse": "Select"
+    },
+    {
+      "action": "Let the computer go first",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Place your mark",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,13 +43,16 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Noughts-and-crosses on a 32x32 board: the first to make a line of five wins. Controls from the game's ReadMe.",
   "sources": [
     {
       "what": "Archimedes Archive game list: LineOf5 (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "LineOf5 !ReadMe text"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Menu: move / choose",
+      "key": "Up / Down and Return"
+    },
+    {
+      "action": "Redefine keys",
+      "key": "Define keys on the menu"
+    },
+    {
+      "action": "Back to the desktop (menu)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +55,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Rock Hard Fluffy Thing: a maze game with passwords and a level editor. Default keys can be redefined from the menu. Escape (desktop) isn't on the pad. Controls from the game's !HELP! file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: RHFT (FR) 1.00 (1996)(Mike Goarly).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Rock Hard Fluffy Thing (Mike Goatly, 1996): Docs.!HELP!"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Mike Goarly",
   "category": "game"

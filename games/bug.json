@@ -4,11 +4,54 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": []
+    "joystick": [
+      "a3010"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right / up / down",
+      "key": "Z / X / ' / /"
+    },
+    {
+      "action": "Shoot",
+      "key": "Return"
+    },
+    {
+      "action": "Pause / resume",
+      "key": "P / O"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    },
+    {
+      "action": "Title: start",
+      "key": "Space"
+    },
+    {
+      "action": "Title: redefine keys / joystick / keyboard",
+      "key": "R / J / K"
+    },
+    {
+      "action": "Music on / off, effects on / off",
+      "key": "D / W, S / Q"
+    },
+    {
+      "action": "Back to the desktop",
+      "key": "Ctrl+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "start": "Space",
+    "x": "P",
+    "y": "O"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +73,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. It can also use the A3010's left joystick port (J on the title page selects it). Escape and Ctrl+Escape are left off the pad. Default keys from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bug (FR) ()(The Manic Hacker).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Bug (The Manic Hacker) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "The Manic Hacker",
   "category": "game"
 }

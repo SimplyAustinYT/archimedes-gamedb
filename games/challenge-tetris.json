@@ -4,11 +4,38 @@
   "input": {
     "keyboard": true,
     "mouse": false,
-    "joystick": []
+    "joystick": [
+      "a3010"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left / right / drop / rotate",
+      "key": "Z / X / / / Return"
+    },
+    {
+      "action": "Player 2",
+      "key": "Keypad 1 / 2 / 5 / -"
+    },
+    {
+      "action": "Quit",
+      "key": "` (player 1), Page Up (player 2)"
+    },
+    {
+      "action": "Music on / off, effects on / off",
+      "key": "F1 / F2, F3 / F4"
+    },
+    {
+      "action": "Title screen from the icon bar",
+      "mouse": "Select or Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpdown": "/",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +55,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Two-column Tetris for one or two players; the A3010's joystick ports also work (player 1 left port, player 2 right). The quit keys are left off the pad. Default keys from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Challenge Tetris (FR) ()(The Manic Hacker).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Challenge Tetris (The Manic Hacker) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "The Manic Hacker",
   "category": "game"
 }

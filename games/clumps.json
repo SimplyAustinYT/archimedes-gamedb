@@ -2,13 +2,26 @@
   "id": "clumps",
   "title": "Clumps",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Remove a clump of tiles",
+      "mouse": "Click"
+    },
+    {
+      "action": "Open the board / the preferences",
+      "mouse": "Select / Adjust on the icon-bar icon"
+    },
+    {
+      "action": "New game",
+      "mouse": "'New Game' on the board, or the menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +43,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A desktop tile-clearing game. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Clumps (FR) 0.2 (1995)(Alan Trewartha).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Clumps 0.2 (Alan Trewartha) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "Alan Trewartha",
   "category": "game"

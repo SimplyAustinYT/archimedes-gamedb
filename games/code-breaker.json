@@ -4,14 +4,26 @@
   "year": 1991,
   "publisher": "Mark Mahieu",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick a peg, then click over a hole",
+      "mouse": "Select"
+    },
+    {
+      "action": "Check the row",
+      "mouse": "Click OK"
+    },
+    {
+      "action": "New game / reveal the code",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +45,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Mastermind in a desktop window. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +54,11 @@
     {
       "what": "Archimedes Archive game list: Code Breaker (FR) 1.00 (1991)(Mark Mahieu).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Code Breaker 1.00 (Mark Mahieu) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

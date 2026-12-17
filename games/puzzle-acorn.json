@@ -4,14 +4,22 @@
   "year": 1995,
   "publisher": "Acorn Computers",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Slide tiles towards the gap",
+      "mouse": "Click a tile in the gap's row or column"
+    },
+    {
+      "action": "New random layout",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +39,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Acorn's fifteen-tile sliding puzzle. Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +48,11 @@
     {
       "what": "Archimedes Archive game list: Puzzle (FR) 0.53 (1995)(Acorn Computers).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "!Puzzle 0.53 (Acorn Computers): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

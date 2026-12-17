@@ -6,9 +6,57 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start game / enter password (main menu)",
+      "key": "Space / P"
+    },
+    {
+      "action": "Move left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Move up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Status screen",
+      "key": "Return"
+    },
+    {
+      "action": "Map (screens A-H)",
+      "key": "M"
+    },
+    {
+      "action": "Kill yourself",
+      "key": "Escape"
+    },
+    {
+      "action": "Restart game",
+      "key": "Shift+R"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S / Q"
+    },
+    {
+      "action": "Music off / tunes 1-4",
+      "key": "0-4"
+    },
+    {
+      "action": "Store / recall position (status screen)",
+      "key": "Copy / Tab"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "x": "M",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -28,7 +76,7 @@
       }
     ]
   },
-  "notes": "The Archimedes conversion of the 1985 BBC Micro game (LaunchBox lists it as Repton). Uses the standard layout until its own keys are checked.",
+  "notes": "The Archimedes conversion of the 1985 BBC Micro game (LaunchBox lists it as Repton). Uses the standard layout until its own keys are checked. ProAction's 1997 Repton for the Archimedes and Risc PC. The manual lists '/' as 'Move Right', a typo for down. Escape (kill yourself) isn't on the pad. Controls from the game's HTML instructions.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Repton 1 (1997) (ProAction-RCI).zip",
@@ -37,9 +85,12 @@
     {
       "what": "LaunchBox Games Database: Repton",
       "url": "https://gamesdb.launchbox-app.com/games/details/160038-repton"
+    },
+    {
+      "what": "Repton 1 (ProAction, 1997): RepInstr.Repton1 (HTML instructions)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "ProAction-RCI",
   "aliases": [

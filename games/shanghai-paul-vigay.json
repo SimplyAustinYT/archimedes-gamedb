@@ -4,14 +4,26 @@
   "year": 2002,
   "publisher": "Paul Vigay",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Remove a free pair",
+      "mouse": "Click both tiles"
+    },
+    {
+      "action": "Undo / New game / Clue / Choices",
+      "mouse": "Menu"
+    },
+    {
+      "action": "New game with the same layout",
+      "mouse": "Shift + New Game"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +43,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Shanghai (Mah Jongg tile solitaire) in a desktop window. Controls from the game's help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +52,11 @@
     {
       "what": "Archimedes Archive game list: Shanghai (FR) 1.04 (2002)(Paul Vigay).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Shanghai 1.04 (Paul Vigay, 2002): the game's help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

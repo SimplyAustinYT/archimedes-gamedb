@@ -6,9 +6,32 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move Mr Matt",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Keep moving in a direction until blocked",
+      "key": "Shift + cursor key"
+    },
+    {
+      "action": "Give up when stuck",
+      "key": "Escape"
+    },
+    {
+      "action": "New game / next level",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Shift",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +53,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A desktop puzzle: guide Mr Matt to the apples, avoiding the rocks. Escape (give up) isn't on the pad. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: MrMatt (FR) 1.00 (1997)(H H Verweij).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Mr. Matt 1.0 (Huib Verweij, 1997): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "H H Verweij",
   "category": "game"

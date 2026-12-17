@@ -3,12 +3,51 @@
   "title": "Brix",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left / right / up / down",
+      "key": "Z / X / F / C"
+    },
+    {
+      "action": "Player 1: take / drop",
+      "key": "G"
+    },
+    {
+      "action": "Player 1: quit",
+      "key": "Q"
+    },
+    {
+      "action": "Player 2: left / right / up / down",
+      "key": "Keypad 1 / 2 / 6 / 3"
+    },
+    {
+      "action": "Player 2: take / drop",
+      "key": "Keypad +"
+    },
+    {
+      "action": "Player 2: quit",
+      "key": "Page Up"
+    },
+    {
+      "action": "One player: swap cursors",
+      "key": "V"
+    },
+    {
+      "action": "Menus",
+      "mouse": "Mouse, or the option's letter (OK: Space or Return)"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "F",
+    "dpdown": "C",
+    "a": "G",
+    "x": "V"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +69,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A puzzle game for one or two players: line up three blocks of a kind. Keys can be redefined (or mouse control chosen) under Opts. The pad plays player 1; Quit (Q) is left off it. Controls from the game's !Instruct file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Brix (FR) ()(Stuart Bruce & Soft Rock Software).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Brix (Stuart Bruce, 1993) !Help.Files.!Instruct, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Stuart Bruce & Soft Rock Software",
   "category": "game"
 }

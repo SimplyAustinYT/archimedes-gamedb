@@ -3,12 +3,41 @@
   "title": "Holocaust",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Activate, cycle, increase a value (angle, power)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Decrease a value",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Change values faster (with Select or Adjust)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Fire",
+      "mouse": "OK"
+    },
+    {
+      "action": "Booster rockets (cruise missile)",
+      "key": "Space"
+    },
+    {
+      "action": "On-line help",
+      "key": "H"
+    },
+    {
+      "action": "Kill the current player / quit to the menu (in the shop)",
+      "key": "Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +57,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A Scorched-Earth-style tank game for 2-4 players: set the angle and power with the mouse on the panel and click OK to fire; buy weapons in the shop between rounds. Q isn't on the pad. Controls from the game's Manual.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Holocaust (FR) ()(Graham Crockdford).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Holocaust (Graham Crockford) Manual"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Graham Crockdford",
   "category": "game"
 }

@@ -3,12 +3,21 @@
   "title": "Gravity",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Aim (direction) and set the force (line length)",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +39,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Gravity Wars: missiles bend round the planets. Point in the direction to fire; the length of the line sets the force; click the left button to fire. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Gravity (FR) (1996)(ARM'd & Dangerous).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Gravity (ARM'd & Dangerous) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "ARM'd & Dangerous",
   "category": "game"

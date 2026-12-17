@@ -3,12 +3,41 @@
   "title": "CodeFlow",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Add / remove a piece of tube",
+      "mouse": "Select / Adjust"
+    },
+    {
+      "action": "Toggle pieces of tube",
+      "key": "Keypad"
+    },
+    {
+      "action": "Update the selected piece",
+      "key": "Return"
+    },
+    {
+      "action": "Restore the selected piece",
+      "key": "Delete"
+    },
+    {
+      "action": "Test the flow",
+      "key": "Insert"
+    },
+    {
+      "action": "Get the codeword after placing 5 pieces",
+      "key": "End"
+    },
+    {
+      "action": "Game info",
+      "key": "F1"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +59,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A desktop tube-laying game played by codeword turns. Controls from the game's interactive help messages.",
   "sources": [
     {
       "what": "Archimedes Archive game list: CodeFlow (FR) 1.03 (2004)(The Flying Pig).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "CodeFlow 1.03 (The Flying Pig) Messages file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2004,
   "publisher": "The Flying Pig",
   "category": "game"

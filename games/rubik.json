@@ -4,14 +4,22 @@
   "year": 1990,
   "publisher": "E T Emms",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Rotate a slice clockwise / anticlockwise",
+      "mouse": "Click its box in the control panel (top right)"
+    },
+    {
+      "action": "Set up / scramble / restore",
+      "mouse": "Boxes at the bottom of the panel"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +41,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A Rubik's cube simulation: each slice is turned by clicking its box in the control panel. Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,8 +50,11 @@
     {
       "what": "Archimedes Archive game list: Rubik (FR) (1990)(E T Emms).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "!Rubik (E T Emms, 1990): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

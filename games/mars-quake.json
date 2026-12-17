@@ -3,12 +3,43 @@
   "title": "Mars Quake",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left / right / up / down",
+      "key": "Z / X / ' / /"
+    },
+    {
+      "action": "Player 1: fire 1 / fire 2",
+      "key": "Return / Space"
+    },
+    {
+      "action": "Player 2: left / right / up / down",
+      "key": "Keypad 1 / 2 / 6 / 3"
+    },
+    {
+      "action": "Player 2: fire 1 / fire 2",
+      "key": "Keypad + / Keypad ."
+    },
+    {
+      "action": "Mouse player: aim / move / fire 1 / fire 2",
+      "mouse": "Mouse / Select / Adjust / Menu"
+    },
+    {
+      "action": "Menus",
+      "key": "Cursor keys and Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "Space"
   },
   "match": {
     "disc_apps": [
@@ -58,7 +89,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Paul Taylor's bomb game for up to four players (joysticks and a serial link also supported); keys can be redefined from the menus. Comes with the MQEd level editor. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Mars Quake (FR) 1.00 (1993)(Paul Taylor).zip",
@@ -67,9 +98,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Mars Quake 1.10 (Paul Taylor) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Paul Taylor",
   "category": "game"

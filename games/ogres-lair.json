@@ -3,12 +3,29 @@
   "title": "Ogres Lair",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menus (Instructions, Start game, players, load position)",
+      "mouse": "Click a box with the mouse"
+    },
+    {
+      "action": "Swap between the Warrior and the Wizard (one player)",
+      "key": "Return"
+    },
+    {
+      "action": "Movement and fire",
+      "key": "Keys chosen when the game starts"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "righttrigger": "Mouse Select",
+    "x": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +47,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Explore the 17-level lair and kill the ogre with a Warrior and a Wizard (one or two players). The menus are clicked with the mouse; each player's keys are set when the game starts, so the pad only has the pointer and Return. Controls from the game's !Help and its menus.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Ogres Lair (FR) ()(Kevin Martin).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Ogre's Lair (Kevin Martin): the game's own !Help file and menu text"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Kevin Martin",
   "category": "game"
 }

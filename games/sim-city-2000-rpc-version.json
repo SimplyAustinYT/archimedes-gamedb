@@ -3,12 +3,25 @@
   "title": "Sim City 2000 - RPC version",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menus",
+      "mouse": "Click and hold on the menu bar, release on the item"
+    },
+    {
+      "action": "Keyboard shortcuts",
+      "key": "Shown beside each menu item"
+    },
+    {
+      "action": "Back to the desktop",
+      "mouse": "Quit on the File menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +43,17 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC.",
+  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC. Played with the mouse in single-tasking windows, like other versions of SimCity 2000. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Sim City 2000 (1993) (Krisalis) (RPC Version).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Sim City 2000 (Krisalis, RPC version): the game's !Help"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Krisalis",
   "requires": {

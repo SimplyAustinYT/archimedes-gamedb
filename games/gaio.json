@@ -6,9 +6,41 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Forwards / backwards",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Change ammo",
+      "key": "Shift"
+    },
+    {
+      "action": "Map on / off",
+      "key": "M"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "b": "Shift",
+    "x": "M"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +62,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Jeffrey Lee's maze shooter: wander round and shoot until you find the exit. Escape quits, so it isn't on the pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: GAIO (FR) 1.00 (2005)(Jeffrey Lee).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "GAIO 1.00 (Jeffrey Lee) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2005,
   "publisher": "Jeffrey Lee",
   "category": "game"

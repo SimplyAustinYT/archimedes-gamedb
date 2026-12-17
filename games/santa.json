@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menu: choose / activate",
+      "key": "Left / Right and Return"
+    },
+    {
+      "action": "Left / right",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Jump",
+      "key": "Up"
+    },
+    {
+      "action": "Activate switches",
+      "key": "Return"
+    },
+    {
+      "action": "End the game (back to the menu)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "a": "Up",
+    "b": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +55,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A platform game (version 0.11). Escape isn't on the pad. Controls from the game's help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Santa (FR) 0.11 (2000)(Andy Spence).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Santa 0.11 (Andy Spence, 2000): the game's help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2000,
   "publisher": "Andy Spence",
   "category": "game"

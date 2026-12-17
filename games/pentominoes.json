@@ -2,13 +2,37 @@
   "id": "pentominoes",
   "title": "Pentominoes",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move a piece / bring it to the top",
+      "mouse": "Select (left button)"
+    },
+    {
+      "action": "Rotate",
+      "mouse": "Menu (middle button)"
+    },
+    {
+      "action": "Flip",
+      "mouse": "Adjust (right button)"
+    },
+    {
+      "action": "End",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "x": "Mouse Menu",
+    "b": "Mouse Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +54,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Fit the twelve pentominoes into the board. Escape ends, so it isn't on the pad. Controls from the game's own instruction screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Pentominoes (FR) (1989)(Geoff Gibson).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Pentominoes (Geoff Gibson, 1989): the instruction screen in its program"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1989,
   "publisher": "Geoff Gibson",
   "category": "game"

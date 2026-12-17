@@ -4,14 +4,26 @@
   "year": 2020,
   "publisher": "Steve Fryatt",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Open the game window",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Place an X",
+      "mouse": "Click a grid square"
+    },
+    {
+      "action": "New game / reset scores",
+      "mouse": "Menu over the window"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -47,7 +59,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Noughts and Crosses (also a three-grid 3D version) against the computer or another player. Controls from the game's HelpText.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -60,8 +72,11 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Crosses 1.12 (Steve Fryatt) HelpText, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

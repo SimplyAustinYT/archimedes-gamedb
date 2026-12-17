@@ -2,13 +2,30 @@
   "id": "collisions-4000",
   "title": "Collisions 4000",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Fire a TrackTank or PodTank",
+      "mouse": "Click on it"
+    },
+    {
+      "action": "Move a TrackTank",
+      "mouse": "Click the arrows at the ends of its track"
+    },
+    {
+      "action": "Choose a level",
+      "mouse": "Select from the list"
+    },
+    {
+      "action": "Quit the level list",
+      "mouse": "Click the Acorn"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,13 +47,16 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Line up mirrors and tanks so a laser shot opens and then enters the porthole; a level editor is included. Controls from the game's !Help file and screens.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Collisions 4000 (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Collisions 4000 !Help file and program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

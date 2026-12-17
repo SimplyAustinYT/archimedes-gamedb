@@ -4,14 +4,30 @@
   "year": 1995,
   "publisher": "Ado",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move cards or rows of cards",
+      "mouse": "Drag with Select"
+    },
+    {
+      "action": "Move a card to its stack",
+      "mouse": "Adjust on the card"
+    },
+    {
+      "action": "Turn a face-down card / turn the deck",
+      "mouse": "Select"
+    },
+    {
+      "action": "Deal a new game",
+      "mouse": "Menu over the window"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +47,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Klondike patience in a desktop window. Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +56,11 @@
     {
       "what": "Archimedes Archive game list: Patience (FR) 0.95B (1995)(Ado).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Patience 0.95B (Ado, 1995): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

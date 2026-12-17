@@ -3,10 +3,19 @@
   "title": "Hermes The Gods' Messenger - PD Version",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start the game",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Save, Graphics on/off, Inventory, Restart",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +39,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A desktop adventure: double-click !Hermes, then click its icon-bar icon with Select to start; the middle button gives the menu (Save, Graphics, Inventory, Restart). Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Hermes The Gods' Messenger - PD Version (FR) 1.01 (1999)(A Gallo).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Hermes The Gods' Messenger PD version 1.01 (A Gallo) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1999,
   "publisher": "A Gallo",
   "category": "game"

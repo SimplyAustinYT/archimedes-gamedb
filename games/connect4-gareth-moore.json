@@ -8,10 +8,18 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drop a counter",
+      "mouse": "Click a column's arrow, or 1-7"
+    },
+    {
+      "action": "New game / who goes first",
+      "mouse": "Click 'start' / the first-player option"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +39,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop Connect 4 (it needs the Toolbox modules). Controls from the game's !Help file.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +48,11 @@
     {
       "what": "Archimedes Archive game list: Connect4 (FR) 0.10 (1996)(Gareth Moore).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Connect4 0.10 (Gareth Moore) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

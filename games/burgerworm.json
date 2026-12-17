@@ -6,9 +6,20 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn (player 1)",
+      "key": "Z / X"
+    },
+    {
+      "action": "Turn (player 2, two-player version)",
+      "key": "[ / ]"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +41,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A snake game in one- and two-player versions. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Burderworm (FR) ()(Matt Belamy).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Burger Worm (Matt Belamy) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Matt Belamy",
   "aliases": [
     "Burderworm"

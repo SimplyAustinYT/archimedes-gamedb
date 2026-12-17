@@ -6,9 +6,25 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up",
+      "key": "\" (as the help names it)"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpdown": "/"
   },
   "match": {
     "disc_apps": [
@@ -30,13 +46,16 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Guide Sir Nick Nasty round Blocksville collecting diamonds and the golden crown. The help names the up key as \" ; it isn't on the pad until that key is checked. Controls from the game's !help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Nasty (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Nasty! (the RAJ): the game's own !help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

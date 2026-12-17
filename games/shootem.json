@@ -2,13 +2,29 @@
   "id": "shootem",
   "title": "Shootem",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Fly the ship",
+      "mouse": "Move the mouse"
+    },
+    {
+      "action": "Fire a rocket",
+      "mouse": "Select"
+    },
+    {
+      "action": "Quit and restart / quit",
+      "key": "Q / Alt+Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "righttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +46,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Alpine Software's Creator demo disc: !Shootem is one level of a sideways scrolling shoot-'em-up (!Breakout's bat is moved with the mouse buttons). Q and Alt+Q aren't on the pad. Controls from the disc's help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Shootem (FR) (1990)(Alpine Software).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Shootem (Alpine Software, 1990): the disc's help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "Alpine Software",
   "category": "game"

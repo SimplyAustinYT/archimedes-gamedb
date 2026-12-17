@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Jump",
+      "key": "'"
+    },
+    {
+      "action": "Lose a life",
+      "key": "Q"
+    },
+    {
+      "action": "Enter a level password (intro screen)",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "'",
+    "dpup": "'",
+    "x": "P"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +52,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A platform game starring Mr Miser: collect the money and safes (safes need a key first) on eight levels. Q loses a life, so it isn't on the pad; X types P for the password on the intro screen. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Miserly (FR) 1.1 (1996)(ARM'd & Dangerous).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Miserly 1.1 (ARM'd & Dangerous, 1996): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "ARM'd & Dangerous",
   "category": "game"

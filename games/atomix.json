@@ -3,12 +3,33 @@
   "title": "Atomix",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move an atom",
+      "mouse": "Hold Select on it, move the mouse that way, release when two boxes show"
+    },
+    {
+      "action": "Difficulty (high-score table)",
+      "key": "E / M / H"
+    },
+    {
+      "action": "Sound off / on (high-score table)",
+      "key": "Q / S"
+    },
+    {
+      "action": "Continue / restart",
+      "mouse": "Click or Space"
+    },
+    {
+      "action": "Quit",
+      "key": "Ctrl+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +51,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Build molecules by sliding atoms. Ctrl+Escape quits and saves the high scores. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Atomix (FR) ()(Terje Folmo).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Atomix (Terje Folmo, 1991) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Terje Folmo",
   "category": "game"
 }

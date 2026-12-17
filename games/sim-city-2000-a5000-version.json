@@ -8,10 +8,22 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menus",
+      "mouse": "Click and hold on the menu bar, release on the item"
+    },
+    {
+      "action": "Keyboard shortcuts",
+      "key": "Shown beside each menu item"
+    },
+    {
+      "action": "Back to the desktop",
+      "mouse": "Quit on the File menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +43,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Played with the mouse in single-tasking windows, like other versions of SimCity 2000. Controls from the game's ReadMe.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,9 +52,12 @@
     {
       "what": "Archimedes Archive game list: Sim City 2000 (1993) (Krisalis) (A5000 Version).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Sim City 2000 (Krisalis, A5000 version): the game's ReadMe"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 81678,

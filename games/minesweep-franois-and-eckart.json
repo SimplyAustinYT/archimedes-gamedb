@@ -4,14 +4,34 @@
   "year": 1994,
   "publisher": "François & Eckart",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Show the game",
+      "mouse": "Select on the icon-bar icon"
+    },
+    {
+      "action": "Open a square",
+      "mouse": "Select"
+    },
+    {
+      "action": "Mark / unmark a mine",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Options (sound, countdown, field size)",
+      "mouse": "Menu on the icon-bar icon"
+    },
+    {
+      "action": "New game after finishing",
+      "mouse": "Click in the field"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -31,7 +51,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Minesweeper in a desktop window. Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +60,11 @@
     {
       "what": "Archimedes Archive game list: MineSweep (FR) 1.01 (1994)(François & Eckart).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "!MineSweep (Eckart Göhler & François Azra, 1994): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

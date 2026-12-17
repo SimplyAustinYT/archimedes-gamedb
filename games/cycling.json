@@ -3,12 +3,50 @@
   "title": "Cycling",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Accelerate",
+      "key": "'"
+    },
+    {
+      "action": "Brake",
+      "key": "Return"
+    },
+    {
+      "action": "Sprint",
+      "key": "Shift"
+    },
+    {
+      "action": "Pause / unpause",
+      "key": "P"
+    },
+    {
+      "action": "Retire",
+      "key": "Escape"
+    },
+    {
+      "action": "Menus outside the race",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "a": "'",
+    "b": "Return",
+    "righttrigger": "'",
+    "lefttrigger": "Return",
+    "x": "Shift",
+    "start": "P"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +82,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Cycle racing; outside the race all controls use the mouse. Escape retires, so it isn't on the pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Cycling (FR) 1.2 (1996)(ARM'd & Dangerous).zip",
@@ -53,9 +91,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Cycling 1.4 (ARM'd & Dangerous) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "ARM'd & Dangerous",
   "category": "game"

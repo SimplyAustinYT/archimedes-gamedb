@@ -6,9 +6,34 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Red team player 1: left / thrust / right",
+      "key": "Z / X / C"
+    },
+    {
+      "action": "Red player 2 / 3",
+      "key": "A S D / Q W E"
+    },
+    {
+      "action": "Yellow team players 1 / 2 / 3",
+      "key": "Keypad 1 2 3 / 4 5 6 / 7 8 9"
+    },
+    {
+      "action": "Game settings (balls, players, gravity, drag...)",
+      "key": "F1-F11 (Shift decreases)"
+    },
+    {
+      "action": "Computer plays one or both teams",
+      "key": "F12"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "C",
+    "a": "X",
+    "dpup": "X"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +55,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Shove the balls through the opponents' goal; up to three players per team, human or computer. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Shove (FR) 1.00 (1991)(Mike Williams).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Shove (Mike Williams, 1991): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1991,
   "publisher": "Mike Williams",
   "category": "game"

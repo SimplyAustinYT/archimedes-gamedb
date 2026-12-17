@@ -3,12 +3,48 @@
   "title": "No Excuses",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start game",
+      "key": "F1"
+    },
+    {
+      "action": "Designer / load file / redefine keys",
+      "key": "F2 / F3 / F4"
+    },
+    {
+      "action": "Keyboard or mouse control",
+      "key": "F5"
+    },
+    {
+      "action": "Forward / reverse",
+      "key": "[ / ;"
+    },
+    {
+      "action": "Turn left / right",
+      "key": "A / S"
+    },
+    {
+      "action": "Fire",
+      "key": "]"
+    },
+    {
+      "action": "Panic",
+      "key": "Space (shown blank on the key screen)"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "[",
+    "dpdown": ";",
+    "dpleft": "A",
+    "dpright": "S",
+    "a": "]",
+    "righttrigger": "]",
+    "start": "F1"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +65,7 @@
       }
     ]
   },
-  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked.",
+  "notes": "Listed by LaunchBox; uses the standard layout until its own keys are checked. Arcana's 1991 shoot-'em-up. The keys are the defaults its Redefine Keys screen shows (F4 changes them); F5 switches to mouse control. Panic isn't on the pad until its key is checked. Controls from the game's own menu and key screen (text in its program).",
   "sources": [
     {
       "what": "LaunchBox Games Database: No Excuses",
@@ -42,9 +78,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "No Excuses (Arcana, 1991): the menu and Redefine Keys text in its !RunImage"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80082,

@@ -8,9 +8,39 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "No mine here (open)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Flag / unflag a mine",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Safe way mission: walk",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Safe way mission: flag in a direction",
+      "key": "Shift + cursor key"
+    },
+    {
+      "action": "New game",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
     "start": "Return"
   },
   "match": {
@@ -31,7 +61,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Two missions: clear all the mines, or walk a safe way from the top left to the bottom right collecting men. Controls from the game's !Help.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -40,8 +70,11 @@
     {
       "what": "Archimedes Archive game list: MineSweep (FR) 1.20 (1997)(Stefan Bellon).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Minesweeper (Stefan Bellon, 1994): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

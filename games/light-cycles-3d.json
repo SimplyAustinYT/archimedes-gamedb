@@ -6,9 +6,16 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "key": "Cursor left / right"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +35,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Jeffrey Lee's 3D light-cycles game. Controls from its assembler source (the player routine reads the left and right arrow keys).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Light Cycles 3D (FR) ()(Jeffrey Lee).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Light Cycles 3D (Jeffrey Lee): lc3dsrc source file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Jeffrey Lee",
   "category": "game"
 }

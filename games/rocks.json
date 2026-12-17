@@ -3,12 +3,37 @@
   "title": "Rocks",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return or Select"
+    },
+    {
+      "action": "Hyperspace",
+      "key": "Space or Menu"
+    },
+    {
+      "action": "Thrust",
+      "key": "Shift or Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Shift",
+    "dpup": "Shift",
+    "x": "Space",
+    "y": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +55,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. An Asteroids game, keyboard or mouse controlled. Extra life every 5,000 points. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Rocks (FR) ()(Mike Williams).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Rocks (Mike Williams): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Mike Williams",
   "category": "game"
 }

@@ -3,12 +3,69 @@
   "title": "Manic Miner - Darren Salt",
   "input": {
     "keyboard": true,
-    "mouse": false,
-    "joystick": []
+    "mouse": true,
+    "joystick": [
+      "joystick_read"
+    ]
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play / options (icon-bar icon)",
+      "mouse": "Select / Adjust"
+    },
+    {
+      "action": "Title: options page",
+      "key": "F1"
+    },
+    {
+      "action": "Title: start",
+      "key": "Return"
+    },
+    {
+      "action": "Left",
+      "key": "Q E T U O ["
+    },
+    {
+      "action": "Right",
+      "key": "W R Y I P ]"
+    },
+    {
+      "action": "Jump",
+      "key": "Shift, Z X C V B N M , . /, Space"
+    },
+    {
+      "action": "Pause",
+      "key": "A S D F G"
+    },
+    {
+      "action": "Music on / off",
+      "key": "H J K L"
+    },
+    {
+      "action": "Volume",
+      "key": "Keypad + / -"
+    },
+    {
+      "action": "Abandon game",
+      "key": "Escape"
+    },
+    {
+      "action": "Back to the desktop",
+      "key": "F12"
+    },
+    {
+      "action": "Joystick (port 0, via Joystick_Read)",
+      "joystick": "Joystick"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Q",
+    "dpright": "W",
+    "a": "Space",
+    "start": "Return",
+    "x": "A",
+    "y": "H"
   },
   "match": {
     "disc_apps": [
@@ -58,7 +115,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Darren Salt's Manic Miner for RISC OS: collect the keys to open the exit before the air runs out. Escape and F12 aren't on the pad. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Manic Miner (FR) 1.6.3 (2006)(Darren Salt).zip",
@@ -67,9 +124,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Manic Miner 1.64 (Darren Salt) !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2006,
   "publisher": "Darren Salt",
   "category": "game"

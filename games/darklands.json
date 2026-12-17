@@ -3,10 +3,31 @@
   "title": "Darklands",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command",
+      "key": "Keyboard, then Return"
+    },
+    {
+      "action": "Directions, TAKE, DROP, LOOK, INV and other words",
+      "mouse": "Click the buttons at the bottom"
+    },
+    {
+      "action": "Pick a word from the text",
+      "mouse": "Select on it"
+    },
+    {
+      "action": "Stored commands",
+      "key": "F1-F12"
+    },
+    {
+      "action": "Load the preset function keys? (start)",
+      "key": "Y / N"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -30,14 +51,17 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. An ALPS text adventure from Archimedes World: type commands or build them from the button bar, words on screen and function keys. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Darklands (1993)(Archimedes World).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Darklands (Archimedes World, 1993) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Archimedes World",
   "category": "game"

@@ -2,13 +2,22 @@
   "id": "reaction-steve-bosman-robert-turner",
   "title": "Reaction - Steve Bosman & Robert Turner",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Place a piece",
+      "mouse": "Click a square"
+    },
+    {
+      "action": "New game, players, player types",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +37,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Chain Reaction for 2-4 human or computer players on an 8x8 grid. Controls from the game's help text.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Reaction (FR) 1.38 (1991)(Steve Bosman & Robert Turner).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC OS Chain Reaction 1.38 (Steve Bosman & Robert Turner, 1991): the game's !Help text"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1991,
   "publisher": "Steve Bosman & Robert Turner",
   "category": "game"

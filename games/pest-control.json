@@ -2,13 +2,26 @@
   "id": "pest-control",
   "title": "Pest Control",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Shoot a pest (release between shots)",
+      "mouse": "Either button"
+    },
+    {
+      "action": "Start game / high scores",
+      "mouse": "Any button on the option"
+    },
+    {
+      "action": "Handicap up / down",
+      "mouse": "Select / Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +43,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A mouse-controlled splat-em-up: point the gun sight at the pests and click. Controls from the game's !Help.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Pest Control (FR) (1996)(ARM'd and Dangerous).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Pest Control (ARM'd and Dangerous, 1996): the game's own !Help file"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "ARM'd and Dangerous",
   "category": "game"

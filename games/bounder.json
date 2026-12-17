@@ -6,9 +6,31 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start a game",
+      "key": "Space"
+    },
+    {
+      "action": "Enter a password",
+      "key": "P"
+    },
+    {
+      "action": "Change the keys",
+      "key": "K"
+    },
+    {
+      "action": "High scores",
+      "key": "H"
+    },
+    {
+      "action": "Leave to the desktop",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +50,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Keys for the title screen; the playing keys are set with K (the help doesn't list the defaults). Escape leaves to the desktop, so it isn't on the pad. Controls from the game's help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bounder (FR) (1995)(A Wood).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Bounder (A. Wood, 1995) Data.Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "A Wood",
   "category": "game"

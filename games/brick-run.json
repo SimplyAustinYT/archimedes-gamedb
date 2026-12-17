@@ -2,13 +2,20 @@
   "id": "brick-run",
   "title": "Brick Run",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the spacecraft",
+      "mouse": "Mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +37,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Move under falling bricks to build a barrier across the screen. Controls from the game's !Help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Brick Run (FR) ()(A Porter).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Brick Run (A. Porter) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "A Porter",
   "category": "game"
 }

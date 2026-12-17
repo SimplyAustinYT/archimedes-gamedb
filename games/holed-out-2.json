@@ -8,10 +8,30 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose the club",
+      "mouse": "Mouse, then any button"
+    },
+    {
+      "action": "Aim",
+      "mouse": "Mouse"
+    },
+    {
+      "action": "Confirm direction / normal shot",
+      "mouse": "Button 2 (middle)"
+    },
+    {
+      "action": "Choose another club (at aiming)",
+      "mouse": "Button 1 or 3"
+    },
+    {
+      "action": "Hooked / sliced shot (at power)",
+      "mouse": "Button 1 / 3"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -59,7 +79,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Golf played with the mouse; its buttons are numbered 1 to 3, with 2 the middle one. Controls from the game's own instruction screen.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -72,8 +92,11 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Holed Out 2 (The Fourth Dimension, 1989): instruction screen in its program"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }
