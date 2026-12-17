@@ -6,9 +6,41 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "< / >"
+    },
+    {
+      "action": "Up / down",
+      "key": "A / Z"
+    },
+    {
+      "action": "Fire",
+      "key": "M"
+    },
+    {
+      "action": "Diagonals: hold two direction keys",
+      "key": "A/Z + </>"
+    },
+    {
+      "action": "Stop the game",
+      "key": "Escape"
+    },
+    {
+      "action": "Leave the game",
+      "key": "F12"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "A",
+    "dpdown": "Z",
+    "dpleft": ",",
+    "dpright": ".",
+    "a": "M",
+    "righttrigger": "M"
   },
   "match": {
     "disc_apps": [
@@ -72,7 +104,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Keys from RISC World (volume 3, issues 5 and 6): < and > are the comma and full-stop keys. Escape and F12 stop and leave the game, so they aren't on the pad.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Cybertron Mission (FR) 1.00 (2002)(Micheal Foot).zip",
@@ -81,9 +113,17 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 3 issue 5, games pages (Cybertron Mission keys)",
+      "url": "https://discmaster.textfiles.com/file/16378/RISCWORLD_VOL3.iso/HTML/ISSUE5/GAMES/INDEX.HTM?html=true"
+    },
+    {
+      "what": "RISC World volume 3 issue 6, games pages (keys for Michael Foot's BBC conversions and Desdemona)",
+      "url": "https://discmaster.textfiles.com/file/16378/RISCWORLD_VOL3.iso/HTML/ISSUE6/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 2002,
   "publisher": "Micheal Foot",
   "category": "game"

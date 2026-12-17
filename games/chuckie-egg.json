@@ -6,9 +6,42 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Up / down",
+      "key": "A / Z"
+    },
+    {
+      "action": "Left / right",
+      "key": ", / ."
+    },
+    {
+      "action": "Jump",
+      "key": "Space"
+    },
+    {
+      "action": "Hold (pause)",
+      "key": "H"
+    },
+    {
+      "action": "Abort the game",
+      "key": "Escape+H"
+    },
+    {
+      "action": "Quit (menu screen only)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "A",
+    "dpdown": "Z",
+    "dpleft": ",",
+    "dpright": ".",
+    "a": "Space",
+    "start": "Space",
+    "y": "H"
   },
   "match": {
     "disc_apps": [
@@ -72,7 +105,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Keys from RISC World (volume 3, issue 6). Escape quits from the menu screen, so it isn't on the pad.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Chuckie Egg (FR) 1.03 (2003)(Micheal Foot).zip",
@@ -81,9 +114,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "RISC World volume 3 issue 6, games pages (keys for Michael Foot's BBC conversions and Desdemona)",
+      "url": "https://discmaster.textfiles.com/file/16378/RISCWORLD_VOL3.iso/HTML/ISSUE6/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 2003,
   "publisher": "Micheal Foot",
   "category": "game"

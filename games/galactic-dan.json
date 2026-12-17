@@ -6,9 +6,14 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Shoot, run, jump and look around",
+      "mouse": "mouse"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -34,7 +39,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Played with the mouse only, per the LaunchBox Games Database overview (shoot, run, jump and look around). Which button does what still needs checking.",
   "sources": [
     {
       "what": "MAME Archimedes software list (galacdan)",
@@ -43,9 +48,13 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "LaunchBox Games Database: Galactic Dan overview",
+      "url": "https://gamesdb.launchbox-app.com/games/details/80006-galactic-dan"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "galacdan"
