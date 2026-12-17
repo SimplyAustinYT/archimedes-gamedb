@@ -6,9 +6,19 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command sentence",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Return",
+    "b": "Backspace",
+    "start": "Shift",
+    "y": "Shift"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +40,18 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Magnetic Scrolls' text adventure: you type command sentences (Wikipedia, which lists the Archimedes version). On a controller, Back (Select) opens the on-screen keyboard.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Jinxter.zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Wikipedia: Jinxter",
+      "url": "https://en.wikipedia.org/wiki/Jinxter"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "requires": {
     "riscos": "3+"
   },

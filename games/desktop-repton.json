@@ -8,7 +8,16 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose a Repton game: click it to load it onto the icon bar; click the help icon beside a title for help",
+      "mouse": "left"
+    },
+    {
+      "action": "Start Repton 1 from its main screen",
+      "key": "Space"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -69,7 +78,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. From RISC World (volume 3, issue 4): games are chosen with the mouse and Space starts Repton 1 from its main screen. The in-game keys aren't named there.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -82,8 +91,12 @@
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
+    },
+    {
+      "what": "RISC World volume 3 issue 4, Desktop Repton article",
+      "url": "https://discmaster.textfiles.com/file/11289/Risc World Words - Complete RISC World 1 to 6.iso/HTML/VOLUME3/ISSUE4/REPTON/INDEX.HTM"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }
