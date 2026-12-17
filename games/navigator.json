@@ -44,7 +44,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc. Fly a spacecraft around Chicago and its caverns, refuelling on the 23 landing pads. Needs the MemAlloc module. Controls from the game's !Help.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc. Fly a spacecraft around Chicago and its caverns, refuelling on the 23 landing pads. Needs the MemAlloc module. Controls from the game's !Help. Tested (December 2026): it stops with \"File 'System:modules.MemAlloc' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Navigator (FR) ()(Mike Williams)(Requires MemAlloc).zip",

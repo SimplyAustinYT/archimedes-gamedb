@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Line up mirrors and tanks so a laser shot opens and then enters the porthole; a level editor is included. Controls from the game's !Help file and screens.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Line up mirrors and tanks so a laser shot opens and then enters the porthole; a level editor is included. Controls from the game's !Help file and screens. Needs the 4MB A5000: on the 2MB machine it stops with \"Bad screen mode at line 130\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Collisions 4000 (FR) ()().zip",
@@ -58,5 +58,6 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

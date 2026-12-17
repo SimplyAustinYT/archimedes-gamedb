@@ -53,7 +53,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. A desktop puzzle: guide Mr Matt to the apples, avoiding the rocks. Escape (give up) isn't on the pad. Controls from the game's !Help.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A desktop puzzle: guide Mr Matt to the apples, avoiding the rocks. Escape (give up) isn't on the pad. Controls from the game's !Help. Tested (December 2026): it stops with \"File 'System:modules.FilterMgr' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: MrMatt (FR) 1.00 (1997)(H H Verweij).zip",
