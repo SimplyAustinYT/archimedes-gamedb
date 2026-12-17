@@ -6,9 +6,23 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move through the maze",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Quit to the desktop (any time)",
+      "key": "F12"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +44,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A maze game (Pac-Man style) for RISC OS 5 machines. From the author's ROOL forum thread: the arrow keys steer, F12 goes back to the desktop at any time (kept off the pad). Reported working on RISC OS 5 (Pi, ARMX6, BeagleBoard, RPCEmu 5.27); it failed on RISC OS 4.39.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Munchy (FR) 1.06 (2022)(T Swanborough).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "ROOL forum: !Munchy, a clone of a classic maze game (author's posts: arrow keys, F12)",
+      "url": "https://riscosopen.org:8443/forum/forums/1/topics/16142"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 2022,
   "publisher": "T Swanborough",
   "category": "game"
