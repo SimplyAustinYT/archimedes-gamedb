@@ -5,12 +5,72 @@
   "publisher": "The Fourth Dimension",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Atomix, Gloop: left / Tilt: left",
+      "key": "Z"
+    },
+    {
+      "action": "Atomix, Gloop: right / Tilt: right",
+      "key": "X"
+    },
+    {
+      "action": "Atomix, Gloop: up",
+      "key": "'"
+    },
+    {
+      "action": "Atomix, Gloop: down",
+      "key": "/"
+    },
+    {
+      "action": "Atomix: rotate atom / Gloop: place pipe / Tilt: drop quickly, start a game",
+      "key": "Space"
+    },
+    {
+      "action": "Atomix: place atom / Gloop: place pipe",
+      "key": "Return"
+    },
+    {
+      "action": "Tilt: turn clockwise",
+      "key": "Q"
+    },
+    {
+      "action": "Tilt: turn anticlockwise",
+      "key": "A"
+    },
+    {
+      "action": "Gloop: speed up the flow",
+      "key": "S"
+    },
+    {
+      "action": "Atomix, Gloop: pause",
+      "key": "P"
+    },
+    {
+      "action": "The desktop: choose a game from the CD's window",
+      "mouse": "Pointer, Select, Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Space",
+    "b": "Return",
+    "x": "Q",
+    "y": "A",
+    "leftshoulder": "S",
+    "start": "P",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust",
+    "rightshoulder": "Mouse Menu"
   },
   "match": {
     "disc_apps": [],
@@ -53,15 +113,21 @@
       }
     ]
   },
-  "notes": "The CD-ROM holding Atomix, Gloop and Tilt, which are also listed on their own. Uses the standard layout until its own keys are checked.",
+  "notes": "The CD-ROM holding Atomix, Gloop, Tilt, Blindfold, Hostages and MasterBreak: it opens on the desktop with the CD's window; start a game from there (left stick and RT move the pointer and click). One layout covers the three puzzle games, from their own help on the CD: the d-pad is Z, X, ' and / (move), A is Space, B is Return, X and Y are Tilt's turn keys Q and A, LB is Gloop's speed-up (S) and Start pauses (P). Their joystick support needs the A3010's joystick port (or an RTFM interface for Atomix), and a CD plays on an A5000, so the keys are used. Escape (back to the title or the desktop) stays on the keyboard.",
   "sources": [
+    {
+      "what": "The games' own help on the CD: Atomix's !Help, Tilt's !Help, and Gloop's program (its keys: Z/K, X/L, ' or Q, / or A, Space/Return, S, P)"
+    },
+    {
+      "what": "Played in Archimedes' Box: the CD opens on the desktop on an A5000 (AKA35 and HCCS Ultimate cards); in Gloop the left stick and RT work its menu, the d-pad moves and A places pipes"
+    },
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
     }
   ],
-  "status": "unverified",
-  "category": "game",
+  "status": "tested",
+  "category": "collection",
   "tags": [
     "compilation"
   ]
