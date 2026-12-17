@@ -1,0 +1,45 @@
+{
+  "id": "newdesk-risc-os-3-22n",
+  "title": "NewDesk (RISC OS 3.22n development disc)",
+  "category": "operating-system",
+  "tags": [
+    "risc-os"
+  ],
+  "year": 1993,
+  "publisher": "Acorn Computers",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/OS/Beta and Development/3.22n/NewDesk 3nk 3.22n (1993)(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "24e7fb98",
+        "sha1": "6f950972c57eec4c9909c70b569e153d33ce6dcb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "An Acorn development disc of NewDesk from RISC OS 3.22n (1993), the work that led towards RISC OS 3.5. Opens on the desktop with the disc's window.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's RISC OS discs (ROMS/OS): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

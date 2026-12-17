@@ -1,0 +1,45 @@
+{
+  "id": "risc-os-2-extras-disc",
+  "title": "RISC OS 2 Extras Disc",
+  "category": "operating-system",
+  "tags": [
+    "risc-os"
+  ],
+  "year": 1989,
+  "publisher": "Acorn Computers",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/OS/OS Support Discs/RISC OS 2.00/RISC OS 2.00 Extras Disc (1989)(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "7f0d2ce8",
+        "sha1": "195f2c1dd895c4ab85df8f2af2d9275ccdbd8abb",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Acorn's Extras disc that came with RISC OS 2.00 machines. Opens on the desktop with the disc's window.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's RISC OS discs (ROMS/OS): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

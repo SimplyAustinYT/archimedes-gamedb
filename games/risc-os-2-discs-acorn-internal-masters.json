@@ -1,0 +1,45 @@
+{
+  "id": "risc-os-2-discs-acorn-internal-masters",
+  "title": "RISC OS 2.00 discs (Acorn internal masters)",
+  "category": "operating-system",
+  "tags": [
+    "risc-os"
+  ],
+  "year": 1992,
+  "publisher": "Acorn Computers",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/OS/OS Support Discs/RISC OS 2.00/RISC OS 2.00 Discs, Acorn internal masters (1992)(Acorn Computers).zip",
+        "format": "spark",
+        "size": 3033819,
+        "crc32": "5f760e98",
+        "sha1": "44e48fefbd473b4abb4747a7f50a83745a7d1f03",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Acorn's internal master copies of the RISC OS 2.00 discs, as a Spark archive (it has a .zip name, but it's Spark inside). Its contents open on the desktop.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's RISC OS discs (ROMS/OS): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

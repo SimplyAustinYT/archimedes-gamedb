@@ -52,6 +52,34 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "ROMS/OS/OS Support Discs/RISC OS 3.10/RISC OS 3.10 Applications Disc 1 (1992)(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "d5455a88",
+        "sha1": "3f39cfa6d889f03928d098a321c9378c9bd07b41",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "ROMS/OS/OS Support Discs/RISC OS 3.10/RISC OS 3.10 Applications Disc 2 (1992)(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "358b18fd",
+        "sha1": "b612c47c3aa9187a6eff08dc9a59511329be7484",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
       }
     ]
   },
@@ -60,6 +88,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "The Archimedes Archive's RISC OS discs (ROMS/OS): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
     }
   ],
   "status": "unverified",

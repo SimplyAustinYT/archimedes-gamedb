@@ -1,0 +1,60 @@
+{
+  "id": "risc-os-3-applications-upgrade",
+  "title": "RISC OS 3 Applications Upgrade",
+  "category": "operating-system",
+  "tags": [
+    "risc-os"
+  ],
+  "year": 1994,
+  "publisher": "Acorn Computers",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/OS/OS Support Discs/RISC OS 3.10/RISC OS 3 Applications Upgrade Disc 1 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 646874,
+        "crc32": "c648d758",
+        "sha1": "2a2af56b67698f788485f41feba3874b551134a3",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 1
+      },
+      {
+        "name": "ROMS/OS/OS Support Discs/RISC OS 3.10/RISC OS 3 Applications Upgrade Disc 2 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "size": 371033,
+        "crc32": "3a2a9d15",
+        "sha1": "e977a5a8a8ec3c489d505aec2fe996928e1bb3a0",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "disc": 2
+      }
+    ]
+  },
+  "notes": "Acorn's 1994 upgrade of the RISC OS 3 applications, on two discs, as RISC OS zips of their application folders. Opens on the desktop.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's RISC OS discs (ROMS/OS): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

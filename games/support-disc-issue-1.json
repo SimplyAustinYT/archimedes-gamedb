@@ -32,6 +32,19 @@
         "flags": [
           "good"
         ]
+      },
+      {
+        "name": "ROMS/OS/OS Support Discs/RISC OS 2.00/RISC OS 2.00 Support Disc (1989)(Acorn Computers).adf",
+        "format": "adf",
+        "size": 819200,
+        "crc32": "59b5b455",
+        "sha1": "a4092ba2b8720746063ee3cc9b8a79ab0efef94b",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -40,6 +53,10 @@
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
       "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "The Archimedes Archive's RISC OS discs (ROMS/OS): checksums worked out from the files themselves",
+      "url": "https://arcarc.nl/"
     }
   ],
   "status": "unverified"
