@@ -6,9 +6,47 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Jump",
+      "key": "/"
+    },
+    {
+      "action": "Menus: move up / down",
+      "key": "Cursor Up / Down"
+    },
+    {
+      "action": "Menus: change an option",
+      "key": "Cursor Left / Right"
+    },
+    {
+      "action": "Menus: choose",
+      "key": "Space or Return"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Background on / off",
+      "key": "B"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "/",
+    "b": "Return",
+    "start": "Space",
+    "x": "P",
+    "y": "B"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +67,7 @@
       }
     ]
   },
-  "notes": "Tested with the hard-disc dump: on the 2MB standard machine it stops with \"Application needs at least 1664K to start up\", and on the 4MB A5000 it stops with an address exception, so it doesn't run yet. Uses the standard layout until its own keys are checked (see its manual).",
+  "notes": "Tested on the A5000 (it needs more than 1464K free, so the 1MB-2MB standard machines stop with \"Application needs at least 1464K\"): title, options, level select and play all work. Keys read from the game's program: Z and X move, / jumps (all three can be redefined in the options), the cursor keys move through the menus and Left/Right change an option, Space or Return chooses, P pauses and B switches the background off and on. F1-F3 are cheat switches and aren't mapped. On the pad: d-pad left/right move (up/down for the menus), A jumps, B is Return, Start is Space, X pauses, Y toggles the background.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Super Snail",
@@ -44,7 +82,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80435,
@@ -56,5 +94,6 @@
   "requires": {
     "riscos": "3+"
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
