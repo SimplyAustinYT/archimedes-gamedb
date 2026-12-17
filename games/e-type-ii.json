@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Tested: the JASPP JFD stops at an empty desktop (it has no start-up file), so it doesn't run yet. Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet. RISC World (volume 6, issue 2): driven with the mouse, with keyboard control as an option, and adds a Fire button; the exact buttons aren't named.",
+  "notes": "Tested: the JASPP JFD stops at an empty desktop (it has no start-up file), so it doesn't run yet. Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet. RISC World (volume 6, issue 2): driven with the mouse, with keyboard control as an option, and adds a Fire button; the exact buttons aren't named. Tested (December 2026) from disc 1 (F1014101) on the A5000: it starts to the desktop and a 'Waiting' task sits on the icon bar; it doesn't reach the game yet.",
   "sources": [
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
