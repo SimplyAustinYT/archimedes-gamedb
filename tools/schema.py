@@ -99,6 +99,8 @@ def entry_problems(entry, filename=None):
         p.append("id must be lower-case words joined by hyphens")
     if filename is not None and filename != "%s.json" % gid:
         p.append("file name must be <id>.json")
+    if "addon_of" in entry and (not isinstance(entry["addon_of"], str) or not ID_RE.fullmatch(entry["addon_of"]) or entry["addon_of"] == gid):
+        p.append("addon_of must be the id of the game this disc adds to")
     if "install" in entry and not isinstance(entry["install"], bool) and entry["install"] != "discs":
         p.append('install must be true, false or "discs"')
     if "machine" in entry and entry["machine"] not in MACHINES:

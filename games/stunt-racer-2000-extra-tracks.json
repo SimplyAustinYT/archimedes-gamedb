@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "An add-on for Stunt Racer 2000: 16 more tracks (Series 2). It needs the game: play Stunt Racer 2000 and this disc is in the in-game disc menu, ready to put in when the game asks for the Series 2 tracks. The disc itself holds a hard disc installer (its own instructions: double-click !Sr2000, drag the installed Stunt Racer 2000 into its window, click Install). The 1994 Risc PC compatible Stunt Racer 2000 disc already has these tracks and the installer on it (Extras1).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Stunt Racer 2000 - Extra Tracks (1994)(The Fourth Dimension).adf",
@@ -70,5 +70,6 @@
       "id": 80434,
       "title": "Stunt Racer 2000: Extra Tracks"
     }
-  }
+  },
+  "addon_of": "stunt-racer-2000"
 }
