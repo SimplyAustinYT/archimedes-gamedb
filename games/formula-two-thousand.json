@@ -55,7 +55,7 @@
       }
     ]
   },
-  "notes": "Tested: the No-Intro JFD stops at an empty desktop both with and without its start-up file, so it doesn't run yet. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: the No-Intro JFD stops at an empty desktop both with and without its start-up file, so it doesn't run yet. Uses the standard layout until its own keys are checked. Tested again (December 2026): with its JFD start-up file it now reaches the desktop with its FTT icon, but the icon doesn't respond: its copy-protection check (ProtMod) needs ADFFS's own disc handling.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Formula Two Thousand",
