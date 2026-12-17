@@ -62,7 +62,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Jeffrey Lee's maze shooter: wander round and shoot until you find the exit. Escape quits, so it isn't on the pad. Controls from the game's !Help file.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Jeffrey Lee's maze shooter: wander round and shoot until you find the exit. Escape quits, so it isn't on the pad. Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'System:modules.clib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: GAIO (FR) 1.00 (2005)(Jeffrey Lee).zip",
