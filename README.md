@@ -32,7 +32,11 @@ CD-ROMs, fonts and clip art. Over 3,300 of them come with a controller layout.
 - **A controller layout:** which pad button presses which Archimedes key,
   so a game plays well with a modern controller.
 - **How to start it:** the machine it needs, its memory, which program on the
-  disc to run, expansion cards, and games that install to a hard disc.
+  disc to run, expansion cards, games that install to a hard disc, and
+  whether a `.jfd` image's own boot script starts it better.
+- **Disc sets and add-ons:** the disc number of each disc in a set, so a
+  copy with a disc missing can be spotted, and add-on discs (extra tracks,
+  missions, courses) linked to the game they add to.
 - **CD-ROMs too:** Redump's checksums for the `.cue`/`.bin` dumps, with
   layouts for CDs that open on the desktop (the pointer and the games' keys
   on one pad).
