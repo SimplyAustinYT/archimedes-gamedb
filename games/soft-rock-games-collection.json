@@ -4,12 +4,88 @@
   "publisher": "Soft Rock Software",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drop Rock 2, Escape from Exeria 2, Floopy, Guardians: left / Brix: left",
+      "key": "Z"
+    },
+    {
+      "action": "Drop Rock 2, Escape from Exeria 2, Floopy, Guardians: right / Brix: right",
+      "key": "X"
+    },
+    {
+      "action": "Drop Rock 2, Escape from Exeria 2, Floopy, Guardians: up",
+      "key": "'"
+    },
+    {
+      "action": "Drop Rock 2, Escape from Exeria 2, Floopy, Guardians: down",
+      "key": "/"
+    },
+    {
+      "action": "Brix: up",
+      "key": "F"
+    },
+    {
+      "action": "Brix: down",
+      "key": "C"
+    },
+    {
+      "action": "Brix: take or drop",
+      "key": "G"
+    },
+    {
+      "action": "Floopy: play from screen 1",
+      "key": "Space"
+    },
+    {
+      "action": "Drop Rock 2 and Escape from Exeria 2: play from the start; Guardians: play screen 1",
+      "key": "1"
+    },
+    {
+      "action": "Drop Rock 2: play from the chosen screen",
+      "key": "2"
+    },
+    {
+      "action": "Guardians: map (again to carry on)",
+      "key": "M"
+    },
+    {
+      "action": "Brix: OK in its menus",
+      "key": "Return"
+    },
+    {
+      "action": "Quit the game (back to its title screen)",
+      "key": "Q"
+    },
+    {
+      "action": "Switch: move the bottom row and match counters; the desktop: start a game from the CD's window",
+      "mouse": "Pointer, Select, Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "rightstickleft": "Z",
+    "rightstickright": "X",
+    "rightstickup": "F",
+    "rightstickdown": "C",
+    "a": "Space",
+    "b": "Return",
+    "x": "G",
+    "y": "M",
+    "start": "1",
+    "leftshoulder": "2",
+    "rightshoulder": "Q",
+    "righttrigger": "Mouse Select",
+    "lefttrigger": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
@@ -52,15 +128,21 @@
       }
     ]
   },
-  "notes": "It is a compilation of several games on one disc. A CD-ROM. Uses the standard layout until its own keys are checked.",
+  "notes": "Soft Rock Software's CD-ROM: Brix, Drop Rock 2, Escape from Exeria 2, Floopy, Guardians of the Labyrinth, Switch and the Trellis adventure writer. It opens on the desktop with the CD's window: start a game there (left stick moves the pointer, RT clicks). One layout covers the games, from their instructions on the CD: the d-pad is Z, X, ' and / (Vince Hudd's games), the right stick is Brix's Z, X, F and C, X is Brix's take/drop (G), Y is Guardians' map (M), Start plays Drop Rock 2, Exeria 2 and Guardians (1), A plays Floopy (Space), LB is Drop Rock 2's play from a chosen screen (2), RB quits a game to its title (Q). Switch is played with the mouse (RT and LT). On Floopy's title screen X returns to RISC OS, so pushing right there leaves the game; once playing it's right. Escape (back to RISC OS from the titles) stays on the keyboard. The Drop Rock 2 on this CD starts with 1 (its menu says so); the F1 in its document is the original Drop Rock's.",
   "sources": [
+    {
+      "what": "The games' own instructions on the CD (DOCS: Brix, Drop Rock, Exeria, Floopy, Guardians, Switch)"
+    },
+    {
+      "what": "Played in Archimedes' Box: the CD opens on the desktop on an A5000; Drop Rock 2 from it starts with Start (1) and the d-pad moves (score went up)"
+    },
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
     }
   ],
-  "status": "unverified",
-  "category": "game",
+  "status": "tested",
+  "category": "collection",
   "tags": [
     "compilation"
   ]
