@@ -78,14 +78,14 @@
       }
     ]
   },
-  "notes": "A Crystal Quest-style shooter played with the mouse (from its help file): the mouse flies, Select shoots (hold it for a spray) and Adjust drops a bomb; Z, X, @ and ? with Return and Space also work, Tab freezes. Controller: the left stick flies the ship like the mouse, A or RT shoots, B or LT bombs, Y freezes, Start starts. Escape aborts the game, so it isn't on a button. Needs 4MB. Tested: on the 2MB standard machine it stops with \"Swarm died while trying to load some graphics\", so it runs on the 4MB A5000.",
+  "notes": "A Crystal Quest-style shooter played with the mouse (from its help file): the mouse flies, Select shoots (hold it for a spray) and Adjust drops a bomb; Z, X, @ and ? with Return and Space also work, Tab freezes. Controller: the left stick flies the ship like the mouse, A or RT shoots, B or LT bombs, Y freezes, Start starts. Escape aborts the game, so it isn't on a button. Needs 4MB. Tested: on the 2MB standard machine it stops with \"Swarm died while trying to load some graphics\", so it runs on the 4MB A5000. Tested on the A5000 with a controller: left button or Space starts, and it plays.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Swarm (FR) 1.05a ()(Matthew Bloch).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Matthew Bloch",
   "category": "game",
   "machine": "a5000"
