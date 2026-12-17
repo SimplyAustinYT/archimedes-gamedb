@@ -6,9 +6,46 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: walk left / right",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Player 1: jump",
+      "key": "Up"
+    },
+    {
+      "action": "Player 1: move down (wings power-up only)",
+      "key": "Down"
+    },
+    {
+      "action": "Player 1: fire (gas)",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Player 2: walk left / right",
+      "key": "A / D"
+    },
+    {
+      "action": "Player 2: jump / down",
+      "key": "W / S"
+    },
+    {
+      "action": "Player 2: fire",
+      "key": "Shift"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Ctrl",
+    "righttrigger": "Ctrl",
+    "b": "Up"
   },
   "match": {
     "disc_apps": [
@@ -44,7 +81,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Keys from the Super Methane Brothers project page (methane.sourceforge.net), whose source the RISC OS version is a port of.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Super Methane Bros (FR) 1.3.7 ()().zip",
@@ -53,8 +90,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Super Methane Brothers information page: player 1 and 2 keys",
+      "url": "https://methane.sourceforge.net/info.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }

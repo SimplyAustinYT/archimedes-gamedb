@@ -7,9 +7,28 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Sensible Soccer: move / fire (A3010 joystick port)",
+      "joystick": "Stick / Fire"
+    },
+    {
+      "action": "Technodream: move / fire (RTFM joystick interface)",
+      "joystick": "Stick / Fire"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "a3010",
+    "mouse_stick": "right",
+    "dpup": "Joy Up",
+    "dpdown": "Joy Down",
+    "dpleft": "Joy Left",
+    "dpright": "Joy Right",
+    "a": "Joy Fire 1",
+    "righttrigger": "Joy Fire 1",
+    "b": "Joy Fire 2",
+    "lefttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [],
@@ -35,14 +54,18 @@
       }
     ]
   },
-  "notes": "A disc holding playable demos of more than one game. Uses the standard layout until its own keys are checked.",
+  "notes": "A disc holding playable demos of more than one game. Uses the standard layout until its own keys are checked. Two playable demos: Sensible Soccer reads the A3010 joystick port, Technodream the RTFM joystick interface (per JASPP's joystick list); switch the controller mode for Technodream.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2022): disc image checksums",
       "url": "https://www.tosecdev.org/"
+    },
+    {
+      "what": "JASPP: Joystick Support (the interfaces each game reads)",
+      "url": "https://forums.jaspp.org.uk/forum/viewtopic.php?t=399"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game-demo",
   "tags": [
     "compilation"

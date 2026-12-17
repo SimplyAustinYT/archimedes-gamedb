@@ -6,9 +6,59 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move one square (8 directions)",
+      "key": "h j k l y u b n"
+    },
+    {
+      "action": "Run in a direction",
+      "key": "H J K L Y U B N"
+    },
+    {
+      "action": "Pick up / drop",
+      "key": "`,` / d"
+    },
+    {
+      "action": "Inventory",
+      "key": "i"
+    },
+    {
+      "action": "Search",
+      "key": "s"
+    },
+    {
+      "action": "Eat / quaff / read / zap",
+      "key": "e / q / r / z"
+    },
+    {
+      "action": "Wield / wear",
+      "key": "w / W"
+    },
+    {
+      "action": "Go down / up stairs",
+      "key": "> / <"
+    },
+    {
+      "action": "Save the game",
+      "key": "S"
+    },
+    {
+      "action": "Help",
+      "key": "?"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "H",
+    "dpright": "L",
+    "dpup": "K",
+    "dpdown": "J",
+    "a": ",",
+    "b": "S",
+    "x": "I",
+    "y": "D"
   },
   "match": {
     "disc_apps": [
@@ -184,7 +234,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Keys from NetHack's own quick-reference help file (hh): vi-keys move, letters are commands. Typed play: the on-screen keyboard (Back) gives the rest. Source: NetHack 'hh' help file.",
   "sources": [
     {
       "what": "Archimedes Archive game list: NetHack (FR) (1992)().zip",
@@ -193,9 +243,13 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "NetHack quick-reference help file (hh): move and command keys",
+      "url": "https://pdp8online.com/3b1/files/usr/games/lib/nethackdir/hh"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1992,
   "category": "game"
 }
