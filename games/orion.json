@@ -100,7 +100,7 @@
       }
     ]
   },
-  "notes": "A Defender-style game: A and Z move up and down, Shift thrusts, Space turns round, Return fires, Tab drops a smart bomb and H is hyperspace. On the pad A fires, B thrusts, RB turns round, X is a smart bomb, Y hyperspace and LB pauses. F3 on the title screen changes the keys. Controls from the game's own instructions; not played through yet. Tested: the plain disc boot stops at Minerva's config utility (\"Config terminated by ERROR\", disc error 02); its JFD start-up file stops at a memory error, so it doesn't run yet.",
+  "notes": "A Defender-style game: A and Z move up and down, Shift thrusts, Space turns round, Return fires, Tab drops a smart bomb and H is hyperspace. On the pad A fires, B thrusts, RB turns round, X is a smart bomb, Y hyperspace and LB pauses. F3 on the title screen changes the keys. Controls from the game's own instructions; not played through yet. Tested (December 2026): it starts with its JFD start-up file on the A5000 (the file's SpriteFree, which Archimedes' Box now turns into a sprite area, was what it was missing): the title says \"Press SPACE to play\" and cycles the credits, keys and instructions. The plain disc boot stops at Minerva's config utility with disc error 02, so the database uses the JFD start-up file.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Orion",
@@ -122,7 +122,7 @@
       "what": "Orion's default controls screen on the disc"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 81479,
@@ -134,5 +134,9 @@
   "requires": {
     "riscos": "2+"
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a5000",
+  "boot": {
+    "jfd_startup": true
+  }
 }
