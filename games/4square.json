@@ -47,14 +47,14 @@
       }
     ]
   },
-  "notes": "A desktop tile puzzle played with the mouse (from its help file): drag tiles from the store on the right to the board on the left so touching numbers match. Controller: the left stick moves the pointer and A is Select (hold A to drag), X is Menu.",
+  "notes": "A desktop tile puzzle played with the mouse (from its help file): drag tiles from the store on the right to the board on the left so touching numbers match. Controller: the left stick moves the pointer and A is Select (hold A to drag), X is Menu. Tested: it opens its desktop window with the board and the store; played with the mouse.",
   "sources": [
     {
       "what": "Archimedes Archive game list: 4Square (FR) 1.03 (1995)(D Salt).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1995,
   "publisher": "D Salt",
   "category": "game"
