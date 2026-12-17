@@ -31,7 +31,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. On a standard machine it stops with \"No memory in system sprite area\", so it reserves a 32K sprite area.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -43,5 +43,6 @@
     }
   ],
   "status": "unverified",
-  "category": "game"
+  "category": "game",
+  "sprite_kb": 32
 }
