@@ -126,6 +126,8 @@ def entry_problems(entry, filename=None):
         p.append("requires.system_modules must be a list of module names such as \"ABCLib\" or \"Toolbox.Toolbox\"")
     if not set(entry.get("features", [])) <= {"cdrom", "midi"}:
         p.append("features may only list cdrom and midi")
+    if "works" in entry and entry["works"] not in {"plays", "starts", "problems"}:
+        p.append("works must be plays, starts or problems")
     if entry.get("status") not in STATUS:
         p.append("status must be one of " + ", ".join(sorted(STATUS)))
     p += pad_problems(entry.get("pad", {}))
