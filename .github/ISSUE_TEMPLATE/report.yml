@@ -1,0 +1,27 @@
+name: How a game ran
+description: Say how an Archimedes game ran in Archimedes' Box (the game and how it ran only).
+title: "Report: "
+labels: ["report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **The game and how it ran only.** Please don't add personal details, file names or details of your PC;
+        reports with anything extra are rejected.
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: "Filled in by Archimedes' Box: the game, how it ran (plays, starts or problems) and the emulated machine."
+      render: json
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you send
+      options:
+        - label: This contains only the game and how it ran, and no personal or other information.
+          required: true
+        - label: I give this report to the public domain (CC0).
+          required: true

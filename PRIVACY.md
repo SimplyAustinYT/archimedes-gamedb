@@ -26,3 +26,10 @@ GitHub's own servers see the request; see GitHub's privacy statement.)
 shows your GitHub user name, as everything on GitHub does.
 
 Shared layouts are public and dedicated to the public domain (CC0).
+
+## How-it-ran reports (off unless you switch them on)
+
+If you switch on "Ask how a game ran" in Archimedes' Box, it asks after you've
+played a game for a few minutes. Your answer sends the game's name and
+database id, how it ran (plays, starts, problems) and which emulated machine it
+ran on. Nothing else: no file names, checksums, PC details or free text.

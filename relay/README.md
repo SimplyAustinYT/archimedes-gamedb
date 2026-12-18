@@ -1,7 +1,7 @@
 # Layout relay
 
 A tiny Cloudflare Worker that lets Archimedes' Box players share a
-controller layout with one click, without a GitHub account. It checks the
+controller layout, or say how a game ran, with one click, without a GitHub account. It checks the
 layout (only a game name and button layout are allowed) and files it as a
 `submission` issue here for review. It never changes the database itself.
 
@@ -41,3 +41,10 @@ To stop sharing at any time, delete the token on GitHub or run
 GitHub form in the browser.
 
 Test the filter with `node test.mjs`.
+
+## How-it-ran reports
+
+`POST /v1/reports` takes `{"format": "archimedes-report", "version": 1,
+"title", "game_id", "works": "plays" | "starts" | "problems", "machine"}`
+and nothing else, and files a `report` issue. Archimedes' Box only sends one
+when the player has switched reports on and answered its question.

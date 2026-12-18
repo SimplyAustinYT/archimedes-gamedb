@@ -59,6 +59,25 @@ export function cleanLayout(input) {
   return { layout };
 }
 
+const WORKS = new Set(["plays", "starts", "problems"]);
+const MACHINES = new Set(["a3000", "a3010", "a5000", "a5000-8mb", "a3000-ro2", "a310-arthur"]);
+
+// "How it ran" reports: the game, how it ran and on which emulated machine.
+// Nothing else (no file names, checksums, PC details or free text).
+export function cleanReport(input) {
+  if (!input || typeof input !== "object" || Array.isArray(input)) return { error: "not a report" };
+  const allowed = new Set(["format", "version", "title", "game_id", "works", "machine"]);
+  for (const k of Object.keys(input)) if (!allowed.has(k)) return { error: "only the game and how it ran may be sent" };
+  if (input.format !== "archimedes-report" || input.version !== 1) return { error: "unknown format" };
+  if (typeof input.title !== "string" || !TITLE_RE.test(input.title)) return { error: "bad title" };
+  if (typeof input.game_id !== "string" || input.game_id.length > 64 || !ID_RE.test(input.game_id)) return { error: "bad game id" };
+  if (!WORKS.has(input.works)) return { error: "bad works" };
+  if (input.machine !== undefined && !MACHINES.has(input.machine)) return { error: "bad machine" };
+  const report = { format: "archimedes-report", version: 1, title: input.title, game_id: input.game_id, works: input.works };
+  if (input.machine) report.machine = input.machine;
+  return { report };
+}
+
 async function sha256Hex(text) {
   const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
   return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, "0")).join("");
@@ -74,14 +93,16 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/health") return reply(200, "ok");
-    if (url.pathname !== "/v1/layouts" || request.method !== "POST") return reply(404, "not found");
+    const isReport = url.pathname === "/v1/reports";
+    if ((url.pathname !== "/v1/layouts" && !isReport) || request.method !== "POST") return reply(404, "not found");
 
     const text = await request.text();
     if (text.length > MAX_BODY) return reply(413, "too large");
     let parsed;
     try { parsed = JSON.parse(text); } catch { return reply(400, "not JSON"); }
-    const { layout, error } = cleanLayout(parsed);
-    if (error) return reply(400, `refused: ${error}`);
+    const cleaned = isReport ? cleanReport(parsed) : cleanLayout(parsed);
+    if (cleaned.error) return reply(400, `refused: ${cleaned.error}`);
+    const layout = isReport ? cleaned.report : cleaned.layout;
 
     const day = new Date().toISOString().slice(0, 10);
     // Rate limiting with a short-lived, one-way token (see top of file)
@@ -99,8 +120,9 @@ export default {
     if (await env.RELAY_KV.get(dupKey)) return reply(202, "received");
 
     const body = [
-      "### Layout", "", "```json", JSON.stringify(layout, null, 2), "```", "",
-      "_Shared from Archimedes' Box through the layout relay. Controls only; nothing about the sender is included._",
+      isReport ? "### Report" : "### Layout", "", "```json", JSON.stringify(layout, null, 2), "```", "",
+      isReport ? "_Sent from Archimedes' Box through the relay: the game and how it ran only; nothing about the sender is included._"
+        : "_Shared from Archimedes' Box through the layout relay. Controls only; nothing about the sender is included._",
     ].join("\n");
     const res = await fetch(`https://api.github.com/repos/${REPO}/issues`, {
       method: "POST",
@@ -110,7 +132,8 @@ export default {
         "user-agent": "archimedes-gamedb-relay",
         "x-github-api-version": "2022-11-28",
       },
-      body: JSON.stringify({ title: `Layout: ${layout.title}`, body, labels: ["submission"] }),
+      body: JSON.stringify(isReport ? { title: `Report: ${layout.title} ${layout.works}`, body, labels: ["report"] }
+        : { title: `Layout: ${layout.title}`, body, labels: ["submission"] }),
     });
     if (!res.ok) return reply(502, "couldn't file the layout; please try later");
 
