@@ -72,7 +72,7 @@
       }
     ]
   },
-  "notes": "The d-pad or left stick rolls Hoverbod left and right; up or A hovers (watch the hover meter at the top left). B or RT fires, but only while the gun icon is lit. Green blastable blocks can only be blown up from the side the icons show.",
+  "notes": "The d-pad or left stick rolls Hoverbod left and right; up or A hovers (watch the hover meter at the top left). B or RT fires, but only while the gun icon is lit. Green blastable blocks can only be blown up from the side the icons show. Tested (December 2026): its Minerva Software Config Utility insists on reconfiguring the machine first (*Configure Drive 0, FontSize 0, SpriteSize 0, SystemSize 0, RMASize 4, ScreenSize 20, RAMFSSize 0, Boot), saving the old settings to the disc as !OldRAM and resetting. Writing that file to this copy (a .jfd) fails with \"Bad parameters\", so it stops at \"Config terminated by ERROR\".",
   "sources": [
     {
       "what": "Hoverbod manual, from JASPP's full archive of the game (Material folder)",
