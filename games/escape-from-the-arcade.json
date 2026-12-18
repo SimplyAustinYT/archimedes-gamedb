@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC or later: its ReadMe says it runs on RISC OS 4 and 5 only (Virtual Acorn, RPCEmu, Raspberry Pi and newer), in an 800x600 mode, with the AMPlayer and RDSP sound modules. The CD image holds the game as a zip file, which has to be unpacked on that machine. Checked (December 2026): the CD image has only that zip on it.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Escape from the Arcade - 1.01 (2019)(AMCOG).iso.zip",
@@ -44,5 +44,8 @@
   "status": "unverified",
   "year": 2019,
   "publisher": "AMCOG",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

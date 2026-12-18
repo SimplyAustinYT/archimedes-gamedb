@@ -30,6 +30,10 @@
     {
       "action": "Leave the game",
       "key": "F12"
+    },
+    {
+      "action": "Instructions? yes / no (title)",
+      "key": "Y / N"
     }
   ],
   "pad": {
@@ -40,7 +44,9 @@
     "dpleft": ",",
     "dpright": ".",
     "a": "M",
-    "righttrigger": "M"
+    "righttrigger": "M",
+    "start": "N",
+    "b": "Y"
   },
   "match": {
     "disc_apps": [
@@ -104,7 +110,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from RISC World (volume 3, issues 5 and 6): < and > are the comma and full-stop keys. Escape and F12 stop and leave the game, so they aren't on the pad. The keys match the game's own !Help file.",
+  "notes": "Freeware. Keys from RISC World (volume 3, issues 5 and 6): < and > are the comma and full-stop keys. Escape and F12 stop and leave the game, so they aren't on the pad. The keys match the game's own !Help file. Tested (December 2026): it starts and asks whether you want instructions (Y or N); Start answers N, B answers Y.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",

@@ -30,6 +30,14 @@
     {
       "action": "Quit (menu screen only)",
       "key": "Escape"
+    },
+    {
+      "action": "Start (title screen)",
+      "key": "S"
+    },
+    {
+      "action": "Change the keys (title screen)",
+      "key": "K"
     }
   ],
   "pad": {
@@ -40,7 +48,7 @@
     "dpleft": ",",
     "dpright": ".",
     "a": "Space",
-    "start": "Space",
+    "start": "S",
     "y": "H"
   },
   "match": {
@@ -105,7 +113,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from RISC World (volume 3, issue 6). Escape quits from the menu screen, so it isn't on the pad. The keys match the game's own !Help file.",
+  "notes": "Freeware. Keys from RISC World (volume 3, issue 6). Escape quits from the menu screen, so it isn't on the pad. The keys match the game's own !Help file. Tested (December 2026): it starts at the high-score screen, which says S starts and K changes the keys (Start on the pad is S).",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
