@@ -6,9 +6,20 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose / move",
+      "mouse": "Select"
+    },
+    {
+      "action": "Search",
+      "key": "F"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "leftshoulder": "F",
+    "start": "none"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +41,17 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts with a warning about mild bad language in the text; OK carries on, Cancel quits.",
+  "notes": "Controls from the game's own code: played with the mouse; F searches. Tested (December 2026): it starts with a warning about mild bad language in the text; OK carries on, Cancel quits.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Quest (1992)(Matt Lucas).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BASIC program, Archimedes Archive copy: its Wimp_Poll loop and key reads"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1992,
   "publisher": "Matt Lucas",
   "category": "game",

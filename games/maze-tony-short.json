@@ -6,9 +6,34 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left",
+      "mouse": "Select"
+    },
+    {
+      "action": "Turn right",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Step forward",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Quit menu (icon bar icon)",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "dpleft": "Mouse Select",
+    "dpright": "Mouse Adjust",
+    "dpup": "Mouse Menu",
+    "dpdown": "none",
+    "leftshoulder": "none",
+    "start": "none",
+    "y": "none",
+    "rightshoulder": "none"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +53,17 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from the game's own code: a desktop 3D maze steered with the mouse buttons while the pointer is over the maze window: Select turns left, Adjust turns right, Menu steps forward. On the pad the d-pad does the same (left, right, up), with the left stick moving the pointer. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Maze 1.01 (1991)(Tony Short).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BASIC program, Archimedes Archive copy: its Wimp_Poll loop and key reads"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1991,
   "publisher": "Tony Short",
   "category": "game",

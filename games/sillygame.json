@@ -6,9 +6,20 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play",
+      "mouse": "Select"
+    },
+    {
+      "action": "Game menu (new game, options)",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "leftshoulder": "none",
+    "start": "none"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +41,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts and puts its icon on the icon bar (a desktop game: its window opens from there).",
+  "notes": "Controls from the game's own code: a desktop game played with the mouse only (it reads no keys). The left stick moves the pointer, A is Select, X is Menu. Freeware.  Tested (December 2026): it starts and puts its icon on the icon bar (a desktop game: its window opens from there).",
   "sources": [
     {
       "what": "Archimedes Archive game list: SillyGame (FR) 2.1 (1991)(S J Clayton).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BASIC program, Archimedes Archive copy: its Wimp_Poll loop and key reads"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1991,
   "publisher": "S J Clayton",
   "category": "game",
