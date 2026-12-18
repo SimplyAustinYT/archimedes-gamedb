@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): its BASIC program uses \"*CH.\" for ChannelVoice, which RISC OS 3 takes as ChangeDynamicArea (\"Bad parameters\"); with the alias Archimedes' Box now sets up for unpacked games too, it starts and shows its title (\"Press any key to play\").",
   "sources": [
     {
       "what": "Archimedes Archive game list: BoxIt ()().zip",
