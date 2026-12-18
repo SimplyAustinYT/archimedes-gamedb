@@ -34,7 +34,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Requires RiscOS 2.01 or above",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Requires RiscOS 2.01 or above Needs the 4MB A5000: on the 2MB machine it stops with \"File 'Cache' not found\" (the *Cache command only exists on ARM3 machines such as the A5000\".",
   "sources": [
     {
       "what": "MAME Archimedes software list (hostages)",
@@ -61,5 +61,6 @@
   "requires": {
     "riscos": "2+"
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

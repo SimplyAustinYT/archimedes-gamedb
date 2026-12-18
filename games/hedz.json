@@ -28,7 +28,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 816K to start up\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Hedz (FR) (1995)(Bananas Productions).zip",
@@ -38,5 +38,6 @@
   "status": "unverified",
   "year": 1995,
   "publisher": "Bananas Productions",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
