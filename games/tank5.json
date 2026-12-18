@@ -6,9 +6,17 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Aim and fire, click the window's buttons",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "leftshoulder": "none",
+    "start": "none",
+    "x": "none"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +36,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its window or title.",
+  "notes": "Controls from the game's own code: a desktop game played by clicking in its window (key presses are passed straight back to the desktop). The left stick moves the pointer, A is Select. Freeware.  Tested (December 2026): it starts by itself and reaches its window or title.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tank5 (FR) 0.14 (1996)(Dave Fergusson).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own !RunImage (BASIC), Archimedes Archive copy: its Wimp_Poll loop and key handling"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1996,
   "publisher": "Dave Fergusson",
   "category": "game",
