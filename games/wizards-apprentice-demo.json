@@ -62,7 +62,7 @@
       }
     ]
   },
-  "notes": "Freeware demo. Keys from the demo's own !MANUAL file. The d-pad moves, A changes player when a level has two, Start opens the in-game menu (where you can also leave the game).",
+  "notes": "Freeware demo. Keys from the demo's own !MANUAL file. The d-pad moves, A changes player when a level has two, Start opens the in-game menu (where you can also leave the game). Needs a Risc PC: its !REQUIRES file asks for at least 3550K, 1MB of video memory (\"essential\") and a 640x512, 256-colour mode at 64 or 74Hz. Tested (December 2026): on the A3010 it stops with \"Application needs at least 5550K to start up\".",
   "sources": [
     {
       "what": "The demo's own !MANUAL file (inside its archive)",
@@ -80,5 +80,8 @@
   "status": "from-manual",
   "year": 1998,
   "publisher": "Fantasia",
-  "category": "game-demo"
+  "category": "game-demo",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

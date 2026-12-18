@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Ian Macfarlane's desktop pontoon game, played entirely with the mouse (from RISC World's games pages). Quit from the icon-bar menu.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Ian Macfarlane's desktop pontoon game, played entirely with the mouse (from RISC World's games pages). Quit from the icon-bar menu. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2000K to start up\".",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -67,5 +67,6 @@
     }
   ],
   "status": "from-reference",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
