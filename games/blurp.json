@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1500K to start up\".",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1500K to start up\". Tested (December 2026): it stops with \"SWI &65 not known (OS_ScreenMode, added in RISC OS 3.5)\", so it needs a Risc PC.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Blurp (FR) ()(Rich Talbot-Watkins & Matthew Godbolt).zip",
@@ -40,5 +40,8 @@
   "status": "unverified",
   "publisher": "Rich Talbot-Watkins & Matthew Godbolt",
   "category": "game",
-  "machine": "a5000"
+  "machine": "a5000",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
