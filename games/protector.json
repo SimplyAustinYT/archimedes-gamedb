@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Protector - 1.18 (2018)(AMCOG).iso.zip",
@@ -44,5 +44,6 @@
   "status": "unverified",
   "year": 2018,
   "publisher": "AMCOG",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "The Archimedes Archive describes it as a desktop betting card game; its author isn't listed. Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "The Archimedes Archive describes it as a desktop betting card game; its author isn't listed. Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: HighLow (FR) ()().zip",
@@ -41,5 +41,6 @@
   "aliases": [
     "HighLow"
   ],
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }
