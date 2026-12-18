@@ -6,9 +6,15 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Quit the demo",
+      "key": "Ctrl+Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none"
   },
   "match": {
     "disc_apps": [
@@ -62,8 +68,12 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware early preview (April 1997) of a 3D campaign game, made for a demo party. Its !Help says it needs a Risc PC with about 8MB and 1MB of video memory (it draws in 16 million colours), and lists only Ctrl+Escape to quit, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "The demo's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Iron Dignity Demo (FR) (1997)(Jared).zip",
       "url": "https://arcarc.nl/games.html"
@@ -73,8 +83,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Jared",
-  "category": "game-demo"
+  "category": "game-demo",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

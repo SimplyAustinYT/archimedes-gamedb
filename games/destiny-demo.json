@@ -134,7 +134,7 @@
       }
     ]
   },
-  "notes": "A demo of Eternal Destiny (June 1997). Keys from the demo's own key definition file. The d-pad turns and walks, A or RT fires, B jumps, X is Space (use), Y throws, LB and RB strafe, LT runs, Start opens the inventory; clicking the left stick ducks and the right stick picks a target. Weapons are on the function and number keys. The !Help says it needs 4MB, but the ItDontWork file says the demo itself needs about 7200K free, so in practice a Risc PC with 8MB or more.",
+  "notes": "A demo of Eternal Destiny (June 1997). Keys from the demo's own key definition file. The d-pad turns and walks, A or RT fires, B jumps, X is Space (use), Y throws, LB and RB strafe, LT runs, Start opens the inventory; clicking the left stick ducks and the right stick picks a target. Weapons are on the function and number keys. The !Help says it needs 4MB, but the ItDontWork file says the demo itself needs about 7200K free, so in practice a Risc PC with 8MB or more. Tested (December 2026): it starts and shows its Configure window (Play Game, Show Keys, texture and floor options).",
   "sources": [
     {
       "what": "The demo's key definition file (!ROBA.keys2.Action.definition, the set its !Run file selects)",

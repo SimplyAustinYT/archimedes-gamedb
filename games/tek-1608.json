@@ -3,12 +3,31 @@
   "title": "TEK 1608",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Select a unit (or drag a box round several)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Unit menu (orders, group leader, sell)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Attack a target yourself: hold Alt and click it",
+      "key": "Alt"
+    },
+    {
+      "action": "Scroll the map: move the pointer to the screen edges",
+      "mouse": "Move"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "x": "Mouse Menu",
+    "lefttrigger": "Alt"
   },
   "match": {
     "disc_apps": [],
@@ -43,8 +62,12 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "A real-time strategy game (Artex Software / R-Comp, 2002), played with the mouse: click units to select them, the middle button (X) for a unit's menu, and hold Alt (LT) while clicking to attack. Its manual asks for an ARM7500 or StrongARM Risc PC with 16MB of memory, so it needs a Risc PC. Install it with !Installer.",
   "sources": [
+    {
+      "what": "The game's own manual (Manualv22, inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: TEK 1608 (19xx) (Artex).zip",
       "url": "https://arcarc.nl/games.html"
@@ -54,7 +77,10 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Artex",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

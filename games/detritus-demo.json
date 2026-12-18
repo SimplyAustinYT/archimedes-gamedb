@@ -3,12 +3,17 @@
   "title": "Detritus Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Walk; use the verb list (examine, pick up, use, talk to, give, options) and click on things",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +37,18 @@
       }
     ]
   },
-  "notes": "A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Myndgaemz's point-and-click adventure (1995): pick a verb from the list under the picture and click on things in the scene. The left stick moves the pointer and A is Select. Tested (December 2026): it starts by itself and reaches the first scene.",
   "sources": [
+    {
+      "what": "Tested in Archimedes' Box (December 2026): the game screen shows a pointer and a verb list (examine, pick up, use, talk to, give, options)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Detritus Demo (1995)(Mindgaemz).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1995,
   "publisher": "Mindgaemz",
   "category": "game-demo"

@@ -46,7 +46,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs an Iyonix: the archive is marked Iyonix only (it uses that machine's graphics card for OpenGL), well beyond the Archimedes models this emulator covers.",
   "sources": [
     {
       "what": "Archimedes Archive list: GLQiake2 (FR) (2007)(Dave Brown et al)(Iyonix only).zip",
@@ -63,5 +63,8 @@
   "publisher": "Dave Brown et al",
   "tags": [
     "freeware"
-  ]
+  ],
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

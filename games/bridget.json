@@ -3,32 +3,23 @@
   "title": "Bridget",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Type the number of the hand to show, then Return",
+      "key": "Keyboard"
+    },
+    {
+      "action": "Leave",
+      "key": "QUIT"
     }
   ],
   "pad": {
     "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "mouse_stick": "none",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -50,8 +41,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Not a game: it lists bridge or whist hands from a text file (Bridge_hnd), which you can edit. Type a hand's number at the 'Which hand?' prompt, or QUIT to leave. Tested (December 2026): it starts and asks 'Which hand?'.",
   "sources": [
+    {
+      "what": "The program's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -65,6 +60,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
-  "category": "game"
+  "status": "from-manual",
+  "category": "utility"
 }

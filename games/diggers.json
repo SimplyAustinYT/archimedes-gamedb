@@ -68,7 +68,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Played with the mouse (as on the Amiga and CD32, where reviews say it is controlled by mouse or joypad): pick a digger and give it orders from the icons. Not checked in the emulator. On the pad the left stick moves the pointer, A and B are the buttons.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Played with the mouse (as on the Amiga and CD32, where reviews say it is controlled by mouse or joypad): pick a digger and give it orders from the icons. Not checked in the emulator. On the pad the left stick moves the pointer, A and B are the buttons. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 680K to start up\".",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -93,5 +93,6 @@
       "title": "Diggers"
     }
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
