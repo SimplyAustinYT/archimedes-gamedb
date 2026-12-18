@@ -74,7 +74,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Controls from the game's own !Help. Tested (December 2026): its !Boot sets the icon from a !Sprites file this copy hasn't got, so it stops at \"File '<Obey$Dir>.!Sprites' not found\" before the game; its !Run (with its own MemAlloc) is all there.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Controls from the game's own !Help. Tested (December 2026): this copy has no !Sprites for its icon; Archimedes' Box skips its !Boot and runs the game, which starts and shows its title and demo (\"Mid mouse button for keyboard\").",
   "sources": [
     {
       "what": "MAME Archimedes software list (ggianas)",
@@ -104,5 +104,5 @@
     "Great Gianna Sisters, The"
   ],
   "category": "game",
-  "works": "problems"
+  "works": "starts"
 }
