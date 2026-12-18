@@ -114,7 +114,7 @@
       }
     ]
   },
-  "notes": "Football management from Gremlin, played by pointing and clicking through menus and tables. On the pad the left stick moves the pointer, A is Select, B is Adjust, X is Menu. Gremlin's football management game, played with the mouse in a window or full screen. Controls from the game's manual (HTML in the application). Needs the 4MB A5000: on the 2MB machine it stops with \"Internal error: abort on instruction fetch\". Even on the A5000 it stops with \"Internal error: abort on instruction fetch\"; still to be looked at. Tested (December 2026): on the A5000 it stops with \"Internal error: abort on instruction fetch\".",
+  "notes": "Football management from Gremlin, played by pointing and clicking through menus and tables. On the pad the left stick moves the pointer, A is Select, B is Adjust, X is Menu. Gremlin's football management game, played with the mouse in a window or full screen. Controls from the game's manual (HTML in the application). Needs the 4MB A5000: on the 2MB machine it stops with \"Internal error: abort on instruction fetch\". Even on the A5000 it stops with \"Internal error: abort on instruction fetch\"; still to be looked at. Tested (December 2026): on the A5000 it stops with \"Internal error: abort on instruction fetch\". Also tried (December 2026) on the 8MB A5000 and in its mode 13: the same \"abort on instruction fetch at &006C5FEC\", so memory isn't the cause.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
