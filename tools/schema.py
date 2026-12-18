@@ -140,8 +140,13 @@ def entry_problems(entry, filename=None):
                 if k in ("mode", "mouse_stick", "mouse_style", "mouse_speed", "template") or not isinstance(v, str) or v not in KEYS:
                     p.append("pad2 only gives keyboard keys for buttons ('%s')" % k)
     boot = entry.get("boot", {})
-    if not isinstance(boot, dict) or set(boot) - {"run", "commands", "click_icon", "jfd_startup"}:
-        p.append("boot may only have run, commands, click_icon and jfd_startup")
+    if not isinstance(boot, dict) or set(boot) - {"run", "commands", "click_icon", "jfd_startup", "keys"}:
+        p.append("boot may only have run, commands, click_icon, jfd_startup and keys")
+    elif "keys" in boot and not (isinstance(boot["keys"], dict) and set(boot["keys"]) == {"after", "type"}
+                                 and isinstance(boot["keys"]["after"], int) and 1 <= boot["keys"]["after"] <= 300
+                                 and isinstance(boot["keys"]["type"], str)
+                                 and re.fullmatch(r"[A-Za-z0-9 .:$!\r-]{1,60}", boot["keys"]["type"])):
+        p.append("boot.keys must be {\"after\": seconds (1-300), \"type\": letters, digits, spaces and \\r for Return}")
     elif any(k in boot and not isinstance(boot[k], bool) for k in ("click_icon", "jfd_startup")):
         p.append("boot.click_icon and boot.jfd_startup must be true or false")
     elif "commands" in boot:

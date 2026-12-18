@@ -97,6 +97,7 @@ is the main naming scheme for them, but entries don't depend on any one.
 | `boot.commands` | Start-up lines run from the desktop instead (optional), for games that wait for a click on their icon bar icon: what the icon would do. Only `Set`/`SetEval` of the game's own variables (a `$Path` must point into the floppy, `adfs::0.$.`), and `Run`, `Filer_Run` or `Filer_Boot` of something on the floppy, and `Dir` of a folder on it (a game's !Run often sets the current folder before loading its files), and `WimpSlot -min NNNK -max NNNK` for the memory the game's own !Run asks for. Older copies of Archimedes' Box don't know `Dir` and use their usual start instead. The emulator checks every line and ignores the list if one isn't allowed. |
 | `boot.click_icon` | `true` for games that start from the desktop and wait for a click on their icon bar icon: the emulator clicks it for you. |
 | `boot.jfd_startup` | `true` to use the boot script stored inside a `.jfd` image (written for ADFFS). Off unless set: it is only switched on for games where it was tested to start the game better than the plain disc boot. Commands only ADFFS has are left out or swapped for their RISC OS equivalents. |
+| `boot.keys` | keys a loader or prompt waits for before the game itself starts: `{"after": 20, "type": "\r"}` types them that many seconds after the game starts. `type` holds letters, digits, spaces, `. : $ ! -` and `\r` for Return. For loaders only: a game's own "press Space to start" is left to the player. |
 | `addon_of` | For an add-on disc (extra tracks, missions or courses): the `id` of the game it adds to. Front ends can hide the add-on and offer its disc with the game's own discs. |
 | `match.disc_apps` | Names that must be in the disc's root directory. |
 | `match.dumps` | Known disc images. Hashes are of the image itself, lower-case hex. `source` is where the checksum comes from (MAME, No-Intro, TOSEC, Redump, Archimedes Archive); `disc` is the disc number in a multi-disc set (1 if missing); `demo: true` marks a demo of the game kept with the full game's entry (it shares its controls); `mame` names MAME's set; `track` is a CD track number and `cdrom: true` marks a CD-ROM image or file. Each dump also says how it can be told apart (below). |
@@ -154,6 +155,7 @@ other tools line the database up with their own lists.
 |---|---|
 | `requires.riscos` | RISC OS the game was made for: `2`, `2+`, `3`, `3+` or `3.1+` |
 | `requires.ram_kb` | memory it needs; over 2048 picks the A5000 when no `machine` is set |
+| `requires.system_modules` | modules the game loads from the RISC OS System resources (`!System`) that RISC OS 3.11's ROM hasn't got, as their path under `Modules`: `["ABCLib"]`, `["Toolbox.Toolbox"]`. A front end can ask the player for a `!System` that has them. |
 | `requires.cpu` | `risc-pc` or `strongarm`: needs a Risc PC, which this emulator does not cover |
 | `requires.drives` | `2`: the game reads two drives at once; the next disc of its set goes in drive 1 |
 | `requires.protection` | `manual`, `code-wheel` or `colour-codes`: the original copy check asks for something from the box |
