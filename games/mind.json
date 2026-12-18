@@ -40,7 +40,7 @@
       }
     ]
   },
-  "notes": "Freeware. A Mastermind-style code-breaking game played with the mouse: Menu changes the colour you are holding and Select drops it into a box or presses the on-screen buttons. The left stick moves the pointer, A is Select and X is Menu.",
+  "notes": "Freeware. A Mastermind-style code-breaking game played with the mouse: Menu changes the colour you are holding and Select drops it into a box or presses the on-screen buttons. The left stick moves the pointer, A is Select and X is Menu. Tested (December 2026): it starts by itself.",
   "sources": [
     {
       "what": "The game's BASIC program (!RunImage), read with a detokeniser: Menu (button value 2) steps to the next colour, Select (4) places it or clicks a button",

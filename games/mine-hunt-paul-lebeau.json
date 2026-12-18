@@ -52,7 +52,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Paul LeBeau's MineHunt (later included in RISC OS 3.5-3.71). From minesweepergame.com: Shift-click with Select chords; version 1.11 added chording with Adjust; flags and question marks can be placed. The keys match the game's own !Help file.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Paul LeBeau's MineHunt (later included in RISC OS 3.5-3.71). From minesweepergame.com: Shift-click with Select chords; version 1.11 added chording with Adjust; flags and question marks can be placed. The keys match the game's own !Help file. Tested (December 2026): it starts by itself.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
