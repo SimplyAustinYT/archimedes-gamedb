@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop code-breaking game. Controls from the game's !Help file and window buttons. On a standard machine it stops with \"Not enough memory in module area\", so it reserves 256K of module area.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop code-breaking game. Controls from the game's !Help file and window buttons. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: it is a Toolbox program (Toolbox_Initialise), so it needs the Toolbox modules from the RISC OS System resources.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -60,6 +60,5 @@
     }
   ],
   "status": "from-manual",
-  "category": "game",
-  "rma_kb": 256
+  "category": "game"
 }

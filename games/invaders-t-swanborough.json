@@ -28,7 +28,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. On a standard machine it stops with \"Not enough memory in module area\", so it reserves 256K of module area.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: its !Run needs AMPlayer 1.39 (MP3 playback) and the Toolbox modules (Toolbox 1.23, Window, Menu, Iconbar, ProgInfo) from the RISC OS System resources, and MP3 playback really wants a Risc PC.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invaders (FR) 1.00 (2022)(T Swanborough).zip",
@@ -38,6 +38,5 @@
   "status": "unverified",
   "year": 2022,
   "publisher": "T Swanborough",
-  "category": "game",
-  "rma_kb": 256
+  "category": "game"
 }

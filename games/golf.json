@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Archimedes Golf Tournament for up to four players over up to 18 holes. Before each shot the line on a data wheel over the ball sets direction (its angle) and strength (its length). Controls from the program's own instruction pages. On a standard machine it stops with \"No memory in system sprite area\", so it reserves a 32K sprite area.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Archimedes Golf Tournament for up to four players over up to 18 holes. Before each shot the line on a data wheel over the ball sets direction (its angle) and strength (its length). Controls from the program's own instruction pages. On a standard machine it stops with \"No memory in system sprite area\", so it reserves a 32K sprite area. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
