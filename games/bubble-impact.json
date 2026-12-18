@@ -68,7 +68,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. A Puzzle Bobble-style game for one or two players. Its help names player 1's keys as Y and X, written for a German keyboard; the pad plays with player 2's keys (cursor keys and Right Ctrl). Controls from the game's !Help file. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2048K to start up\".",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A Puzzle Bobble-style game for one or two players. Its help names player 1's keys as Y and X, written for a German keyboard; the pad plays with player 2's keys (cursor keys and Right Ctrl). Controls from the game's !Help file. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2048K to start up\". Tested (December 2026): on the 4MB A5000 it stops with \"SWI name not known\": it calls a module that RISC OS 3.11 has not got.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bubble Impact (FR) (1997)(Moving Pixels).zip",

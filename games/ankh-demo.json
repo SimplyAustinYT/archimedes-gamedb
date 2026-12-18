@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Keys from the demo's own !Help (8MB RAM and 1MB VRAM, Risc PC 640x400 mode).",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Keys from the demo's own !Help (8MB RAM and 1MB VRAM, Risc PC 640x400 mode). Tested (December 2026): its !Run asks for \"at least 6000K\", so it needs the 8MB A5000.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Ankh Demo (FR) 1 (1998)(Artex Software).zip",
@@ -72,5 +72,6 @@
   "status": "from-manual",
   "year": 1998,
   "publisher": "Artex Software",
-  "category": "game-demo"
+  "category": "game-demo",
+  "machine": "a5000-8mb"
 }
