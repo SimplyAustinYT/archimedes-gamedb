@@ -8,10 +8,18 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Click its icon on the icon bar to open the game, then use the window buttons (Next bet, Gamble, Collect, arrows, player selection)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Program menu (Info, Quit)",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +41,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it starts and puts its icon on the icon bar (a desktop game: its window opens from there).",
+  "notes": "Controls from the game's own window layout: Minerva Software's multi-tasking desktop casino banker (1989). Everything is done with the mouse in its desktop windows. Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. Tested (December 2026): it starts and puts its icon on the icon bar (a desktop game: its window opens from there).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,9 +50,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BankerFrm window template and !Run file, Archimedes Archive copy"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "starts"
 }
