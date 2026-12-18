@@ -8,10 +8,31 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose cards and buttons",
+      "mouse": "Select"
+    },
+    {
+      "action": "Yes / No",
+      "key": "Y / N"
+    },
+    {
+      "action": "Bet amount",
+      "key": "0-9, Delete, Return"
+    },
+    {
+      "action": "Carry on",
+      "key": "any key"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
-    "start": "Return"
+    "x": "Y",
+    "y": "N",
+    "leftshoulder": "Delete",
+    "start": "Return",
+    "rightshoulder": "none"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +54,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from the game's own code: played with the mouse (Italian); it asks yes/no questions (Y/N) and bet amounts, which are typed with the on-screen keyboard (Back). Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,9 +63,12 @@
     {
       "what": "Archimedes Archive game list: Poker (FR) (1989)(Raffaele Ferrigno).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BASIC program, Archimedes Archive copy: its mouse and key reads"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "starts"
 }

@@ -6,9 +6,30 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Clear a cell",
+      "mouse": "Select"
+    },
+    {
+      "action": "Mark (query) a cell",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Blow up a mine you have found",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Play again",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "leftshoulder": "none",
+    "start": "none",
+    "y": "none",
+    "rightshoulder": "none"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +51,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from the game's own code: a mine-clearing game played with the mouse: Select clears a cell, Menu marks it, Adjust blows up a mine. Escape ends the program, so it is not on the pad. Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Stormsweeper (FR) 0.03 (1995)(Andrew Garrard).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BASIC program, Archimedes Archive copy: its mouse and key reads"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1995,
   "publisher": "Andrew Garrard",
   "category": "game",
