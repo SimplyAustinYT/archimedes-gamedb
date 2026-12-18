@@ -1,0 +1,44 @@
+{
+  "id": "risc-user-in-a-nutshell",
+  "title": "Risc User in a Nutshell",
+  "category": "magazine",
+  "tags": [
+    "cd-rom",
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/RISC User/Risc User in a Nutshell (2000).iso",
+        "format": "iso",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true,
+        "sha1": "2a9d2671dfa689dc41e6b66758844a61691a4581"
+      }
+    ]
+  },
+  "notes": "Added from a player's collection (December 2026): its kind is from the folder it was kept in; not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's file names, as kept in a player's collection",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified",
+  "year": 2000
+}

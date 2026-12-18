@@ -1,0 +1,40 @@
+{
+  "id": "newdesk-3nk-3-22n",
+  "title": "NewDesk 3nk 3.22n",
+  "category": "operating-system",
+  "tags": [],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/OS/Beta and Development/3.22n/NewDesk 3nk 3.22n (1993)(Acorn Computers).zip",
+        "format": "zip",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "sha1": "1ebe0bd3c06ff6cafea71615f0562aac8db463dd"
+      }
+    ]
+  },
+  "notes": "Added from a player's collection (December 2026): its kind is from the folder it was kept in; not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's file names, as kept in a player's collection",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified",
+  "year": 1993
+}

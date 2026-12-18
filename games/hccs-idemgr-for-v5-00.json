@@ -1,0 +1,39 @@
+{
+  "id": "hccs-idemgr-for-v5-00",
+  "title": "HCCS IDEMGR for V5_00",
+  "category": "data",
+  "tags": [],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/Podule/HCCS/IDE/HCCS IDEMGR for V5_00.adl",
+        "format": "adl",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "sha1": "3fe5976301bb0a8260e5bfe9cc5a18b3269217c6"
+      }
+    ]
+  },
+  "notes": "Added from a player's collection (December 2026): its kind is from the folder it was kept in; not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's file names, as kept in a player's collection",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

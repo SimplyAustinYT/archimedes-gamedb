@@ -1,0 +1,40 @@
+{
+  "id": "3-22m-0-90",
+  "title": "3.22m 0.90",
+  "category": "operating-system",
+  "tags": [],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/OS/Beta and Development/3.22m/3.22m 0.90 (1993)(Acorn Computers).zip",
+        "format": "zip",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "sha1": "cdf7928bf148f4c7290b913dfcbf5c68b4796da6"
+      }
+    ]
+  },
+  "notes": "Added from a player's collection (December 2026): its kind is from the folder it was kept in; not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's file names, as kept in a player's collection",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified",
+  "year": 1993
+}

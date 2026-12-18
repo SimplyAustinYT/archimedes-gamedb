@@ -1,0 +1,43 @@
+{
+  "id": "network-computer-server-software-1-13-for-sun-solaris",
+  "title": "Network Computer Server Software 1.13 for Sun Solaris",
+  "category": "operating-system",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/OS/NC OS/Network Computer Server Software/Network Computer Server Software 1.13 for Sun Solaris (1997)().iso.zip",
+        "format": "iso",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true,
+        "sha1": "b67812248d6daeddadbff3fbfebe9a8a79062bd9"
+      }
+    ]
+  },
+  "notes": "Added from a player's collection (December 2026): its kind is from the folder it was kept in; not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's file names, as kept in a player's collection",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified",
+  "year": 1997
+}

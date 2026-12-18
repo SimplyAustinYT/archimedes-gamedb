@@ -1,0 +1,43 @@
+{
+  "id": "netbsd-arm32-1-3",
+  "title": "NetBSD-arm32 1.3",
+  "category": "operating-system",
+  "tags": [
+    "cd-rom"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/OS/RiscBSD-NetBSD/NetBSD-arm32 1.3 (NCManager Build) (1998)().iso.zip",
+        "format": "iso",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true,
+        "sha1": "85272de20be2587bc1eb8a4db3a2da983612c77c"
+      }
+    ]
+  },
+  "notes": "Added from a player's collection (December 2026): its kind is from the folder it was kept in; not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's file names, as kept in a player's collection",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified",
+  "year": 1998
+}

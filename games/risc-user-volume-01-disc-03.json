@@ -1,0 +1,41 @@
+{
+  "id": "risc-user-volume-01-disc-03",
+  "title": "RISC User Volume 01 disc 03",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/RISC User/Volume 01 - 1987-11 to 1988-10/03.zip",
+        "format": "zip",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "sha1": "17f4553560a6abc0b6349dc3dbd18240cc48f5ba"
+      }
+    ]
+  },
+  "notes": "Added from a player's collection (December 2026): its kind is from the folder it was kept in; not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's file names, as kept in a player's collection",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified"
+}

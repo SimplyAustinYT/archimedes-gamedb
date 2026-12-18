@@ -1,0 +1,42 @@
+{
+  "id": "archive-program-disc-volume-4-issue-6",
+  "title": "Archive Program Disc Volume 4 Issue 6",
+  "category": "magazine",
+  "tags": [
+    "magazine"
+  ],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Magazine Discs/Archive/Archive Program Disc Volume 4 Issue 6 (1991).adf",
+        "format": "adf",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "sha1": "84a48b926d74c5d382475e905e0f2fac9de58385"
+      }
+    ]
+  },
+  "notes": "Added from a player's collection (December 2026): its kind is from the folder it was kept in; not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's file names, as kept in a player's collection",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified",
+  "year": 1991
+}

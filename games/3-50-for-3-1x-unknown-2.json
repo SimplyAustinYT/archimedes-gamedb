@@ -1,0 +1,40 @@
+{
+  "id": "3-50-for-3-1x-unknown-2",
+  "title": "3.50 for 3.1x unknown 2",
+  "category": "operating-system",
+  "tags": [],
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ROMS/OS/Beta and Development/3.50 for 3.1x/3.50 for 3.1x unknown 2 (1994)(Acorn Computers).zip",
+        "format": "zip",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "sha1": "50537163e7bf334c1890024f4dd694945bc6a874"
+      }
+    ]
+  },
+  "notes": "Added from a player's collection (December 2026): its kind is from the folder it was kept in; not checked yet.",
+  "sources": [
+    {
+      "what": "The Archimedes Archive's file names, as kept in a player's collection",
+      "url": "https://arcarc.nl/"
+    }
+  ],
+  "status": "unverified",
+  "year": 1994
+}
