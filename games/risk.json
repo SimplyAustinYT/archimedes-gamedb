@@ -31,7 +31,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it says \"Risk program could not be found\": the main program isn't in this archive. Tested (December 2026): it says \"Risk cannot display in modes with less than 256 colours\": it needs a 256-colour desktop mode.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it says \"Risk program could not be found\": the main program isn't in this archive. Tested (December 2026): it says \"Risk cannot display in modes with less than 256 colours\": it needs a 256-colour desktop mode. With \"screen_mode\": 15 (640x256, 256 colours) Archimedes' Box changes to that mode first, and it starts and shows its map (tested December 2026).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -44,5 +44,8 @@
   ],
   "status": "unverified",
   "category": "game",
-  "works": "problems"
+  "works": "starts",
+  "requires": {
+    "screen_mode": 15
+  }
 }
