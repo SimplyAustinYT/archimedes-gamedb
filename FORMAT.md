@@ -113,7 +113,7 @@ Every checksum in `match.dumps` carries:
 |---|---|
 | `lists` | The published lists that hold this exact checksum: `TOSEC`, `No-Intro`, `MAME`, `Redump`. Empty when no list has it (an Archimedes Archive file, or the maintainer's copy). |
 | `listed_as` | The name each of those lists gives it. |
-| `flags` | What is known about the dump, from the lists' own naming: `good` (in a list and not marked bad), `verified` (TOSEC `[!]`), `bad` (`[b]`, MAME `baddump`), `alternate` (`[a]`, `(Alt)`), `cracked` (`[cr]`), `hacked` (`[h]`), `trained` (`[t]`), `fixed` (`[f]`), `modified` (`[m]`), `pirated` (`[p]`), `overdump`, `underdump`, `virus`, `demo`, `preview`, `beta`, `prototype`, `public-domain` (`(PD)`), `freeware` (`(FW)`), `unlicensed`; `unlisted` when no list has it, and `maintainer-copy` when it came from the maintainer's own copy. |
+| `flags` | What is known about the dump, from the lists' own naming: `good` (in a list and not marked bad), `verified` (TOSEC `[!]`), `bad` (`[b]`, MAME `baddump`), `alternate` (`[a]`, `(Alt)`), `cracked` (`[cr]`), `hacked` (`[h]`), `trained` (`[t]`), `fixed` (`[f]`), `modified` (`[m]`), `pirated` (`[p]`), `overdump`, `underdump`, `virus`, `demo`, `preview`, `beta`, `prototype`, `public-domain` (`(PD)`), `freeware` (`(FW)`), `unlicensed`; `unlisted` when no list has it, `maintainer-copy` when it came from the maintainer's own copy, and `extra` for a file filed with the game that isn't the game itself (its source code, an editor, a patch or a tool), which a front end should never start in the game's place. |
 
 So a front end can label a file as, say, a good TOSEC and No-Intro dump, a
 cracked TOSEC dump, a bad dump, or an unlisted copy, from its checksum alone.

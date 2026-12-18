@@ -28,7 +28,7 @@ CATEGORIES = {"game", "game-demo", "demo", "application", "utility", "educationa
 LISTS = ["TOSEC", "No-Intro", "MAME", "Redump"]
 DUMP_FLAGS = {"good", "verified", "bad", "alternate", "cracked", "hacked", "trained", "fixed", "modified",
               "pirated", "overdump", "underdump", "virus", "demo", "preview", "beta", "prototype",
-              "public-domain", "freeware", "unlicensed", "unlisted", "maintainer-copy"}
+              "public-domain", "freeware", "unlicensed", "unlisted", "maintainer-copy", "extra"}
 TAG_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 ID_RE = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 TITLE_RE = re.compile(r"[A-Za-z0-9 '!&:.,()+-]{1,80}")
