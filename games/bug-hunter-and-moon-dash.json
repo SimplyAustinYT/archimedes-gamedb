@@ -97,7 +97,7 @@
       }
     ]
   },
-  "notes": "Two games on one disc. The layout is for Bug Hunter: Z and X move round, Shift jumps, picks up and drops, K loses a life when you're stuck, LB pauses and RB carries on. Moon Dash's keys are set on its own Define/View keys screen (2 on its menu). Controls from the game's own instructions; not played through yet. Tested with a controller: Start (Space) starts and the level plays.",
+  "notes": "Two games on one disc. The layout is for Bug Hunter: Z and X move round, Shift jumps, picks up and drops, K loses a life when you're stuck, LB pauses and RB carries on. Moon Dash's keys are set on its own Define/View keys screen (2 on its menu). Controls from the game's own instructions; not played through yet. Tested with a controller: Start (Space) starts and the level plays. Tested (December 2026): the .adf copy (TOSEC '[h]', also MAME's bugmoon, which MAME lists as not working) stops at once with \"Disc error 10 at :0/00000000\"; the No-Intro .jfd copy is the one to play.",
   "sources": [
     {
       "what": "MAME Archimedes software list (bugmoon)",
