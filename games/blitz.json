@@ -109,8 +109,12 @@
       }
     ]
   },
-  "notes": "Player 1 on the first controller: the d-pad or left stick moves, A or RT fires, B jumps, Start pauses. Player 2 on the second controller: d-pad moves (1, 2, - and =), A or RT fires (Return). Escape (quit) is left off the pad.",
+  "notes": "Player 1 on the first controller: the d-pad or left stick moves, A or RT fires, B jumps, Start pauses. Player 2 on the second controller: d-pad moves (1, 2, - and =), A or RT fires (Return). Escape (quit) is left off the pad. The keys match the game's own title screen file. (The title screen lists them: Space fires, Z/X/G/V move, J jumps, P pauses, S sound, Escape quits; player 2 uses Enter, 1, 2, - and +.)",
   "sources": [
+    {
+      "what": "The game's own title screen file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "The game's own title screen (Clay Mill Productions / Arxe Systems, 1991)",
       "url": ""

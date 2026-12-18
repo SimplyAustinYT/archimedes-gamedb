@@ -78,7 +78,7 @@
       }
     ]
   },
-  "notes": "Played with the keys: the d-pad or left stick moves, A or RT fires, B selects a bonus, Start begins a game. Shoot a bonus only once; its colour matters. Each level has three minutes. The game also reads the RTFM joystick directly (the bonus is still chosen with Space).",
+  "notes": "Played with the keys: the d-pad or left stick moves, A or RT fires, B selects a bonus, Start begins a game. Shoot a bonus only once; its colour matters. Each level has three minutes. The game also reads the RTFM joystick directly (the bonus is still chosen with Space). Tested (December 2026): this copy (a .jfd) stops at start-up with \"Bad parameters\" on RISC OS 3.11 (this morning's build did the same), and on RISC OS 2 it doesn't start.",
   "sources": [
     {
       "what": "Blaston manual, from JASPP's full archive of the game (Material folder)",
