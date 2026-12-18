@@ -65,7 +65,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested: this copy stops with an error box at start-up (its help needs !StrongHelp; the game itself still needs checking). Controls from the game's own StrongHelp manual: cards are dragged with Select; Adjust-click moves them automatically when ClickFly is on.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested: this copy stops with an error box at start-up (its help needs !StrongHelp; the game itself still needs checking). Controls from the game's own StrongHelp manual: cards are dragged with Select; Adjust-click moves them automatically when ClickFly is on. Tested again (December 2026): with Archimedes' Box's IfThere its !Run gets further, then stops with \"File 'System:Modules.Colours' not found\": the Colours module is RISC OS 3.5's, not in RISC OS Open's !System for 3.1.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
