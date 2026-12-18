@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Player 1: up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Player 2: left / right",
+      "key": "1 / 2"
+    },
+    {
+      "action": "Player 2: up / down",
+      "key": "6 / 3"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +55,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware preview (version 0.20b). Keys from the demo's own !Help file; a second player uses 1, 2, 6 and 3. Firing works only on the Guardian level in this version. The d-pad moves player 1 and Start pauses.",
   "sources": [
+    {
+      "what": "The demo's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Paradox (FR) 0.20b ()(Marc Warne).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Marc Warne",
   "aliases": [
     "Paradox"

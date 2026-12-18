@@ -8,21 +8,53 @@
   },
   "controls": [
     {
-      "action": "Move through the maze",
-      "key": "Cursor keys"
+      "action": "Left",
+      "key": "Z or Left"
     },
     {
-      "action": "Quit to the desktop (any time)",
-      "key": "F12"
+      "action": "Right",
+      "key": "X or Right"
+    },
+    {
+      "action": "Up",
+      "key": "' or Up"
+    },
+    {
+      "action": "Down",
+      "key": "/ or Down"
+    },
+    {
+      "action": "Sound effects on / off",
+      "key": "S"
+    },
+    {
+      "action": "Music on / off",
+      "key": "M"
+    },
+    {
+      "action": "Frame counter on / off",
+      "key": "F"
+    },
+    {
+      "action": "New game (intro screen)",
+      "key": "Space"
+    },
+    {
+      "action": "End the game, back to the intro screen",
+      "key": "Escape"
     }
   ],
   "pad": {
     "mode": "keys",
     "mouse_stick": "none",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "dpup": "Up",
-    "dpdown": "Down"
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "start": "Space",
+    "a": "Space",
+    "x": "S",
+    "y": "M"
   },
   "match": {
     "disc_apps": [
@@ -44,8 +76,12 @@
       }
     ]
   },
-  "notes": "Freeware. A maze game (Pac-Man style) for RISC OS 5 machines. From the author's ROOL forum thread: the arrow keys steer, F12 goes back to the desktop at any time (kept off the pad). Reported working on RISC OS 5 (Pi, ARMX6, BeagleBoard, RPCEmu 5.27); it failed on RISC OS 4.39.",
+  "notes": "Freeware (2021-2022). Keys from the game's own code: Z/X/'// or the cursor keys move. It runs from the icon bar: click the icon for the high-score window. Start or A begins a new game; X and Y switch the sound effects and the music. Escape ends the game, so it isn't on the pad. Uses the AMPlayer module for its music.",
   "sources": [
+    {
+      "what": "The game's BASIC program (!Runimage), read with a detokeniser: its INKEY key checks",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Munchy (FR) 1.06 (2022)(T Swanborough).zip",
       "url": "https://arcarc.nl/games.html"

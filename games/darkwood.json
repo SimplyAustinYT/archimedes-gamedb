@@ -266,8 +266,12 @@
       }
     ]
   },
-  "notes": "Keys from RISC World (volume 5, issue 1): the keyboard moves and fights, the mouse uses objects and the action buttons; the right stick moves the pointer and LT clicks.",
+  "notes": "Keys from RISC World (volume 5, issue 1): the keyboard moves and fights, the mouse uses objects and the action buttons; the right stick moves the pointer and LT clicks. The keys match the game's own !Help file.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "MAME Archimedes software list (darkwood)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
@@ -285,7 +289,7 @@
       "url": "https://discmaster.textfiles.com/file/16380/RISCWORLD_VOL5.iso/HTML/ISSUE1/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "xref": {
     "mame": [
       "darkwood"

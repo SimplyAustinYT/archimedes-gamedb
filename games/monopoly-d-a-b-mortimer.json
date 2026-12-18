@@ -8,27 +8,25 @@
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Start a new game: icon bar menu",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Throw the dice, deeds, mortgage, transfer, houses, state of play: the buttons on the board",
+      "mouse": "Select"
+    },
+    {
+      "action": "End your turn: the tick button",
+      "mouse": "Select"
+    },
+    {
+      "action": "Board menu (same choices)",
+      "mouse": "Menu"
     }
   ],
   "pad": {
-    "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "template": "point-and-click",
+    "x": "Mouse Menu"
   },
   "match": {
     "disc_apps": [],
@@ -48,8 +46,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Freeware desktop Monopoly ('Deskopoly', 2001). It loads onto the icon bar: start a new game from its menu, then play by clicking the buttons on the board (or the board's Menu), and the tick to end your turn. The left stick moves the pointer, A is Select and X is Menu. The archive also has a board editor, !MonoEdit.",
   "sources": [
+    {
+      "what": "The game's own StrongHelp manual (!Monopoly.Resources.UK.Monopoly)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -63,6 +65,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

@@ -66,8 +66,12 @@
       }
     ]
   },
-  "notes": "A demo of Xenon 2: Megablast, with the full game's keys. Hold A (or RT) to fire. In the shop, move with the d-pad and press A to choose; press A twice to buy. The game also supports the Vertical Twist (Serial Port) joystick interface: switch under Controller settings if you prefer.",
+  "notes": "A demo of Xenon 2: Megablast, with the full game's keys. Hold A (or RT) to fire. In the shop, move with the d-pad and press A to choose; press A twice to buy. The game also supports the Vertical Twist (Serial Port) joystick interface: switch under Controller settings if you prefer. The keys match the game's own !!ReadMe!! file.",
   "sources": [
+    {
+      "what": "The game's own !!ReadMe!! file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Xenon 2 Demo (FR) ()(Eclipse).zip",
       "url": "https://arcarc.nl/games.html"
@@ -77,7 +81,7 @@
       "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/xenon-2-megablast.json"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "publisher": "Eclipse",
   "requires": {
     "drives": 2

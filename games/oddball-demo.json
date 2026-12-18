@@ -70,8 +70,12 @@
       }
     ]
   },
-  "notes": "A demo of Oddball, with the full game's keys. Starts straight into the game (no icon bar click). The left stick moves the bat. Goodies: LT or X steps through them (the middle mouse button), RT or A uses the highlighted one (the left button). Start opens the game menu (right arrow); the d-pad moves through menus, right chooses, B is Return.",
+  "notes": "A demo of Oddball, with the full game's keys. Starts straight into the game (no icon bar click). The left stick moves the bat. Goodies: LT or X steps through them (the middle mouse button), RT or A uses the highlighted one (the left button). Start opens the game menu (right arrow); the d-pad moves through menus, right chooses, B is Return. The keys match the game's own !Help file.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Oddball Demo (FR) 1.02 (1995)(Digital Psychosis).zip",
       "url": "https://arcarc.nl/games.html"
@@ -81,7 +85,7 @@
       "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/oddball.json"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "Digital Psychosis",
   "category": "game-demo"

@@ -14,12 +14,33 @@
     {
       "action": "Restart the level",
       "key": "Escape"
+    },
+    {
+      "action": "Choose a skill",
+      "key": "F1-F8"
+    },
+    {
+      "action": "Move the skill highlight left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Music on / off",
+      "key": "F9"
+    },
+    {
+      "action": "Sound volume down / up",
+      "key": "F10 / F11"
+    },
+    {
+      "action": "Lock vertical scrolling",
+      "key": "S"
     }
   ],
   "pad": {
     "template": "point-and-click",
     "start": "none",
-    "leftshoulder": "none"
+    "leftshoulder": "Z",
+    "rightshoulder": "X"
   },
   "match": {
     "disc_apps": [
@@ -43,8 +64,12 @@
       }
     ]
   },
-  "notes": "A demo of Lemmings 2: The Tribes, with the full game's keys. A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it).",
+  "notes": "A demo of Lemmings 2: The Tribes, with the full game's keys. A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it). The keys match the game's own !Help file. It also lists F1-F8 for the skills, Z and X to step through the icons, F9 for music, F10/F11 for volume and S to lock vertical scrolling.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Lemmings 2 - The Tribes Demo (FR) (1993)(Krisalis).zip",
       "url": "https://arcarc.nl/games.html"
@@ -54,7 +79,7 @@
       "url": "https://github.com/SimplyAustinYT/archimedes-gamedb/blob/main/games/lemmings-2-the-tribes.json"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Krisalis",
   "requires": {

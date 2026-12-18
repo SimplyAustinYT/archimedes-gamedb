@@ -3,32 +3,67 @@
   "title": "Monopoly - Minerva",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Roll the dice",
+      "key": "F1"
+    },
+    {
+      "action": "Your assets and cash (on your go)",
+      "key": "F2"
+    },
+    {
+      "action": "View properties and owners",
+      "key": "F3"
+    },
+    {
+      "action": "View a deed",
+      "key": "F4"
+    },
+    {
+      "action": "Buy a house or hotel",
+      "key": "F5"
+    },
+    {
+      "action": "Sell a house or hotel",
+      "key": "F6"
+    },
+    {
+      "action": "Mortgage / unmortgage",
+      "key": "F7"
+    },
+    {
+      "action": "Trade with another player",
+      "key": "F8"
+    },
+    {
+      "action": "Collect rent (when someone lands on your property)",
+      "key": "R"
+    },
+    {
+      "action": "Bid as player 1-6",
+      "key": "1-6"
+    },
+    {
+      "action": "End the game",
+      "key": "Escape"
     }
   ],
   "pad": {
     "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "mouse_stick": "none",
+    "a": "F1",
+    "b": "R",
+    "x": "F2",
+    "y": "F3",
+    "leftshoulder": "F4",
+    "rightshoulder": "F8",
+    "lefttrigger": "F5",
+    "righttrigger": "F7",
+    "start": "F1"
   },
   "match": {
     "disc_apps": [
@@ -50,8 +85,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Played on the keyboard (keys from the game's own !Help, by Seany at Minerva). A rolls the dice, B collects rent (press it whenever someone lands on your property, before the next roll), X shows your assets and Y the properties; LB views a deed, RB trades, LT buys a house and RT mortgages. Selling houses (F6) and bidding (1-6) need the keyboard. Escape ends the game, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -65,6 +104,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

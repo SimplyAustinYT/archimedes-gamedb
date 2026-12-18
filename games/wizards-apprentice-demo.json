@@ -8,16 +8,39 @@
   },
   "controls": [
     {
-      "action": "In-game menu",
-      "key": "G"
+      "action": "Left",
+      "key": "Z"
     },
     {
-      "action": "Start a level; switch to the second character",
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "P"
+    },
+    {
+      "action": "Down",
+      "key": "L"
+    },
+    {
+      "action": "Change player (when there are two in the level)",
       "key": "Space"
+    },
+    {
+      "action": "In-game menu (return to desktop, restart, continue)",
+      "key": "G"
     }
   ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "P",
+    "dpdown": "L",
+    "a": "Space",
+    "start": "G"
   },
   "match": {
     "disc_apps": [],
@@ -39,8 +62,12 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Controls as the full Wizard's Apprentice (RISC World volume 7, issue 2): direction keys move (not named), G opens the in-game menu, Space starts a level or switches character.",
+  "notes": "Freeware demo. Keys from the demo's own !MANUAL file. The d-pad moves, A changes player when a level has two, Start opens the in-game menu (where you can also leave the game).",
   "sources": [
+    {
+      "what": "The demo's own !MANUAL file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Wizards Apprentice - Demo (FR) 0.3 (1998)(Fantasia).zip",
       "url": "https://arcarc.nl/games.html"
@@ -50,7 +77,7 @@
       "url": "https://discmaster.textfiles.com/file/16382/RISCWORLD_VOL7.iso/HTML/ISSUE2/4DGAME/INDEX.HTM"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "year": 1998,
   "publisher": "Fantasia",
   "category": "game-demo"

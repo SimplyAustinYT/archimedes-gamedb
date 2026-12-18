@@ -6,12 +6,12 @@
   "input": "mouse",
   "controls": [
     {
-      "action": "Open a square / chord",
-      "mouse": "left"
+      "action": "Open a square; click a numbered square to open its unflagged neighbours",
+      "mouse": "Select"
     },
     {
-      "action": "Place a flag or question mark",
-      "mouse": "middle"
+      "action": "Flag a square; again for a question mark; again to clear",
+      "mouse": "Adjust"
     }
   ],
   "pad": {
@@ -35,8 +35,12 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop minesweeper. Controls from minesweepergame.com's RISC OS Mine Hunt (Michael R. Ellis, 1993) page: left click chords, the middle button places flags or question marks. Controller: A is Select, X is Menu (the middle button).",
+  "notes": "Freeware desktop minesweeper. From the game's own !Help: Select (left) opens squares, and clicking a numbered square opens its unflagged neighbours; Adjust (right) places a flag, then a question mark, then clears it. (minesweepergame.com says the middle button flags, but the game's help says the right.) The left stick moves the pointer, A is Select, B is Adjust. Close the window to pause the timer.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -50,6 +54,6 @@
       "url": "https://minesweepergame.com/download/game.php?id=122"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "category": "game"
 }

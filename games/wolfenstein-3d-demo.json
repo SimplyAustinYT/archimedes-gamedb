@@ -118,14 +118,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. A demo of Wolfenstein 3D: the controls are the full game's (from its manual or tests), not checked in the demo itself.",
+  "notes": "Freeware. A demo. A demo of Wolfenstein 3D: the controls are the full game's (from its manual or tests), not checked in the demo itself. The keys match the game's own !Help file.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Wolfenstein 3D Demo (FR) ()(Powerslave).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "publisher": "Powerslave",
   "category": "game-demo"
 }
