@@ -46,7 +46,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A rail traffic control simulation of Paddington on a 1980s Saturday: press Space, then type the codes of the route to set. Caps Lock must be on. Needs WindOpen and GraphTask. Controls from the game's help (help.htm, written from the printed manual). Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A rail traffic control simulation of Paddington on a 1980s Saturday: press Space, then type the codes of the route to set. Caps Lock must be on. Needs WindOpen and GraphTask. Controls from the game's help (help.htm, written from the printed manual). Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -62,5 +62,10 @@
   ],
   "status": "from-manual",
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "requires": {
+    "system_modules": [
+      "WindOpen"
+    ]
+  }
 }

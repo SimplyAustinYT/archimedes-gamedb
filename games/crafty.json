@@ -6,9 +6,20 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type moves (for example e4 or e2e4) and commands, then Return",
+      "key": "Keyboard"
+    },
+    {
+      "action": "List of commands",
+      "key": "help"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -28,15 +39,20 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Robert Hyatt's Crafty chess engine (version 18.15) on its own: it has no board picture and runs in a text TaskWindow (double-click !run), so moves and commands are typed on the keyboard. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory\".",
   "sources": [
+    {
+      "what": "The program's own ReadMe_RISCOS and docs/crafty.doc (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: crafty (FR) 18.15 (2003)(Stefan Bellon et al).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2003,
   "publisher": "Stefan Bellon et al",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
