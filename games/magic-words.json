@@ -6,9 +6,30 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Menus (level, options)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Guess letters",
+      "key": "A-Z"
+    },
+    {
+      "action": "Start / carry on",
+      "key": "any key, Space"
+    },
+    {
+      "action": "Enter your name",
+      "key": "letters, Delete, Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Space",
+    "b": "Return",
+    "leftshoulder": "Delete",
+    "rightshoulder": "none"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +51,17 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from the game's own code: a word-guessing game: menus with the mouse, letters typed on the keyboard (use the on-screen keyboard, Back, for letters). Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Magic Words 1.2 (1990)(Raffaele Ferrigno).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BASIC program, Archimedes Archive copy: its key reads"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1990,
   "publisher": "Raffaele Ferrigno",
   "category": "game",

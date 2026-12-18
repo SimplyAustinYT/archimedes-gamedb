@@ -8,10 +8,36 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start (title screen)",
+      "key": "Space"
+    },
+    {
+      "action": "Choose option 1-4 at each prompt (left/forward/right/status; open/listen; combat/spell/retreat/help; yes/no; up/down)",
+      "key": "1 / 2 / 3 / 4"
+    },
+    {
+      "action": "Save the game (at \"Direction?\")",
+      "key": "Copy"
+    },
+    {
+      "action": "Title options: set keys, sound, new or old game",
+      "key": "1-6"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "mode": "keys",
+    "dpleft": "1",
+    "dpup": "2",
+    "dpright": "3",
+    "dpdown": "4",
+    "a": "1",
+    "b": "2",
+    "x": "3",
+    "y": "4",
+    "leftshoulder": "Copy",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -33,7 +59,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from the game's own code: a dungeon game answered with the preset number keys: at every prompt 1-4 pick the options shown (left, forward, right, status and so on); Space starts, Copy saves. On the pad A/B/X/Y and the d-pad (left 1, up 2, right 3, down 4) press 1-4. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -42,9 +68,12 @@
     {
       "what": "Archimedes Archive game list: Magic and Mayhem (2002)(Tortoise Soft).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BASIC program, Archimedes Archive copy: its key reads"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "starts"
 }
