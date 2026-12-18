@@ -6,9 +6,40 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Difficulty (start)",
+      "key": "1-8"
+    },
+    {
+      "action": "Select a place / withdraw while attacking",
+      "key": "Space"
+    },
+    {
+      "action": "Skip to the next place",
+      "key": "N"
+    },
+    {
+      "action": "Attack here? / play again?",
+      "key": "Y / N"
+    },
+    {
+      "action": "Halt (any key carries on)",
+      "key": "X"
+    },
+    {
+      "action": "Number of armies",
+      "key": "0-9"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "a": "Space",
+    "b": "N",
+    "x": "Y",
+    "y": "N",
+    "leftshoulder": "X",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +61,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title, menu or game screen.",
+  "notes": "Controls from the game's own code: Space selects a place, N skips past it, Y/N answer its questions and X halts; the difficulty (1-8) and army numbers are typed, so use the on-screen keyboard (Back) for those. Freeware.  Tested (December 2026): it starts by itself and reaches its title, menu or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: ZotEmpire (FR) (1989)(Jason Williams et al).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BASIC program, Archimedes Archive copy: its key reads"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1989,
   "publisher": "Jason Williams et al",
   "category": "game",

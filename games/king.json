@@ -6,9 +6,29 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick the pile to move from",
+      "key": "1-7, 8, 9, P, R, S, D, Q"
+    },
+    {
+      "action": "Pick the pile to move to",
+      "key": "1-9, P"
+    },
+    {
+      "action": "Suit (foundation)",
+      "key": "H / D / S / C"
+    },
+    {
+      "action": "Deal again?",
+      "key": "Y / N"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "x": "Y",
+    "y": "N",
+    "start": "Y"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +50,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from the game's own code: a card patience where each pile has a key (1-7, 8, 9, P, R, S, D, Q, and H D S C for the suits), typed with the on-screen keyboard (Back); Y and N answer its questions. Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: King (FR) (1991)(Albert Gardner & Dragonrider).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own BASIC program, Archimedes Archive copy: its key reads"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1991,
   "publisher": "Albert Gardner & Dragonrider",
   "category": "game",
