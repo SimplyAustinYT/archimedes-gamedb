@@ -6,9 +6,27 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "[ / ]"
+    },
+    {
+      "action": "Jump",
+      "key": "Q"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "[",
+    "dpright": "]",
+    "a": "Q",
+    "dpup": "Q",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,15 +48,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"Shared C library is out of date\", so it needs the newer SharedCLibrary from the RISC OS System resources in the Archimedes folder.",
+  "notes": "Freeware. Keys from the game's own title screen (\"[ = left, ] = right, Q = jump\", Space to start). Tested (December 2026): it starts and shows its title. (Its earlier \"Failed to load the music\" was Archimedes' Box running Darren Salt's Manic Miner from the same hard disc folder; each copy now gets its own folder.)",
   "sources": [
     {
       "what": "Archimedes Archive game list: Manic Miner (FR) 2.0 ()(M Edwards).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own title screen (its scrolling instructions), Archimedes Archive copy"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "M Edwards",
   "category": "game",
-  "works": "problems"
+  "works": "starts"
 }

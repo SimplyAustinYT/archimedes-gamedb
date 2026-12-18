@@ -115,7 +115,7 @@
       }
     ]
   },
-  "notes": "Freeware. Darren Salt's Manic Miner for RISC OS: collect the keys to open the exit before the air runs out. Escape and F12 aren't on the pad. Controls from the game's !Help file. Tested (December 2026): it stops with \"Shared C library is out of date\", so it needs the newer SharedCLibrary from the RISC OS System resources in the Archimedes folder.",
+  "notes": "Freeware. Darren Salt's Manic Miner for RISC OS: collect the keys to open the exit before the air runs out. Escape and F12 aren't on the pad. Controls from the game's !Help file. Tested (December 2026): it stops with \"Shared C library is out of date\", so it needs the newer SharedCLibrary from the RISC OS System resources in the Archimedes folder. Tested again (December 2026) with RISC OS Open's !System: it gets past the C library, then says \"Failed to load the music\": its !Help says the soundtrack needs André Timmermans' TimPlayer module in !System, which RISC OS Open's !System doesn't include.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Manic Miner (FR) 1.6.3 (2006)(Darren Salt).zip",
@@ -133,5 +133,10 @@
   "year": 2006,
   "publisher": "Darren Salt",
   "category": "game",
-  "works": "problems"
+  "works": "problems",
+  "requires": {
+    "system_modules": [
+      "TimPlayer"
+    ]
+  }
 }
