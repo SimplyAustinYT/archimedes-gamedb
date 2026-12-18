@@ -6,9 +6,80 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Forward / back",
+      "key": "Up / Down"
+    },
+    {
+      "action": "Turn left / right",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Strafe left / right",
+      "key": ", / ."
+    },
+    {
+      "action": "Strafe (hold, with Left / Right)",
+      "key": "Alt"
+    },
+    {
+      "action": "Run (hold)",
+      "key": "Shift"
+    },
+    {
+      "action": "Fire",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Open doors, use switches",
+      "key": "Space"
+    },
+    {
+      "action": "Weapons",
+      "key": "1-7"
+    },
+    {
+      "action": "Automap",
+      "key": "Tab"
+    },
+    {
+      "action": "Smaller / larger view",
+      "key": "- / +"
+    },
+    {
+      "action": "Menu",
+      "key": "Escape"
+    },
+    {
+      "action": "Help / save / load / sound",
+      "key": "F1 / F2 / F3 / F4"
+    },
+    {
+      "action": "Quick save / quick load",
+      "key": "F6 / F9"
+    },
+    {
+      "action": "Quit Doom",
+      "key": "F10"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Ctrl",
+    "righttrigger": "Ctrl",
+    "b": "Space",
+    "x": "Shift",
+    "lefttrigger": "Alt",
+    "leftshoulder": ",",
+    "rightshoulder": ".",
+    "y": "Tab",
+    "start": "Escape"
   },
   "match": {
     "disc_apps": [
@@ -194,8 +265,12 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "R-Comp's Doom+ 2.01 with the Ultimate Doom, Doom II and Final Doom (TNT and Plutonia) data. The archive is the CD: run !DoomInst to install Doom+ to the hard disc first. It includes an A5000 version (DoomA5k) for 4MB machines. Default keys from its Options.Config (they can be changed in the front end's Controls window; the fixed keys are from its help): the d-pad walks and turns, A or RT fires, B opens doors, X runs, hold LT to strafe, LB and RB strafe, Y is the map, Start the menu. F10 quits, so it isn't on the pad. Its ARM3note explains the two colour palettes for RISC OS 3.1 machines.",
   "sources": [
+    {
+      "what": "Doom+ 2.01's own help file (ReadMe in the archive: 3. The Game, 4. A5000 Doom+) and its default Options.Config",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive list: Alienate (FR) ()(KiwiSoft et al)(Alens Total Converstion for Doom).zip",
       "url": "https://arcarc.nl/games.html"
@@ -205,9 +280,10 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "tags": [
     "freeware"
-  ]
+  ],
+  "machine": "a5000"
 }
