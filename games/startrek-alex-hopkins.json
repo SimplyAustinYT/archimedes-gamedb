@@ -6,9 +6,23 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose a command (click its icon on the control panel)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Enter numbers (course, warp, energy)",
+      "key": "0-9, ., Delete, Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Return",
+    "b": "Return",
+    "leftshoulder": "Delete",
+    "rightshoulder": "none",
+    "y": "none"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +44,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from the game's own code: the classic seek-and-destroy-the-Klingons game with a graphical control panel. Click its icons with the mouse to pick commands; numbers (course, warp factor, energy) are typed with 0-9 and Return, so use the on-screen keyboard (Back) for those. Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: StarTrek (FR) 1.5 (1989)(Alex Hopkins).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own StarTrek program and ReadMe, Archimedes Archive copy"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1989,
   "publisher": "Alex Hopkins",
   "category": "game",
