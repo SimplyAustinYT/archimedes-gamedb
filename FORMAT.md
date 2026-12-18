@@ -156,6 +156,7 @@ other tools line the database up with their own lists.
 | `requires.riscos` | RISC OS the game was made for: `2`, `2+`, `3`, `3+` or `3.1+` |
 | `requires.ram_kb` | memory it needs; over 2048 picks the A5000 when no `machine` is set |
 | `requires.system_modules` | modules the game loads from the RISC OS System resources (`!System`) that RISC OS 3.11's ROM hasn't got, as their path under `Modules`: `["ABCLib"]`, `["Toolbox.Toolbox"]`. A front end can ask the player for a `!System` that has them. |
+| `requires.resources` | shared applications from `!Boot.Resources` that the game uses and doesn't include: `["!PlayIt"]` (the PlayIt sample player, which the game asks for its sound driver through `<PlayIt$Path>`). A front end can ask the player to add it, and boots it before the game. |
 | `boot.load_modules` | modules from the `!System` to load before the game starts, as a real machine's `!Boot` would: `["BASIC"]` for a game written for RISC OS 3.5's newer BASIC (Tank Duel). Only module names; also list them in `requires.system_modules`. |
 | `works` | how it ran when tested here: `plays` (played, controls checked), `starts` (it started by itself and reached its title or game screen), `problems` (it stops or needs something it can't have here; `notes` says what). Left out until tested. |
 | `requires.cpu` | `risc-pc` or `strongarm`: needs a Risc PC, which this emulator does not cover |

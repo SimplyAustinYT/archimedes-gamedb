@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Desktop Mastermind, playable with the mouse or the keyboard. Controls from the game's interactive help messages. Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested (December 2026), with RISC OS Open's universal !System: ABCLib loads, then it stops with \"File 'Standard' not found\": it plays its sounds through Rick Griffin's !PlayIt sound system and asks for !PlayIt's Standard driver (<PlayIt$Path>Standard), which a player of the time had installed. It needs !PlayIt (with its Drivers) seen by the desktop before it starts.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Desktop Mastermind, playable with the mouse or the keyboard. Controls from the game's interactive help messages. Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested (December 2026), with RISC OS Open's universal !System: ABCLib loads, then it stops with \"File 'Standard' not found\": it plays its sounds through Rick Griffin's !PlayIt sound system and asks for !PlayIt's Standard driver (<PlayIt$Path>Standard), which a player of the time had installed. It needs !PlayIt (with its Drivers) seen by the desktop before it starts. Needs !PlayIt, the free sound player (riscos.info), added next to !System: drop it on Archimedes' Box's System resources box.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -68,6 +68,9 @@
   "requires": {
     "system_modules": [
       "ABCLib"
+    ],
+    "resources": [
+      "!PlayIt"
     ]
   },
   "works": "problems"

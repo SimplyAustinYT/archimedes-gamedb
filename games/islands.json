@@ -64,7 +64,7 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet. Needs !PlayIt, the free sound player (riscos.info), added next to !System: drop it on Archimedes' Box's System resources box.",
   "sources": [
     {
       "what": "Archimedes Archive game list (genre)",
@@ -81,8 +81,17 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive file name: \"(Requires PlayIt)\"",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "resources": [
+      "!PlayIt"
+    ]
+  }
 }
