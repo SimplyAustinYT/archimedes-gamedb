@@ -2,23 +2,35 @@
   "id": "stratagem",
   "title": "Stratagem",
   "input": {
-    "keyboard": false,
-    "mouse": true,
+    "keyboard": true,
+    "mouse": false,
     "joystick": []
   },
   "controls": [
     {
-      "action": "Play: click",
-      "mouse": "Select"
+      "action": "Type each player's name, then Return",
+      "key": "Keyboard"
     },
     {
-      "action": "Menu",
-      "mouse": "Menu"
+      "action": "Change the first digit",
+      "key": "Z"
+    },
+    {
+      "action": "Change the second digit",
+      "key": "C"
+    },
+    {
+      "action": "Multiply them (the answer)",
+      "key": "Return"
     }
   ],
   "pad": {
-    "template": "point-and-click",
-    "x": "Mouse Menu"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "C",
+    "a": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -40,8 +52,12 @@
       }
     ]
   },
-  "notes": "Played with the mouse in a desktop window; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu.",
+  "notes": "Freeware number game for two players: each turn, set two digits with Z and C (they multiply), then press Return to claim the answer's square on the board. The players' names are typed at the start, so it needs a keyboard then. The d-pad's left and right are Z and C, A is Return. Tested (December 2026): it starts and asks for the first player's name.",
   "sources": [
+    {
+      "what": "The game's BASIC program (!RunImage), read with a detokeniser, and its screens (tested in Archimedes' Box, December 2026): 'CHANGE DIGITS USING Z AND C', 'PRESS RETURN FOR THE ANSWER'",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "The game's BASIC program (!RunImage), read with a detokeniser: a desktop program that reads only mouse clicks",
       "url": "https://arcarc.nl/games.html"

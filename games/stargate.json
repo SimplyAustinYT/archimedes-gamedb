@@ -85,7 +85,7 @@
       }
     ]
   },
-  "notes": "Freeware (2020, desktop version 2022). Keys from the game's own code: Z/X or the cursor keys move, Return fires (its !Help says 'X=Left, Y=Right', but the program checks Z and X). It runs from the icon bar: click the icon for the high-score window. Start begins a new game; X and Y switch the sound effects and the music. Escape ends the game, so it isn't on the pad. Uses the AMPlayer module for its music.",
+  "notes": "Freeware (2020, desktop version 2022). Keys from the game's own code: Z/X or the cursor keys move, Return fires (its !Help says 'X=Left, Y=Right', but the program checks Z and X). It runs from the icon bar: click the icon for the high-score window. Start begins a new game; X and Y switch the sound effects and the music. Escape ends the game, so it isn't on the pad. Uses the AMPlayer module for its music. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory in module area\".",
   "sources": [
     {
       "what": "The game's BASIC program (!Runimage), read with a detokeniser: its INKEY key checks",
@@ -99,5 +99,6 @@
   "status": "from-reference",
   "year": 2022,
   "publisher": "T Swanborough",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

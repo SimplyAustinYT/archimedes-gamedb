@@ -57,7 +57,7 @@
       }
     ]
   },
-  "notes": "Freeware. Darren Salt's Lode Runner-style game. Keys from RISC World's games pages: Z/X left and right, ' and / up and down, left/right Alt dig left/right, Space starts and pauses. Pad: d-pad moves, LB/X dig left, RB/B dig right, Start is Space.",
+  "notes": "Freeware. Darren Salt's Lode Runner-style game. Keys from RISC World's games pages: Z/X left and right, ' and / up and down, left/right Alt dig left/right, Space starts and pauses. Pad: d-pad moves, LB/X dig left, RB/B dig right, Start is Space. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1136K to start up\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Scavenger (FR) 1.4.2 (2001)(Darren Salt).zip",
@@ -71,5 +71,6 @@
   "status": "from-reference",
   "year": 2001,
   "publisher": "Darren Salt",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

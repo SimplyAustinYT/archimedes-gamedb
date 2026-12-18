@@ -2,11 +2,15 @@
   "id": "patience-wally-varley",
   "title": "Patience - Wally Varley",
   "input": {
-    "keyboard": false,
+    "keyboard": true,
     "mouse": true,
     "joystick": []
   },
   "controls": [
+    {
+      "action": "Read the instructions? yes / no (at the start)",
+      "key": "Y / N"
+    },
     {
       "action": "Pick up and drop cards",
       "mouse": "Select"
@@ -14,7 +18,9 @@
   ],
   "pad": {
     "template": "point-and-click",
-    "x": "Mouse Menu"
+    "x": "Mouse Menu",
+    "start": "N",
+    "y": "Y"
   },
   "match": {
     "disc_apps": [
@@ -50,7 +56,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu.",
+  "notes": "Played with the mouse; the keyboard only answers the opening question (Y or N for the instructions; Start is N). The left stick moves the pointer, A is Select, B is Adjust and X is Menu. Tested (December 2026): it loads its card sprites with \"*SLO.\" (short for SLoad), which Archimedes' Box now spots, so it no longer stops with \"No memory in system sprite area at line 4370\"; it asks whether you want the instructions.",
   "sources": [
     {
       "what": "The game's BASIC program (PAT89), read with a detokeniser: a program that reads only the mouse (MOUSE X,Y,Z)",

@@ -82,7 +82,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from the Super Methane Brothers project page (methane.sourceforge.net), whose source the RISC OS version is a port of.",
+  "notes": "Freeware. Keys from the Super Methane Brothers project page (methane.sourceforge.net), whose source the RISC OS version is a port of. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2048K to start up\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Super Methane Bros (FR) 1.3.7 ()().zip",
@@ -98,5 +98,6 @@
     }
   ],
   "status": "from-reference",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }
