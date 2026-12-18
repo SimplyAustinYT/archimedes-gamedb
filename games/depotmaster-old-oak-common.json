@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "A depot management simulation (Ashley Greenup and Ewen Pring): run Old Oak Common for a 1980s weekday by typing locomotive numbers and location codes, so it needs a keyboard. Return moves time on five minutes. It needs the WindOpen module and the !GraphTask application, which aren't included: without them it stops with \"File 'System:Modules.WindOpen' not found\". Caps Lock must be on.",
+  "notes": "A depot management simulation (Ashley Greenup and Ewen Pring): run Old Oak Common for a 1980s weekday by typing locomotive numbers and location codes, so it needs a keyboard. Return moves time on five minutes. It needs the WindOpen module and the !GraphTask application, which aren't included: without them it stops with \"File 'System:Modules.WindOpen' not found\" (tested December 2026). Caps Lock must be on.",
   "sources": [
     {
       "what": "The game's own help page (help.htm, inside its archive)",

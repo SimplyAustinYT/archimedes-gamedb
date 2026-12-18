@@ -3,12 +3,18 @@
   "title": "Game On",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "A desktop utility: icon bar icon and its menu",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "x": "Mouse Menu"
   },
   "match": {
     "disc_apps": [
@@ -43,8 +49,12 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "Not a game: The ARM Club's Game On! (1994) makes older games run on the Acorn Risc PC by simulating the parts of the older machines they need, from a list of programs. It has no use on the Archimedes models this emulator covers.",
   "sources": [
+    {
+      "what": "The program's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive list: Game On 1.00a (1994)(The ARM Club).zip",
       "url": "https://arcarc.nl/games.html"
@@ -54,8 +64,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
-  "category": "game",
+  "status": "from-manual",
+  "category": "utility",
   "year": 1994,
-  "publisher": "The ARM Club"
+  "publisher": "The ARM Club",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
