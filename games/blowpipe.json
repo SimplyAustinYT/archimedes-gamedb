@@ -91,7 +91,7 @@
       }
     ]
   },
-  "notes": "Played with the Serial Port joystick: Archimedes' Box loads the joystick module from disc 1 first (as the readme says to), then starts the game. The d-pad or left stick moves, A or RT fires. The game doesn't return to the desktop.",
+  "notes": "Played with the Serial Port joystick: Archimedes' Box loads the joystick module from disc 1 first (as the readme says to), then starts the game. The d-pad or left stick moves, A or RT fires. The game doesn't return to the desktop. Tested (December 2026): its joystick module stops with \"Joystick interface not ready\" (this morning's build too), so Archimedes' Box's Serial Port interface doesn't yet answer the way that module checks for it.",
   "sources": [
     {
       "what": "The game's !ReadMe and !run on disc 1 (The Archimedes Archive): Serial Port joystick, module on the disc",

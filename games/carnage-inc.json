@@ -134,7 +134,7 @@
       }
     ]
   },
-  "notes": "An isometric game: each d-pad direction is one diagonal (left = up-left, up = up-right, right = down-right, down = down-left, following the manual; if two directions seem swapped, the manual's Z and / may be the wrong way round). A jumps, B or RT does the selected action, X changes the object in use, LB/RB/Y choose the action. Start loads a saved position; saving (F4) and the quick-object keys (F5-F9) are on the on-screen keyboard. Ctrl+F12 quits.",
+  "notes": "An isometric game: each d-pad direction is one diagonal (left = up-left, up = up-right, right = down-right, down = down-left, following the manual; if two directions seem swapped, the manual's Z and / may be the wrong way round). A jumps, B or RT does the selected action, X changes the object in use, LB/RB/Y choose the action. Start loads a saved position; saving (F4) and the quick-object keys (F5-F9) are on the on-screen keyboard. Ctrl+F12 quits. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Carnage Inc. manual, from JASPP's full archive of the game (Material folder)",
