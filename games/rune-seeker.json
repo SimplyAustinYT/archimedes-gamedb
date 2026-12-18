@@ -55,7 +55,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Collect the runes and coins on each level. The game shows 'Z - Left X - Right' and lets you set your own keys with K; the other keys aren't named, so only left and right are listed. Controls from the game's own screens (text in its program). Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
+  "notes": "Freeware. Collect the runes and coins on each level. The game shows 'Z - Left X - Right' and lets you set your own keys with K; the other keys aren't named, so only left and right are listed. Controls from the game's own screens (text in its program). Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Rune Seeker (FR) 1.08 (2006)(Paul Vigay)(26bit version).zip",

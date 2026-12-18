@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "Tested: it starts by asking whether you want sound (press Y or N); with its JFD start-up file switched off it stops there with \"Escape at line 130\" after other keys, so answer with Y or N first. Uses the standard layout until its own keys are checked. Tested (December 2026): it plays now. It needed a bigger module area (768K) for its four sample-voice modules, a 96K sprite area, and \"*CH.\" (RISC OS 2's short form of ChannelVoice, which RISC OS 3 reads as ChangeDynamicArea) mapped back to ChannelVoice, which Archimedes' Box now does for every game. Y answers the sound question (Start or A on the pad), then Space starts a game from the title.",
+  "notes": "Tested: it starts by asking whether you want sound (press Y or N); with its JFD start-up file switched off it stops there with \"Escape at line 130\" after other keys, so answer with Y or N first. Tested (December 2026): it plays now. It needed a bigger module area (768K) for its four sample-voice modules, a 96K sprite area, and \"*CH.\" (RISC OS 2's short form of ChannelVoice, which RISC OS 3 reads as ChangeDynamicArea) mapped back to ChannelVoice, which Archimedes' Box now does for every game. Y answers the sound question (Start or A on the pad), then Space starts a game from the title.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Confusion",

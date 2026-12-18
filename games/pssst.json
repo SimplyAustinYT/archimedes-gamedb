@@ -66,7 +66,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. A remake of the Spectrum game: spray the bugs to protect the plant. Three key sets can be chosen (the RISC OS default is Z, X, ', /, Return). Escape and Ctrl+Escape aren't on the pad. Controls from the game's ReadMe. Tested (December 2026): its C program stops with a \"Postmortem\" report; still to be looked at. Tested (December 2026): its C program stops with \"SWI not known\" (a postmortem window): it calls a RISC OS feature 3.11 hasn't got, so it most likely needs a newer RISC OS.",
+  "notes": "Freeware. A remake of the Spectrum game: spray the bugs to protect the plant. Three key sets can be chosen (the RISC OS default is Z, X, ', /, Return). Escape and Ctrl+Escape aren't on the pad. Controls from the game's ReadMe. Tested (December 2026): its C program stops with a \"Postmortem\" report; still to be looked at. Tested (December 2026): its C program stops with \"SWI not known\" (a postmortem window): it calls a RISC OS feature 3.11 hasn't got, so it most likely needs a newer RISC OS.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Pssst (FR) 1.10 (2000)(Darren Salt).zip",

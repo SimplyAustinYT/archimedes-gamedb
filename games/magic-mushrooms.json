@@ -61,7 +61,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the TimPlayer module. Martin Bazley's platform game (needs TimPlayer for music). Escape quits, so it isn't on the pad. The level designer uses the mouse. Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'IfThere' not found\": it needs the IfThere command from the RISC OS System resources (or RISC OS 3.5 and later).",
+  "notes": "Freeware. Needs the TimPlayer module. Martin Bazley's platform game (needs TimPlayer for music). Escape quits, so it isn't on the pad. The level designer uses the mouse. Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'IfThere' not found\": it needs the IfThere command from the RISC OS System resources (or RISC OS 3.5 and later).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Magic Mushrooms (FR) ()(Martin Bazley)(Requires TimPlayer).zip",

@@ -39,7 +39,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested: it stops with \"Not enough memory in module area\" while loading its 277K icon sprites (a 2010 desktop game written for later RISC OS), even with more module area reserved. Tested on the 4MB A5000, where memory isn't the problem: it then says \"You need RISC OS 3.6 or better to run this application\", so it needs a Risc PC and doesn't run here. Controls from the game's own Documents (index.txt): a desktop card game played with mouse clicks.",
+  "notes": "Freeware. Tested: it stops with \"Not enough memory in module area\" while loading its 277K icon sprites (a 2010 desktop game written for later RISC OS), even with more module area reserved. Tested on the 4MB A5000, where memory isn't the problem: it then says \"You need RISC OS 3.6 or better to run this application\", so it needs a Risc PC and doesn't run here. Controls from the game's own Documents (index.txt): a desktop card game played with mouse clicks.",
   "sources": [
     {
       "what": "Archimedes Archive game list: 13s (FR) 1.00 (2010)(Kevin Wells).zip",

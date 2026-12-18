@@ -60,7 +60,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Defend against attacking ships with a gun. The game names the fire key only as 'the adjacent 0 key', so fire isn't on the pad yet. Controls from the game's own instruction screens. Tested (December 2026): it stops with \"Not enough memory in sprite area\" even with 900K of sprite area reserved on the A5000, so the cause is something else; still to be looked at.",
+  "notes": "Freeware. Defend against attacking ships with a gun. The game names the fire key only as 'the adjacent 0 key', so fire isn't on the pad yet. Controls from the game's own instruction screens. Tested (December 2026): it stops with \"Not enough memory in sprite area\" even with 900K of sprite area reserved on the A5000, so the cause is something else; still to be looked at.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Phineas (FR) (1988)(PJP Morris).zip",

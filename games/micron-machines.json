@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. A small overhead racing demo: the cursor keys make the menu selections and drive the car; Escape quits, so it isn't on the pad. Controls from the game's !Help. Tested (December 2026): it stops with \"File 'System:modules.clib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
+  "notes": "Freeware. A small overhead racing demo: the cursor keys make the menu selections and drive the car; Escape quits, so it isn't on the pad. Controls from the game's !Help. Tested (December 2026): it stops with \"File 'System:modules.clib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Micron Machines (FR) (2005)(Jeffrey Lee).zip",
