@@ -8,27 +8,16 @@
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Pick a free tile, then its match",
+      "mouse": "Select"
+    },
+    {
+      "action": "Buttons: Undo, Hint and the others below the board",
+      "mouse": "Select"
     }
   ],
   "pad": {
-    "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -50,8 +39,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Freeware desktop Shanghai (mah-jong solitaire): click two matching free tiles to remove them; buttons under the board include Undo and Hint. The left stick moves the pointer and A is Select. Tested (December 2026): it starts in a desktop window with the board laid out.",
   "sources": [
+    {
+      "what": "Tested in Archimedes' Box (December 2026): a Shanghai tile board in a desktop window, with buttons below it",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -65,6 +58,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }
