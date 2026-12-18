@@ -14,20 +14,28 @@
   },
   "controls": [
     {
-      "action": "Player 1: steer",
+      "action": "Player 1: left",
       "key": "Z"
     },
     {
-      "action": "Player 1",
+      "action": "Player 1: right",
       "key": "X"
     },
     {
-      "action": "Player 1",
+      "action": "Player 1: up",
       "key": "F"
     },
     {
-      "action": "Player 1",
+      "action": "Player 1: down",
       "key": "C"
+    },
+    {
+      "action": "Player 2: steer",
+      "key": "Keypad"
+    },
+    {
+      "action": "Start / next round",
+      "key": "Space"
     }
   ],
   "pad": {
@@ -38,7 +46,7 @@
     "dpup": "F",
     "dpdown": "C",
     "start": "Space",
-    "a": "Return"
+    "a": "Space"
   },
   "match": {
     "disc_apps": [
@@ -62,6 +70,10 @@
   },
   "notes": "A light-cycle game for one or two. Player 1 steers with the first controller's d-pad (Z, X, F, C), player 2 with the second controller's (keypad 1, 2, 6, 3). This is the version by Alex Macfarlane Smith and B Longdon; Guido Steiner's Tron is a different game.",
   "sources": [
+    {
+      "what": "The game's BASIC program (!RunImage), read with a detokeniser: Z/X/F/C set player 1's direction, Space starts",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "The Archimedes Archive's description: Player 1 Z, X, F, C; Player 2 keypad 1, 2, 6, 3",
       "url": "https://arcarc.nl/archive/Games/T/Tron%20(FR)%20-%20Alex%20Macfarlane%20Smith%20%26%20B%20Longdon/desc.txt"
