@@ -41,7 +41,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Collect all the treasure to reach the next level; BM_Design on the same disc is a screen designer. Controls from the game's !Help file.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Collect all the treasure to reach the next level; BM_Design on the same disc is a screen designer. Controls from the game's !Help file. The whole game is played inside its icon on the icon bar (bottom right): the maze scrolls round the player (the cross) in that small picture, with the score above it. It has the keyboard as soon as it starts. Tested (December 2026): the d-pad moves through the maze and picks up keys and treasure.",
   "sources": [
     {
       "what": "Archimedes Archive game list: BarMaze (FR) (1990)(Nigel Batten & Keith Batten).zip",
@@ -54,5 +54,6 @@
   "status": "from-manual",
   "year": 1990,
   "publisher": "Nigel Batten & Keith Batten",
-  "category": "game"
+  "category": "game",
+  "works": "plays"
 }
