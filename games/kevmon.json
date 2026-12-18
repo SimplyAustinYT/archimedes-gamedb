@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Freeware. A Simon-style memory game: repeat the sequence of lights by clicking the coloured buttons. Controls from the game's help page. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area; it is a 2012 DrWimp program written for later RISC OS versions.",
+  "notes": "Freeware. A Simon-style memory game: repeat the sequence of lights by clicking the coloured buttons. Controls from the game's help page. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area; it is a 2012 DrWimp program written for later RISC OS versions. Tested again (December 2026) with the Toolbox and other modules from RISC OS Open's !System and 640K of module area on the A5000: it now stops with \"Bad version number passed to Wimp_Initialise\", so it needs the window manager of RISC OS 3.5 or later (a Risc PC).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Kevmon (FR) 1.02 (2012)(Kevin Wells).zip",
@@ -61,5 +61,8 @@
   "year": 2012,
   "publisher": "Kevin Wells",
   "category": "game",
-  "works": "problems"
+  "works": "problems",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
