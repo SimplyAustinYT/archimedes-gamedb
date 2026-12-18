@@ -93,10 +93,24 @@
         "flags": [
           "unlisted"
         ]
+      },
+      {
+        "name": "DrawPlus (FR) 2.37 (1996)(Jonathan Marten).zip",
+        "format": "zip",
+        "size": 188255,
+        "crc32": "fc7f8d8f",
+        "sha1": "de6e074292a5795f68a05f943c7ce891b2e62521",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
-  "notes": "Not a game: it starts on the desktop like any program.",
+  "notes": "Not a game: it starts on the desktop like any program. Freeware. Not a game: it starts on the desktop like any program.",
   "sources": [
     {
       "what": "Archimedes Archive list: Draw Plus 2.00 (1991)(Jonathan Marten).zip",
@@ -105,10 +119,17 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive list: DrawPlus (FR) 2.37 (1996)(Jonathan Marten).zip",
+      "url": "https://arcarc.nl/apps.html"
     }
   ],
   "status": "unverified",
   "category": "application",
   "year": 1991,
-  "publisher": "Jonathan Marten"
+  "publisher": "Jonathan Marten",
+  "aliases": [
+    "DrawPlus"
+  ]
 }

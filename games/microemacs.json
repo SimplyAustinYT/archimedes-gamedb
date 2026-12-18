@@ -27,6 +27,19 @@
           "freeware",
           "unlisted"
         ]
+      },
+      {
+        "name": "Micro Emacs 0.80 (3.9f) (1991)(NIcko).zip",
+        "format": "zip",
+        "size": 610704,
+        "crc32": "3f2154af",
+        "sha1": "66b98f15e74d6bd6caeb305c85bca388e99ccdcd",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -39,6 +52,10 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive list: Micro Emacs 0.80 (3.9f) (1991)(NIcko).zip",
+      "url": "https://arcarc.nl/apps.html"
     }
   ],
   "status": "unverified",
@@ -47,5 +64,8 @@
   "publisher": "Paul Moore et al",
   "tags": [
     "freeware"
+  ],
+  "aliases": [
+    "Micro Emacs"
   ]
 }

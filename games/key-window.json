@@ -29,6 +29,20 @@
           "freeware",
           "unlisted"
         ]
+      },
+      {
+        "name": "KeyWindow (FR) 1.63 (2002)(Richard Hallas).zip",
+        "format": "zip",
+        "size": 88429,
+        "crc32": "65756a8d",
+        "sha1": "8ae3626091a2f3d277f12a999311ae353f262dce",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "freeware",
+          "unlisted"
+        ]
       }
     ]
   },
@@ -41,6 +55,10 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive list: KeyWindow (FR) 1.63 (2002)(Richard Hallas).zip",
+      "url": "https://arcarc.nl/apps.html"
     }
   ],
   "status": "unverified",
@@ -49,5 +67,8 @@
   "publisher": "Richard G Hallas",
   "tags": [
     "freeware"
+  ],
+  "aliases": [
+    "KeyWindow"
   ]
 }

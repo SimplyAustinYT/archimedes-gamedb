@@ -13,7 +13,8 @@
   },
   "match": {
     "disc_apps": [
-      "!SetType"
+      "!SetType",
+      "!Set-Type"
     ],
     "dumps": [
       {
@@ -29,6 +30,19 @@
           "freeware",
           "unlisted"
         ]
+      },
+      {
+        "name": "Set-Type 1.02 (1989)(E Spier).zip",
+        "format": "zip",
+        "size": 9717,
+        "crc32": "4abe60a7",
+        "sha1": "84238d70f5a76712cc38210619583240835f5d41",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -41,6 +55,10 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive list: Set-Type 1.02 (1989)(E Spier).zip",
+      "url": "https://arcarc.nl/apps.html"
     }
   ],
   "status": "unverified",
@@ -49,5 +67,8 @@
   "publisher": "Paul Hobbs",
   "tags": [
     "freeware"
+  ],
+  "aliases": [
+    "Set-Type"
   ]
 }

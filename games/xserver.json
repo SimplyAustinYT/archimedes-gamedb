@@ -13,7 +13,8 @@
   },
   "match": {
     "disc_apps": [
-      "!XServer"
+      "!XServer",
+      "!X"
     ],
     "dumps": [
       {
@@ -29,6 +30,19 @@
           "freeware",
           "unlisted"
         ]
+      },
+      {
+        "name": "X Server 2.08 (1997) (Gnome Computer).zip",
+        "format": "zip",
+        "size": 542238,
+        "crc32": "1ab25cc1",
+        "sha1": "77a0e82df8122920563d8627225716d9717ccd8a",
+        "source": "Archimedes Archive",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
       }
     ]
   },
@@ -41,11 +55,18 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Archimedes Archive list: X Server 2.08 (1997) (Gnome Computer).zip",
+      "url": "https://arcarc.nl/apps.html"
     }
   ],
   "status": "unverified",
   "category": "application",
   "tags": [
     "freeware"
+  ],
+  "aliases": [
+    "X Server"
   ]
 }

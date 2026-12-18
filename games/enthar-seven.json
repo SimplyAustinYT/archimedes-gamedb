@@ -34,7 +34,7 @@
       }
     ]
   },
-  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. Tested (December 2026): it starts by itself and reaches its title or game screen. Uses the standard layout until its own keys are checked.",
   "sources": [
     {
       "what": "MAME Archimedes software list (enthar7)",
@@ -43,6 +43,10 @@
     {
       "what": "MAME's Archimedes software list: disc image checksums",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
+    },
+    {
+      "what": "Archimedes Archive game list: Enthar7 (Robico).adf",
+      "url": "https://arcarc.nl/games.html"
     }
   ],
   "status": "unverified",
@@ -54,5 +58,8 @@
   },
   "publisher": "Robico",
   "year": 1988,
-  "category": "game"
+  "category": "game",
+  "aliases": [
+    "Enthar 7"
+  ]
 }
