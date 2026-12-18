@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 680K to start up\".",
   "sources": [
     {
       "what": "LaunchBox Games Database: Blood Sport",
@@ -55,5 +55,6 @@
   "publisher": "Matt Black",
   "year": 1993,
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "machine": "a5000"
 }
