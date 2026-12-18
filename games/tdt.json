@@ -6,9 +6,44 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Player 1: drive forward / back",
+      "key": "F / C"
+    },
+    {
+      "action": "Player 1: fire",
+      "key": "G"
+    },
+    {
+      "action": "Player 2: turn left / right",
+      "key": "Keypad 1 / Keypad 2"
+    },
+    {
+      "action": "Player 2: drive forward / back",
+      "key": "Keypad 6 / Keypad 3"
+    },
+    {
+      "action": "Player 2: fire",
+      "key": "Keypad +"
+    },
+    {
+      "action": "Menu: one player / multi player / options / change keys",
+      "key": "1 / 2 / 3 / 4"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "F",
+    "dpdown": "C",
+    "a": "G",
+    "start": "1"
   },
   "match": {
     "disc_apps": [
@@ -30,16 +65,26 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen. From the game's own code (December 2026): player 1's keys are Z X F C G (shown on its Change Keys screen, option 4; the game reads exactly these plus O), and the menu is picked with 1-4. Which key turns, drives and fires isn't confirmed yet, so the standard layout stays until it is.",
+  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen. Keys from the game's own code (its key table and player-move routine read them in the order turn left, turn right, forward, back, fire), matching its Change Keys screen. A top-down tank battle for up to four players.",
   "sources": [
     {
       "what": "Archimedes Archive game list: TDT (FR) (1995)(Visions of the Impossible).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "TDT's own TDT program (keysets table and readkeys routine), Archimedes Archive copy of the game"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1995,
   "publisher": "Visions of the Impossible",
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "pad2": {
+    "dpleft": "Keypad 1",
+    "dpright": "Keypad 2",
+    "dpup": "Keypad 6",
+    "dpdown": "Keypad 3",
+    "a": "Keypad +"
+  }
 }
