@@ -117,7 +117,7 @@
       }
     ]
   },
-  "notes": "A unicycling clown platform game. The d-pad moves, A or d-pad up jumps. While loading it asks whether you want music or sound effects: if the screen stays black, press Back for the on-screen keyboard and answer it. The keys can be changed with !CycKeys on the disc. The 1993 original is copy-protected; the freeware re-release (2004) works on every RISC OS version. RISC World (volume 5, issue 1) confirms Z/X move, ' jumps and Return fires once you have a weapon; keys can be changed with the !CycKeys program, and Escape quits to the menu or desktop.",
+  "notes": "A unicycling clown platform game. The d-pad moves, A or d-pad up jumps. While loading it asks whether you want music or sound effects: if the screen stays black, press Back for the on-screen keyboard and answer it. The keys can be changed with !CycKeys on the disc. The 1993 original is copy-protected; the freeware re-release (2004) works on every RISC OS version. RISC World (volume 5, issue 1) confirms Z/X move, ' jumps and Return fires once you have a weapon; keys can be changed with the !CycKeys program, and Escape quits to the menu or desktop. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "RISCWorld: Cycloids freeware re-release, default keys Z, X and ' (jump)",

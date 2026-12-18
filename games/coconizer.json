@@ -67,7 +67,7 @@
       }
     ]
   },
-  "notes": "A music tracker (sound-sample songs, 4 or 8 voices) that fills the whole screen. The left stick moves the pointer, A or RT clicks, B or LT is the right button, X or RB the middle one. The computer keyboard plays notes like a piano, so press Back for the on-screen keyboard to play or type. It runs on the A5000 for the extra memory songs and samples need. Coconizer has no MIDI support: it plays samples through the Archimedes' own sound.",
+  "notes": "A music tracker (sound-sample songs, 4 or 8 voices) that fills the whole screen. The left stick moves the pointer, A or RT clicks, B or LT is the right button, X or RB the middle one. The computer keyboard plays notes like a piano, so press Back for the on-screen keyboard to play or type. It runs on the A5000 for the extra memory songs and samples need. Coconizer has no MIDI support: it plays samples through the Archimedes' own sound. Tested (December 2026): it starts and shows its tracker screen.",
   "sources": [
     {
       "what": "The program's own screen (player screenshot); Coconizer ReadMe (sample soundtracker, editor and player)",
@@ -85,5 +85,5 @@
     ],
     "mame_works": "yes"
   },
-  "category": "game"
+  "category": "application"
 }

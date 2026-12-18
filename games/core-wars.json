@@ -109,7 +109,7 @@
       }
     ]
   },
-  "notes": "A desktop program for REDCODE battles: the left stick moves the pointer, A is Select, B Adjust and X Menu. Start is Space (the next round after a result); LB holds Ctrl, so LB with the d-pad scrolls a close-up, and LB alone slows the battle right down. Ctrl+P (pause), Ctrl+A/Ctrl+Q (abort) and Ctrl with + or - (speed) are on the on-screen keyboard. The disc also holds !CoreDebug (a debugger), !CoreInfo (the guide) and !CoreProgs (sample warriors); Archimedes' Box starts !CoreWars.",
+  "notes": "A desktop program for REDCODE battles: the left stick moves the pointer, A is Select, B Adjust and X Menu. Start is Space (the next round after a result); LB holds Ctrl, so LB with the d-pad scrolls a close-up, and LB alone slows the battle right down. Ctrl+P (pause), Ctrl+A/Ctrl+Q (abort) and Ctrl with + or - (speed) are on the on-screen keyboard. The disc also holds !CoreDebug (a debugger), !CoreInfo (the guide) and !CoreProgs (sample warriors); Archimedes' Box starts !CoreWars. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Corewars 1.17 guide on the disc (!CoreInfo, Info.!Corewars): options, battle controls",
