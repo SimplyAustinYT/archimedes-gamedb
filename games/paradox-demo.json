@@ -26,6 +26,18 @@
     {
       "action": "Pause",
       "key": "P"
+    },
+    {
+      "action": "Play, one player (title)",
+      "key": "Space"
+    },
+    {
+      "action": "Play, two players (title)",
+      "key": "2"
+    },
+    {
+      "action": "Quit (title)",
+      "key": "Q"
     }
   ],
   "pad": {
@@ -35,7 +47,9 @@
     "dpright": "X",
     "dpup": "'",
     "dpdown": "/",
-    "start": "P"
+    "start": "Space",
+    "a": "Space",
+    "x": "2"
   },
   "match": {
     "disc_apps": [],
@@ -55,7 +69,7 @@
       }
     ]
   },
-  "notes": "Freeware preview (version 0.20b). Keys from the demo's own !Help file; a second player uses 1, 2, 6 and 3. Firing works only on the Guardian level in this version. The d-pad moves player 1 and Start pauses. Tested (December 2026): it starts by itself.",
+  "notes": "Freeware preview (version 0.20b). Keys from the demo's own !Help file; a second player uses 1, 2, 6 and 3. Firing works only on the Guardian level in this version. The d-pad moves player 1 and Start pauses. Its !Help says the demo needs 4MB (2MB owners had to follow a special procedure with !2MegOwners), so it runs on the A5000. Tested (December 2026): on the A5000 it shows its story and reaches the title menu (Space plays, 2 for two players, Q quits); on the 2MB A3010 it stops with \"Application memory area in use at line 170\".",
   "sources": [
     {
       "what": "The demo's own !Help file (inside its archive)",
@@ -71,5 +85,6 @@
   "aliases": [
     "Paradox"
   ],
-  "category": "game-demo"
+  "category": "game-demo",
+  "machine": "a5000"
 }

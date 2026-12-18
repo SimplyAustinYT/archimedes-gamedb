@@ -63,7 +63,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from the LBreakout2 manual (Keys section); H or F1 shows the in-game help with the paddle controls. RISC World (volume 6, issue 1) says almost everything is controlled with the mouse. Tested (December 2026): it starts by itself.",
+  "notes": "Freeware. Keys from the LBreakout2 manual (Keys section); H or F1 shows the in-game help with the paddle controls. RISC World (volume 6, issue 1) says almost everything is controlled with the mouse. Its !Run loads the DigitalRenderer and SharedUnixLibrary modules from !System and asks for 2048K, and it hides the program's own messages (it sends them to null:). Tested (December 2026): on RISC OS 3.11, on the A3010 and the A5000, nothing appears, so it probably needs a newer RISC OS.",
   "sources": [
     {
       "what": "Archimedes Archive game list: LBreakout2 (FR) 2.5.1 (2005)(The Really Small Software Company et al).zip",
@@ -81,5 +81,11 @@
   "status": "from-reference",
   "year": 2005,
   "publisher": "The Really Small Software Company et al",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "DRenderer",
+      "SharedULib"
+    ]
+  }
 }

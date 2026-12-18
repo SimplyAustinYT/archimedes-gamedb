@@ -8,6 +8,10 @@
   },
   "controls": [
     {
+      "action": "Sound? yes / no (at the start)",
+      "key": "Y / N"
+    },
+    {
       "action": "Roll the dice",
       "key": "F1"
     },
@@ -85,7 +89,7 @@
       }
     ]
   },
-  "notes": "Played on the keyboard (keys from the game's own !Help, by Seany at Minerva). A rolls the dice, B collects rent (press it whenever someone lands on your property, before the next roll), X shows your assets and Y the properties; LB views a deed, RB trades, LT buys a house and RT mortgages. Selling houses (F6) and bidding (1-6) need the keyboard. Escape ends the game, so it isn't on the pad. Tested (December 2026): it starts by itself.",
+  "notes": "Played on the keyboard (keys from the game's own !Help, by Seany at Minerva). A rolls the dice, B collects rent (press it whenever someone lands on your property, before the next roll), X shows your assets and Y the properties; LB views a deed, RB trades, LT buys a house and RT mortgages. Selling houses (F6) and bidding (1-6) need the keyboard. Escape ends the game, so it isn't on the pad. Tested (December 2026): it starts and first asks \"Sound (Y/N)\".",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",

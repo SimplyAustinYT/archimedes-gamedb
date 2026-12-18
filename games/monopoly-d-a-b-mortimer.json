@@ -46,7 +46,7 @@
       }
     ]
   },
-  "notes": "Freeware desktop Monopoly ('Deskopoly', 2001). It loads onto the icon bar: start a new game from its menu, then play by clicking the buttons on the board (or the board's Menu), and the tick to end your turn. The left stick moves the pointer, A is Select and X is Menu. The archive also has a board editor, !MonoEdit. Tested (December 2026): it starts by itself.",
+  "notes": "Freeware desktop Monopoly ('Deskopoly', 2001). It loads onto the icon bar: start a new game from its menu, then play by clicking the buttons on the board (or the board's Menu), and the tick to end your turn. The left stick moves the pointer, A is Select and X is Menu. The archive also has a board editor, !MonoEdit. Tested (December 2026): it stops with \"File 'System:Modules.BorderUtil' not found\" unless !System has the BorderUtil module (RISC OS 3.1 only; later versions have the 3D borders built in).",
   "sources": [
     {
       "what": "The game's own StrongHelp manual (!Monopoly.Resources.UK.Monopoly)",
@@ -66,5 +66,10 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "BorderUtil"
+    ]
+  }
 }
