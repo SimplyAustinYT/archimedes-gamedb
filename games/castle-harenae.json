@@ -6,9 +6,41 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: left / right / up / down",
+      "key": "Z / X / F / C"
+    },
+    {
+      "action": "Player 1: place a piece",
+      "key": "Space"
+    },
+    {
+      "action": "Player 1: choose a plugin / reset the map",
+      "key": "G / H"
+    },
+    {
+      "action": "Player 2: left / right / up / down",
+      "key": "Keypad 1 / Keypad 2 / Keypad 6 / Keypad 3"
+    },
+    {
+      "action": "Player 2: place a piece",
+      "key": "Keypad Enter"
+    },
+    {
+      "action": "Player 2: choose a plugin / reset the map",
+      "key": "Keypad + / Keypad -"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "F",
+    "dpdown": "C",
+    "a": "Space",
+    "x": "G",
+    "y": "H"
   },
   "match": {
     "disc_apps": [
@@ -58,7 +90,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"File 'System:modules.CallASWI' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
+  "notes": "Freeware. Tested (December 2026): it stops with \"File 'System:modules.CallASWI' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Default keys from the game's !Help (they can be changed in its Choices window). A two-player maze game: build a maze, then race through your opponent's.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Castle Harenae (FR) 1.01 (2000)(The Flying Pig).zip",
@@ -67,9 +99,12 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Castle Harenae 1.01 !Help (Default Controls), Archimedes Archive copy of the game"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2000,
   "publisher": "The Flying Pig",
   "category": "game",
@@ -78,5 +113,14 @@
       "CallASWI"
     ]
   },
-  "works": "problems"
+  "works": "problems",
+  "pad2": {
+    "dpleft": "Keypad 1",
+    "dpright": "Keypad 2",
+    "dpup": "Keypad 6",
+    "dpdown": "Keypad 3",
+    "a": "Keypad Enter",
+    "x": "Keypad +",
+    "y": "Keypad -"
+  }
 }
