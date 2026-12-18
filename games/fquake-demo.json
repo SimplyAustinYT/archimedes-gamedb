@@ -3,12 +3,45 @@
   "title": "FQuake Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Look and steer",
+      "mouse": "Move"
+    },
+    {
+      "action": "Move forward",
+      "mouse": "Select"
+    },
+    {
+      "action": "Move back",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Turbo speed (with Select or Adjust)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Start the fly-through (any button)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Back to the demo loop: all three buttons",
+      "mouse": "Select+Menu+Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "steer",
+    "a": "Mouse Select",
+    "righttrigger": "Mouse Select",
+    "b": "Mouse Adjust",
+    "lefttrigger": "Mouse Adjust",
+    "x": "Mouse Menu",
+    "rightshoulder": "Mouse Menu"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +65,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A Quake level fly-through demo, not a game: it loops until you click. The mouse steers and looks; A or RT moves forward, B or LT moves back, hold X or RB with either for turbo. Written for the StrongARM; it draws in a 640x480 mode.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: FQuake Demo (FR) 1.11 (1997)(Jan Vlietinck).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Jan Vlietinck",
   "category": "game-demo"

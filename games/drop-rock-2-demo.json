@@ -6,9 +6,59 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Play from the first screen (title)",
+      "key": "1"
+    },
+    {
+      "action": "Play from the highest screen reached (title)",
+      "key": "2"
+    },
+    {
+      "action": "Sound off / on (title)",
+      "key": "3"
+    },
+    {
+      "action": "High scores (title)",
+      "key": "4"
+    },
+    {
+      "action": "Lose a life",
+      "key": "F12"
+    },
+    {
+      "action": "Back to RISC OS (title)",
+      "key": "0"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "start": "1",
+    "a": "1",
+    "x": "2",
+    "y": "4"
   },
   "match": {
     "disc_apps": [],
@@ -45,8 +95,12 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Keys from the demo's own Instructs file. The d-pad moves; on the title screen Start or A starts from the first screen and X from the highest screen reached, Y shows the high scores. F12 loses a life and 0 leaves the game, so neither is on the pad.",
   "sources": [
+    {
+      "what": "The game's own Instructs file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Drop Rock 2 Demo (FR) (1997)(Soft Rock Software)(31).zip",
       "url": "https://arcarc.nl/games.html"
@@ -56,7 +110,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Soft Rock Software",
   "category": "game-demo"

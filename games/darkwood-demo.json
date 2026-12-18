@@ -70,8 +70,12 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Keys from RISC World (volume 5, issue 1): the keyboard moves and fights, the mouse uses objects and the action buttons; the right stick moves the pointer and LT clicks. (The demo is taken to use the full game's keys.)",
+  "notes": "Freeware. A demo. Keys from RISC World (volume 5, issue 1): the keyboard moves and fights, the mouse uses objects and the action buttons; the right stick moves the pointer and LT clicks. (The demo is taken to use the full game's keys.) The keys match the game's own !Help file. So the demo uses the same keys as the full game.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Darkwood Demo (FR) (1995)(Eclipse).zip",
       "url": "https://arcarc.nl/games.html"
@@ -81,7 +85,7 @@
       "url": "https://discmaster.textfiles.com/file/16380/RISCWORLD_VOL5.iso/HTML/ISSUE1/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "year": 1995,
   "publisher": "Eclipse",
   "category": "game-demo"

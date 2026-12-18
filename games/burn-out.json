@@ -13,26 +13,49 @@
   },
   "controls": [
     {
-      "action": "Move",
-      "joystick": "Stick"
+      "action": "Steer left",
+      "key": "Z"
     },
     {
-      "action": "Fire",
-      "joystick": "Fire"
+      "action": "Steer right",
+      "key": "X"
+    },
+    {
+      "action": "Accelerate",
+      "key": "'"
+    },
+    {
+      "action": "Brake",
+      "key": "/"
+    },
+    {
+      "action": "Change gear",
+      "key": "Return"
+    },
+    {
+      "action": "Move the pointer in the menus",
+      "key": "Cursor keys"
+    },
+    {
+      "action": "Choose a menu option; skip to the race",
+      "key": "Alt"
     }
   ],
   "pad": {
-    "mode": "rtfm",
+    "mode": "keys",
     "mouse_stick": "right",
-    "dpup": "Joy Up",
-    "dpdown": "Joy Down",
-    "dpleft": "Joy Left",
-    "dpright": "Joy Right",
-    "a": "Joy Fire 1",
-    "righttrigger": "Joy Fire 1",
-    "b": "Joy Fire 2",
-    "lefttrigger": "Mouse Select",
-    "rightshoulder": "Mouse Adjust"
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "'",
+    "righttrigger": "'",
+    "b": "/",
+    "lefttrigger": "/",
+    "x": "Return",
+    "rightshoulder": "Return",
+    "start": "Alt",
+    "leftshoulder": "Alt"
   },
   "match": {
     "disc_apps": [],
@@ -52,8 +75,12 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface (the d-pad or left stick moves, A or RT fires, B is a second fire button). Not checked yet.",
+  "notes": "Default keys from the game's manual (they, and joysticks, can be changed in Play Controls). The d-pad steers; A or RT accelerates, B or LT brakes, X or RB changes gear. Start (Alt) picks menu options and skips straight to the race; the right stick moves the menu pointer. The StrongARM rework in this archive also runs on older machines.",
   "sources": [
+    {
+      "what": "Burn 'Out manual (Manual/manual.htm in the game's archive): Start Racing - Quick Guide",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -67,7 +94,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "3+"
   },

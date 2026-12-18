@@ -18,6 +18,14 @@
       "key": "X"
     },
     {
+      "action": "Jump",
+      "key": "'"
+    },
+    {
+      "action": "Crouch",
+      "key": "/"
+    },
+    {
       "action": "Fire",
       "key": "Return"
     },
@@ -26,12 +34,28 @@
       "key": "Shift"
     },
     {
-      "action": "Send the lift up (with Shift)",
-      "key": "'"
+      "action": "Send the lift up",
+      "key": "Shift+'"
     },
     {
-      "action": "Send the lift down (with Shift)",
-      "key": "/"
+      "action": "Send the lift down",
+      "key": "Shift+/"
+    },
+    {
+      "action": "Choose gun 1-5",
+      "key": "1-5"
+    },
+    {
+      "action": "Sound off / on",
+      "key": "F1"
+    },
+    {
+      "action": "TV screen mode",
+      "key": "F7"
+    },
+    {
+      "action": "Switch VGA screen style",
+      "key": "F8"
     },
     {
       "action": "Pause on",
@@ -40,6 +64,10 @@
     {
       "action": "Pause off",
       "key": "F9"
+    },
+    {
+      "action": "Quit",
+      "key": "Ctrl+Escape"
     }
   ],
   "pad": {
@@ -52,7 +80,9 @@
     "b": "Shift",
     "leftshoulder": "F10",
     "rightshoulder": "F9",
-    "start": "Return"
+    "start": "Return",
+    "x": "1",
+    "y": "2"
   },
   "match": {
     "disc_apps": [
@@ -76,15 +106,19 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. A demo of Botkiller 2: the controls are the full game's (from its manual or tests), not checked in the demo itself.",
+  "notes": "Freeware. A demo. Keys from the demo's own !Help file (they can be changed in the game's menu). The d-pad moves, jumps (up) and crouches (down); A fires, B uses things (hold B with up or down to call a lift). LB pauses and RB carries on. Ctrl+Escape quits, so it isn't on the pad. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 3072K to start up\".",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Botkiller 2 Demo (FR) ()(Artex Software).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "publisher": "Artex Software",
   "category": "game-demo",
-  "machine": "a3010"
+  "machine": "a5000"
 }

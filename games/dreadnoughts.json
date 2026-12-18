@@ -8,27 +8,57 @@
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Answer Yes / continue at the <k> prompt; telescope; turn to port at the helm; more speed",
+      "mouse": "Select"
+    },
+    {
+      "action": "Answer No; turn to starboard at the helm; less speed",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Finish entering orders (as Escape)",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Type orders",
+      "key": "Keyboard"
+    },
+    {
+      "action": "Helm controls: open",
+      "key": "Escape"
+    },
+    {
+      "action": "Helm: turn the wheel to port / starboard",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Helm: more / less speed",
+      "key": "Up / Down"
+    },
+    {
+      "action": "Helm: close",
+      "key": "Return"
+    },
+    {
+      "action": "Quit at once",
+      "key": "Ctrl+Q"
     }
   ],
   "pad": {
     "mode": "keys",
     "mouse_stick": "left",
     "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
     "dpleft": "Left",
     "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
     "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
     "righttrigger": "Mouse Select",
+    "x": "Mouse Menu",
+    "b": "Mouse Adjust",
     "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "y": "Escape",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -50,8 +80,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "A naval wargame played by typing orders, with the mouse for answers, the telescope and the helm (the !Help file's 'The Mouse' section). The left stick moves the pointer; A is the left button, X the middle button and B the right button. At the helm, Y opens the controls, the d-pad turns the wheel and sets the speed, and Start closes them. Orders still need the keyboard. Ctrl+Q ends the game at once, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -65,7 +99,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "requires": {
     "riscos": "3"
   },

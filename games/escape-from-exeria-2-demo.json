@@ -6,9 +6,55 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Play (title)",
+      "key": "1"
+    },
+    {
+      "action": "Play from the highest screen reached (title)",
+      "key": "2"
+    },
+    {
+      "action": "High scores (title)",
+      "key": "4"
+    },
+    {
+      "action": "Quit the game",
+      "key": "Q"
+    },
+    {
+      "action": "Back to RISC OS (title)",
+      "key": "9"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "start": "1",
+    "a": "1",
+    "x": "2",
+    "y": "4"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +78,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Keys from the demo's own Instructs file. The d-pad moves; on the title screen Start or A plays, X starts from the highest screen reached and Y shows the high scores. Q quits the game and 9 leaves it, so neither is on the pad. The demo has no sound.",
   "sources": [
+    {
+      "what": "The game's own Instructs file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Escape from Exeria 2 Demo (FR) (1996)(Soft Rock Software).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Soft Rock Software",
   "category": "game-demo"

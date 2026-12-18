@@ -41,8 +41,12 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop Othello-style game played with the mouse (RISC World volume 3, issue 6). Needs !PlayIt, the free sound player (riscos.info), added next to !System: drop it on Archimedes' Box's System resources box.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop Othello-style game played with the mouse (RISC World volume 3, issue 6). Needs !PlayIt, the free sound player (riscos.info), added next to !System: drop it on Archimedes' Box's System resources box. The keys match the game's own !Help file.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -60,7 +64,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "resources": [

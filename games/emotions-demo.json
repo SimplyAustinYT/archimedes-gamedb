@@ -6,9 +6,53 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up / jump",
+      "key": "'"
+    },
+    {
+      "action": "Down; pick up or drop an item",
+      "key": "/"
+    },
+    {
+      "action": "Fire the machine gun; act; drop an item in front",
+      "key": "Return"
+    },
+    {
+      "action": "Throw dynamite",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "F1"
+    },
+    {
+      "action": "Lose a life (suicide)",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "'",
+    "x": "Space",
+    "lefttrigger": "Space",
+    "start": "F1"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +76,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo (the first five levels). Keys from the demo's own ReadMe and Prefs files. The d-pad moves (up jumps, down picks up or drops), A or RT fires, B jumps, X or LT throws dynamite, Start pauses. Escape loses a life, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "The game's own ReadMe file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Emotions Demo (FR) (1997)(The Datafile & GEK).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "The Datafile & GEK",
   "category": "game-demo"

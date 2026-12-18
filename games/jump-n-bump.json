@@ -22,6 +22,14 @@
     {
       "action": "Mijji: left / jump / right",
       "key": "Keypad 4 / 8 / 6"
+    },
+    {
+      "action": "Player 1-4: switch to / from computer control",
+      "key": "1-4"
+    },
+    {
+      "action": "Quit",
+      "key": "F12"
     }
   ],
   "pad": {
@@ -52,8 +60,12 @@
       }
     ]
   },
-  "notes": "Freeware. Up to four players on one keyboard; keys from RISC World (volume 5, issue 6). The pad plays Dott (A, W, D).",
+  "notes": "Freeware. Up to four players on one keyboard; keys from RISC World (volume 5, issue 6). The pad plays Dott (A, W, D). The keys match the game's README and source (A/W/D, the cursor keys, J/I/L, keypad 4/8/6). Keys 1-4 hand a player to the computer and back; F12 quits, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "The game's own source (sdl/c/interrpt and h/globals, inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Jump n Bump (FR) 1.50 (2005)(The Really Small Software Company et al).zip",
       "url": "https://arcarc.nl/games.html"
@@ -63,7 +75,7 @@
       "url": "https://discmaster.textfiles.com/file/16380/RISCWORLD_VOL5.iso/HTML/ISSUE6/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "year": 2005,
   "publisher": "The Really Small Software Company et al",
   "category": "game"

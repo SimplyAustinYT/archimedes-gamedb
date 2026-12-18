@@ -6,9 +6,98 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Forward / back",
+      "key": "F / C"
+    },
+    {
+      "action": "Slow turn left / right",
+      "key": "Q / W"
+    },
+    {
+      "action": "Strafe left / right",
+      "key": "A / S"
+    },
+    {
+      "action": "Circle-strafe left / right",
+      "key": "B / N"
+    },
+    {
+      "action": "Run (hold)",
+      "key": "Shift"
+    },
+    {
+      "action": "Fire",
+      "key": "G"
+    },
+    {
+      "action": "Jump",
+      "key": "V"
+    },
+    {
+      "action": "Throw / throw hard",
+      "key": "H / Y"
+    },
+    {
+      "action": "Detonate the nearest charge",
+      "key": "T"
+    },
+    {
+      "action": "Pick a target",
+      "key": "U"
+    },
+    {
+      "action": "Stand / duck / lie down",
+      "key": "J / K / L"
+    },
+    {
+      "action": "Use (space)",
+      "key": "Space"
+    },
+    {
+      "action": "Weapons",
+      "key": "F1-F12, 1-7, Print"
+    },
+    {
+      "action": "Inventory",
+      "key": "M"
+    },
+    {
+      "action": "Inventory up / down / page up / page down",
+      "key": "Home / Copy / Page Up / Page Down"
+    },
+    {
+      "action": "Drop / tidy inventory",
+      "key": "Delete / Insert"
+    },
+    {
+      "action": "Forward / back / turn left",
+      "mouse": "Select / Menu / Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "F",
+    "dpdown": "C",
+    "a": "G",
+    "righttrigger": "G",
+    "b": "V",
+    "x": "Space",
+    "y": "H",
+    "leftshoulder": "A",
+    "rightshoulder": "S",
+    "lefttrigger": "Shift",
+    "start": "M",
+    "leftstick": "K",
+    "rightstick": "U"
   },
   "match": {
     "disc_apps": [],
@@ -45,8 +134,12 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Eternal Destiny (June 1997). Keys from the demo's own key definition file. The d-pad turns and walks, A or RT fires, B jumps, X is Space (use), Y throws, LB and RB strafe, LT runs, Start opens the inventory; clicking the left stick ducks and the right stick picks a target. Weapons are on the function and number keys. The !Help says it needs 4MB, but the ItDontWork file says the demo itself needs about 7200K free, so in practice a Risc PC with 8MB or more.",
   "sources": [
+    {
+      "what": "The demo's key definition file (!ROBA.keys2.Action.definition, the set its !Run file selects)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Destiny Demo (FR) 0.01 (1997)(Robert Templeman & Robert Alcock).zip",
       "url": "https://arcarc.nl/games.html"
@@ -56,7 +149,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Robert Templeman & Robert Alcock",
   "category": "game-demo"

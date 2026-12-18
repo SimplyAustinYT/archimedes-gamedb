@@ -8,27 +8,23 @@
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Start your bowl",
+      "mouse": "Select"
+    },
+    {
+      "action": "Stop the turning line to aim",
+      "mouse": "Select"
+    },
+    {
+      "action": "Stop the growing line to set the strength",
+      "mouse": "Select"
     }
   ],
   "pad": {
     "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
+    "mouse_stick": "none",
     "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "righttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [
@@ -50,8 +46,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Freeware. Only the left mouse button (Select) is used, three presses per bowl: start, aim (the line swings round) and strength (the line grows). A or RT is Select. You play against the computer.",
   "sources": [
+    {
+      "what": "The game's BASIC program (!RUN), read with a detokeniser: it waits for Select (mouse button value 4) three times per bowl",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -65,6 +65,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game"
 }

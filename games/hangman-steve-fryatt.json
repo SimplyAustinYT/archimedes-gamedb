@@ -8,27 +8,21 @@
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Guess a letter",
+      "key": "A-Z"
+    },
+    {
+      "action": "Resign; new word once the game has ended",
+      "key": "Return"
+    },
+    {
+      "action": "New word / resign / options",
+      "mouse": "Select"
     }
   ],
   "pad": {
-    "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "template": "point-and-click",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -62,8 +56,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Freeware. A desktop game: press letter keys to guess (it needs a keyboard for that). Return resigns, and starts a new word once the game is over (Start on the pad). Needs Computer Concepts' Impression Spell module, which isn't included.",
   "sources": [
+    {
+      "what": "The game's own ReadMe file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -81,6 +79,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

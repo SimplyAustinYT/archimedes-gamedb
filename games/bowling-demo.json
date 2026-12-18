@@ -3,12 +3,25 @@
   "title": "Bowling - Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick up the ball",
+      "mouse": "Select"
+    },
+    {
+      "action": "Roll: move the mouse towards the pins and click to set the start point",
+      "mouse": "Select"
+    },
+    {
+      "action": "Take the ball back (before the blue line)",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -47,8 +60,12 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo (stops after nine racks or four strikes). It runs in a desktop window: click the icon bar icon, enter the players and click OK. Click the ball, then move the mouse towards the pins: speed and angle decide the roll. Adjust takes the ball back before it crosses the blue line. The left stick moves the pointer, A is Select and B is Adjust. Written on a StrongARM Risc PC; the author suggests turning the 3D pin window off on slower machines. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1350K to start up\".",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Bowling - Demo (FR) 1.03 (1996)(Uwe Kiwitt-Frischenbruder).zip",
       "url": "https://arcarc.nl/games.html"
@@ -58,8 +75,9 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Uwe Kiwitt-Frischenbruder",
-  "category": "game-demo"
+  "category": "game-demo",
+  "machine": "a5000"
 }

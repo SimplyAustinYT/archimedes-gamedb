@@ -6,9 +6,51 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Strafe (hold)",
+      "key": "Shift"
+    },
+    {
+      "action": "Music volume down / up",
+      "key": "F1 / F2"
+    },
+    {
+      "action": "Sound effects down / up",
+      "key": "F3 / F4"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Shift",
+    "lefttrigger": "Shift"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +74,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo (three levels). Keys from the demo's own !Help file. The d-pad moves, A or RT fires, hold B or LT to strafe.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Ground Hog Demo (FR) 1.0 ()(ARM'd & Dangerous).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "ARM'd & Dangerous",
   "category": "game-demo"
 }

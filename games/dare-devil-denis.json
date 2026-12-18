@@ -95,8 +95,12 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from RISC World (volume 3, issue 6).",
+  "notes": "Freeware. Keys from RISC World (volume 3, issue 6). The keys match the game's own !Help file.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Dare Devil Denis (FR) 1.03 (2003)(Michael Foot).zip",
       "url": "https://arcarc.nl/games.html"
@@ -110,7 +114,7 @@
       "url": "https://discmaster.textfiles.com/file/16378/RISCWORLD_VOL3.iso/HTML/ISSUE6/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "year": 2003,
   "publisher": "Michael Foot",
   "category": "game"

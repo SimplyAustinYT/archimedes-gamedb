@@ -51,8 +51,12 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop code-guessing game with a drag-and-drop interface (Steve Fryatt's games page).",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop code-guessing game with a drag-and-drop interface (Steve Fryatt's games page). The keys match the game's own ReadMe file.",
   "sources": [
+    {
+      "what": "The game's own ReadMe file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -70,6 +74,6 @@
       "url": "https://www.stevefryatt.org.uk/risc-os/games"
     }
   ],
-  "status": "from-reference",
+  "status": "from-manual",
   "category": "game"
 }
