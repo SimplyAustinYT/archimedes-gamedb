@@ -162,7 +162,7 @@ other tools line the database up with their own lists.
 | `requires.cpu` | `risc-pc` or `strongarm`: needs a Risc PC, which this emulator does not cover |
 | `requires.drives` | `2`: the game reads two drives at once; the next disc of its set goes in drive 1 |
 | `requires.protection` | `manual`, `code-wheel` or `colour-codes`: the original copy check asks for something from the box |
-| `requires.screen_mode`, `requires.monitor` | a screen mode it needs, or `vga` for a VGA-style monitor. Archimedes' Box changes the desktop to that mode (`WimpMode`) before the game starts, as a player of the time would have (Risk needs 15, 256 colours). |
+| `requires.screen_mode`, `requires.monitor` | a screen mode it needs, or `vga` for a VGA-style monitor. Archimedes' Box changes the desktop to that mode (`WimpMode`) before the game starts, as a player of the time would have (Risk needs 15, 256 colours). With `"monitor": "vga"` Archimedes' Box configures a multisync monitor (MonitorType 1) so the VGA modes 25-28 are there. |
 | `requires.hard_disc` | `true` if it has to be installed on a hard disc |
 | `requires.needs_game` | another game it adds to (extra missions, track discs) |
 | `requires.programs` | ids of other entries the program needs beside it on the same hard disc, which it starts itself: `["banker"]` for Minerva's card and casino games, which run `<Banker$Dir>.!Run` and otherwise stop with "This program requires the Banker application". Archimedes' Box unpacks the other program from the player's library into its own folder and lets the Filer see it (Filer_Boot) before the game starts. |
