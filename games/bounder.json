@@ -50,7 +50,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Keys for the title screen; the playing keys are set with K (the help doesn't list the defaults). Escape leaves to the desktop, so it isn't on the pad. Controls from the game's help file. Tested (December 2026): it stops with \"!Bounder must have been seen by the Filer\"; how it is started still needs fixing.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Keys for the title screen; the playing keys are set with K (the help doesn't list the defaults). Escape leaves to the desktop, so it isn't on the pad. Controls from the game's help file. Looked into (December 2026): it now starts the way the Filer would and loads, then stops with \"Internal error: abort on data transfer\" inside RISC OS 3.11 just after loading its music. Its music player hands RISC OS the address &1400000, which is only memory on RISC OS 3.5 and later, so it most likely needs a Risc PC; the same happens on the A5000.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bounder (FR) (1995)(A Wood).zip",
