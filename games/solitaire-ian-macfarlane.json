@@ -56,7 +56,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Peg solitaire and the easier 'Colotaire': drag balls with Select, Adjust backtracks a step. Controls from the game's own player's instructions. Tested (December 2026): it starts and reaches its board in a desktop window.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Peg solitaire and the easier 'Colotaire': drag balls with Select, Adjust backtracks a step. Controls from the game's own player's instructions. Tested (December 2026): it starts and reaches its board in a desktop window. It opens on a small window that only shows the state of play; clicking on it says \"Solitaire can only be played on the large window\". Open the menu (the Menu mouse button) over it and choose Play for the large board, where the balls are dragged with Select.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
