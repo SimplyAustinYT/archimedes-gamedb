@@ -142,8 +142,12 @@ def entry_problems(entry, filename=None):
                 if k in ("mode", "mouse_stick", "mouse_style", "mouse_speed", "template") or not isinstance(v, str) or v not in KEYS:
                     p.append("pad2 only gives keyboard keys for buttons ('%s')" % k)
     boot = entry.get("boot", {})
-    if not isinstance(boot, dict) or set(boot) - {"run", "commands", "click_icon", "jfd_startup", "keys"}:
-        p.append("boot may only have run, commands, click_icon, jfd_startup and keys")
+    if not isinstance(boot, dict) or set(boot) - {"run", "commands", "click_icon", "jfd_startup", "keys", "load_modules"}:
+        p.append("boot may only have run, commands, click_icon, jfd_startup, keys and load_modules")
+    elif "load_modules" in boot and not (isinstance(boot["load_modules"], list) and boot["load_modules"]
+                                         and all(isinstance(m, str) and re.fullmatch(r"[A-Za-z0-9_]+(\.[A-Za-z0-9_]+)*", m)
+                                                 for m in boot["load_modules"])):
+        p.append("boot.load_modules must be a list of module names (as under !System.Modules: BASIC, Toolbox.Window)")
     elif "keys" in boot and not (isinstance(boot["keys"], dict) and set(boot["keys"]) == {"after", "type"}
                                  and isinstance(boot["keys"]["after"], int) and 1 <= boot["keys"]["after"] <= 300
                                  and isinstance(boot["keys"]["type"], str)
