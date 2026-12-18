@@ -33,7 +33,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": it works together with Banker by the same author. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": Minerva's Banker (also on this list) must be running first.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": it works together with Banker by the same author. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": Minerva's Banker (also on this list) must be running first. Tested (December 2026): it stops with \"This program requires the Banker application for financial transfers\" unless Minerva's Banker is on the same hard disc: it starts it itself through <Banker$Dir>. With requires.programs Archimedes' Box puts it beside the game from your library, and its fruit machine window opens, with Banker on the icon bar.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -46,5 +46,10 @@
   ],
   "status": "unverified",
   "category": "game",
-  "works": "problems"
+  "works": "starts",
+  "requires": {
+    "programs": [
+      "banker"
+    ]
+  }
 }

@@ -116,7 +116,7 @@ def entry_problems(entry, filename=None):
     if "fast_load" in entry and entry["fast_load"] not in FAST_LOAD:
         p.append("fast_load must be always, startup or off")
     req = entry.get("requires", {})
-    if not isinstance(req, dict) or set(req) - {"riscos", "ram_kb", "cpu", "drives", "protection", "screen_mode", "monitor", "hard_disc", "needs_game", "system_modules", "resources"}:
+    if not isinstance(req, dict) or set(req) - {"riscos", "ram_kb", "cpu", "drives", "protection", "screen_mode", "monitor", "hard_disc", "needs_game", "system_modules", "resources", "programs"}:
         p.append("requires has an unknown field")
     elif (req.get("riscos", "2") not in {"2", "2+", "3", "3+", "3.1+"} or req.get("cpu", "risc-pc") not in {"risc-pc", "strongarm"}
           or req.get("drives", 2) not in (1, 2) or req.get("protection", "manual") not in {"manual", "code-wheel", "colour-codes"}):
@@ -127,6 +127,9 @@ def entry_problems(entry, filename=None):
     rs = req.get("resources", []) if isinstance(req, dict) else []
     if not isinstance(rs, list) or not set(rs) <= {"!PlayIt"}:
         p.append("requires.resources may only list \"!PlayIt\"")
+    pg = req.get("programs", []) if isinstance(req, dict) else []
+    if not isinstance(pg, list) or not all(isinstance(g, str) and ID_RE.fullmatch(g) for g in pg) or entry.get("id") in pg:
+        p.append("requires.programs must be a list of other entries' ids")
     if not set(entry.get("features", [])) <= {"cdrom", "midi"}:
         p.append("features may only list cdrom and midi")
     if "works" in entry and entry["works"] not in {"plays", "starts", "problems"}:

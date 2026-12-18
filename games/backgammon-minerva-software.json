@@ -33,7 +33,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it stops with \"This program requires the Banker application for financial transfers\", so the Banker application from the same publisher has to be on the disc or loaded first.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it stops with \"This program requires the Banker application for financial transfers\", so the Banker application from the same publisher has to be on the disc or loaded first. Tested (December 2026): it stops with \"This program requires the Banker application for financial transfers\" unless Minerva's Banker and Dice are on the same hard disc: it starts them itself through <Banker$Dir> and <Dice$Dir>. With requires.programs Archimedes' Box puts them beside the game from your library, and its board opens, with Banker and Dice on the icon bar.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -46,5 +46,11 @@
   ],
   "status": "unverified",
   "category": "game",
-  "works": "problems"
+  "works": "starts",
+  "requires": {
+    "programs": [
+      "banker",
+      "dice"
+    ]
+  }
 }

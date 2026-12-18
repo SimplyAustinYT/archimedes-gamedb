@@ -165,6 +165,7 @@ other tools line the database up with their own lists.
 | `requires.screen_mode`, `requires.monitor` | a screen mode it needs, or `vga` for a VGA-style monitor |
 | `requires.hard_disc` | `true` if it has to be installed on a hard disc |
 | `requires.needs_game` | another game it adds to (extra missions, track discs) |
+| `requires.programs` | ids of other entries the program needs beside it on the same hard disc, which it starts itself: `["banker"]` for Minerva's card and casino games, which run `<Banker$Dir>.!Run` and otherwise stop with "This program requires the Banker application". Archimedes' Box unpacks the other program from the player's library into its own folder and lets the Filer see it (Filer_Boot) before the game starts. |
 | `features` | extra hardware it can use: `cdrom`, `midi` |
 | `xref.mame` | MAME `archimedes` software list names for its discs; `xref.mame_works` is MAME's own `yes`, `partial` or `no` |
 | `xref.launchbox` | the LaunchBox Games Database `id` and `title` (Acorn Archimedes platform). Media from LaunchBox and EmuMovies is named by that title, so it is also kept in `aliases` |
