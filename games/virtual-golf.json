@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse in four steps: aim (X on the map sets the direction), club (move up/down), practice swings (hold X and move left/right to fine-aim) and the stroke. A goes to the next step, B goes back. For the stroke, move the left stick smoothly from right to left like a club head, without moving it up or down. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 1100K to start up\". Tested (December 2026) on the A5000: it starts with \"Virtual Golf cannot see a course! Please open a window containing a course, and double click on the course icon\", so a course has to be opened from the Filer first.",
+  "notes": "Played with the mouse in four steps: aim (X on the map sets the direction), club (move up/down), practice swings (hold X and move left/right to fine-aim) and the stroke. A goes to the next step, B goes back. For the stroke, move the left stick smoothly from right to left like a club head, without moving it up or down. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 1100K to start up\". Tested (December 2026) on the A5000: it starts with \"Virtual Golf cannot see a course! Please open a window containing a course, and double click on the course icon\", so a course has to be opened from the Filer first. Looked into (December 2026): the archive has one course, Augusta (Augusta.!Augusta, whose !Boot and !Run set Course$Dir and Course$Name). Having the Filer see it, or running it, before the game starts isn't enough: the game then says \"No Course Loaded!\", so the course has to be opened while the game is running.",
   "sources": [
     {
       "what": "Virtual Golf manual, from JASPP's full archive of the game (Material folder)",
