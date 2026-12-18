@@ -32,8 +32,12 @@
       }
     ]
   },
-  "notes": "A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo. Its menus and garage are worked with the mouse (click Select on the icons). Its own key file (DataA.Keys1) sets the keys Z, X, ', /, Return and Space, the same set and order as Modus Software's Last Offence (left, right, up, down, fire, action), but which does what in a race hasn't been checked yet, so it uses the standard layout for now. Tested (December 2026): it starts and reaches its menu and garage.",
   "sources": [
+    {
+      "what": "The game's own DataA.Keys1 file (inside its archive): internal key numbers for Z, X, ', /, Return and Space",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: High Risc Racing Demo 1.00d (1995)(Modus Software).zip",
       "url": "https://arcarc.nl/games.html"
