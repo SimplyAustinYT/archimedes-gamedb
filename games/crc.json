@@ -33,7 +33,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it stops with \"ABCLib not loaded\", so it needs the ABCLib module from the RISC OS System resources.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): with ABCLib (its BASIC compiler's runtime, from the RISC OS System resources) loaded first it starts and opens its \"Calculate CRC of a file\" window: it is a CRC checksum tool, not a game, though the Archimedes Archive lists it with the games.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -45,6 +45,16 @@
     }
   ],
   "status": "unverified",
-  "category": "game",
-  "works": "problems"
+  "category": "utility",
+  "works": "plays",
+  "requires": {
+    "system_modules": [
+      "ABCLib"
+    ]
+  },
+  "boot": {
+    "load_modules": [
+      "ABCLib"
+    ]
+  }
 }
