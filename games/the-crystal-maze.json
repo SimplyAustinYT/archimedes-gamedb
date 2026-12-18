@@ -115,7 +115,7 @@
       }
     ]
   },
-  "notes": "Sherston's desktop game of the TV show, played with the mouse. The left stick moves the pointer, A or RT clicks, B or LT is the right button, X or RB the middle one. The d-pad is the cursor keys, LB is Return, Start is Space. It stopped with 'System resources not found' before Archimedes' Box provided a stand-in !System folder.",
+  "notes": "Sherston's desktop game of the TV show, played with the mouse. The left stick moves the pointer, A or RT clicks, B or LT is the right button, X or RB the middle one. The d-pad is the cursor keys, LB is Return, Start is Space. It stopped with 'System resources not found' before Archimedes' Box provided a stand-in !System folder. Tested (December 2026): this copy is a known bad dump ([b]): loading its RMisc module stops with \"Bad command\" (the same on earlier builds).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

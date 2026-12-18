@@ -55,7 +55,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the bucket. Start picks one player on the high-score table (2-9 are on the on-screen keyboard). X turns the music on or off, Y the sound effects. Power-ups appear at the top right: a tick is good, a cross bad (R reverses the mouse).",
+  "notes": "Played with the mouse: the left stick moves the bucket. Start picks one player on the high-score table (2-9 are on the on-screen keyboard). X turns the music on or off, Y the sound effects. Power-ups appear at the top right: a tick is good, a cross bad (R reverses the mouse). Tested (December 2026): it stops with \"Internal error: abort on instruction fetch\" as it starts (the same on earlier builds).",
   "sources": [
     {
       "what": "JASPP game page: KerBang! (1991) (Eterna): game info, keys and power-ups",
