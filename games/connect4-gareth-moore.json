@@ -39,7 +39,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop Connect 4 (it needs the Toolbox modules). Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'System:modules.FilterMgr' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A desktop Connect 4 (it needs the Toolbox modules). Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'System:modules.FilterMgr' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested again (December 2026) (with RISC OS Open's !System in the Archimedes folder): it now starts; its window shows the board, \"Press Start to begin\", the computer's skill and who goes first.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -60,5 +60,5 @@
       "FilterMgr"
     ]
   },
-  "works": "problems"
+  "works": "starts"
 }

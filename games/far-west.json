@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"File 'System:modules.DrawFile' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"File 'System:modules.DrawFile' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested again (December 2026) (with RISC OS Open's !System in the Archimedes folder): it now starts, with its text window and action window open.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Far West (FR) 1.09 (1999)(Frederico Gallo).zip",
@@ -46,5 +46,5 @@
       "DrawFile"
     ]
   },
-  "works": "problems"
+  "works": "starts"
 }

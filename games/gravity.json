@@ -39,7 +39,7 @@
       }
     ]
   },
-  "notes": "Freeware. Gravity Wars: missiles bend round the planets. Point in the direction to fire; the length of the line sets the force; click the left button to fire. Controls from the game's !Help file. Tested (December 2026): it stops because a file in its Resources.Game folder (QTMM…) is missing from this archive. Tested (December 2026): it stops with \"File ...!Gravity.Resources.Game.QTMModule not found\" (the music player module isn't in this copy).",
+  "notes": "Freeware. Gravity Wars: missiles bend round the planets. Point in the direction to fire; the length of the line sets the force; click the left button to fire. Controls from the game's !Help file. Tested (December 2026): it stops because a file in its Resources.Game folder (QTMM…) is missing from this archive. Tested (December 2026): it stops with \"File ...!Gravity.Resources.Game.QTMModule not found\" (the music player module isn't in this copy). Tested again (December 2026): it now starts and shows its Gravity Wars title screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Gravity (FR) (1996)(ARM'd & Dangerous).zip",
@@ -53,5 +53,5 @@
   "year": 1996,
   "publisher": "ARM'd & Dangerous",
   "category": "game",
-  "works": "problems"
+  "works": "starts"
 }
