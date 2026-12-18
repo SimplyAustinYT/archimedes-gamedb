@@ -6,9 +6,19 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Slide a piece into the empty square",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "leftshoulder": "none",
+    "start": "none",
+    "x": "none",
+    "y": "none",
+    "rightshoulder": "none"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +40,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it reaches an empty desktop: nothing starts by itself, so how it starts still needs looking at.",
+  "notes": "Freeware. A sliding block puzzle with an animated picture. Controls from its !Help: click (Select) a piece next to the empty square to move it. Tested (December 2026): its ArcFS archive now unpacks and the puzzle starts by itself with its animation and music.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Slides (FR) 0.8 ()(The Raj).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own !Help file, Archimedes Archive copy"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "The Raj",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }
