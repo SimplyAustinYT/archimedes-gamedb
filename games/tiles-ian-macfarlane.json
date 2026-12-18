@@ -44,7 +44,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it now starts from the archive but stops with \"File 'TilesFontMenu=-1' not found\": its files are kept in ArcFS archives inside the folder, so it needs ArcFS running.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it now starts from the archive but stops with \"File 'TilesFontMenu=-1' not found\": its files are kept in ArcFS archives inside the folder, so it needs ArcFS running. Looked into (December 2026): it stops with \"File 'TilesFontMenu=-1' not found\". Its own Utility.FontSetup loads J. Rühling's FontMenu module and then runs a line missing its SetEval (\"TilesFontMenu=-1\"); its comments say that on RISC OS 3.1 the first start fails and the second works, because by then FontMenu is loaded and that line is skipped. Archimedes' Box starts the machine afresh each time, so it always meets the first-start error.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
