@@ -78,7 +78,7 @@
       }
     ]
   },
-  "notes": "Flown entirely with the mouse. Fire is the remaining (Adjust) button: the game stores fire, hover and thrust in mouse button bits 0-2, which RISC OS assigns to Adjust, Menu and Select. The stick works like the original mouse: the ship tilts as far as the stick is pushed and levels out when it's let go.",
+  "notes": "Flown entirely with the mouse. Fire is the remaining (Adjust) button: the game stores fire, hover and thrust in mouse button bits 0-2, which RISC OS assigns to Adjust, Menu and Select. The stick works like the original mouse: the ship tilts as far as the stick is pushed and levels out when it's let go. Tested (December 2026): starts by itself and reaches flying over the landscape.",
   "sources": [
     {
       "what": "Archimedes User Guide, Lander chapter",

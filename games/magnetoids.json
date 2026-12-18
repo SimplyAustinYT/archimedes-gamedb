@@ -115,7 +115,7 @@
       }
     ]
   },
-  "notes": "Uses the game's keyboard set A (the default; choose it under Controls in the options if it was changed). The d-pad banks (left/right) and pitches the nose (up/down), A thrusts, RT (or B) fires the lasers, LT (or X) holds the missile sight until it locks on. Start pauses (F1), LB and RB move the camera nearer and further. The game can also be flown with the mouse or an Acorn or RTFM joystick (Controls in the options). Escape ends a game, so it is on no button. The demo has 4 levels and stops after 2 minutes.",
+  "notes": "Uses the game's keyboard set A (the default; choose it under Controls in the options if it was changed). The d-pad banks (left/right) and pitches the nose (up/down), A thrusts, RT (or B) fires the lasers, LT (or X) holds the missile sight until it locks on. Start pauses (F1), LB and RB move the camera nearer and further. The game can also be flown with the mouse or an Acorn or RTFM joystick (Controls in the options). Escape ends a game, so it is on no button. The demo has 4 levels and stops after 2 minutes. Tested (December 2026): the demo disc starts !MoidsDemo by itself and reaches its title and high scores.",
   "sources": [
     {
       "what": "Magnetoids demo help file on the disc (!MagHelp, Oregan Software Developments 1994): controls table",
@@ -140,9 +140,7 @@
   ],
   "status": "from-manual",
   "boot": {
-    "commands": [
-      "Filer_OpenDir adfs::0.$"
-    ]
+    "run": "!MoidsDemo"
   },
   "requires": {
     "riscos": "3+"
