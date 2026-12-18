@@ -13,8 +13,20 @@
       "mouse": "Move"
     },
     {
-      "action": "Mouse button",
+      "action": "Choose the 1-ball game, or the next level",
       "mouse": "Select"
+    },
+    {
+      "action": "Choose the 2-ball game",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Type the starting level (1 to 10)",
+      "key": "1-9, 0"
+    },
+    {
+      "action": "Confirm the level",
+      "key": "Return"
     }
   ],
   "pad": {
@@ -47,8 +59,12 @@
       }
     ]
   },
-  "notes": "Shufflepuck played with the mouse: the left stick moves the bat, A or RT clicks.",
+  "notes": "Shufflepuck played with the mouse: the left stick moves the bat, A or RT clicks. It starts by asking which level to start on (1 to 10): type the number and press Return, then click Select for the 1-ball game or Adjust for the 2-ball game. Tested (December 2026): it starts and asks for the level.",
   "sources": [
+    {
+      "what": "The game's BASIC program (!RunImage), read with a detokeniser: 'Which level do you want to start (1-10)', then left button for the 1-ball game, right button for the 2-ball game; the bat follows the mouse",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "The game's own !Help and BASIC source (!RunImage0, read with a detokeniser): the bat follows the mouse, buttons to serve and answer",
       "url": "https://arcarc.nl/games.html"
