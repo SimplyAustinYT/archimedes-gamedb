@@ -181,7 +181,7 @@
       }
     ]
   },
-  "notes": "Flown from the keyboard: the left stick or d-pad dives (up), climbs (down) and rolls (left/right). RT is forward thrust, LT reverse; RB and LB thrust up and down. The right stick moves the pointer for the ship's pages and icons: A is Select, B Adjust, X Menu (hold it and move to zoom the scanner). Y restores the view of space after the charts. Start is the flight page, clicking the left stick the root page, the right stick the charts. Sideways thrust (Backspace/Insert), the other pages (F3, F5, F9-F12) and ` (mouse flight) are on the on-screen keyboard. Escape (back to the desktop) is on no button. Uses the release note's key layout, which replaces the manual's.",
+  "notes": "Flown from the keyboard: the left stick or d-pad dives (up), climbs (down) and rolls (left/right). RT is forward thrust, LT reverse; RB and LB thrust up and down. The right stick moves the pointer for the ship's pages and icons: A is Select, B Adjust, X Menu (hold it and move to zoom the scanner). Y restores the view of space after the charts. Start is the flight page, clicking the left stick the root page, the right stick the charts. Sideways thrust (Backspace/Insert), the other pages (F3, F5, F9-F12) and ` (mouse flight) are on the on-screen keyboard. Escape (back to the desktop) is on no button. Uses the release note's key layout, which replaces the manual's. Install it to the hard disc first: run straight from floppy it stops with \"Failed to enter simulator\", because it checks the Id file of the disc in drive 0 (disc 1 says G, disc 2 says 0) instead of asking for disc 2. Its !Install copies both discs (KGlobal and KSector0, which Archimedes' Box swaps in by name) into a !Karma that runs from the hard disc. Tested (December 2026): the first time, the Install icon appears on the icon bar next to the game's empty hard disc folder.",
   "sources": [
     {
       "what": "Karma - The Flight Trainer manual (Periscope, 1991)",
@@ -218,5 +218,9 @@
   "category": "game",
   "aliases": [
     "Karma - The Flight Trainer"
-  ]
+  ],
+  "install": true,
+  "boot": {
+    "run": "!Install"
+  }
 }

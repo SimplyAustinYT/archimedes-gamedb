@@ -116,10 +116,10 @@ def entry_problems(entry, filename=None):
     if "fast_load" in entry and entry["fast_load"] not in FAST_LOAD:
         p.append("fast_load must be always, startup or off")
     req = entry.get("requires", {})
-    if not isinstance(req, dict) or set(req) - {"riscos", "ram_kb", "cpu", "drives", "protection", "screen_mode", "monitor", "hard_disc", "needs_game", "system_modules", "resources", "programs"}:
+    if not isinstance(req, dict) or set(req) - {"riscos", "ram_kb", "cpu", "drives", "write_protected", "protection", "screen_mode", "monitor", "hard_disc", "needs_game", "system_modules", "resources", "programs"}:
         p.append("requires has an unknown field")
     elif (req.get("riscos", "2") not in {"2", "2+", "3", "3+", "3.1+"} or req.get("cpu", "risc-pc") not in {"risc-pc", "strongarm"}
-          or req.get("drives", 2) not in (1, 2) or req.get("protection", "manual") not in {"manual", "code-wheel", "colour-codes"}):
+          or req.get("drives", 2) not in (1, 2) or req.get("write_protected", True) is not True or req.get("protection", "manual") not in {"manual", "code-wheel", "colour-codes"}):
         p.append("requires has a value that isn't allowed")
     sm = req.get("system_modules", []) if isinstance(req, dict) else []
     if not isinstance(sm, list) or not all(isinstance(m, str) and m and len(m) < 40 and all(c.isalnum() or c in "._" for c in m) for m in sm):

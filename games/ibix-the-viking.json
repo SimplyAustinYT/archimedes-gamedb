@@ -98,7 +98,7 @@
       }
     ]
   },
-  "notes": "The d-pad or left stick walks left and right; up or A jumps straight up, X (or LB) jumps left and B (or RB) jumps right. Start plays from the main menu, Y pauses. Collect all the treasure on each level. The keys can be redefined on the title page.",
+  "notes": "The d-pad or left stick walks left and right; up or A jumps straight up, X (or LB) jumps left and B (or RB) jumps right. Start plays from the main menu, Y pauses. Collect all the treasure on each level. The keys can be redefined on the title page. It checks that its disc is write-protected, as it was in the box (\"This disk MUST be write-protected\"). Tested (December 2026): with the disc write-protected it loads to its title and asks whether to redefine the keys (Y/N).",
   "sources": [
     {
       "what": "Ibix the Viking manual, from JASPP's full archive of the game (Material folder)",
@@ -130,5 +130,8 @@
   },
   "publisher": "Minerva",
   "year": 1989,
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "write_protected": true
+  }
 }
