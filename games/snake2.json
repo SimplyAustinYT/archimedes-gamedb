@@ -38,5 +38,10 @@
     }
   ],
   "status": "unverified",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "JoyRun"
+    ]
+  }
 }

@@ -50,5 +50,10 @@
   "status": "from-manual",
   "year": 1990,
   "publisher": "Mike Williams",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "MemAlloc"
+    ]
+  }
 }

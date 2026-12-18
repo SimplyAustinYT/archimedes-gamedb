@@ -48,5 +48,10 @@
   ],
   "status": "from-manual",
   "publisher": "Jeffrey Lee",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "clib"
+    ]
+  }
 }

@@ -152,5 +152,10 @@
   "aliases": [
     "Brutal Horse Power"
   ],
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "Toolbox.Window"
+    ]
+  }
 }

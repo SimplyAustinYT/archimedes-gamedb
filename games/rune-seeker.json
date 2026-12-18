@@ -72,5 +72,10 @@
   "status": "from-manual",
   "year": 2006,
   "publisher": "Paul Vigay",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "ABCLib"
+    ]
+  }
 }

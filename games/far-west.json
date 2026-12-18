@@ -40,5 +40,10 @@
   "status": "unverified",
   "year": 1999,
   "publisher": "Frederico Gallo",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "DrawFile"
+    ]
+  }
 }

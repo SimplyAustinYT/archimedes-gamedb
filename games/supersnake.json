@@ -56,5 +56,10 @@
   "status": "unverified",
   "year": 1995,
   "publisher": "Paul Vigay",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "ABCLib"
+    ]
+  }
 }

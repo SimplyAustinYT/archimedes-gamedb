@@ -95,5 +95,10 @@
   "publisher": "ARM Club",
   "tags": [
     "game-tool"
-  ]
+  ],
+  "requires": {
+    "system_modules": [
+      "Toolbox.Toolbox"
+    ]
+  }
 }

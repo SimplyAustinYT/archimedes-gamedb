@@ -72,5 +72,10 @@
     "mame_works": "yes"
   },
   "year": 1989,
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "Memalloc"
+    ]
+  }
 }

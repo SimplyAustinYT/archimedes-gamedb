@@ -66,5 +66,10 @@
   "status": "from-manual",
   "year": 1997,
   "publisher": "H H Verweij",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "FilterMgr"
+    ]
+  }
 }

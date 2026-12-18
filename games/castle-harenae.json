@@ -72,5 +72,10 @@
   "status": "unverified",
   "year": 2000,
   "publisher": "The Flying Pig",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "CallASWI"
+    ]
+  }
 }

@@ -72,5 +72,10 @@
   "status": "from-manual",
   "year": 1998,
   "publisher": "VOTI",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "ABCLib"
+    ]
+  }
 }

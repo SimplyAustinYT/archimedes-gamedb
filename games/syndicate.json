@@ -110,7 +110,10 @@
   ],
   "status": "from-manual",
   "requires": {
-    "riscos": "3+"
+    "riscos": "3+",
+    "system_modules": [
+      "Toolbox.Toolbox"
+    ]
   },
   "xref": {
     "launchbox": {

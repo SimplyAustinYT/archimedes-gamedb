@@ -65,5 +65,10 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "system_modules": [
+      "FilterMgr"
+    ]
+  }
 }
