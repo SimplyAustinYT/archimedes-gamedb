@@ -28,7 +28,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested: the disc opens the chess program's source folder on the desktop (it's a chess engine to build and run from there).",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested: the disc opens the chess program's source folder on the desktop (it's a chess engine to build and run from there). Tested (December 2026): it stops with \"Background Process Died at Line 1040\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: ArcBoard (FR) 0.04 (1995)(S P Dicks).zip",
@@ -38,5 +38,6 @@
   "status": "unverified",
   "year": 1995,
   "publisher": "S P Dicks",
-  "category": "game"
+  "category": "game",
+  "works": "problems"
 }

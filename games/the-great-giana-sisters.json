@@ -74,7 +74,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Controls from the game's own !Help.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Controls from the game's own !Help. Tested (December 2026): its !Boot sets the icon from a !Sprites file this copy hasn't got, so it stops at \"File '<Obey$Dir>.!Sprites' not found\" before the game; its !Run (with its own MemAlloc) is all there.",
   "sources": [
     {
       "what": "MAME Archimedes software list (ggianas)",
@@ -103,5 +103,6 @@
   "aliases": [
     "Great Gianna Sisters, The"
   ],
-  "category": "game"
+  "category": "game",
+  "works": "problems"
 }

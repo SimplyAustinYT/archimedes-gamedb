@@ -78,7 +78,7 @@
       }
     ]
   },
-  "notes": "A demo of Oregan's Marble Madness-style gyroscope game. It needs more than 1312K free, so it runs on the A5000. Tested: the intro and credits play and Return gets to the menu (Start Game, Define Keys, Demonstration, Quit Game). The game can be played with keyboard, mouse or joystick; the movement keys are set on its Define Keys screen. Ctrl+Escape (back to the menu) is not put on the pad. On the pad: d-pad up/down and A (Return) work the menu; set the movement keys on Define Keys.",
+  "notes": "A demo of Oregan's Marble Madness-style gyroscope game. It needs more than 1312K free, so it runs on the A5000. Tested: the intro and credits play and Return gets to the menu (Start Game, Define Keys, Demonstration, Quit Game). The game can be played with keyboard, mouse or joystick; the movement keys are set on its Define Keys screen. Ctrl+Escape (back to the menu) is not put on the pad. On the pad: d-pad up/down and A (Return) work the menu; set the movement keys on Define Keys. Tested (December 2026): it starts by itself and reaches its window or title.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Arcturus Demo (1994)(Oregan Developments).zip",
@@ -93,5 +93,6 @@
   "year": 1994,
   "publisher": "Oregan Developments",
   "category": "game-demo",
-  "machine": "a5000"
+  "machine": "a5000",
+  "works": "starts"
 }

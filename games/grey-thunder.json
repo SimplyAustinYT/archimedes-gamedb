@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. A side-scrolling shooter that plays in its own icon-bar window. Click Select on the icon-bar icon to start; closing the status window halts the game (there's no pause). The up key is the \" key, left off the d-pad. Controls from the game's !Help file.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. A side-scrolling shooter that plays in its own icon-bar window. Click Select on the icon-bar icon to start; closing the status window halts the game (there's no pause). The up key is the \" key, left off the d-pad. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its window or title.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Grey Thnder (FR) 1.03 (1994)(Colin McEwan).zip",
@@ -67,5 +67,6 @@
   "aliases": [
     "Grey Thnder"
   ],
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

@@ -28,7 +28,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its window or title.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tank5 (FR) 0.14 (1996)(Dave Fergusson).zip",
@@ -38,5 +38,6 @@
   "status": "unverified",
   "year": 1996,
   "publisher": "Dave Fergusson",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

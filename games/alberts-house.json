@@ -35,7 +35,7 @@
       }
     ]
   },
-  "notes": "Tested: the copy stops at its protection check (\"Please insert the Master Disc into drive A\"), so it needs a copy that passes it. Uses the standard layout until its own keys are checked.",
+  "notes": "Tested: the copy stops at its protection check (\"Please insert the Master Disc into drive A\"), so it needs a copy that passes it. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops at \"Please insert the 'Master Disc' into drive 0\" (its copy protection asks for the original key disc, which this copy hasn't got).",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Albert's House",
@@ -49,5 +49,6 @@
   "status": "unverified",
   "year": 1995,
   "publisher": "The Resource Centre",
-  "category": "game"
+  "category": "game",
+  "works": "problems"
 }

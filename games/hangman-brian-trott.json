@@ -39,7 +39,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Hangman with easy and hard word lists: pick the letters with the mouse. Escape is disabled; the quit box resets the machine. Controls from the game's ReadMe. Tested (December 2026): it warns that continuing loses unsaved desktop data (it takes over the machine); OK carries on.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Hangman with easy and hard word lists: pick the letters with the mouse. Escape is disabled; the quit box resets the machine. Controls from the game's ReadMe. Tested (December 2026): it warns that continuing loses unsaved desktop data (it takes over the machine); OK carries on. Tested (December 2026): it asks \"Continuing will result in the loss of any unsaved data in the desktop\" (it takes over the screen): OK carries on.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -54,5 +54,6 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }
