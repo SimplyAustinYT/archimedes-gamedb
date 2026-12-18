@@ -6,9 +6,37 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Move up / down",
+      "key": "; / ."
+    },
+    {
+      "action": "Drop the decoy",
+      "key": "Space"
+    },
+    {
+      "action": "Pick the decoy up again",
+      "key": "Return"
+    },
+    {
+      "action": "Carry on after Game Over",
+      "key": "any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": ";",
+    "dpdown": ".",
+    "a": "Space",
+    "b": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +58,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Keys from the game's own code (its Snap16 program): a maze game where you steer round eating pills and use a decoy to lure the ghosts away. Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Snapper (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own Snap16 program (keyboard checks in its player-move routine), Archimedes Archive copy"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "starts"
 }
