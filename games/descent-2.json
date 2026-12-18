@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. The RISC OS port of Descent II: keyboard, mouse or joystick, all set in the Controls menu and stored in the pilot file. Controls from the manual on the disc (Docs.Manual).",
+  "notes": "Uses the standard layout until its own keys are checked. The RISC OS port of Descent II: keyboard, mouse or joystick, all set in the Controls menu and stored in the pilot file. Controls from the manual on the disc (Docs.Manual). Tested (December 2026): it says \"Application needs at least 16384K to start up\": 16MB, more than any Archimedes (a Risc PC game).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Descent 2 (1998) (RCI).zip",
@@ -60,5 +60,6 @@
   "status": "from-manual",
   "year": 1998,
   "publisher": "RCI",
-  "category": "game"
+  "category": "game",
+  "works": "problems"
 }

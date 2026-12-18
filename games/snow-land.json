@@ -52,7 +52,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Platform game: Z/X move, Return jumps, Space starts, I shows the instructions. Controls from the game's own title screen.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Platform game: Z/X move, Return jumps, Space starts, I shows the instructions. Controls from the game's own title screen. Tested (December 2026): it starts by itself and reaches its title, menu or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Snow Land (FR) 1.10 ()(Matthew Wilson).zip",
@@ -65,5 +65,6 @@
   ],
   "status": "from-manual",
   "publisher": "Matthew Wilson",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

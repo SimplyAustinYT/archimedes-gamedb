@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Desktop Yahtzee for 1-4 players. Controls from the game's own !Help.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Desktop Yahtzee for 1-4 players. Controls from the game's own !Help. Tested (December 2026): it starts by itself and reaches its title, menu or game screen.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -61,5 +61,6 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

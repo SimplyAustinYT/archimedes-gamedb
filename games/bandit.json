@@ -33,7 +33,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": it works together with Banker by the same author.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": it works together with Banker by the same author. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": Minerva's Banker (also on this list) must be running first.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -45,5 +45,6 @@
     }
   ],
   "status": "unverified",
-  "category": "game"
+  "category": "game",
+  "works": "problems"
 }

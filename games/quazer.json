@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Tested (December 2026): it starts and asks \"Do you want to redefine the keys Y/N?\".",
   "sources": [
     {
       "what": "MAME Archimedes software list (quazer)",
@@ -75,5 +75,6 @@
   },
   "publisher": "Impact Software",
   "year": 1988,
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

@@ -52,7 +52,7 @@
       }
     ]
   },
-  "notes": "Tested: its title lists F1 Play game, F2 Quit game, F3 Pause, F4 Resume, F5 and F6 sound and view. The flying keys still need checking. Controller: Start is F1, X pauses, Y resumes, LB and RB are F5 and F6 (F2 quits, so it isn't on a button).",
+  "notes": "Tested: its title lists F1 Play game, F2 Quit game, F3 Pause, F4 Resume, F5 and F6 sound and view. The flying keys still need checking. Controller: Start is F1, X pauses, Y resumes, LB and RB are F5 and F6 (F2 quits, so it isn't on a button). Tested (December 2026): it starts by itself and reaches its title, menu or game screen.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Worra Battle",
@@ -79,5 +79,6 @@
   "requires": {
     "riscos": "2+"
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }
