@@ -3,12 +3,61 @@
   "title": "International Golf Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose a club: click it in the list on the right",
+      "mouse": "Select"
+    },
+    {
+      "action": "Aim: move the marker left or right and click",
+      "mouse": "Select"
+    },
+    {
+      "action": "Swing: hold the button while the power bar rises, let go to hit",
+      "mouse": "Select"
+    },
+    {
+      "action": "Cancel the shot",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Map",
+      "key": "F1"
+    },
+    {
+      "action": "View",
+      "key": "F2"
+    },
+    {
+      "action": "Top view",
+      "key": "F3"
+    },
+    {
+      "action": "Score card",
+      "key": "F4"
+    },
+    {
+      "action": "Restart",
+      "key": "F5"
+    },
+    {
+      "action": "Quit",
+      "key": "F6"
+    },
+    {
+      "action": "Sound off / on",
+      "key": "S"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "x": "Mouse Menu",
+    "leftshoulder": "F1",
+    "rightshoulder": "F2",
+    "y": "F4"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +81,18 @@
       }
     ]
   },
-  "notes": "A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Shareware demo (Sunningdale and Fantasy courses). Played with the mouse: click a club, move the aiming marker and click, then hold the button while the power bar rises and let go to hit; Menu cancels the shot. The left stick moves the pointer and A is Select, X is Menu; LB shows the map, RB the view and Y the score card. F6 quits, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "The demo's BASIC program (!RunImage), read with a detokeniser: the key bar 'F1 Map F2 View F3 Top F4 Score F5 Restart F6 Quit' and its mouse code",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: International Golf Demo (1991)(QSoft).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1991,
   "publisher": "QSoft",
   "category": "game-demo"

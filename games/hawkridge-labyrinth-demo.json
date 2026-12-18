@@ -2,13 +2,18 @@
   "id": "hawkridge-labyrinth-demo",
   "title": "Hawkridge Labyrinth Demo",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Click the buttons along the bottom: Map, turn left, move forward, turn right; answer the questions the same way",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -30,14 +35,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of a mouse-only maze adventure: every move is a click on the row of buttons at the bottom of the screen (map, turn left, forward, turn right), and the keyboard isn't used. The left stick moves the pointer and A clicks.",
   "sources": [
+    {
+      "what": "The demo's BASIC program (!RunImage), read with a detokeniser: every choice is a click on the row of buttons (FNmouse)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Hawkridge Labyrinth Demo (FR) 1.00 (1989)(Alex Hopkins).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1989,
   "publisher": "Alex Hopkins",
   "category": "game-demo"
