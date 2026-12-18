@@ -8,7 +8,13 @@
   },
   "controls": [],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Shift",
+    "b": "Return",
+    "start": "Space",
+    "y": "P"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +36,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): on an Archimedes it first says it was designed for faster Acorn machines but will still run, and to use its Setup to adjust it.",
+  "notes": "Freeware. Tested (December 2026): on an Archimedes it first says it was designed for faster Acorn machines but will still run, and to use its Setup to adjust it. The d-pad or left stick turns (Z, X), A thrusts (Shift), B is reverse thrust (Return), Start starts (Space; Z and X pick the start level first), Y pauses (P). Ctrl+Q (quit) is on no button. Controls from the game's own instructions.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Avian Astronaut, The (FR) 1.04 (1996)(Software Interupt Developments).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Software Interupt Developments",
   "category": "game"

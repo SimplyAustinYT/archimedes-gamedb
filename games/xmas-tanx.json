@@ -8,7 +8,14 @@
   },
   "controls": [],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Space",
+    "mouse_stick": "right",
+    "righttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +37,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen. Player 1 uses the arrow keys (d-pad) and Space (A); the mouse is on the right stick with RT clicking. Controls from the game's own instructions.",
   "sources": [
     {
       "what": "Archimedes Archive game list: XmasTanx (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "works": "starts"
 }

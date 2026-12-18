@@ -8,7 +8,13 @@
   },
   "controls": [],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "dpleft": "Z",
+    "dpright": "X",
+    "x": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +36,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"Unknown OS_ReadSysInfo call\" (a call added in RISC OS 3.5), so it needs a Risc PC.",
+  "notes": "Freeware. Tested (December 2026): it stops with \"Unknown OS_ReadSysInfo call\" (a call added in RISC OS 3.5), so it needs a Risc PC. The left stick moves the mouse, which steers the probe; A and B (Select and Adjust, or the d-pad's Z and X) turn the whole of space anticlockwise and clockwise; X toggles fast and slow (Space). Controls from the game's own instructions.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Voyager (FR) ()(R A Swetman).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "R A Swetman",
   "category": "game",
   "requires": {
