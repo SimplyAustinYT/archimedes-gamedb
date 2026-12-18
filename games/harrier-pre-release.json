@@ -46,7 +46,7 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (mouse-flown or mouse-driven): the left stick steers through the mouse, RT and LT are the mouse buttons, X is Menu. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Baseline layout from the kind of game (mouse-flown or mouse-driven): the left stick steers through the mouse, RT and LT are the mouse buttons, X is Menu. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet. The archive's program is !Interd2: an early, pre-release version of Clares' Interdictor 2. Tested (December 2026): it starts straight into the 3D view on the runway; it didn't read any keys through the usual key scan, so its controls are still to be checked (Interdictor 2's own are a likely guide).",
   "sources": [
     {
       "what": "Archimedes Archive game list (genre)",

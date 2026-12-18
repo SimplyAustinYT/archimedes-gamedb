@@ -41,7 +41,7 @@
       }
     ]
   },
-  "notes": "Freeware. GNU Chess 4 with a plain text interface: moves and commands are typed, so it needs a keyboard. Its !Info file warns that pressing Escape twice ends the program.",
+  "notes": "Freeware. GNU Chess 4 with a plain text interface: moves and commands are typed, so it needs a keyboard. Its !Info file warns that pressing Escape twice ends the program. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1080K to start up\".",
   "sources": [
     {
       "what": "The game's own !Info and Manual file (inside its archive)",
@@ -61,5 +61,6 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "machine": "a5000"
 }

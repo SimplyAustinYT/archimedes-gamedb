@@ -65,7 +65,7 @@
       }
     ]
   },
-  "notes": "Freeware. A Quake level fly-through demo, not a game: it loops until you click. The mouse steers and looks; A or RT moves forward, B or LT moves back, hold X or RB with either for turbo. Written for the StrongARM; it draws in a 640x480 mode.",
+  "notes": "Freeware. A Quake level fly-through demo, not a game: it loops until you click. The mouse steers and looks; A or RT moves forward, B or LT moves back, hold X or RB with either for turbo. Written for the StrongARM; it draws in a 640x480 mode. Tested (December 2026): it stops with \"Application needs at least 7000K to start up\", so it needs a Risc PC.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -79,5 +79,8 @@
   "status": "from-manual",
   "year": 1997,
   "publisher": "Jan Vlietinck",
-  "category": "game-demo"
+  "category": "game-demo",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
