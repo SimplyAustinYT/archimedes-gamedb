@@ -8,7 +8,11 @@
   },
   "controls": [],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Return",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +32,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: its !Run needs AMPlayer 1.39 (MP3 playback) and the Toolbox modules (Toolbox 1.23, Window, Menu, Iconbar, ProgInfo) from the RISC OS System resources, and MP3 playback really wants a Risc PC.",
+  "notes": "Freeware. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: its !Run needs AMPlayer 1.39 (MP3 playback) and the Toolbox modules (Toolbox 1.23, Window, Menu, Iconbar, ProgInfo) from the RISC OS System resources, and MP3 playback really wants a Risc PC. The d-pad or left stick moves (Left/Right, or Z and X), A fires (Return), Start leaves the score screen (Space). Escape (back to the score screen) is on no button. Controls from the game's own program (its key checks).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invaders (FR) 1.00 (2022)(T Swanborough).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 2022,
   "publisher": "T Swanborough",
   "category": "game",

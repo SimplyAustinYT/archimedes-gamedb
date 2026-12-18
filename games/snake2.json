@@ -8,7 +8,11 @@
   },
   "controls": [],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +34,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the MemAlloc module on the disc. Tested (December 2026): it stops with \"File 'System:modules.JoyRun' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
+  "notes": "Freeware. Needs the MemAlloc module on the disc. Tested (December 2026): it stops with \"File 'System:modules.JoyRun' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. The d-pad or left stick steers the snake (Z, X, ' and /). Controls from the game's own program (its key checks).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Snake2+ (FR) ()()(Requires Memalloc)(Requires Joymod).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "system_modules": [

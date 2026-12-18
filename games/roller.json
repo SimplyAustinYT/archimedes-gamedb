@@ -8,7 +8,10 @@
   },
   "controls": [],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +33,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad or left stick moves (Z, X), A jumps (Return). Controls from the game's own program (its key checks).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Roller+ (FR) ()(Julian Havercroft & R R Chasmer).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "Julian Havercroft & R R Chasmer",
   "category": "game",
   "works": "starts"
