@@ -6,9 +6,34 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Story so far (after the title)",
+      "key": "F1"
+    },
+    {
+      "action": "Start the adventure",
+      "key": "F2"
+    },
+    {
+      "action": "Type commands (German), then send",
+      "key": "letters, Return"
+    },
+    {
+      "action": "Save / load a game",
+      "key": "SAVE \"n\" / LOAD \"n\""
+    },
+    {
+      "action": "Carry on after an error message",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "start": "F2",
+    "a": "Return",
+    "x": "F1",
+    "leftshoulder": "Delete"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +53,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A German text adventure: you type commands, so use the keyboard or the on-screen keyboard (Back). Controls from its !Help: F1 shows the story so far and F2 starts the adventure after the title; SAVE \"n\" and LOAD \"n\" save and load games (0-99); after an error, Return carries on and # quits. Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: QuoVadis (FR) 1.25 (1994)().zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own !Help file (German), Archimedes Archive copy"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1994,
   "category": "game",
   "works": "starts"
