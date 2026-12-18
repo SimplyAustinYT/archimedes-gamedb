@@ -8,27 +8,17 @@
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Select a free tile, then its match to remove both; click again to deselect",
+      "mouse": "Select"
+    },
+    {
+      "action": "Board menu: options, tile sets, hint, undo, new game",
+      "mouse": "Menu"
     }
   ],
   "pad": {
-    "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "template": "point-and-click",
+    "x": "Mouse Menu"
   },
   "match": {
     "disc_apps": [
@@ -50,8 +40,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Freeware desktop Mah Jongg solitaire. From its own !HELP: click a free tile and then its matching tile to remove the pair; the board's menu has hints (each costs 20 points), undo, new game and the tile-set and colour options. The left stick moves the pointer, A is Select and X is Menu.",
   "sources": [
+    {
+      "what": "The game's own !HELP file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -65,6 +59,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

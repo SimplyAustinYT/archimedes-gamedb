@@ -3,32 +3,42 @@
   "title": "Reversi - Frank Hertel",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Play against the computer (menu)",
+      "key": "1"
+    },
+    {
+      "action": "Two players (menu)",
+      "key": "2"
+    },
+    {
+      "action": "Who moves first / which colour (menu)",
+      "key": "4 / 5"
+    },
+    {
+      "action": "Type your move: column then row (for example d3), then Return",
+      "key": "Keyboard"
+    },
+    {
+      "action": "Typed commands: hint, help, change, computer on, computer off, demo, quit",
+      "key": "Keyboard"
+    },
+    {
+      "action": "New game (when it is over)",
+      "key": "3"
     }
   ],
   "pad": {
     "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "mouse_stick": "none",
+    "start": "1",
+    "a": "Return",
+    "x": "2",
+    "y": "3"
   },
   "match": {
     "disc_apps": [],
@@ -48,8 +58,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Freeware Reversi (DefConData, 1991). Keyboard only: 1 plays the computer and 2 is for two players (4 and 5 choose who starts and the colours); moves are typed as column then row, such as d3, so it needs a keyboard. Type HINT for the list of commands. Start begins a game against the computer and Y starts a new game when one is over.",
   "sources": [
+    {
+      "what": "The game's own !Help (in German) and BASIC program (OTHELLO), read with a detokeniser",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -63,6 +77,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

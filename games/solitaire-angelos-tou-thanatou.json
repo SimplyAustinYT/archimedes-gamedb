@@ -2,33 +2,31 @@
   "id": "solitaire-angelos-tou-thanatou",
   "title": "Solitaire - Angelos tou Thanatou",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
   "controls": [
     {
-      "action": "Point and click",
-      "mouse": "Move"
+      "action": "Open the board: click the icon bar icon (Adjust shows the rules)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Pick a peg, then click the hole to jump it into (click it again to put it down)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Start afresh, undo, redo, large / small: the buttons",
+      "mouse": "Select"
+    },
+    {
+      "action": "Game menu",
+      "mouse": "Menu"
     }
   ],
   "pad": {
-    "mode": "keys",
-    "mouse_stick": "left",
-    "mouse_style": "pointer",
-    "dpup": "Up",
-    "dpdown": "Down",
-    "dpleft": "Left",
-    "dpright": "Right",
-    "a": "Mouse Select",
-    "b": "Mouse Adjust",
-    "x": "Mouse Menu",
-    "y": "Mouse Select+Adjust",
-    "righttrigger": "Mouse Select",
-    "lefttrigger": "Mouse Adjust",
-    "rightshoulder": "Mouse Menu",
-    "leftshoulder": "Return",
-    "start": "Space"
+    "template": "point-and-click",
+    "x": "Mouse Menu"
   },
   "match": {
     "disc_apps": [],
@@ -48,8 +46,12 @@
       }
     ]
   },
-  "notes": "Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet.",
+  "notes": "Freeware desktop peg solitaire (A.J. Holdsworth, 1994). It loads onto the icon bar: click it to open the board. Click a peg, then the hole to jump it into; there's full undo and redo. The left stick moves the pointer, A is Select, B is Adjust and X is Menu.",
   "sources": [
+    {
+      "what": "The game's own !Help file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list (genre)",
       "url": "https://arcarc.nl/games.html"
@@ -63,6 +65,6 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game"
 }

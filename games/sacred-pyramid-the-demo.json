@@ -6,9 +6,25 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Leave the title screen",
+      "key": "Space"
+    },
+    {
+      "action": "Type commands (NORTH, EAT APPLE, THROW CUTLASS AT SERPENT), then Return",
+      "key": "Keyboard"
+    },
+    {
+      "action": "Help (HELP, or HELP and an object you can see)",
+      "key": "HELP"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "start": "Space",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +48,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware demonstration of Soft Rock Software's Trellis adventure system (1996): a text and picture adventure in which you escape the Sacred Pyramid. Commands are typed, so it needs a keyboard; Start leaves the title screen.",
   "sources": [
+    {
+      "what": "The game's own ReadMe (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Sacred Pyramid, The Demo (FR) (1996)(Soft Rock Software).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1996,
   "publisher": "Soft Rock Software",
   "category": "game-demo"

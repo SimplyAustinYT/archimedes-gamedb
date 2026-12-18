@@ -3,12 +3,37 @@
   "title": "Switch Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Title: change the time limit (arrows) and click Start",
+      "mouse": "Select"
+    },
+    {
+      "action": "Move the bottom row left / right: click the arrows at its ends",
+      "mouse": "Select"
+    },
+    {
+      "action": "Move the bottom row the other way",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Swap the two counters either side of one on the bottom row",
+      "mouse": "Select"
+    },
+    {
+      "action": "Throw away a counter (costs your next match)",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Back to the options screen",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [],
@@ -30,14 +55,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware demo (level 1 with all ten time limits). A colour-matching puzzle played with the mouse, from the demo's own Instructs file. The left stick moves the pointer, A is Select and B is Adjust. Shift+Escape leaves to RISC OS, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "The demo's own Instructs file (inside its archive)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Switch Demo (FR) (1993)(Soft Rock Software).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1993,
   "publisher": "Soft Rock Software",
   "category": "game-demo"

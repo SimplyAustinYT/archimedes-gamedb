@@ -3,12 +3,62 @@
   "title": "Last Offence Demo",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Run left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Jump; climb up",
+      "key": "'"
+    },
+    {
+      "action": "Duck; climb down; slide (while running)",
+      "key": "/"
+    },
+    {
+      "action": "Shoot (hold to shoot standing)",
+      "key": "Return"
+    },
+    {
+      "action": "Action: teleporter, switch, airshaft",
+      "key": "Space"
+    },
+    {
+      "action": "Smart bomb",
+      "key": "N"
+    },
+    {
+      "action": "Hoverboard",
+      "key": "H"
+    },
+    {
+      "action": "Map (once collected)",
+      "key": "F3"
+    },
+    {
+      "action": "Start: click the icon bar icon, then the gun icon",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "right",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "'",
+    "x": "Space",
+    "y": "N",
+    "leftshoulder": "H",
+    "start": "F3",
+    "lefttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [],
@@ -30,14 +80,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "A demo of Modus Software's platform shooter (it plays itself if left alone). Start it by clicking its icon bar icon, then the gun icon (the right stick moves the pointer, LT clicks). Default keys from the manual (they can be changed): the d-pad runs, jumps and ducks, A or RT shoots, B jumps, X is the action key (teleporters, switches, airshafts), Y the smart bomb, LB the hoverboard and Start the map.",
   "sources": [
+    {
+      "what": "The demo's own manual (!LO_Demo.Docs.Manual, inside its archive): Control Keys",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: Last Offence Demo (FR) (1997)(Modus Software).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1997,
   "publisher": "Modus Software",
   "category": "game-demo"

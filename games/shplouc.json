@@ -50,6 +50,10 @@
   "notes": "Shufflepuck played with the mouse: the left stick moves the bat, A or RT clicks.",
   "sources": [
     {
+      "what": "The game's own !Help and BASIC source (!RunImage0, read with a detokeniser): the bat follows the mouse, buttons to serve and answer",
+      "url": "https://arcarc.nl/games.html"
+    },
+    {
       "what": "The Archimedes Archive's description: mouse-controlled shufflepuck",
       "url": "https://arcarc.nl/archive/Games/S/ShPlouc%20(FR)/desc.txt"
     },
