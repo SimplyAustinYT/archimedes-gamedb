@@ -32,7 +32,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on the 2MB machine it stops with \"Unable to allocate enough memory to screen area\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Fast n Loose Demo (FR) ()(Pirate Software).zip",
@@ -41,5 +41,6 @@
   ],
   "status": "unverified",
   "publisher": "Pirate Software",
-  "category": "game-demo"
+  "category": "game-demo",
+  "machine": "a5000"
 }

@@ -6,9 +6,37 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Start (title screen)",
+      "key": "Any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "start": "Z",
+    "a": "Z"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +60,18 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked.",
+  "notes": "Shareware demo (first three of 20 levels): drive a very skiddy car up a scrolling screen without touching its top. In play the game reads only Z, X, ' and /, the usual left, right, up and down keys, so the d-pad is mapped to them; any key starts it from the title screen. Tested (December 2026): it starts at its title screen and plays.",
   "sources": [
+    {
+      "what": "Tested in Archimedes' Box (December 2026) with its key log: in play the game reads only Z, X, ' and / (the usual Archimedes left, right, up and down)",
+      "url": "https://arcarc.nl/games.html"
+    },
     {
       "what": "Archimedes Archive game list: DavidFame3 Demo (FR) ()(David Spence).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "David Spence",
   "aliases": [
     "DavidFame3 Demo"
