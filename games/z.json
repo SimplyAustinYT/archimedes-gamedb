@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Freeware. Vertical shoot-'em-up; watch the laser temperature bars. Escape is on no button. Controls from the game's own !Help. Tested (December 2026): it stops with \"File 'System:modules.clib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
+  "notes": "Freeware. Vertical shoot-'em-up; watch the laser temperature bars. Escape is on no button. Controls from the game's own !Help. Tested (December 2026): it stops with \"File 'System:modules.clib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested again (December 2026) with RISC OS Open's !System in the Archimedes folder: it now starts and goes straight into play.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Z (FR) ()(Jeffrey Lee).zip",
@@ -70,5 +70,5 @@
       "clib"
     ]
   },
-  "works": "problems"
+  "works": "starts"
 }

@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Freeware. Paul Vigay's 1983 BBC game, converted in 1993: a series of mini-challenges crossing the park from the bottom right to the top left. Q quits to the desktop, so it isn't on the pad. Controls from the game's own screens (text in its program). Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
+  "notes": "Freeware. Paul Vigay's 1983 BBC game, converted in 1993: a series of mini-challenges crossing the park from the bottom right to the top left. Q quits to the desktop, so it isn't on the pad. Controls from the game's own screens (text in its program). Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested again (December 2026) with RISC OS Open's !System in the Archimedes folder: it now starts and shows its opening text (\"Do you still want to enter the park?\").",
   "sources": [
     {
       "what": "Archimedes Archive game list: Nightmare Park (FR) (1995)(Paul Vigay).zip",
@@ -77,5 +77,5 @@
       "ABCLib"
     ]
   },
-  "works": "problems"
+  "works": "starts"
 }

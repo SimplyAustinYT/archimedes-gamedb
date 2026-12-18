@@ -59,7 +59,7 @@
       }
     ]
   },
-  "notes": "Freeware. Kill all the mice on each level by picking weapons with the mouse and placing them on the playing area. Needs the ABCLibrary module in !System. Controls from the game's !Help and Instructions. Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder.",
+  "notes": "Freeware. Kill all the mice on each level by picking weapons with the mouse and placing them on the playing area. Needs the ABCLibrary module in !System. Controls from the game's !Help and Instructions. Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested again (December 2026) with RISC OS Open's !System in the Archimedes folder: it now starts and shows its title menu (Play game, Enter password, Instructions, Easy, Music on, Quit).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Mice (FR) (1998)(VOTI).zip",
@@ -78,5 +78,5 @@
       "ABCLib"
     ]
   },
-  "works": "problems"
+  "works": "starts"
 }
