@@ -61,7 +61,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Tested (December 2026): a mouse Select click leaves the title (after its intro tune) and the game opens with its command panel of icons, so it's played with the mouse (its disc has desktop windows for player, scores, status and preferences); the pad uses the point-and-click layout.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Tested (December 2026): a mouse Select click leaves the title (after its intro tune) and the game opens with its command panel of icons, so it's played with the mouse (its disc has desktop windows for player, scores, status and preferences); the pad uses the point-and-click layout. Tested (December 2026): with the pad alone it starts and reaches play.",
   "sources": [
     {
       "what": "MAME Archimedes software list (aldebaran)",
@@ -89,5 +89,6 @@
   },
   "publisher": "Evolution Trading",
   "year": 1991,
-  "category": "game"
+  "category": "game",
+  "works": "plays"
 }

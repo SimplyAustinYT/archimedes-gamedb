@@ -35,7 +35,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Its title screen says 'Click mouse to play'. Controls from the game's own screen. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Uses the standard layout until its own keys are checked. Its title screen says 'Click mouse to play'. Controls from the game's own screen. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): with the pad alone it starts and reaches play.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Plumber ()(Andrew S J Innes).zip",
@@ -48,5 +48,5 @@
   "status": "from-manual",
   "publisher": "Andrew S J Innes",
   "category": "game",
-  "works": "starts"
+  "works": "plays"
 }

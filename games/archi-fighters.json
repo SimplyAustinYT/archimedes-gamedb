@@ -80,7 +80,7 @@
       }
     ]
   },
-  "notes": "A beat-'em-up (from its help file): the numeric keypad moves (4 left, 5 right, 8 jump, 7 and 9 jump left and right, 2 crouching guard); O punches, P kicks, L and ; are the low punch and kick, I the jump kick and [ the standing guard. Only one key works at a time. Controller: the d-pad moves (down guards), A punch, B kick, X low punch, Y low kick, RB jump kick, LB standing guard, LT and RT jump left and right. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A beat-'em-up (from its help file): the numeric keypad moves (4 left, 5 right, 8 jump, 7 and 9 jump left and right, 2 crouching guard); O punches, P kicks, L and ; are the low punch and kick, I the jump kick and [ the standing guard. Only one key works at a time. Controller: the d-pad moves (down guards), A punch, B kick, X low punch, Y low kick, RB jump kick, LB standing guard, LT and RT jump left and right. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): with the pad alone it starts and reaches play.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Archi Fighters (FR) 1.66B ()(Cyber Soft).zip",
@@ -90,5 +90,5 @@
   "status": "from-manual",
   "publisher": "Cyber Soft",
   "category": "game",
-  "works": "starts"
+  "works": "plays"
 }

@@ -35,7 +35,7 @@
       }
     ]
   },
-  "notes": "Tested: Press any key leaves the welcome box and the standard layout moves the ball. Its own keys still need writing down.",
+  "notes": "Tested: Press any key leaves the welcome box and the standard layout moves the ball. Its own keys still need writing down. Tested (December 2026): with the pad alone it starts and reaches play.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Airball (FR) 1.0 ()(Ed Scio & Mike Edwards).zip",
@@ -44,5 +44,6 @@
   ],
   "status": "unverified",
   "publisher": "Ed Scio & Mike Edwards",
-  "category": "game"
+  "category": "game",
+  "works": "plays"
 }

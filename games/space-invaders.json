@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Invaders played with the three mouse buttons: left moves left, right moves right, middle fires; P pauses, S toggles sound. Q (quit) is on no button. Controls from the game's own title screen and its key handler. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Invaders played with the three mouse buttons: left moves left, right moves right, middle fires; P pauses, S toggles sound. Q (quit) is on no button. Controls from the game's own title screen and its key handler. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): with the pad alone it starts and reaches play.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Space Invaders (FR) (1990)(Chris Payne).zip",
@@ -73,5 +73,5 @@
   "year": 1990,
   "publisher": "Chris Payne",
   "category": "game",
-  "works": "starts"
+  "works": "plays"
 }
