@@ -28,7 +28,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC: its !Run asks for 6748K of free memory (248K front end, 1500K game and 5000K for its data area), more than an A5000 has.",
+  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC: its !Run asks for 6748K of free memory (248K front end, 1500K game and 5000K for its data area), more than an A5000 has. Tested (December 2026): on the 8MB A5000 it stops with \"SWI &66 not known\" (OS_DynamicArea, which came with RISC OS 3.5), so it needs a Risc PC.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Heroes of Might and Magic 2 () (RCI).zip",

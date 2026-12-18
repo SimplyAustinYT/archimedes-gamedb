@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Controls as the full Syndicate (from its read-me): played with the mouse, Select moves agents, Adjust fires. The keys match the game's own !Help file.",
+  "notes": "Freeware. A demo. Controls as the full Syndicate (from its read-me): played with the mouse, Select moves agents, Adjust fires. The keys match the game's own !Help file. Tested (December 2026): it asks for 4296K, more than a 4MB machine has, and on the 8MB A5000 the screen stays blank; R-Comp's Syndicate+ was made for the Risc PC.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -63,5 +63,8 @@
   "status": "from-manual",
   "year": 1998,
   "publisher": "RCI",
-  "category": "game-demo"
+  "category": "game-demo",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

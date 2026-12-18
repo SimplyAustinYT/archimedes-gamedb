@@ -62,7 +62,7 @@
       }
     ]
   },
-  "notes": "A real-time strategy game (Artex Software / R-Comp, 2002), played with the mouse: click units to select them, the middle button (X) for a unit's menu, and hold Alt (LT) while clicking to attack. Its manual asks for an ARM7500 or StrongARM Risc PC with 16MB of memory, so it needs a Risc PC. Install it with !Installer.",
+  "notes": "A real-time strategy game (Artex Software / R-Comp, 2002), played with the mouse: click units to select them, the middle button (X) for a unit's menu, and hold Alt (LT) while clicking to attack. Its manual asks for an ARM7500 or StrongARM Risc PC with 16MB of memory, so it needs a Risc PC. Install it with !Installer. Tested (December 2026): its installer opens on RISC OS 3.11; the game itself needs a Risc PC.",
   "sources": [
     {
       "what": "The game's own manual (Manualv22, inside its archive)",
