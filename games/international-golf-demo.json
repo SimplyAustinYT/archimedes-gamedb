@@ -81,7 +81,7 @@
       }
     ]
   },
-  "notes": "Shareware demo (Sunningdale and Fantasy courses). Played with the mouse: click a club, move the aiming marker and click, then hold the button while the power bar rises and let go to hit; Menu cancels the shot. The left stick moves the pointer and A is Select, X is Menu; LB shows the map, RB the view and Y the score card. F6 quits, so it isn't on the pad.",
+  "notes": "Shareware demo (Sunningdale and Fantasy courses). Played with the mouse: click a club, move the aiming marker and click, then hold the button while the power bar rises and let go to hit; Menu cancels the shot. The left stick moves the pointer and A is Select, X is Menu; LB shows the map, RB the view and Y the score card. F6 quits, so it isn't on the pad. Tested (December 2026): starts (title).",
   "sources": [
     {
       "what": "The demo's BASIC program (!RunImage), read with a detokeniser: the key bar 'F1 Map F2 View F3 Top F4 Score F5 Restart F6 Quit' and its mouse code",

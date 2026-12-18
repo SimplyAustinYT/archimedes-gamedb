@@ -266,7 +266,7 @@
       }
     ]
   },
-  "notes": "Keys from RISC World (volume 5, issue 1): the keyboard moves and fights, the mouse uses objects and the action buttons; the right stick moves the pointer and LT clicks. The keys match the game's own !Help file.",
+  "notes": "Keys from RISC World (volume 5, issue 1): the keyboard moves and fights, the mouse uses objects and the action buttons; the right stick moves the pointer and LT clicks. The keys match the game's own !Help file. This copy's saved options (MiscData.Config) choose the Multisync screen mode, so it needs a multisync (VGA) monitor; on a TV monitor its picture comes out doubled. Tested (December 2026): with the multisync monitor it reaches its title screen.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -302,5 +302,8 @@
   },
   "publisher": "Eclipse",
   "year": 1995,
-  "category": "game"
+  "category": "game",
+  "requires": {
+    "monitor": "vga"
+  }
 }

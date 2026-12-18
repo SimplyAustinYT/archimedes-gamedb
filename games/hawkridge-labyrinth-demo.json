@@ -35,7 +35,7 @@
       }
     ]
   },
-  "notes": "A demo of a mouse-only maze adventure: every move is a click on the row of buttons at the bottom of the screen (map, turn left, forward, turn right), and the keyboard isn't used. The left stick moves the pointer and A clicks.",
+  "notes": "A demo of a mouse-only maze adventure: every move is a click on the row of buttons at the bottom of the screen (map, turn left, forward, turn right), and the keyboard isn't used. The left stick moves the pointer and A clicks. Tested (December 2026): starts (playing).",
   "sources": [
     {
       "what": "The demo's BASIC program (!RunImage), read with a detokeniser: every choice is a click on the row of buttons (FNmouse)",
