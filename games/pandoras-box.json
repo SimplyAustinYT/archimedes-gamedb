@@ -158,7 +158,7 @@
       }
     ]
   },
-  "notes": "An isometric game with one key per diagonal. The pad turns them a quarter-turn so they suit a d-pad: left goes up-left, up goes up-right, right goes down-right, down goes down-left. A jumps, B (or RT) uses the item in hand, X picks up, Y drops, LB and RB step through the inventory. These are the default keys: they can be redefined with R on the high-score screen. Ctrl+F12 (end the game) is left off the pad.",
+  "notes": "An isometric game with one key per diagonal. The pad turns them a quarter-turn so they suit a d-pad: left goes up-left, up goes up-right, right goes down-right, down goes down-left. A jumps, B (or RT) uses the item in hand, X picks up, Y drops, LB and RB step through the inventory. These are the default keys: they can be redefined with R on the high-score screen. Ctrl+F12 (end the game) is left off the pad. Needs 780K free for itself, more than a 2 MB machine has once the desktop is running (its readme suggests unplugging modules), so it runs on a 4 MB machine; it starts by itself and shows its title screen.",
   "sources": [
     {
       "what": "Pandora's Box player's manual (The Fourth Dimension, 1991): Game Controls",
@@ -175,7 +175,7 @@
   ],
   "status": "from-manual",
   "requires": {
-    "ram_kb": 2048
+    "ram_kb": 4096
   },
   "xref": {
     "mame": [
@@ -188,5 +188,6 @@
       "title": "Pandora's Box"
     }
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }
