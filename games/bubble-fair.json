@@ -95,7 +95,7 @@
       }
     ]
   },
-  "notes": "Played with the RTFM joystick interface: the d-pad or left stick moves, A or RT fires. Start puts a coin in (Insert). Y (F7) changes player 1's controls, F8 player 2's; keys that clash between the two players are ignored. Tested: the No-Intro JFD stops at the Supervisor prompt (it needs ADFFS's own decompressor); the TOSEC ADF copy works (click OK on the GenBoot box that comes up).",
+  "notes": "Played with the RTFM joystick interface: the d-pad or left stick moves, A or RT fires. Start puts a coin in (Insert). Y (F7) changes player 1's controls, F8 player 2's; keys that clash between the two players are ignored. Tested: the No-Intro JFD stops at the Supervisor prompt (it needs ADFFS's own decompressor); the TOSEC ADF copy works (click OK on the GenBoot box that comes up). Tested (December 2026): it drops to the RISC OS Supervisor prompt instead of starting the game.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -133,5 +133,6 @@
       "title": "Bubble Fair"
     }
   },
-  "category": "game"
+  "category": "game",
+  "works": "problems"
 }

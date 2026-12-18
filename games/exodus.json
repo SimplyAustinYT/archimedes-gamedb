@@ -118,7 +118,7 @@
       }
     ]
   },
-  "notes": "Needs more memory than the A3000 has, so it runs on the A5000 (4MB). Not checked yet. It's a high-density disc whose track 0 has sectors missing, so only ADFFS itself can start it (see RESEARCH.md in Archimedes' Box).",
+  "notes": "Needs more memory than the A3000 has, so it runs on the A5000 (4MB). Not checked yet. It's a high-density disc whose track 0 has sectors missing, so only ADFFS itself can start it (see RESEARCH.md in Archimedes' Box). Tested (December 2026): it reaches an empty desktop: nothing starts by itself, so how it starts still needs looking at.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
