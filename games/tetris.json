@@ -6,9 +6,46 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left / right",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Turn",
+      "key": "Shift"
+    },
+    {
+      "action": "Drop",
+      "key": "Down"
+    },
+    {
+      "action": "Start (title screen)",
+      "key": "Space"
+    },
+    {
+      "action": "Starting level (title screen)",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Options / instructions (title screen)",
+      "key": "P / H"
+    },
+    {
+      "action": "Show / hide the next piece",
+      "key": "N / D"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpdown": "Down",
+    "a": "Shift",
+    "b": "Down",
+    "start": "Space",
+    "x": "N",
+    "y": "D"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +67,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Keys from the game's own code and its shipped key settings (TetAdjust): Left/Right move, Shift turns, Down drops, Space starts; they can be changed in its Options (P on the title screen). Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tetris (FR) (1990)(Topix).zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "The game's own TetGame program and TetAdjust settings file, Archimedes Archive copy"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1990,
   "publisher": "Topix",
   "category": "game",
