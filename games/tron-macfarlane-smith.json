@@ -68,7 +68,7 @@
       }
     ]
   },
-  "notes": "A light-cycle game for one or two. Player 1 steers with the first controller's d-pad (Z, X, F, C), player 2 with the second controller's (keypad 1, 2, 6, 3). This is the version by Alex Macfarlane Smith and B Longdon; Guido Steiner's Tron is a different game. Tested (December 2026): it starts by itself.",
+  "notes": "A light-cycle game for one or two. Player 1 steers with the first controller's d-pad (Z, X, F, C), player 2 with the second controller's (keypad 1, 2, 6, 3). This is the version by Alex Macfarlane Smith and B Longdon; Guido Steiner's Tron is a different game. Tested (December 2026): it starts by itself. Played (December 2026): Space starts a two-player game and the light cycles race until they crash.",
   "sources": [
     {
       "what": "The game's BASIC program (!RunImage), read with a detokeniser: Z/X/F/C set player 1's direction, Space starts",
@@ -83,7 +83,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "pad2": {
     "dpleft": "Keypad 1",
     "dpright": "Keypad 2",
@@ -91,7 +91,7 @@
     "dpdown": "Keypad 3"
   },
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
   ]

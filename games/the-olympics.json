@@ -50,7 +50,7 @@
       }
     ]
   },
-  "notes": "Default control keys as the game's Define Control Keys screen sets them (they can be changed there); 'click or fire to continue'. Controls from the game's own program. Tested (December 2026): it starts and reaches its opening screen (\"press Space to continue\") from the hard disc copy in the archive.",
+  "notes": "Default control keys as the game's Define Control Keys screen sets them (they can be changed there); 'click or fire to continue'. Controls from the game's own program. Tested (December 2026): the archive holds a hard disc copy and two floppy folders. Started from the hard disc copy, it stops with \"No room for this DIM\": its !Run asks for only 16K before running BASIC programs that need about 230K. With more memory it reaches the title, but then its WHATDRIVE program reads the drive number from the top line of an ADFS catalogue, which a hard disc folder on the host doesn't have (\"Unknown operand\"). It needs to run from a real ADFS floppy or hard disc.",
   "sources": [
     {
       "what": "LaunchBox Games Database: The Olympics",
@@ -82,7 +82,7 @@
     "riscos": "2"
   },
   "category": "game",
-  "works": "starts",
+  "works": "problems",
   "genre": [
     "sports"
   ]
