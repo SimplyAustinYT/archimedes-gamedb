@@ -60,7 +60,7 @@
       }
     ]
   },
-  "notes": "The d-pad or left stick flies (Z, X, ', / ; the cursor keys and W A S D work too), A or RT fires (Return), B is a smart bomb (Space), X skips to the next music track (N). Its !Run asks for RISC OS 4 or 5. Tested (December 2026): the disc image only opens a window with the game's zip file in it (PROTEC18/ZIP); the game inside asks for RISC OS 4 or 5, newer than the Archimedes runs.",
+  "notes": "The d-pad or left stick flies (Z, X, ', / ; the cursor keys and W A S D work too), A or RT fires (Return), B is a smart bomb (Space), X skips to the next music track (N). Its !Run asks for RISC OS 4 or 5. Tested (December 2026): the disc image only opens a window with the game's zip file in it (PROTEC18/ZIP); the game inside asks for RISC OS 4 or 5, newer than the Archimedes runs. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 4.02): Archimedes' Box unpacks the zip from its CD onto the Risc PC's hard disc and merges the AMPlayer and RDSP !System folders that come with it: it reaches its controls and high score screens (\"Click Mouse to Start\").",
   "sources": [
     {
       "what": "Protector's own program (its key checks)"
@@ -81,5 +81,8 @@
   "works": "problems",
   "genre": [
     "shoot-em-up"
-  ]
+  ],
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
