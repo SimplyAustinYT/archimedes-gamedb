@@ -69,7 +69,7 @@
   ],
   "pad": {
     "mode": "keys",
-    "mouse_stick": "none",
+    "mouse_stick": "right",
     "dpleft": "Z",
     "dpright": "X",
     "dpup": "'",
@@ -80,7 +80,8 @@
     "rightshoulder": "D",
     "y": "Tab",
     "start": "P",
-    "a": "Space"
+    "a": "Space",
+    "righttrigger": "Mouse Select"
   },
   "match": {
     "disc_apps": [],
@@ -101,7 +102,7 @@
       }
     ]
   },
-  "notes": "The d-pad or left stick moves; X (or LB) strikes with the sword to the left, B (or RB) to the right, Y makes you invincible for a while. Start pauses, A flips between the main menu and the high scores. Score each castle's target by killing guards and snakes and taking treasure. Escape (kill yourself) and Ctrl-R (end the game) are on no button. The manual's up key didn't survive in the scan; ' is the usual Fourth Dimension key. Tested (December 2026): it starts by itself. Reaches the menu (Controls, Castle, Let's Plunder); in testing, clicks on Let's Plunder weren't picked up, so play is not yet confirmed.",
+  "notes": "The d-pad or left stick moves; X (or LB) strikes with the sword to the left, B (or RB) to the right, Y makes you invincible for a while. The title menu is worked with the mouse: the right stick moves the pointer and RT clicks (click Let's Plunder to start). Start pauses, A flips between the main menu and the high scores. Score each castle's target by killing guards and snakes and taking treasure. Escape (kill yourself) and Ctrl-R (end the game) are on no button. The manual's up key didn't survive in the scan; ' is the usual Fourth Dimension key. Played (December 2026): clicking Let's Plunder starts castle 1, and the keys move the man at arms.",
   "sources": [
     {
       "what": "Man at Arms manual, from JASPP's full archive of the game (Material folder)",
@@ -133,7 +134,7 @@
     "riscos": "2"
   },
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
   ]
