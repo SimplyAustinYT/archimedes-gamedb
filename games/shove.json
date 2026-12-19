@@ -55,7 +55,7 @@
       }
     ]
   },
-  "notes": "Freeware. Shove the balls through the opponents' goal; up to three players per team, human or computer. Controls from the game's !Help. Tested (December 2026): it stops with \"File 'System:modules.MemAlloc' not found\", so it needs the RISC OS System resources (!System with the newer modules). Tested again (December 2026) with the MemAlloc module that comes with Archimedes' Box (written for it, from the commands' documented behaviour): it starts and reaches the pitch.",
+  "notes": "Freeware. Shove the balls through the opponents' goal; up to three players per team, human or computer. Controls from the game's !Help. Tested (December 2026): it stops with \"File 'System:modules.MemAlloc' not found\", so it needs the RISC OS System resources (!System with the newer modules). Tested again (December 2026) with the MemAlloc module that comes with Archimedes' Box (written for it, from the commands' documented behaviour): it starts and reaches the pitch. Played (December 2026): the game starts and the keys move the player.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Shove (FR) 1.00 (1991)(Mike Williams).zip",
@@ -65,7 +65,7 @@
       "what": "Shove (Mike Williams, 1991): the game's own !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1991,
   "publisher": "Mike Williams",
   "category": "game",
@@ -74,7 +74,7 @@
       "MemAlloc"
     ]
   },
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "sports"
   ]

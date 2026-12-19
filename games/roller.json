@@ -46,7 +46,7 @@
       }
     ]
   },
-  "notes": "Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad or left stick moves (Z, X), A jumps (Return). Controls from the game's own program (its key checks).",
+  "notes": "Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad or left stick moves (Z, X), A jumps (Return). Controls from the game's own program (its key checks). Played (December 2026): the game starts and the keys move the player.",
   "sources": [
     {
       "what": "Roller's own program (its key checks)"
@@ -56,10 +56,10 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "publisher": "Julian Havercroft & R R Chasmer",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "platform"
   ]
