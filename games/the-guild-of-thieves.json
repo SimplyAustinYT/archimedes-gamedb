@@ -52,7 +52,7 @@
       }
     ]
   },
-  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. A Magnetic Scrolls text adventure: everything is typed. On a controller, Back opens the on-screen keyboard. Controls from what the game is (an interactive-fiction text adventure). Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. A Magnetic Scrolls text adventure: everything is typed. On a controller, Back opens the on-screen keyboard. Controls from what the game is (an interactive-fiction text adventure). Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the adventure starts In the Boat and answers typed commands (LOOK describes the boat).",
   "sources": [
     {
       "what": "MAME Archimedes software list (guildthvs)",
@@ -71,7 +71,7 @@
       "url": "https://en.wikipedia.org/wiki/The_Guild_of_Thieves"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "guildthvs"
@@ -85,7 +85,7 @@
   "publisher": "Magnetic Scrolls",
   "year": 1989,
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "text-adventure"
   ]

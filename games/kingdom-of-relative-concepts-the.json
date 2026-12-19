@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "KORC text/graphics adventures (several parts; start with KORC1). Commands are typed and several can be strung together. Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the disc's Instructions file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "KORC text/graphics adventures (several parts; start with KORC1). Commands are typed and several can be strung together. Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the disc's Instructions file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the adventure starts and answers typed commands (LOOK repeats the room description); F1-F12 are shortcuts for directions and common verbs.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Kingdom of Relative Concepts, The.zip",
@@ -55,9 +55,9 @@
       "what": "The Kingdom of Relative Concepts: Read Me Instructns file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "text-adventure"
   ]
