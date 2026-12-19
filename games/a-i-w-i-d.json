@@ -12,6 +12,10 @@
       "key": "Z / X"
     },
     {
+      "action": "Move forwards / backwards",
+      "key": "' / /"
+    },
+    {
       "action": "Fire the cannon",
       "key": "Return"
     },
@@ -26,7 +30,9 @@
     "dpright": "X",
     "a": "Return",
     "righttrigger": "Return",
-    "start": "Space"
+    "start": "Space",
+    "dpup": "'",
+    "dpdown": "/"
   },
   "match": {
     "disc_apps": [
@@ -48,7 +54,7 @@
       }
     ]
   },
-  "notes": "Tested: it now starts (Archimedes' Box gives it the 160K of screen memory it checks for) and plays with Z, X and Return. From the game's own key screen: Z and X turn, Return fires the cannon, any key starts. Controller: the d-pad or left stick turns, A or RT fires.",
+  "notes": "Tested: it now starts (Archimedes' Box gives it the 160K of screen memory it checks for) and plays with Z, X and Return. From the game's own key screen: Z and X turn, ' and / (shown as ?) move forwards and backwards, Return fires the cannon, any key starts. Controller: the d-pad or left stick turns and moves, A or RT fires.",
   "sources": [
     {
       "what": "Archimedes Archive game list: A.I.W.I.D (FR) (1989)(Stuart Cupit & Simon Cruse).zip",
@@ -59,5 +65,8 @@
   "year": 1989,
   "publisher": "Stuart Cupit & Simon Cruse",
   "category": "game",
-  "works": "plays"
+  "works": "plays",
+  "genre": [
+    "shoot-em-up"
+  ]
 }

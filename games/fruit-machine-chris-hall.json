@@ -35,7 +35,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. A fruit machine with a snakes-and-ladders feature table, in mode 27 or 28. Click the flashing buttons to play; version 9.11 (FRUITMC9m) adds a nudge cheat. Controls from the game's ReadMe. Tested (December 2026): with the usual monitor setting it stops with \"Modes 21, 27 and 28 are not available\"; with a multisync monitor configured (requires.monitor \"vga\") it starts on the A5000 and shows the machine, the reels and the win table (on the A3010 the screen stayed blank).",
+  "notes": "A fruit machine with a snakes-and-ladders feature table, in mode 27 or 28. Click the flashing buttons to play; version 9.11 (FRUITMC9m) adds a nudge cheat. Controls from the game's ReadMe. Tested (December 2026): with the usual monitor setting it stops with \"Modes 21, 27 and 28 are not available\"; with a multisync monitor configured (requires.monitor \"vga\") it starts on the A5000 and shows the machine, the reels and the win table (on the A3010 the screen stayed blank).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

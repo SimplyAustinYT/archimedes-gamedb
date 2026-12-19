@@ -42,7 +42,7 @@
       }
     ]
   },
-  "notes": "A demo of Dune II, with the full game's keys. Comes on 8 discs, and installing to the hard disc is highly recommended: run !INSTALL, drag the DUNE II icon into the hard disc folder and click INSTALL. Before playing, click X (the middle button, Menu) on the Dune II icon on the icon bar and choose the monitor type, then A (Select) on the icon to start. Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. Needs 4MB, so it runs on the A5000. Tested (December 2026): it stops with \"Bad file name '.!Run'\": its start-up runs the intro (DISC1.Intro) and then <DuneIntro$Dir>.!Run, a variable nothing in the demo sets, so the intro program it expects isn't there.",
+  "notes": "A demo of Dune II, with the full game's keys. Comes on 8 discs, and installing to the hard disc is highly recommended: run !INSTALL, drag the DUNE II icon into the hard disc folder and click INSTALL. Before playing, click X (the middle button, Menu) on the Dune II icon on the icon bar and choose the monitor type, then A (Select) on the icon to start. Needs 4MB, so it runs on the A5000. Tested (December 2026): it stops with \"Bad file name '.!Run'\": its start-up runs the intro (DISC1.Intro) and then <DuneIntro$Dir>.!Run, a variable nothing in the demo sets, so the intro program it expects isn't there.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Dune II Demo (FR) 1.06 (1995)(Eclipse & Virgin & Westwood studios).zip",

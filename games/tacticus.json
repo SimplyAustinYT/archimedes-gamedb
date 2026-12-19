@@ -68,7 +68,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Shoot-'em-up: Z/X left and right, ' up, / down, Return fires; P pauses, O restarts, Q quiet, S sound; Space starts from the title. Controls from the game's own scrolling title text. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): with the pad alone it starts and reaches play.",
+  "notes": "Shoot-'em-up: Z/X left and right, ' up, / down, Return fires; P pauses, O restarts, Q quiet, S sound; Space starts from the title. Controls from the game's own scrolling title text. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): with the pad alone it starts and reaches play.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -85,5 +85,8 @@
   ],
   "status": "from-manual",
   "category": "game",
-  "works": "plays"
+  "works": "plays",
+  "genre": [
+    "shoot-em-up"
+  ]
 }

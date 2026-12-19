@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Four-player Mah-Jong against computer players, played almost entirely with Select. Controls from the game's !Help file. On the 2MB machine it stops with \"File 'RAM::RamDisc0.$.Screen' not found\": its !Run asks for a 500K RAM disc, which doesn't fit, so it uses the 4MB A5000. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): it stops with \"Type mismatch: number needed at 470\", so it needs a Risc PC. Line 470 of its program is MODE \"X800 Y600 C256 EX1 EY1 F72\", a RISC OS 3.5 mode string for an 800x600 screen.",
+  "notes": "Four-player Mah-Jong against computer players, played almost entirely with Select. Controls from the game's !Help file. On the 2MB machine it stops with \"File 'RAM::RamDisc0.$.Screen' not found\": its !Run asks for a 500K RAM disc, which doesn't fit, so it uses the 4MB A5000. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): it stops with \"Type mismatch: number needed at 470\", so it needs a Risc PC. Line 470 of its program is MODE \"X800 Y600 C256 EX1 EY1 F72\", a RISC OS 3.5 mode string for an 800x600 screen.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
