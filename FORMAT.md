@@ -161,6 +161,7 @@ other tools line the database up with their own lists.
 | `boot.load_modules` | modules from the `!System` to load before the game starts, as a real machine's `!Boot` would: `["BASIC"]` for a game written for RISC OS 3.5's newer BASIC (Tank Duel). Only module names; also list them in `requires.system_modules`. |
 | `works` | how it ran when tested here: `plays` (played, controls checked), `starts` (it started by itself and reached its title or game screen, but hasn't been played yet: it may well play fine), `problems` (it stops or needs something it can't have here; `notes` says what). Left out until tested. |
 | `requires.cpu` | `risc-pc` or `strongarm`: needs a Risc PC, which this emulator does not cover |
+| `requires.riscos_max` | the newest Risc PC RISC OS it was found to run on: `3.50`, `3.60`, `3.70`, `3.71` or `4.02`. Archimedes' Box then starts its Risc PC with the newest ROM the player has up to that one (the Ankh demo finds too little video memory on RISC OS 4.02 and runs on 3.71). |
 | `requires.drives` | `2`: the game reads two drives at once; the next disc of its set goes in drive 1 |
 | `requires.write_protected` | `true`: the game checks that its disc is write-protected, as it was in the box (Ibix the Viking); its discs go in write-protected |
 | `requires.protection` | `manual`, `code-wheel` or `colour-codes`: the original copy check asks for something from the box |
