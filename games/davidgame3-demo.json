@@ -60,7 +60,7 @@
       }
     ]
   },
-  "notes": "Shareware demo (first three of 20 levels): drive a very skiddy car up a scrolling screen without touching its top. In play the game reads only Z, X, ' and /, the usual left, right, up and down keys, so the d-pad is mapped to them; any key starts it from the title screen. Tested (December 2026): it starts at its title screen and plays.",
+  "notes": "Shareware demo (first three of 20 levels): drive a very skiddy car up a scrolling screen without touching its top. In play the game reads only Z, X, ' and /, the usual left, right, up and down keys, so the d-pad is mapped to them; any key starts it from the title screen. Tested (December 2026): it starts at its title screen and plays. Played (December 2026): any key starts and the keys drive the car up the road.",
   "sources": [
     {
       "what": "Tested in Archimedes' Box (December 2026) with its key log: in play the game reads only Z, X, ' and / (the usual Archimedes left, right, up and down)",
@@ -71,13 +71,13 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "publisher": "David Spence",
   "aliases": [
     "DavidFame3 Demo"
   ],
   "category": "game-demo",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "racing"
   ]
