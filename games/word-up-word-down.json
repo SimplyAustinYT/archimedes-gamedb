@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "MAME notes: Requires RiscOS 2.xx 3D word-building board game played with the mouse; Escape opens the options menu. Controls from the game's own on-screen help. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "MAME notes: Requires RiscOS 2.xx 3D word-building board game played with the mouse; Escape opens the options menu. Controls from the game's own on-screen help. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): after its title it stops with \"An error has occurred. Make sure your external podules are unplugged using *UNPLUG (PoduleName) and try again.\"",
   "sources": [
     {
       "what": "MAME Archimedes software list (wordupdn)",
@@ -66,7 +66,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "wordupdn"
@@ -83,7 +83,7 @@
     "riscos": "2"
   },
   "category": "game",
-  "works": "starts",
+  "works": "problems",
   "genre": [
     "word-game"
   ]
