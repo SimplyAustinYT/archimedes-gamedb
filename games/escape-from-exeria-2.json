@@ -84,7 +84,7 @@
       }
     ]
   },
-  "notes": "Freeware. Soft Rock Software's escape game: collect everything, then the keys, while the guards chase you. 9 (back to RISC OS) and Q (quit the game) are on no button. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Soft Rock Software's escape game: collect everything, then the keys, while the guards chase you. 9 (back to RISC OS) and Q (quit the game) are on no button. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): 1 on the title starts, and ' moves up the left-hand column collecting coins (score 4).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Escape from Exeria 2 (FR) (1996)(Soft Rock Software)(31).zip",
@@ -99,11 +99,11 @@
       "url": "http://www.softrock.co.uk/"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1996,
   "publisher": "Soft Rock Software",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "maze"
   ]

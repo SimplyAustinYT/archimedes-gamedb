@@ -96,7 +96,7 @@
       }
     ]
   },
-  "notes": "Played with the keys: the d-pad or left stick turns the car, up, RT or A accelerates, B drops a bomb, X or RB is the turbo. Start (Space) starts the race. The game also has an RTFM joystick mode (R switches between joystick and keyboard; the joystick's fire drops bombs, turbo stays on Space). Continue Play costs 500 credits. Needs RISC OS 2: on RISC OS 3 it drops to the Supervisor prompt, so it runs on the A3000 with RISC OS 2. Tested (December 2026): on RISC OS 2 it starts by itself and reaches its shop (the Fine Market) and high-score table.",
+  "notes": "Played with the keys: the d-pad or left stick turns the car, up, RT or A accelerates, B drops a bomb, X or RB is the turbo. Start (Space) starts the race. The game also has an RTFM joystick mode (R switches between joystick and keyboard; the joystick's fire drops bombs, turbo stays on Space). Continue Play costs 500 credits. Needs RISC OS 2: on RISC OS 3 it drops to the Supervisor prompt, so it runs on the A3000 with RISC OS 2. Tested (December 2026): on RISC OS 2 it starts by itself and reaches its shop (the Fine Market) and high-score table. Played (December 2026): Space starts the race and ' accelerates the car up the track (the minimap and timer move on).",
   "sources": [
     {
       "what": "Fine Racer manual, from JASPP's full archive of the game (Material folder)",
@@ -123,7 +123,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "requires": {
     "riscos": "2"
   },
@@ -135,7 +135,7 @@
   },
   "category": "game",
   "machine": "a3000-ro2",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "racing"
   ]
