@@ -8,6 +8,10 @@
   },
   "controls": [
     {
+      "action": "Start a game (also Level, Sound, Pause, High Score)",
+      "mouse": "Menu over the game window, then Start Game"
+    },
+    {
       "action": "Left / right",
       "key": "4 / 6 or cursor left / right"
     },
@@ -36,7 +40,11 @@
     "dpdown": "Down",
     "a": "Space",
     "start": "P",
-    "y": "S"
+    "y": "S",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "x": "Mouse Menu",
+    "b": "Mouse Select"
   },
   "match": {
     "disc_apps": [
@@ -58,7 +66,7 @@
       }
     ]
   },
-  "notes": "Freeware. A falling-colours puzzle (line up blocks of the same colour). Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A falling-colours puzzle (line up blocks of the same colour). Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. A game is started from its menu (Menu over the window: Start Game), found in the program's own menu text; the pad's left stick moves the pointer, X opens the menu and B selects. Played (December 2026) with the pad: X opened the menu, B on Start Game started it, then the cursor keys moved and rotated the piece and Space dropped it (score 12).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Far Beyond (FR) 1.00 (1991)(Moa's Arc).zip",
@@ -68,11 +76,11 @@
       "what": "Far Beyond 1.00 (Moa's Arc) !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1991,
   "publisher": "Moa's Arc",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
