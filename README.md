@@ -43,7 +43,7 @@ to use** (public domain, CC0). It holds no software: only facts about it.
 | **Controller layouts** | 3,992 entries |
 | **Game controls checked** | 315 played and tested, 292 from the original manuals, 144 from published sources |
 | **Tested in an emulator** | 339 play well, 336 start and reach their title (not played yet), 106 have a known problem (and say what), out of 865 games and playable demos |
-| **Machine needs** | 88 games want the A5000, 6 the 8MB A5000, 46 the A3010's joystick port, 44 a Risc PC |
+| **Machine needs** | 88 games want the A5000, 6 the 8MB A5000, 46 the A3010's joystick port, 50 a Risc PC |
 | **Updates** | Signed and published automatically with every reviewed change; this table updates itself |
 <!-- /stats -->
 
