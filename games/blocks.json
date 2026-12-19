@@ -65,7 +65,7 @@
       }
     ]
   },
-  "notes": "Freeware. Acorn's desktop falling-blocks game; the keys can be changed from its menu (New keys). Default keys from the program's own key table. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Acorn's desktop falling-blocks game; the keys can be changed from its menu (New keys). Default keys from the program's own key table. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game runs in its desktop window; the keys move and turn the falling blocks and the score goes up as they land.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Blocks (FR) (1991)(Acorn Computers).zip",
@@ -79,11 +79,11 @@
       "what": "Blocks 0.13 (Acorn) !RunImage key table and Messages, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1991,
   "publisher": "Acorn Computers",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
