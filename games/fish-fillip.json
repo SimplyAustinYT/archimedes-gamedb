@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Freeware. A two-player card-pairing game. Before play, hold Space to shuffle (the longer, the better mixed). Controls from the game's own instruction screens. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A two-player card-pairing game. Before play, hold Space to shuffle (the longer, the better mixed). Controls from the game's own instruction screens. Its !Run says \"Run from Desktop in Mode 15\" and quits in any other mode, so Archimedes' Box changes the desktop to mode 15 first. Played (December 2026): Space through the instructions, hold Space to shuffle, then the cursor keys move the rectangle and Keypad 0 turns a card over.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Fish (1989)(Fillip).zip",
@@ -63,8 +63,11 @@
   "year": 1989,
   "publisher": "Fillip",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "card-game"
-  ]
+  ],
+  "requires": {
+    "screen_mode": 15
+  }
 }
