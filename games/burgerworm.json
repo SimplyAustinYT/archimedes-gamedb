@@ -41,7 +41,7 @@
       }
     ]
   },
-  "notes": "Freeware. A snake game in one- and two-player versions. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A snake game in one- and two-player versions. Controls from the game's !Help file. Its !Run only opens its folder, where the player double-clicks 1PWORM2 (one player) or 2PLAYWORM2 (two players); Archimedes' Box starts 1PWORM2. Played (December 2026): the worm sets off at once and Z/X turn it.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Burderworm (FR) ()(Matt Belamy).zip",
@@ -57,8 +57,11 @@
     "Burderworm"
   ],
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
-  ]
+  ],
+  "boot": {
+    "run": "!Worms.1PWORM2"
+  }
 }
