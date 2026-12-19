@@ -118,7 +118,7 @@
       }
     ]
   },
-  "notes": "A demo of Flashback, with the full game's keys. Keyboard controls from the data card, so it works on any machine. The d-pad or left stick moves Conrad and the cursor in menus. A (or RT) is Action: run, jump and pick up, held with a direction. B is Use, X (or RB) draws and holsters the gun, Y opens the inventory. Start opens the game's options screen (Escape here only opens options). On low-density discs the game comes on 5 discs. It needs about 720K of free memory.",
+  "notes": "A demo of Flashback, with the full game's keys. Keyboard controls from the data card, so it works on any machine. The d-pad or left stick moves Conrad and the cursor in menus. A (or RT) is Action: run, jump and pick up, held with a direction. B is Use, X (or RB) draws and holsters the gun, Y opens the inventory. Start opens the game's options screen (Escape here only opens options). On low-density discs the game comes on 5 discs. It needs about 720K of free memory. Tested (December 2026): it starts by itself and reaches its menu (Start demo, Quit).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Flashback Demo 1.00 ()(Krisalis).zip",
@@ -138,5 +138,6 @@
   "requires": {
     "protection": "manual"
   },
-  "category": "game-demo"
+  "category": "game-demo",
+  "works": "starts"
 }
