@@ -67,7 +67,7 @@
       }
     ]
   },
-  "notes": "Sudoku helper/solver on the desktop: enter the grid from a paper, then H for hint mode, C to check; Adjust-click shows a square's answer. Controls from the game's own documents. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Sudoku helper/solver on the desktop: enter the grid from a paper, then H for hint mode, C to check; Adjust-click shows a square's answer. Controls from the game's own documents. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): in its window the cursor keys move the red cursor round the grid.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -86,9 +86,9 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]

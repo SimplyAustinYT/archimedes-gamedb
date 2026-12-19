@@ -56,7 +56,7 @@
       }
     ]
   },
-  "notes": "A Sokoban-style kids' puzzle game with 25 levels. Escape isn't on the pad. Controls from the game's help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A Sokoban-style kids' puzzle game with 25 levels. Escape isn't on the pad. Controls from the game's help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Start Game begins level 1 and the cursor keys move Pushy round the room.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Pushy",
@@ -74,7 +74,7 @@
       "what": "Pushy (FishNet Software, 1995): the game's help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80101,
@@ -87,7 +87,7 @@
     "riscos": "3+"
   },
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
