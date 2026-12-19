@@ -3,12 +3,38 @@
   "title": "Columns",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the falling column left",
+      "mouse": "Select"
+    },
+    {
+      "action": "Rotate the colours",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Move the falling column right",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Choose the starting level (click a number)",
+      "mouse": "Select"
+    },
+    {
+      "action": "Finish the game",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "dpleft": "Mouse Select",
+    "dpright": "Mouse Adjust",
+    "a": "Mouse Menu",
+    "b": "Mouse Select"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +56,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Played with the mouse buttons, as its title screen says: Select moves the column left, Menu rotates the colours, Adjust moves it right; click a number to choose the starting level. Escape finishes, so it isn't on a button. Controller: the left stick moves the pointer, d-pad left/right are Select/Adjust, A rotates (Menu), B clicks. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "The game's own title screen"
+    },
     {
       "what": "Archimedes Archive game list: Colums (FR) (1990)(Rick Hughes).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "year": 1990,
   "publisher": "Rick Hughes",
   "aliases": [
