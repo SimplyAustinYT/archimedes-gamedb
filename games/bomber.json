@@ -8,6 +8,10 @@
   },
   "controls": [
     {
+      "action": "Start (title screen)",
+      "key": "Space"
+    },
+    {
       "action": "Drop a bomb",
       "mouse": "Adjust"
     },
@@ -20,7 +24,8 @@
     "mode": "keys",
     "a": "Mouse Adjust",
     "righttrigger": "Mouse Adjust",
-    "b": "L"
+    "b": "L",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -42,7 +47,7 @@
       }
     ]
   },
-  "notes": "Freeware. Flatten the buildings, then lower the undercarriage with L at the right moment to land. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Flatten the buildings, then lower the undercarriage with L at the right moment to land. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space leaves the title, and Adjust (A on the pad) drops bombs that hit the buildings (score 100, then 200).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bomber (FR) ()(Richard Whincup).zip",
@@ -52,10 +57,10 @@
       "what": "Bomber 1.01 (Richard Whincup) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Richard Whincup",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
   ]
