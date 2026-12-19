@@ -57,7 +57,7 @@
       }
     ]
   },
-  "notes": "A demo of the first level. Z and X walk, K jumps and Space stretches Robocod upwards; Space starts it from the \"Press fire!\" screen. On the controller the d-pad walks, A jumps and B stretches. The file is an ArcFS archive (named .zip) whose ReadMe is cut off; the game itself is complete. Tested (December 2026): it starts and plays.",
+  "notes": "A demo of the first level. Z and X walk, K jumps and Space stretches Robocod upwards; Space starts it from the \"Press fire!\" screen. On the controller the d-pad walks, A jumps and B stretches. The file is an ArcFS archive (named .zip) whose ReadMe is cut off; the game itself is complete. Tested (December 2026): it starts and plays. Played (December 2026): the demo level starts and Z/X walk Robocod left and right.",
   "sources": [
     {
       "what": "Tested key by key in Archimedes' Box (December 2026): holding each key during play and watching James Pond: Z walks left, X walks right, K jumps, Space stretches him upwards; Space also starts the game from \"Press fire!\". The arrow keys, Return, Ctrl and Shift do nothing",
@@ -68,11 +68,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1994,
   "publisher": "Eclispe",
   "category": "game-demo",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "platform"
   ]
