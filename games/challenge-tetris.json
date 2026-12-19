@@ -55,7 +55,7 @@
       }
     ]
   },
-  "notes": "Freeware. Two-column Tetris for one or two players; the A3010's joystick ports also work (player 1 left port, player 2 right). The quit keys are left off the pad. Default keys from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Two-column Tetris for one or two players; the A3010's joystick ports also work (player 1 left port, player 2 right). The quit keys are left off the pad. Default keys from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space starts and X and Z move the falling piece.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Challenge Tetris (FR) ()(The Manic Hacker).zip",
@@ -65,10 +65,10 @@
       "what": "Challenge Tetris (The Manic Hacker) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "The Manic Hacker",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
