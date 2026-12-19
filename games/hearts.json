@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "Controls from the game's own code: a desktop game played with the mouse only (it reads no keys). The left stick moves the pointer, A is Select, X is Menu. Tested (December 2026): it starts and asks for your name. Its icon bar icon mustn't be clicked before the game has set itself up (that stops it with \"Unknown or missing variable at line 630\"), so it isn't clicked for you.",
+  "notes": "Controls from the game's own code: a desktop game played with the mouse only (it reads no keys). The left stick moves the pointer, A is Select, X is Menu. Tested (December 2026): it starts and asks for your name. Its icon bar icon mustn't be clicked before the game has set itself up (that stops it with \"Unknown or missing variable at line 630\"), so it isn't clicked for you. Tested again (December 2026): it opens in its window and first asks \"What is your name?\".",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

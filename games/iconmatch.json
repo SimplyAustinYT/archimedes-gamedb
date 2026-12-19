@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "Controls from the game's own code: a desktop game played with the mouse only (it reads no keys). The left stick moves the pointer, A is Select, X is Menu. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from the game's own code: a desktop game played with the mouse only (it reads no keys). The left stick moves the pointer, A is Select, X is Menu. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): clicking a tile turns it over to show its icon (here an F).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -57,9 +57,9 @@
       "what": "The game's own BASIC program, Archimedes Archive copy: its Wimp_Poll loop and key reads"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
