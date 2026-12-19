@@ -115,7 +115,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from RISC World (volume 3, issue 6). Escape quits from the menu screen, so it isn't on the pad. The keys match the game's own !Help file. Tested (December 2026): it starts at the high-score screen, which says S starts and K changes the keys (Start on the pad is S).",
+  "notes": "Freeware. Keys from RISC World (volume 3, issue 6). Escape quits from the menu screen, so it isn't on the pad. The keys match the game's own !Help file. Tested (December 2026): it starts at the high-score screen, which says S starts and K changes the keys (Start on the pad is S). Played (December 2026): S, then 1 for the number of players, starts level 1; . and , walk Harry right and left, picking up eggs.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -134,11 +134,11 @@
       "url": "https://discmaster.textfiles.com/file/16378/RISCWORLD_VOL3.iso/HTML/ISSUE6/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 2003,
   "publisher": "Micheal Foot",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "platform"
   ]
