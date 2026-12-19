@@ -78,7 +78,7 @@
       }
     ]
   },
-  "notes": "Flown entirely with the mouse. Fire is the remaining (Adjust) button: the game stores fire, hover and thrust in mouse button bits 0-2, which RISC OS assigns to Adjust, Menu and Select. The stick works like the original mouse: the ship tilts as far as the stick is pushed and levels out when it's let go. Tested (December 2026): starts by itself and reaches flying over the landscape.",
+  "notes": "Flown entirely with the mouse. Fire is the remaining (Adjust) button: the game stores fire, hover and thrust in mouse button bits 0-2, which RISC OS assigns to Adjust, Menu and Select. The stick works like the original mouse: the ship tilts as far as the stick is pushed and levels out when it's let go. Tested (December 2026): starts by itself and reaches flying over the landscape. Played (December 2026) with a controller: RT (full thrust, the mouse's Select) lifts the ship off the launch pad and the left stick tilts it.",
   "sources": [
     {
       "what": "Archimedes User Guide, Lander chapter",
@@ -97,7 +97,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "lander"
@@ -105,7 +105,7 @@
     "mame_works": "yes"
   },
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "flight-sim"
   ]
