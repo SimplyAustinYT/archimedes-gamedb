@@ -6,9 +6,27 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +48,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Expects a joystick. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Keys from its !Run file, which sets the joystick to the keys ' / Z X and Return (the Joystick module's own key table gives the order up, down, left, right, fire). Expects a joystick. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "The game's !Run file and Joystick module key table"
+    },
     {
       "what": "Archimedes Archive game list: Xacretan (FR) ()()(Requires Joystick).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "starts"
 }
