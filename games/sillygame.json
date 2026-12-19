@@ -41,7 +41,7 @@
       }
     ]
   },
-  "notes": "Controls from the game's own code: a desktop game played with the mouse only (it reads no keys). The left stick moves the pointer, A is Select, X is Menu. Freeware.  Tested (December 2026): it starts and puts its icon on the icon bar (a desktop game: its window opens from there).",
+  "notes": "Controls from the game's own code: a desktop game played with the mouse only (it reads no keys). The left stick moves the pointer, A is Select, X is Menu. Freeware.  Tested (December 2026): it starts and puts its icon on the icon bar (a desktop game: its window opens from there). A Simon-style memory game (from its program): six buttons light up in a growing sequence to repeat.",
   "sources": [
     {
       "what": "Archimedes Archive game list: SillyGame (FR) 2.1 (1991)(S J Clayton).zip",
@@ -55,5 +55,8 @@
   "year": 1991,
   "publisher": "S J Clayton",
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "puzzle"
+  ]
 }
