@@ -57,17 +57,17 @@
       }
     ]
   },
-  "notes": "From the game's own instructions: Z and X steer, Return thrusts, \" (the ' key) is super thrust, Space starts, P pauses or takes a four-letter level password. Controller: the d-pad steers (up thrusts), A or RT thrusts, B super thrust, X P, Start Space. Tested: this ArcFS archive won't unpack completely (its MAP1 file fails to decompress, which looks like a damaged copy), so the game stops at an empty desktop.",
+  "notes": "From the game's own instructions: Z and X steer, Return thrusts, \" (the ' key) is super thrust, Space starts, P pauses or takes a four-letter level password. Controller: the d-pad steers (up thrusts), A or RT thrusts, B super thrust, X P, Start Space. Tested: this ArcFS archive won't unpack completely (its MAP1 file fails to decompress, which looks like a damaged copy), so the game stops at an empty desktop. Played (December 2026): it now unpacks and starts; Space starts the game and Up thrusts the ship (the old copy's MAP1 problem doesn't happen with the current unpacker).",
   "sources": [
     {
       "what": "Archimedes Archive game list: AntiGrav (FR) 2.0 ()(The Raj).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "The Raj",
   "category": "game",
-  "works": "problems",
+  "works": "plays",
   "genre": [
     "action"
   ]
