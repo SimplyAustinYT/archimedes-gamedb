@@ -62,7 +62,7 @@
       }
     ]
   },
-  "notes": "Freeware. Darren Salt's Jet Set Willy for RISC OS, with a room editor (used with the mouse). An A3010 joystick in port 1 can be used instead of the keys. Controls from the game's Help text. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Darren Salt's Jet Set Willy for RISC OS, with a room editor (used with the mouse). An A3010 joystick in port 1 can be used instead of the keys. Controls from the game's Help text. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space starts in The Bathroom and Z/X walk Willy left and right.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Jet Set Willy (FR) 1.43b (1996)(Darren Salt).zip",
@@ -76,11 +76,11 @@
       "what": "Jet Set Willy 1.43d (Darren Salt) !Help (UK Help.txt)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1996,
   "publisher": "Darren Salt",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "platform"
   ]
