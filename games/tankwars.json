@@ -6,9 +6,30 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Set the angle, power or ammunition: type a number",
+      "key": "0-9"
+    },
+    {
+      "action": "Up / down by one",
+      "key": "+ / -"
+    },
+    {
+      "action": "Clear the number",
+      "key": ","
+    },
+    {
+      "action": "Confirm and fire",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpdown": "-",
+    "a": "Return",
+    "b": ","
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +49,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A turn-based tank artillery game: for each shot set the angle, then the power, then the ammunition, each by typing a number or stepping with + and - (the on-screen keyboard, Back, has + and the digits), and confirm with Return (A). D-pad down is -, B clears. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Tank Wars' own program (its angle, power and ammunition input)"
+    },
     {
       "what": "Archimedes Archive game list: Tankwars (FR) ()(Twilight).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "Twilight",
   "category": "game",
   "works": "starts",

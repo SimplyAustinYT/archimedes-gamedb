@@ -2,13 +2,19 @@
   "id": "put-it",
   "title": "Put it!",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Place the next piece; New, Again, Help and EndIt buttons",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -29,8 +35,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A desktop tile-laying game (German) played with the mouse: place each piece next to ones that match its colour or shape. The left stick moves the pointer and A clicks. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Put It's own !Help file (German)"
+    },
     {
       "what": "LaunchBox Games Database: Put it!",
       "url": "https://gamesdb.launchbox-app.com/games/details/80102-put-it"
@@ -40,7 +49,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "launchbox": {
       "id": 80102,
@@ -48,5 +57,8 @@
     }
   },
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "puzzle"
+  ]
 }
