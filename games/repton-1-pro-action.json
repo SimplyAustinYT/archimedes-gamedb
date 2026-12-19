@@ -111,5 +111,8 @@
   ],
   "boot": {
     "run": "!RPcRepton"
+  },
+  "requires": {
+    "cpu": "risc-pc"
   }
 }
