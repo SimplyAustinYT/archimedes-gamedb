@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Keys from the game's own code (its Snap16 program): a maze game where you steer round eating pills and use a decoy to lure the ghosts away. Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Keys from the game's own code (its Snap16 program): a maze game where you steer round eating pills and use a decoy to lure the ghosts away. Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game starts and the keys move Snapper round the maze, eating dots.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Snapper (FR) ()().zip",
@@ -68,9 +68,9 @@
       "what": "The game's own Snap16 program (keyboard checks in its player-move routine), Archimedes Archive copy"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "maze"
   ]

@@ -55,7 +55,7 @@
       }
     ]
   },
-  "notes": "Freeware. Start or A starts (Space). Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad or left stick steers the snake (Z, X, ' and /). Controls from the game's own program (its key checks).",
+  "notes": "Freeware. Start or A starts (Space). Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad or left stick steers the snake (Z, X, ' and /). Controls from the game's own program (its key checks). Played (December 2026): Space starts and the snake steers with the keys.",
   "sources": [
     {
       "what": "Snake's own program (its key checks)"
@@ -65,11 +65,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1993,
   "publisher": "Archifishal Software",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
   ]
