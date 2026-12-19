@@ -52,7 +52,7 @@
       }
     ]
   },
-  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. A typed text adventure (Topologika): type commands and press Return; SAVE and RESTORE keep your position; a Shift key clears the title screens. On a controller, Back (Select) opens the on-screen keyboard. From Topologika's note for its Archimedes adventures.",
+  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. A typed text adventure (Topologika): type commands and press Return; SAVE and RESTORE keep your position; a Shift key clears the title screens. On a controller, Back (Select) opens the on-screen keyboard. From Topologika's note for its Archimedes adventures. Tested: it starts to the Topologika title screen; the disc also holds Return to Doom and Philosopher's Quest.",
   "sources": [
     {
       "what": "MAME Archimedes software list (ctodoom)",
@@ -83,5 +83,6 @@
   "category": "game",
   "genre": [
     "text-adventure"
-  ]
+  ],
+  "works": "starts"
 }

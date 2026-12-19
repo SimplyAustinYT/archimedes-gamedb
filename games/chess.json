@@ -108,7 +108,7 @@
       }
     ]
   },
-  "notes": "A RISC OS desktop game played with the mouse: the left stick moves the pointer, A clicks a piece and then the square to move it to, X (Menu) over the board opens the game menu. The icons on the left undo, give hints, switch 2D/3D and choose which side the computer plays. Needs about 600K of memory. Holding Ctrl while starting it runs a demo mode.",
+  "notes": "A RISC OS desktop game played with the mouse: the left stick moves the pointer, A clicks a piece and then the square to move it to, X (Menu) over the board opens the game menu. The icons on the left undo, give hints, switch 2D/3D and choose which side the computer plays. Needs about 600K of memory. Holding Ctrl while starting it runs a demo mode. Tested: the disc's own !Boot runs an older full-screen version that only shows a black board on RISC OS 3, so the newer Wimp Chess (!Chess) is started instead. It opens to the board with a Set Level box (moves and minutes): click OK to begin, with you playing white (shown as red pieces).",
   "sources": [
     {
       "what": "Chess II manual (David Pilling, 1994)",
@@ -127,5 +127,9 @@
   "category": "game",
   "genre": [
     "board-game"
-  ]
+  ],
+  "boot": {
+    "run": "!Chess"
+  },
+  "works": "starts"
 }

@@ -32,7 +32,7 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "A typed text adventure (Topologika): type commands and press Return; SAVE and RESTORE keep your position; a Shift key clears the title screens. On a controller, Back (Select) opens the on-screen keyboard. From Topologika's note for its Archimedes adventures.",
+  "notes": "A typed text adventure (Topologika): type commands and press Return; SAVE and RESTORE keep your position; a Shift key clears the title screens. On a controller, Back (Select) opens the on-screen keyboard. From Topologika's note for its Archimedes adventures. Tested: the disc menu asks A (Acheton) or B (Kingdom of Hamil); then a Shift key clears the title, the scroll and the \"Insert database disc\" prompt (the disc is already in, so just press Shift). The game takes a few seconds to load between screens; typed commands such as LOOK work.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Acheton",
@@ -43,7 +43,7 @@
       "url": "https://www.mocagh.org/acornsoft/topologika-note.pdf"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 79726,
@@ -54,5 +54,6 @@
   "category": "game",
   "genre": [
     "text-adventure"
-  ]
+  ],
+  "works": "plays"
 }
