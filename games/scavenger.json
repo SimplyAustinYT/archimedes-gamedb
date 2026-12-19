@@ -57,7 +57,7 @@
       }
     ]
   },
-  "notes": "Freeware. Darren Salt's Lode Runner-style game. Keys from RISC World's games pages: Z/X left and right, ' and / up and down, left/right Alt dig left/right, Space starts and pauses. Pad: d-pad moves, LB/X dig left, RB/B dig right, Start is Space. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1136K to start up\". Tested (December 2026): on the A5000 it stops with \"Bad version number passed to Wimp_Initialise\", so it asks for a newer desktop than RISC OS 3.11's.",
+  "notes": "Freeware. Darren Salt's Lode Runner-style game. Keys from RISC World's games pages: Z/X left and right, ' and / up and down, left/right Alt dig left/right, Space starts and pauses. Pad: d-pad moves, LB/X dig left, RB/B dig right, Start is Space. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1136K to start up\". Tested (December 2026): on the A5000 it stops with \"Bad version number passed to Wimp_Initialise\", so it asks for a newer desktop than RISC OS 3.11's. Tested again (December 2026) with Archimedes' Box's RO31Compat module and its Choices folder: it gets past \"Bad version number passed to Wimp_Initialise\" and \"Bad file name '.ymbj'\" and runs its demo mode.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Scavenger (FR) 1.4.2 (2001)(Darren Salt).zip",
@@ -73,7 +73,7 @@
   "publisher": "Darren Salt",
   "category": "game",
   "machine": "a5000",
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "platform"
   ]

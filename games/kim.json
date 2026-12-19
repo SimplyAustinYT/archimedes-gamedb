@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "A memory game (Kim's game): after the objects are hidden, click where you think each shown object was. Controls from the game's help page. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2560K to start up\". Tested (December 2026): it stops with \"Bad version number passed to Wimp_Initialise\", so it needs a Risc PC.",
+  "notes": "A memory game (Kim's game): after the objects are hidden, click where you think each shown object was. Controls from the game's help page. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2560K to start up\". Tested (December 2026): it stops with \"Bad version number passed to Wimp_Initialise\", so it needs a Risc PC. Checked again (December 2026) with RO31Compat: past the window manager check, it asks for 2560K, more than the 2MB machine has.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
