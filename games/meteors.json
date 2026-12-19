@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Freeware. Acorn's Asteroids-style game: shoot the meteors without colliding with them; small ones score more. Controls from the game's !Help. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Acorn's Asteroids-style game: shoot the meteors without colliding with them; small ones score more. Controls from the game's !Help. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): runs in a desktop window; the game starts and the ship turns and fires.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Meteors (FR) x.xx ()(Acorn Computers).zip",
@@ -59,10 +59,10 @@
       "what": "Meteors (Acorn, Neil Raine): the game's own !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Acorn Computers",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]

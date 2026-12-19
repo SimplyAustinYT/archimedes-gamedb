@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad moves the falling marbles left and right (Z, X) and down (/), A turns their colours round (Space). Controls from the game's own program (its key checks).",
+  "notes": "Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad moves the falling marbles left and right (Z, X) and down (/), A turns their colours round (Space). Controls from the game's own program (its key checks). Played (December 2026): press a key, type a speed from 1 to 100 and press Return; Z and X move the falling column left and right.",
   "sources": [
     {
       "what": "MarBlocks' own program (its key checks)"
@@ -61,10 +61,10 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "publisher": "A Wood",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
