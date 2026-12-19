@@ -84,7 +84,7 @@
       }
     ]
   },
-  "notes": "A Topologika text adventure, played by typing commands (GO NORTH, TAKE LAMP, EXAMINE...). Press Back on the pad for the on-screen keyboard to type; A or Start is Return to enter the command, B rubs out a letter (Backspace), X a space, and the d-pad is the cursor keys. With a PC keyboard, just type. Tested: it boots to the Topologika title of the classic compilation (disc 2).",
+  "notes": "A Topologika text adventure, played by typing commands (GO NORTH, TAKE LAMP, EXAMINE...). Press Back on the pad for the on-screen keyboard to type; A or Start is Return to enter the command, B rubs out a letter (Backspace), X a space, and the d-pad is the cursor keys. With a PC keyboard, just type. Tested: it boots to the Topologika title of the classic compilation (disc 2). Played (December 2026): Shift past the title, A or B picks the game, then hold Shift at \"Insert database disc\" (it's the same disc); Acheton starts at the End of the road and answers typed commands.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Acheton + Kingdom of Hamil (1992)(Topologika).adf",
@@ -111,14 +111,14 @@
       "url": "https://mocagh.org/acornsoft/topologika-guide.pdf"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1992,
   "publisher": "Topologika",
   "aliases": [
     "Acheton and Kingdom of Hamil"
   ],
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "text-adventure"
   ]
