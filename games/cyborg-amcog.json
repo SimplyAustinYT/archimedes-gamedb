@@ -38,7 +38,7 @@
   "features": [
     "cdrom"
   ],
-  "notes": "AMCOG's 2017 game, not Alpine Software's 1993 Cyborg. It comes as a CD-ROM image, which Archimedes' Box can't play yet. Uses the standard layout until its own keys are checked. Needs a Risc PC or later: its ReadMe says it runs on RISC OS 4 and 5 only (Virtual Acorn, RPCEmu, Raspberry Pi and newer), in an 800x600 mode, with the AMPlayer and RDSP sound modules. The CD image holds the game as a zip file, which has to be unpacked on that machine. Tested (December 2026): the image opens as a CD with only the zip on it.",
+  "notes": "AMCOG's 2017 game, not Alpine Software's 1993 Cyborg. It comes as a CD-ROM image, which Archimedes' Box can't play yet. Uses the standard layout until its own keys are checked. Needs a Risc PC or later: its ReadMe says it runs on RISC OS 4 and 5 only (Virtual Acorn, RPCEmu, Raspberry Pi and newer), in an 800x600 mode, with the AMPlayer and RDSP sound modules. The CD image holds the game as a zip file, which has to be unpacked on that machine. Tested (December 2026): the image opens as a CD with only the zip on it. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 4.02): Archimedes' Box unpacks the zip from its CD onto the Risc PC's hard disc and merges the AMPlayer and RDSP !System folders that come with it: it reaches its menu and the first room.",
   "sources": [
     {
       "what": "The Archimedes Archive: Cyborg - 2.20 (2017)(AMCOG).iso.zip",

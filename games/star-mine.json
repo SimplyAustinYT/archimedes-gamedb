@@ -65,7 +65,7 @@
       }
     ]
   },
-  "notes": "The d-pad moves (Up and Down, Z and X), A or RT fires (Space), X and Y speed up and slow down (' and /), Start starts (Return). Needs a Risc PC or later: its ReadMe says it runs on RISC OS 4 and 5 only (Virtual Acorn, RPCEmu, Raspberry Pi and newer), in an 800x600 mode, with the AMPlayer and RDSP sound modules. The CD image holds the game as a zip file, which has to be unpacked on that machine. Checked (December 2026): the CD image has only that zip on it.",
+  "notes": "The d-pad moves (Up and Down, Z and X), A or RT fires (Space), X and Y speed up and slow down (' and /), Start starts (Return). Needs a Risc PC or later: its ReadMe says it runs on RISC OS 4 and 5 only (Virtual Acorn, RPCEmu, Raspberry Pi and newer), in an 800x600 mode, with the AMPlayer and RDSP sound modules. The CD image holds the game as a zip file, which has to be unpacked on that machine. Checked (December 2026): the CD image has only that zip on it. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 4.02): Archimedes' Box unpacks the zip from its CD onto the Risc PC's hard disc and merges the AMPlayer and RDSP !System folders that come with it: it reaches its menu and the game.",
   "sources": [
     {
       "what": "Star Mine's own program (its key checks)"
@@ -88,5 +88,6 @@
   },
   "genre": [
     "shoot-em-up"
-  ]
+  ],
+  "works": "problems"
 }
