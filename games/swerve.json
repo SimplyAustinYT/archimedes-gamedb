@@ -54,7 +54,7 @@
       }
     ]
   },
-  "notes": "Freeware. Two-to-four-player light-cycle game on the desktop. Pad is player 1. Ctrl+Q (quit) is on no button. Controls from the game's own help. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Two-to-four-player light-cycle game on the desktop. Pad is player 1. Ctrl+Q (quit) is on no button. Controls from the game's own help. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space starts a duel and Z turns the red player's light-cycle.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Swerve (FR) (1992)(Jason Williams).zip",
@@ -65,11 +65,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1992,
   "publisher": "Jason Williams",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
   ]

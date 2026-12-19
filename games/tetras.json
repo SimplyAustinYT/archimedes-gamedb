@@ -54,7 +54,7 @@
       }
     ]
   },
-  "notes": "Freeware. Two-player falling-blocks game where the pieces move sideways. Pad is the left player: d-pad up/down moves, A rotates, B drops, X pauses. Run TETRAS -HELP for command-line options. Controls from the game's own Info file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Two-player falling-blocks game where the pieces move sideways. Pad is the left player: d-pad up/down moves, A rotates, B drops, X pauses. Run TETRAS -HELP for command-line options. Controls from the game's own Info file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game starts at once (the title and instructions scroll below the play area); Z moves the left player's piece down the container as it falls towards the middle.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tetras (FR) 1.25 Revision I (1995)(Andrew Bolt).zip",
@@ -65,11 +65,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1995,
   "publisher": "Andrew Bolt",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
