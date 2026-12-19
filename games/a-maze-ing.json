@@ -61,7 +61,7 @@
       }
     ]
   },
-  "notes": "The d-pad or left stick moves (Z, X, ', / ; the cursor keys and W A S D work too, and the keys can be redefined), A, RT or Start is Return (fire, and start from the title), B is Space. It also reads a joystick. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "The d-pad or left stick moves (Z, X, ', / ; the cursor keys and W A S D work too, and the keys can be redefined), A, RT or Start is Return (fire, and start from the title), B is Space. It also reads a joystick. Tested (December 2026): it starts by itself and reaches its title or game screen. On the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 4.02) nothing appears after its CD is installed: its program asks for a 1280x720 256-colour screen mode with triple buffering, more than a Risc PC's 2MB of video memory holds, so play it on the Archimedes.",
   "sources": [
     {
       "what": "A-maze-ing's own program (its default key checks)"
