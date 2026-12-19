@@ -3,12 +3,33 @@
   "title": "Missile Command",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the target cursor",
+      "mouse": "Move the mouse"
+    },
+    {
+      "action": "Launch a missile from a base",
+      "mouse": "Mouse buttons (Select / Menu / Adjust)"
+    },
+    {
+      "action": "Choose the starting wave",
+      "key": "1 - 5"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "x": "Mouse Menu",
+    "b": "Mouse Adjust",
+    "lefttrigger": "Mouse Select",
+    "righttrigger": "Mouse Adjust",
+    "leftshoulder": "Mouse Menu",
+    "start": "1"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +51,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Controls from its own title screen: the mouse moves the cursor and the mouse buttons launch missiles from the bases. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "The game's title screen"
+    },
     {
       "what": "Archimedes Archive game list: Missile Command (FR) 0.20 (1988)(Mark Atkinson).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1988,
   "publisher": "Mark Atkinson",
   "category": "game",

@@ -6,9 +6,28 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "start": "Space",
+    "a": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,16 +49,22 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Keys from its own title screen (Space-Dodge). Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "The game's title screen"
+    },
     {
       "what": "Archimedes Archive game list: Space Mission (FR) 1.00 (1990)(Martin Dunn).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1990,
   "publisher": "Martin Dunn",
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "action"
+  ]
 }
