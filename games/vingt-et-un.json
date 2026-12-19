@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Ian Macfarlane's desktop pontoon game, played entirely with the mouse (from RISC World's games pages). Quit from the icon-bar menu. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2000K to start up\". Tested (December 2026): it starts by itself and reaches its welcome screen (Adjust for instructions, Select to play).",
+  "notes": "Ian Macfarlane's desktop pontoon game, played entirely with the mouse (from RISC World's games pages). Quit from the icon-bar menu. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2000K to start up\". Tested (December 2026): it starts by itself and reaches its welcome screen (Adjust for instructions, Select to play). Tested (December 2026): clicking Select to play stops it with \"Invalid sprite mode at line 9310\" (error 1080).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -66,10 +66,10 @@
       "url": "https://discmaster.textfiles.com/file/16378/RISCWORLD_VOL3.iso/HTML/ISSUE4/GAMES/INDEX.HTM?html=true"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "category": "game",
   "machine": "a5000",
-  "works": "starts",
+  "works": "problems",
   "genre": [
     "card-game"
   ]
