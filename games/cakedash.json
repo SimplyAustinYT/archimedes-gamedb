@@ -48,7 +48,7 @@
       }
     ]
   },
-  "notes": "Freeware. Collect the cakes while Mr Bakewell's men chase you. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Collect the cakes while Mr Bakewell's men chase you. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): S then Space starts level 1 and Z/X move you, but each round ended within about 3 seconds when a chaser caught the player, so the game may be running too fast; worth a closer look.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Cakedash (FR) 4.00b (1997)(Jaded Software).zip",
@@ -58,11 +58,11 @@
       "what": "Cake Dash 4.00b (Jaded Software) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1997,
   "publisher": "Jaded Software",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "maze"
   ]
