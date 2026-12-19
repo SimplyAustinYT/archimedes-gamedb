@@ -65,7 +65,7 @@
       }
     ]
   },
-  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen. Keys from the game's own code (its key table and player-move routine read them in the order turn left, turn right, forward, back, fire), matching its Change Keys screen. A top-down tank battle for up to four players. A top-down tank battle for up to four players. Its Change Keys screen lists the key sets: player 1 Z X F C G, player 2 the keypad 1 2 3 6 +, player 3 N M L , :, player 4 Insert, Delete and the keys around them (which key does what isn't shown there).",
+  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen. Keys from the game's own code (its key table and player-move routine read them in the order turn left, turn right, forward, back, fire), matching its Change Keys screen. A top-down tank battle for up to four players. A top-down tank battle for up to four players. Its Change Keys screen lists the key sets: player 1 Z X F C G, player 2 the keypad 1 2 3 6 +, player 3 N M L , :, player 4 Insert, Delete and the keys around them (which key does what isn't shown there). Played (December 2026): 1 starts a one-player game; F drives forward and Z/X turn the tank.",
   "sources": [
     {
       "what": "Archimedes Archive game list: TDT (FR) (1995)(Visions of the Impossible).zip",
@@ -75,11 +75,11 @@
       "what": "TDT's own TDT program (keysets table and readkeys routine), Archimedes Archive copy of the game"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1995,
   "publisher": "Visions of the Impossible",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "pad2": {
     "dpleft": "Keypad 1",
     "dpright": "Keypad 2",

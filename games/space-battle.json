@@ -63,7 +63,7 @@
       }
     ]
   },
-  "notes": "Freeware. A two-player game at either end of the keyboard. Left player on the pad: d-pad left and right turn (A, D), up thrusts (S), A or RT fires (W), X cloaks (Q), B is hyperspace (X), LB lowers and RB raises (Z, C). The right player uses the number keys 1-8 in the same pattern. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A two-player game at either end of the keyboard. Left player on the pad: d-pad left and right turn (A, D), up thrusts (S), A or RT fires (W), X cloaks (Q), B is hyperspace (X), LB lowers and RB raises (Z, C). The right player uses the number keys 1-8 in the same pattern. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): F1 starts the two-player game; S thrusts and A/D turn the left player's ship.",
   "sources": [
     {
       "what": "Space Battle's own !Help file and its key screen"
@@ -73,11 +73,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1990,
   "publisher": "Mike Williams",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]
