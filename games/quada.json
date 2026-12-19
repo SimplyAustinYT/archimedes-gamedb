@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its window (its file name has an accented letter, which Archimedes' Box now handles).",
+  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its window (its file name has an accented letter, which Archimedes' Box now handles). A desktop Connect 4 (from its !Help): its Choices window sets each player to Human or Computer and the computer's level.",
   "sources": [
     {
       "what": "Archimedes Archive game list: QuAda (FR) 1.00ß (1999)(Stefan Bellon).zip",
@@ -41,5 +41,8 @@
   "year": 1999,
   "publisher": "Stefan Bellon",
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "board-game"
+  ]
 }
