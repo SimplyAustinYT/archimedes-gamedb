@@ -6,9 +6,40 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move (or the cursor keys, or W A S D)",
+      "key": "Z / X / ' / /"
+    },
+    {
+      "action": "Fire / start",
+      "key": "Return"
+    },
+    {
+      "action": "Second action",
+      "key": "Space"
+    },
+    {
+      "action": "Next music track",
+      "key": "N"
+    },
+    {
+      "action": "Music quieter / louder",
+      "key": "Q / L"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Space",
+    "start": "Return",
+    "x": "N",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/"
   },
   "match": {
     "disc_apps": [],
@@ -30,8 +61,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "The d-pad or left stick moves (Z, X, ', / ; the cursor keys and W A S D work too, and the keys can be redefined), A, RT or Start is Return (fire, and start from the title), B is Space. It also reads a joystick. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "A-maze-ing's own program (its default key checks)"
+    },
     {
       "what": "Archimedes Archive game list: A-maze-ing - 1.02 (2023)(AMCOG).iso.zip",
       "url": "https://arcarc.nl/games.html"
@@ -41,7 +75,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 2023,
   "publisher": "AMCOG",
   "category": "game",

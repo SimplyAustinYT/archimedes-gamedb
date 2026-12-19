@@ -106,7 +106,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Keys from the demo's own !Help file (they can be changed in the game's menu). The d-pad moves, jumps (up) and crouches (down); A fires, B uses things (hold B with up or down to call a lift). LB pauses and RB carries on. Ctrl+Escape quits, so it isn't on the pad. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 3072K to start up\".",
+  "notes": "Freeware. A demo. Keys from the demo's own !Help file (they can be changed in the game's menu). The d-pad moves, jumps (up) and crouches (down); A fires, B uses things (hold B with up or down to call a lift). LB pauses and RB carries on. Ctrl+Escape quits, so it isn't on the pad. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 3072K to start up\". Tested (December 2026): on the 4MB A5000 it stops with \"Application needs at least 3072K to start up\"; on the 8MB A5000 it starts and shows its instructions screen.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -120,5 +120,6 @@
   "status": "from-manual",
   "publisher": "Artex Software",
   "category": "game-demo",
-  "machine": "a5000"
+  "machine": "a5000-8mb",
+  "works": "starts"
 }

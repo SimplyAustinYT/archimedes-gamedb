@@ -55,7 +55,7 @@
       }
     ]
   },
-  "notes": "Freeware demo (level 1 with all ten time limits). A colour-matching puzzle played with the mouse, from the demo's own Instructs file. The left stick moves the pointer, A is Select and B is Adjust. Shift+Escape leaves to RISC OS, so it isn't on the pad.",
+  "notes": "Freeware demo (level 1 with all ten time limits). A colour-matching puzzle played with the mouse, from the demo's own Instructs file. The left stick moves the pointer, A is Select and B is Adjust. Shift+Escape leaves to RISC OS, so it isn't on the pad. Tested (December 2026): it starts by itself and reaches its game screen.",
   "sources": [
     {
       "what": "The demo's own Instructs file (inside its archive)",
@@ -69,5 +69,6 @@
   "status": "from-manual",
   "year": 1993,
   "publisher": "Soft Rock Software",
-  "category": "game-demo"
+  "category": "game-demo",
+  "works": "starts"
 }

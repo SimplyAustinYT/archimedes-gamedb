@@ -221,7 +221,7 @@
       }
     ]
   },
-  "notes": "Flown like a joystick: d-pad or left stick up dives and down climbs, left and right roll. A or RT fires. RB opens the throttle (start the engine before take-off), LB closes it. X shows the gun sight, Y the map, Start pauses. The game also has mouse control, which its hints say responds quicker. Reserves 256K of module area at start, which fixes 'Not enough memory in module area'. Tested again (December 2026) with the No-Intro copy (Disk 1, Game Disk): it stops with \"Not enough memory in module area\" (\"No room in RMA\") on the A5000 and the 8MB A5000, even with 1MB of module area reserved; this morning's build did the same, so it needs looking into.",
+  "notes": "Flown like a joystick: d-pad or left stick up dives and down climbs, left and right roll. A or RT fires. RB opens the throttle (start the engine before take-off), LB closes it. X shows the gun sight, Y the map, Start pauses. The game also has mouse control, which its hints say responds quicker. Reserves 256K of module area at start, which fixes 'Not enough memory in module area'. Tested again (December 2026) with the No-Intro copy (Disk 1, Game Disk): it stops with \"Not enough memory in module area\" (\"No room in RMA\") on the A5000 and the 8MB A5000, even with 1MB of module area reserved; this morning's build did the same, so it needs looking into. Tested (December 2026): it starts by itself and reaches its options menu (speaker, audio, 1 or 2 players).",
   "sources": [
     {
       "what": "Christopher Bazley's annotated Chocks Away source: single-player default key table",
@@ -257,5 +257,6 @@
       "title": "Chocks Away"
     }
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

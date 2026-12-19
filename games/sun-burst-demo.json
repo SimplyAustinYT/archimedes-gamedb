@@ -6,7 +6,52 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Speed up / slow down",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Fire a missile",
+      "key": "M"
+    },
+    {
+      "action": "Nearest target",
+      "key": "T"
+    },
+    {
+      "action": "Next missile type",
+      "key": "N"
+    },
+    {
+      "action": "Ask to dock",
+      "key": "D"
+    },
+    {
+      "action": "Ask for a hyperspace gate",
+      "key": "H"
+    },
+    {
+      "action": "Status screen",
+      "key": "F1"
+    },
+    {
+      "action": "Maps",
+      "key": "F9-F11"
+    },
+    {
+      "action": "Energy down / up",
+      "key": "- / ="
+    }
+  ],
   "pad": {
     "mode": "keys",
     "dpleft": "Z",
@@ -42,8 +87,11 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least ...K to start up\". Tested (December 2026): it starts and reaches its game screen on the A5000. The d-pad turns (Z, X) and speeds up or slows down (' and /), A fires (Return), B fires a missile (M), X picks the nearest target (T), Y the next missile type (N), LB asks to dock (D), RB asks for a hyperspace gate (H). Other keys (the status screen F1, maps F9-F11, energy - and +) are on the keyboard. Controls from the game's own Docs.Keys.",
+  "notes": "Freeware.  A demo. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least ...K to start up\". Tested (December 2026): it starts and reaches its game screen on the A5000. The d-pad turns (Z, X) and speeds up or slows down (' and /), A fires (Return), B fires a missile (M), X picks the nearest target (T), Y the next missile type (N), LB asks to dock (D), RB asks for a hyperspace gate (H). Other keys (the status screen F1, maps F9-F11, energy - and +) are on the keyboard. Controls from the game's own Docs.Keys.",
   "sources": [
+    {
+      "what": "Sun Burst demo's own Docs.Keys file"
+    },
     {
       "what": "Archimedes Archive game list: Sun Burst - Demo (FR) (1998)(VOTI).zip",
       "url": "https://arcarc.nl/games.html"

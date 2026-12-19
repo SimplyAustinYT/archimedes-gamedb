@@ -6,9 +6,39 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move (or the cursor keys, or W A S D)",
+      "key": "Z / X / ' / /"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Smart bomb",
+      "key": "Space"
+    },
+    {
+      "action": "Next music track",
+      "key": "N"
+    },
+    {
+      "action": "Music quieter / louder",
+      "key": "Q / L"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Return",
+    "righttrigger": "Return",
+    "b": "Space",
+    "x": "N",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/"
   },
   "match": {
     "disc_apps": [],
@@ -30,8 +60,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "The d-pad or left stick flies (Z, X, ', / ; the cursor keys and W A S D work too), A or RT fires (Return), B is a smart bomb (Space), X skips to the next music track (N). Its !Run asks for RISC OS 4 or 5. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Protector's own program (its key checks)"
+    },
     {
       "what": "Archimedes Archive game list: Protector - 1.18 (2018)(AMCOG).iso.zip",
       "url": "https://arcarc.nl/games.html"
@@ -41,7 +74,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 2018,
   "publisher": "AMCOG",
   "category": "game",

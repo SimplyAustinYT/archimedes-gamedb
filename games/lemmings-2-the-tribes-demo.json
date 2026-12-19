@@ -64,7 +64,7 @@
       }
     ]
   },
-  "notes": "A demo of Lemmings 2: The Tribes, with the full game's keys. A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it). The keys match the game's own !Help file. It also lists F1-F8 for the skills, Z and X to step through the icons, F9 for music, F10/F11 for volume and S to lock vertical scrolling. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1440K to start up\".",
+  "notes": "A demo of Lemmings 2: The Tribes, with the full game's keys. A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it). The keys match the game's own !Help file. It also lists F1-F8 for the skills, Z and X to step through the icons, F9 for music, F10/F11 for volume and S to lock vertical scrolling. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1440K to start up\". Tested (December 2026): it starts by itself and reaches its title menu (5 Circus levels and 2 practice screens).",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -86,5 +86,6 @@
     "ram_kb": 2048
   },
   "category": "game-demo",
-  "machine": "a5000"
+  "machine": "a5000",
+  "works": "starts"
 }
