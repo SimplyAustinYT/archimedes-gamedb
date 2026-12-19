@@ -59,7 +59,7 @@
       }
     ]
   },
-  "notes": "Controls from the game's own code: a dungeon game answered with the preset number keys: at every prompt 1-4 pick the options shown (left, forward, right, status and so on); Space starts, Copy saves. On the pad A/B/X/Y and the d-pad (left 1, up 2, right 3, down 4) press 1-4. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from the game's own code: a dungeon game answered with the preset number keys: at every prompt 1-4 pick the options shown (left, forward, right, status and so on); Space starts, Copy saves. On the pad A/B/X/Y and the d-pad (left 1, up 2, right 3, down 4) press 1-4. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space starts; the number keys choose a direction (1 left, 2 forwards, 3 right) and what to do at each door (1 open, 2 listen).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -73,9 +73,9 @@
       "what": "The game's own BASIC program, Archimedes Archive copy: its key reads"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "rpg"
   ]
