@@ -36,7 +36,7 @@
       }
     ]
   },
-  "notes": "Freeware. The Infocom/MIT Dungeon (Zork) text adventure: every command is a line of text ended with Return; only the first six letters of each word count. Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the game's !Help file. Tested (December 2026): its !Boot stops with \"File '<Obey$Dir>.!Sprites' not found\" (the archive has no !Sprites).",
+  "notes": "Freeware. The Infocom/MIT Dungeon (Zork) text adventure: every command is a line of text ended with Return; only the first six letters of each word count. Best played with a keyboard; on a controller, Back opens the on-screen keyboard. Controls from the game's !Help file. Played (December 2026): it starts at the white house and answers typed commands (LOOK). Its folder only has the RISC OS 3.5 icons (!Sprites22); Archimedes' Box now adds a !Sprites copy when it unpacks a game like this, so its !Boot no longer stops on RISC OS 3.1.",
   "sources": [
     {
       "what": "Archimedes Archive list: Dungeon (FR) V1 (1991)(Infocom & Micheal Foot).zip",
@@ -50,14 +50,14 @@
       "what": "Dungeon V1 (Michael Foot's port) !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
   "year": 1991,
   "publisher": "Infocom & Micheal Foot",
   "tags": [
     "freeware"
   ],
-  "works": "problems",
+  "works": "plays",
   "genre": [
     "text-adventure"
   ]
