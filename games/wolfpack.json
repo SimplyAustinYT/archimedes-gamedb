@@ -131,7 +131,7 @@
       }
     ]
   },
-  "notes": "A Flight Sim Toolkit game, flown with the cursor keys (Ctrl-K): the left stick or d-pad rolls and pitches (push to dive). RT fires the cannon, A the selected weapon, X picks a weapon, B locks a target. RB/LB throttle up and down, LT the air brakes, Y the landing gear, clicking the left stick the autostabiliser. Start pauses. Ctrl-M flies with the mouse instead; the engine (E), wheel brakes (W), views (keypad) and the rest are on the on-screen keyboard.",
+  "notes": "A Flight Sim Toolkit game, flown with the cursor keys (Ctrl-K): the left stick or d-pad rolls and pitches (push to dive). RT fires the cannon, A the selected weapon, X picks a weapon, B locks a target. RB/LB throttle up and down, LT the air brakes, Y the landing gear, clicking the left stick the autostabiliser. Start pauses. Ctrl-M flies with the mouse instead; the engine (E), wheel brakes (W), views (keypad) and the rest are on the on-screen keyboard. Tested (December 2026): disc 1 starts by itself and plays its intro.",
   "sources": [
     {
       "what": "WolfPack manual, from JASPP's full archive of the game (Material folder)",
@@ -161,5 +161,6 @@
   "requires": {
     "riscos": "2+"
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

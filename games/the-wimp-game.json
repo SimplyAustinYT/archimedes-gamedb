@@ -65,7 +65,7 @@
       }
     ]
   },
-  "notes": "A point-and-click adventure that runs on the RISC OS desktop: point at things in each room and click to solve its puzzles. The Menu button over the game shows its own menu (with a Status option). On the pad the left stick moves the pointer, A is Select, X is Menu, B is Adjust.",
+  "notes": "A point-and-click adventure that runs on the RISC OS desktop: point at things in each room and click to solve its puzzles. The Menu button over the game shows its own menu (with a Status option). On the pad the left stick moves the pointer, A is Select, X is Menu, B is Adjust. Tested (December 2026): it starts by itself and opens its title window on the desktop (Play, Rules, Info).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -99,5 +99,6 @@
       "title": "The Wimp Game"
     }
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

@@ -76,7 +76,7 @@
       }
     ]
   },
-  "notes": "A Topologika text adventure, played by typing commands (GO NORTH, TAKE LAMP, EXAMINE...). Press Back on the pad for the on-screen keyboard to type; A or Start is Return to enter the command, B rubs out a letter (Backspace), X a space, and the d-pad is the cursor keys. With a PC keyboard, just type.",
+  "notes": "A Topologika text adventure, played by typing commands (GO NORTH, TAKE LAMP, EXAMINE...). Press Back on the pad for the on-screen keyboard to type; A or Start is Return to enter the command, B rubs out a letter (Backspace), X a space, and the d-pad is the cursor keys. With a PC keyboard, just type. Tested (December 2026): the Hezarin and Last Days of Doom disc starts by itself and shows its title.",
   "sources": [
     {
       "what": "MAME Archimedes software list (ldaydoom)",
@@ -122,5 +122,6 @@
     "Last Days of Doom, The + Hezarin",
     "The Last Days of Doom"
   ],
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }
