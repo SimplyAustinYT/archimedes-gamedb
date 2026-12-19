@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from its own title screen (Space-Dodge). Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Keys from its own title screen (Space-Dodge). Tested (December 2026): it starts by itself and reaches its title or game screen. Checked again (December 2026): the title and high-score screens alternate, and Space (tapped or held) hasn't yet started a game in Archimedes' Box; the archive's !Run also loads a MemAlloc and a module \"1\" from the game's own folder that aren't in this copy.",
   "sources": [
     {
       "what": "The game's title screen"
