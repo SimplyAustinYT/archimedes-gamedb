@@ -90,7 +90,7 @@
       }
     ]
   },
-  "notes": "Starts straight into the game (no icon bar click). The left stick moves the bat. Goodies: LT or X steps through them (the middle mouse button), RT or A uses the highlighted one (the left button). Start opens the game menu (right arrow); the d-pad moves through menus, right chooses, B is Return. Tested (December 2026): starts by itself and reaches its menu.",
+  "notes": "Starts straight into the game (no icon bar click). The left stick moves the bat. Goodies: LT or X steps through them (the middle mouse button), RT or A uses the highlighted one (the left button). Start opens the game menu (right arrow); the d-pad moves through menus, right chooses, B is Return. Tested (December 2026): starts by itself and reaches its menu. Played (December 2026): 1 starts a game from the menu and the cursor keys move the bat, bouncing the balls.",
   "sources": [
     {
       "what": "The game's !Help and start-up files on the disc (The Archimedes Archive)",
@@ -101,7 +101,7 @@
       "url": ""
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "mame": [
       "oddball"
@@ -113,7 +113,7 @@
     }
   },
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "breakout"
   ]
