@@ -131,7 +131,7 @@
       }
     ]
   },
-  "notes": "Keyboard control, as the manual recommends: the d-pad or left stick rotates the ship, up or A thrusts, B or RT fires, X or RB drops a bomb. Start pauses; fire carries on. Shooting some objects releases spinning credits to collect for the shop. Escape (abort, while paused) is on no button. Tested (December 2026): it stops with \"Disc not present\".",
+  "notes": "Keyboard control, as the manual recommends: the d-pad or left stick rotates the ship, up or A thrusts, B or RT fires, X or RB drops a bomb. Start pauses; fire carries on. Shooting some objects releases spinning credits to collect for the shop. Escape (abort, while paused) is on no button. Tested (December 2026): the .adf copy of disc 1 stops with \"Disc not present\". That copy holds only a 44-byte !Boot that runs adfs::0.$.!Drop*.!Run; the game itself is on the copy-protected part of the disc, which an .adf can't hold. MAME's .apd copies keep that part, and Archimedes' Box can play .apd discs.",
   "sources": [
     {
       "what": "Drop Ship manual, from JASPP's full archive of the game (Material folder)",
