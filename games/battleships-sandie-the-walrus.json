@@ -65,7 +65,7 @@
       }
     ]
   },
-  "notes": "Freeware. Click Select on the icon-bar icon to show the board and choose New Game from the Menu; Select places a ship left to right and Adjust places it downwards, then Select fires at a square. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Click Select on the icon-bar icon to show the board and choose New Game from the Menu; Select places a ship left to right and Adjust places it downwards, then Select fires at a square. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): a click on the grid places each ship in turn (length 2, then 3...).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Battleships (FR) 0.20 (1990)(Sandie the Walrus).zip",
@@ -79,11 +79,11 @@
       "what": "Battleships 1.00 (Sandie the Walrus) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1990,
   "publisher": "Sandie the Walrus",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "board-game"
   ]
