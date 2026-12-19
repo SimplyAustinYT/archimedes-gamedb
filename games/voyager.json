@@ -3,10 +3,35 @@
   "title": "Voyager",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Steer the probe",
+      "mouse": "Move the mouse"
+    },
+    {
+      "action": "Turn space anticlockwise / clockwise",
+      "mouse": "Select / Adjust"
+    },
+    {
+      "action": "Turn space anticlockwise / clockwise",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fast / slow",
+      "key": "Space"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "Q"
+    },
+    {
+      "action": "Carry on after docking",
+      "key": "Any key or a click"
+    }
+  ],
   "pad": {
     "mode": "keys",
     "mouse_stick": "left",
