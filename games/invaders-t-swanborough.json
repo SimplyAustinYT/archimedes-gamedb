@@ -32,7 +32,7 @@
       }
     ]
   },
-  "notes": "Freeware. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: its !Run needs AMPlayer 1.39 (MP3 playback) and the Toolbox modules (Toolbox 1.23, Window, Menu, Iconbar, ProgInfo) from the RISC OS System resources, and MP3 playback really wants a Risc PC. The d-pad or left stick moves (Left/Right, or Z and X), A fires (Return), Start leaves the score screen (Space). Escape (back to the score screen) is on no button. Controls from the game's own program (its key checks).",
+  "notes": "Freeware. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: its !Run needs AMPlayer 1.39 (MP3 playback) and the Toolbox modules (Toolbox 1.23, Window, Menu, Iconbar, ProgInfo) from the RISC OS System resources, and MP3 playback really wants a Risc PC. The d-pad or left stick moves (Left/Right, or Z and X), A fires (Return), Start leaves the score screen (Space). Escape (back to the score screen) is on no button. Controls from the game's own program (its key checks). Checked again (December 2026) with the System resources that come with Archimedes' Box: it stops with \"Not enough memory in module area\" on the 2MB, 4MB and 8MB machines alike, as it loads its own modules (RDSP, TimerMod), so more memory doesn't help; it was probably made for a Risc PC.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invaders (FR) 1.00 (2022)(T Swanborough).zip",
