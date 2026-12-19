@@ -87,7 +87,7 @@
       }
     ]
   },
-  "notes": "Freeware. A BBC BASIC roguelike (7DRL 2007) that runs in RISC OS's BASIC; movement uses the yuhjklbn keys round a centre. Typed commands, so it isn't set up for a pad. Controls from the game's !ReadMe file. Tested (December 2026): its loader stops with \"Handle is either illegal or has been closed at 2210\"; still to be fixed.",
+  "notes": "Freeware. A BBC BASIC roguelike (7DRL 2007) that runs in RISC OS's BASIC; movement uses the yuhjklbn keys round a centre. Typed commands, so it isn't set up for a pad. Controls from the game's !ReadMe file. Played (December 2026): it asks for a name (its save file), then the dungeon appears and l moves right. It opens its files by name from the current folder, which Archimedes' Box now sets to the game's own folder; before that it stopped with \"Handle is either illegal or has been closed at 2210\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Bob and Trev - Resurrection (FR) (2007)(Jeffrey Lee).zip",
@@ -101,11 +101,11 @@
       "what": "Bob and Trev: Resurrection !ReadMe (Jeffrey Lee, 2007), Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 2007,
   "publisher": "Jeffrey Lee",
   "category": "game",
-  "works": "problems",
+  "works": "plays",
   "genre": [
     "rpg"
   ]
