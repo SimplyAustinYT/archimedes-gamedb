@@ -34,7 +34,7 @@
       }
     ]
   },
-  "notes": "Freeware. Needs the MemAlloc module on the disc. Tested (December 2026): it stops with \"File 'System:modules.JoyRun' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. The d-pad or left stick steers the snake (Z, X, ' and /). Controls from the game's own program (its key checks).",
+  "notes": "Freeware. Needs the MemAlloc module on the disc. Tested (December 2026): it stops with \"File 'System:modules.JoyRun' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0). The d-pad or left stick steers the snake (Z, X, ' and /). Controls from the game's own program (its key checks).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Snake2+ (FR) ()()(Requires Memalloc)(Requires Joymod).zip",

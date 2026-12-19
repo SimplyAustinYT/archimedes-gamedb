@@ -38,7 +38,7 @@
       }
     ]
   },
-  "notes": "Freeware. A desktop adventure made with GTAC (Graphic Text Adventure Creator): the story shows in the FarWest Text Window and you click the choices offered in the FarWest Action Window, starting with Continue. Controller: the left stick moves the pointer, A or RT clicks. Tested (December 2026): it stops with \"File 'System:modules.DrawFile' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested again (December 2026) (with RISC OS Open's !System in the Archimedes folder): it now starts, with its text window and action window open.",
+  "notes": "Freeware. A desktop adventure made with GTAC (Graphic Text Adventure Creator): the story shows in the FarWest Text Window and you click the choices offered in the FarWest Action Window, starting with Continue. Controller: the left stick moves the pointer, A or RT clicks. Tested (December 2026): it stops with \"File 'System:modules.DrawFile' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0). Tested again (December 2026) (with RISC OS Open's !System in the Archimedes folder): it now starts, with its text window and action window open.",
   "sources": [
     {
       "what": "The game's own windows"

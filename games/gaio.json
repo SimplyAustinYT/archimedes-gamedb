@@ -62,7 +62,7 @@
       }
     ]
   },
-  "notes": "Freeware. Jeffrey Lee's maze shooter: wander round and shoot until you find the exit. Escape quits, so it isn't on the pad. Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'System:modules.clib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested again (December 2026) (with RISC OS Open's !System in the Archimedes folder): it loads, then asks for a map seed, width and height (Return takes each default). The default 256x256 map needs about 2.1MB, more than the 2MB A3010 has free, so it runs on the 4MB A5000, and Archimedes' Box presses Return at the three questions for you: it then builds the maze and the game starts.",
+  "notes": "Freeware. Jeffrey Lee's maze shooter: wander round and shoot until you find the exit. Escape quits, so it isn't on the pad. Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'System:modules.clib' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0). Tested again (December 2026) (with RISC OS Open's !System in the Archimedes folder): it loads, then asks for a map seed, width and height (Return takes each default). The default 256x256 map needs about 2.1MB, more than the 2MB A3010 has free, so it runs on the 4MB A5000, and Archimedes' Box presses Return at the three questions for you: it then builds the maze and the game starts.",
   "sources": [
     {
       "what": "Archimedes Archive game list: GAIO (FR) 1.00 (2005)(Jeffrey Lee).zip",
