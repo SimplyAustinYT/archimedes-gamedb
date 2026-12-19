@@ -61,7 +61,7 @@
       }
     ]
   },
-  "notes": "Freeware.  Tested (December 2026): on an Archimedes it first says it was designed for faster Acorn machines but will still run, and to use its Setup to adjust it. The d-pad or left stick turns (Z, X), A thrusts (Shift), B is reverse thrust (Return), Start starts (Space; Z and X pick the start level first), Y pauses (P). Ctrl+Q (quit) is on no button. Controls from the game's own instructions. Tested (December 2026): on the A3010 it first says it was designed for faster Acorn machines but will still run (OK carries on; Setup on its icon-bar menu tunes the speed), then shows its key screen (Space to play).",
+  "notes": "Freeware.  Tested (December 2026): on an Archimedes it first says it was designed for faster Acorn machines but will still run, and to use its Setup to adjust it. The d-pad or left stick turns (Z, X), A thrusts (Shift), B is reverse thrust (Return), Start starts (Space; Z and X pick the start level first), Y pauses (P). Ctrl+Q (quit) is on no button. Controls from the game's own instructions. Tested (December 2026): on the A3010 it first says it was designed for faster Acorn machines but will still run (OK carries on; Setup on its icon-bar menu tunes the speed), then shows its key screen (Space to play). Played (December 2026): Return (OK) past the speed note, Space starts level 1, and X turns the ship (the direction arrow turns) while the timer runs.",
   "sources": [
     {
       "what": "The Avian Astronaut's own instructions and program (its key checks)"
@@ -71,11 +71,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1996,
   "publisher": "Software Interupt Developments",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
   ]
