@@ -38,7 +38,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse in a desktop window; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu.",
+  "notes": "Played with the mouse in a desktop window; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu. Tested (December 2026): it starts by itself with the cards dealt in a desktop window.",
   "sources": [
     {
       "what": "The game's BASIC program (!RunImage), read with a detokeniser: a desktop program that reads only mouse clicks (Wimp_Poll)",
@@ -58,5 +58,6 @@
     }
   ],
   "status": "from-reference",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

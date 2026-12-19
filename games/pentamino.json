@@ -38,7 +38,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu. Fit the twelve pentominoes on the board.",
+  "notes": "Played with the mouse; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu. Fit the twelve pentominoes on the board. Tested (December 2026): it starts by itself and asks which board to play on.",
   "sources": [
     {
       "what": "The game's BASIC program (!Runimage), read with a detokeniser: its instructions (click PUT to pick a piece, click an empty square to place it, an occupied one to remove it) and its MOUSE reads",
@@ -58,5 +58,6 @@
     }
   ],
   "status": "from-reference",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

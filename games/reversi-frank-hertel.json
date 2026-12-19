@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Freeware Reversi (DefConData, 1991). Keyboard only: 1 plays the computer and 2 is for two players (4 and 5 choose who starts and the colours); moves are typed as column then row, such as d3, so it needs a keyboard. Type HINT for the list of commands. Start begins a game against the computer and Y starts a new game when one is over.",
+  "notes": "Freeware Reversi (DefConData, 1991). Keyboard only: 1 plays the computer and 2 is for two players (4 and 5 choose who starts and the colours); moves are typed as column then row, such as d3, so it needs a keyboard. Type HINT for the list of commands. Start begins a game against the computer and Y starts a new game when one is over. Tested (December 2026): it starts by itself and reaches its player set-up screen.",
   "sources": [
     {
       "what": "The game's own !Help (in German) and BASIC program (OTHELLO), read with a detokeniser",
@@ -78,5 +78,6 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

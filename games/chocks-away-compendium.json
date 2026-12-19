@@ -115,7 +115,7 @@
       }
     ]
   },
-  "notes": "Flown with the keys: the d-pad or left stick rolls and steers (left/right), dives (up) and climbs (down). RT or A fires, RB opens the throttle and LB closes it. The right stick looks forward, back, left and right; LT looks behind. B switches between the cockpit and outside views, X the cross-hair, Y the map, Start pauses (A goes on). Quitting needs Q and F12 together, so it is on no button. The two-player split-screen keys are listed in the manual; they aren't on a second controller yet.",
+  "notes": "Flown with the keys: the d-pad or left stick rolls and steers (left/right), dives (up) and climbs (down). RT or A fires, RB opens the throttle and LB closes it. The right stick looks forward, back, left and right; LT looks behind. B switches between the cockpit and outside views, X the cross-hair, Y the map, Start pauses (A goes on). Quitting needs Q and F12 together, so it is on no button. The two-player split-screen keys are listed in the manual; they aren't on a second controller yet. Tested (December 2026): it starts by itself and reaches its main menu (Practice, Dog Fight, Missions).",
   "sources": [
     {
       "what": "Chocks Away Compendium manual, from JASPP's full archive of the game (Material folder)",
@@ -138,5 +138,6 @@
     }
   },
   "year": 1992,
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

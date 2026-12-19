@@ -39,7 +39,7 @@
       }
     ]
   },
-  "notes": "Freeware. Robert Hyatt's Crafty chess engine (version 18.15) on its own: it has no board picture and runs in a text TaskWindow (double-click !run), so moves and commands are typed on the keyboard. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory\".",
+  "notes": "Freeware. Robert Hyatt's Crafty chess engine (version 18.15) on its own: it has no board picture and runs in a text TaskWindow (double-click !run), so moves and commands are typed on the keyboard. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory\". Tested (December 2026): on the A5000 it stops with \"Not enough memory\".",
   "sources": [
     {
       "what": "The program's own ReadMe_RISCOS and docs/crafty.doc (inside its archive)",
@@ -54,5 +54,6 @@
   "year": 2003,
   "publisher": "Stefan Bellon et al",
   "category": "game",
-  "machine": "a5000"
+  "machine": "a5000",
+  "works": "problems"
 }

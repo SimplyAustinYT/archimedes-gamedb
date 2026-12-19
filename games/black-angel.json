@@ -166,7 +166,7 @@
       }
     ]
   },
-  "notes": "Flown with the mouse: the left stick steers (pitch and yaw) and springs back to the middle. RT fires, A thrusts forwards, LT thrusts backwards, B brakes while held, LB/RB roll. X is the String Tie anti drive, Y the thrust lock. D-pad up is the main view, down the star map, left/right turn 90 degrees, clicking the right stick turns round. Weapon banks 1-6, the drives F1-F3 and the other keys are on the on-screen keyboard. Escape (back to the desktop, where you save) is on no button. Runs on the A5000: with 2MB or more the game uses its enhanced mode. Disc 1 is the key disc.",
+  "notes": "Flown with the mouse: the left stick steers (pitch and yaw) and springs back to the middle. RT fires, A thrusts forwards, LT thrusts backwards, B brakes while held, LB/RB roll. X is the String Tie anti drive, Y the thrust lock. D-pad up is the main view, down the star map, left/right turn 90 degrees, clicking the right stick turns round. Weapon banks 1-6, the drives F1-F3 and the other keys are on the on-screen keyboard. Escape (back to the desktop, where you save) is on no button. Runs on the A5000: with 2MB or more the game uses its enhanced mode. Disc 1 is the key disc. Tested (December 2026): it starts and asks for disc 2 (\"Please insert a Black Angel disc 2 into drive :0\"): put it in from the disc menu.",
   "sources": [
     {
       "what": "Black Angel game player's manual (The Fourth Dimension, 1992): flight controls, weapons and keys",
@@ -195,5 +195,6 @@
       "title": "Black Angel"
     }
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

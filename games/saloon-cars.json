@@ -118,7 +118,7 @@
       }
     ]
   },
-  "notes": "Set the game's control mode to Keyboard in its Controls menu. Then the d-pad steers (left and right) and changes gear (up and down), A or RT accelerates, B or LT brakes. Y is the starter, X the handbrake, LB puts an automatic in Drive, RB is kickdown, Start pauses. To set off: Y (hold briefly) to start the engine, LB for Drive, X to let the handbrake off, then accelerate. The manual says an RTFM joystick also works with Keyboard chosen.",
+  "notes": "Set the game's control mode to Keyboard in its Controls menu. Then the d-pad steers (left and right) and changes gear (up and down), A or RT accelerates, B or LT brakes. Y is the starter, X the handbrake, LB puts an automatic in Drive, RB is kickdown, Start pauses. To set off: Y (hold briefly) to start the engine, LB for Drive, X to let the handbrake off, then accelerate. The manual says an RTFM joystick also works with Keyboard chosen. Tested (December 2026): it starts by itself and reaches the driver's view on the track.",
   "sources": [
     {
       "what": "Saloon Cars driver's manual (The Fourth Dimension): Controls table and section 6",
@@ -136,5 +136,6 @@
       "title": "Saloon Cars"
     }
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

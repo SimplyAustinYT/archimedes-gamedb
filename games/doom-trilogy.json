@@ -265,7 +265,7 @@
       }
     ]
   },
-  "notes": "R-Comp's Doom+ 2.01 with the Ultimate Doom, Doom II and Final Doom (TNT and Plutonia) data. The archive is the CD: run !DoomInst to install Doom+ to the hard disc first. It includes an A5000 version (DoomA5k) for 4MB machines. Default keys from its Options.Config (they can be changed in the front end's Controls window; the fixed keys are from its help): the d-pad walks and turns, A or RT fires, B opens doors, X runs, hold LT to strafe, LB and RB strafe, Y is the map, Start the menu. F10 quits, so it isn't on the pad. Its ARM3note explains the two colour palettes for RISC OS 3.1 machines.",
+  "notes": "R-Comp's Doom+ 2.01 with the Ultimate Doom, Doom II and Final Doom (TNT and Plutonia) data. The archive is the CD: run !DoomInst to install Doom+ to the hard disc first. It includes an A5000 version (DoomA5k) for 4MB machines. Default keys from its Options.Config (they can be changed in the front end's Controls window; the fixed keys are from its help): the d-pad walks and turns, A or RT fires, B opens doors, X runs, hold LT to strafe, LB and RB strafe, Y is the map, Start the menu. F10 quits, so it isn't on the pad. Its ARM3note explains the two colour palettes for RISC OS 3.1 machines. Tested (December 2026): it stops with \"Filing system or path KiwiLib: not present at line 50\": it needs KiwiSoft's KiwiLib, which isn't in this archive.",
   "sources": [
     {
       "what": "Doom+ 2.01's own help file (ReadMe in the archive: 3. The Game, 4. A5000 Doom+) and its default Options.Config",
@@ -285,5 +285,6 @@
   "tags": [
     "freeware"
   ],
-  "machine": "a5000"
+  "machine": "a5000",
+  "works": "problems"
 }

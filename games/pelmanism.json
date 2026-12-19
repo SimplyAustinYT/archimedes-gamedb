@@ -38,7 +38,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse in a desktop window; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu. A memory game: find the pairs.",
+  "notes": "Played with the mouse in a desktop window; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu. A memory game: find the pairs. Tested (December 2026): it starts by itself with the cards laid out in a desktop window.",
   "sources": [
     {
       "what": "The game's BASIC program (Pelmanism), read with a detokeniser: a desktop program that reads only mouse clicks (Wimp_Poll)",
@@ -62,5 +62,6 @@
     "Pelmanism - xxxx",
     "Pelmanism"
   ],
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

@@ -80,7 +80,7 @@
       }
     ]
   },
-  "notes": "A naval wargame played by typing orders, with the mouse for answers, the telescope and the helm (the !Help file's 'The Mouse' section). The left stick moves the pointer; A is the left button, X the middle button and B the right button. At the helm, Y opens the controls, the d-pad turns the wheel and sets the speed, and Start closes them. Orders still need the keyboard. Ctrl+Q ends the game at once, so it isn't on the pad.",
+  "notes": "A naval wargame played by typing orders, with the mouse for answers, the telescope and the helm (the !Help file's 'The Mouse' section). The left stick moves the pointer; A is the left button, X the middle button and B the right button. At the helm, Y opens the controls, the d-pad turns the wheel and sets the speed, and Start closes them. Orders still need the keyboard. Ctrl+Q ends the game at once, so it isn't on the pad. Tested (December 2026): it starts by itself and reaches its title screen.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -109,5 +109,6 @@
       "title": "Dreadnoughts"
     }
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

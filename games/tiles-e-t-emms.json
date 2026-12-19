@@ -33,7 +33,7 @@
       }
     ]
   },
-  "notes": "Freeware tile-matching puzzles by E.T. Emms: place the 16 (or 24) two-colour tiles so that touching edges and the border match; the Toroid versions wrap round. Each puzzle comes with a solve-by-computer version (the ones ending in A). Played with the mouse: the left stick moves the pointer and A is Select. The database starts !16Tiles, the 16-tile puzzle: without it the first program found could be one of the solve-by-computer versions (tested December 2026, it showed a solved board).",
+  "notes": "Freeware tile-matching puzzles by E.T. Emms: place the 16 (or 24) two-colour tiles so that touching edges and the border match; the Toroid versions wrap round. Each puzzle comes with a solve-by-computer version (the ones ending in A). Played with the mouse: the left stick moves the pointer and A is Select. The database starts !16Tiles, the 16-tile puzzle: without it the first program found could be one of the solve-by-computer versions (tested December 2026, it showed a solved board). Tested (December 2026): it starts by itself and reaches its game screen.",
   "sources": [
     {
       "what": "The puzzles' own _ReadMe files and BASIC programs (RunImage), read with a detokeniser: they read only the mouse",
@@ -56,5 +56,6 @@
   "category": "game",
   "boot": {
     "run": "!16Tiles"
-  }
+  },
+  "works": "starts"
 }

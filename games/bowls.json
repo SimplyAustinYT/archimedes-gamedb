@@ -46,7 +46,7 @@
       }
     ]
   },
-  "notes": "Freeware. Only the left mouse button (Select) is used, three presses per bowl: start, aim (the line swings round) and strength (the line grows). A or RT is Select. You play against the computer.",
+  "notes": "Freeware. Only the left mouse button (Select) is used, three presses per bowl: start, aim (the line swings round) and strength (the line grows). A or RT is Select. You play against the computer. Tested (December 2026): it starts by itself and reaches its game screen (\"Press Select\").",
   "sources": [
     {
       "what": "The game's BASIC program (!RUN), read with a detokeniser: it waits for Select (mouse button value 4) three times per bowl",
@@ -66,5 +66,6 @@
     }
   ],
   "status": "from-reference",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

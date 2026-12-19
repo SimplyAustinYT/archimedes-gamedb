@@ -76,7 +76,7 @@
       }
     ]
   },
-  "notes": "Freeware (2021-2022). Keys from the game's own code: Z/X/'// or the cursor keys move. It runs from the icon bar: click the icon for the high-score window. Start or A begins a new game; X and Y switch the sound effects and the music. Escape ends the game, so it isn't on the pad. Uses the AMPlayer module for its music. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory in module area\".",
+  "notes": "Freeware (2021-2022). Keys from the game's own code: Z/X/'// or the cursor keys move. It runs from the icon bar: click the icon for the high-score window. Start or A begins a new game; X and Y switch the sound effects and the music. Escape ends the game, so it isn't on the pad. Uses the AMPlayer module for its music. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory in module area\". Tested (December 2026): it stops with \"Not enough memory in module area\", on the 4MB and the 8MB A5000.",
   "sources": [
     {
       "what": "The game's BASIC program (!Runimage), read with a detokeniser: its INKEY key checks",
@@ -95,5 +95,6 @@
   "year": 2022,
   "publisher": "T Swanborough",
   "category": "game",
-  "machine": "a5000"
+  "machine": "a5000",
+  "works": "problems"
 }

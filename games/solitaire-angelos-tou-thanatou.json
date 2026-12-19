@@ -46,7 +46,7 @@
       }
     ]
   },
-  "notes": "Freeware desktop peg solitaire (A.J. Holdsworth, 1994). It loads onto the icon bar: click it to open the board. Click a peg, then the hole to jump it into; there's full undo and redo. The left stick moves the pointer, A is Select, B is Adjust and X is Menu.",
+  "notes": "Freeware desktop peg solitaire (A.J. Holdsworth, 1994). It loads onto the icon bar: click it to open the board. Click a peg, then the hole to jump it into; there's full undo and redo. The left stick moves the pointer, A is Select, B is Adjust and X is Menu. Tested (December 2026): it starts by itself with the board in a desktop window.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -66,5 +66,6 @@
     }
   ],
   "status": "from-manual",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

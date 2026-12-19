@@ -34,7 +34,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu. Place eight queens so none can take another.",
+  "notes": "Played with the mouse; the keyboard isn't used. The left stick moves the pointer, A is Select, B is Adjust and X is Menu. Place eight queens so none can take another. Tested (December 2026): it starts by itself and shows its instructions (\"Press Space to continue\").",
   "sources": [
     {
       "what": "The game's BASIC program (!RunImage), read with a detokeniser: a program that reads only the mouse (MOUSE x,y,z)",
@@ -54,5 +54,6 @@
     }
   ],
   "status": "from-reference",
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }

@@ -238,7 +238,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from NetHack's own quick-reference help file (hh): vi-keys move, letters are commands. Typed play: the on-screen keyboard (Back) gives the rest. Source: NetHack 'hh' help file. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1200K to start up\".",
+  "notes": "Freeware. Keys from NetHack's own quick-reference help file (hh): vi-keys move, letters are commands. Typed play: the on-screen keyboard (Back) gives the rest. Source: NetHack 'hh' help file. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1200K to start up\". Tested (December 2026): it stops with \"Unknown terminal type: acorn12\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: NetHack (FR) (1992)().zip",
@@ -256,5 +256,6 @@
   "status": "from-reference",
   "year": 1992,
   "category": "game",
-  "machine": "a5000"
+  "machine": "a5000",
+  "works": "problems"
 }

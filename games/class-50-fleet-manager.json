@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "A locomotive rostering simulation (Dee-Kay Systems): allocate 15 Class 50s to Western Region workings for a week in 1984. Everything is typed (working codes such as 1C02, F/A/B for fuel and examinations), so it needs a keyboard. It needs the WindOpen module and the !GraphTask application, which aren't included: without them it stops with \"File 'System:Modules.WindOpen' not found\" (tested December 2026). Caps Lock must be on.",
+  "notes": "A locomotive rostering simulation (Dee-Kay Systems): allocate 15 Class 50s to Western Region workings for a week in 1984. Everything is typed (working codes such as 1C02, F/A/B for fuel and examinations), so it needs a keyboard. It needs the WindOpen module and the !GraphTask application, which aren't included: without them it stops with \"File 'System:Modules.WindOpen' not found\" (tested December 2026). Caps Lock must be on. Tested (December 2026): Archimedes' Box asks for the MindOpen module from !System (the RISC OS system resources), which this test machine didn't have, so it wasn't checked further.",
   "sources": [
     {
       "what": "The game's own help page (help.htm, inside its archive)",
@@ -68,5 +68,6 @@
     "system_modules": [
       "WindOpen"
     ]
-  }
+  },
+  "works": "problems"
 }
