@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 800K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 800K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen. Its Define Keys screen (second item on the title menu, picked with the mouse) asks for each action in turn and takes the key from a clickable on-screen keyboard.",
   "sources": [
     {
       "what": "MAME Archimedes software list (kaptkonf)",
@@ -80,5 +80,8 @@
   ],
   "category": "game",
   "machine": "a5000",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "arcade-adventure"
+  ]
 }
