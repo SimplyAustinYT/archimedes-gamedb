@@ -76,7 +76,7 @@
       }
     ]
   },
-  "notes": "Freeware. 3D tank game: Z/X rotate, ' forwards, / backwards, Return fires (or the mouse: move to rotate, Menu forwards, Select backwards, Adjust fires); P pauses; F1-F5 change the view and the cursor keys turn the camera. Escape (quit) is on no button. Controls from the game's own key screen. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. 3D tank game: Z/X rotate, ' forwards, / backwards, Return fires (or the mouse: move to rotate, Menu forwards, Select backwards, Adjust fires); P pauses; F1-F5 change the view and the cursor keys turn the camera. Escape (quit) is on no button. Controls from the game's own key screen. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space twice starts level 0; ' drives forward and Z/X turn the tank.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Tank Attack (FR) ()(Norma Major).zip",
@@ -87,10 +87,10 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Norma Major",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
   ]
