@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Tested: the JASPP JFD stops at an empty desktop (it has no start-up file), so it doesn't run yet. Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. RISC World (volume 6, issue 2): driven with the mouse, with keyboard control as an option, and adds a Fire button; the exact buttons aren't named. Tested (December 2026) from disc 1 (F1014101) on the A5000: it starts to the desktop and a 'Waiting' task sits on the icon bar; it doesn't reach the game yet. Its program is a desktop front end: \"Waiting\" is the label of its own icon-bar icon (its menu holds Tracks, Keys, Player 1/2, High scores and Display), so the race starts from that icon rather than by itself. Tested (December 2026): with \"boot\": {\"run\": \"!E-Type2\"} Archimedes' Box clicks that icon for you, and it goes straight into a race (two-player split screen). The steering in play isn't checked yet.",
+  "notes": "Tested: the JASPP JFD stops at an empty desktop (it has no start-up file), so it doesn't run yet. Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. RISC World (volume 6, issue 2): driven with the mouse, with keyboard control as an option, and adds a Fire button; the exact buttons aren't named. Tested (December 2026) from disc 1 (F1014101) on the A5000: it starts to the desktop and a 'Waiting' task sits on the icon bar; it doesn't reach the game yet. Its program is a desktop front end: \"Waiting\" is the label of its own icon-bar icon (its menu holds Tracks, Keys, Player 1/2, High scores and Display), so the race starts from that icon rather than by itself. Tested (December 2026): with \"boot\": {\"run\": \"!E-Type2\"} Archimedes' Box clicks that icon for you, and it goes straight into a race (two-player split screen). The steering in play isn't checked yet. Tested again (December 2026): it goes straight into a two-player race.",
   "sources": [
     {
       "what": "JASPP game pages (memory, processor and RISC OS needed)",
@@ -83,7 +83,7 @@
   "boot": {
     "run": "!E-Type2"
   },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "racing"
   ]
