@@ -90,7 +90,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse buttons: A (or LT) spins the maze anticlockwise (Select), B (or RT) clockwise (the middle button), X shows the map (Adjust), Start pauses (P). Menus are clicked with the pointer (left stick). Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Played with the mouse buttons: A (or LT) spins the maze anticlockwise (Select), B (or RT) clockwise (the middle button), X shows the map (Adjust), Start pauses (P). Menus are clicked with the pointer (left stick). Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026) with a controller: the mouse button starts it and the level plays, the ship moving round the rotating playfield as the score counts.",
   "sources": [
     {
       "what": "Revolver's own instruction pages (in its program)"
@@ -108,7 +108,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "revolver"
@@ -118,7 +118,7 @@
   "publisher": "Psycore",
   "year": 1995,
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
