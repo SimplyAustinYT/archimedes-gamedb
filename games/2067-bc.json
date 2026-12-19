@@ -111,7 +111,7 @@
       }
     ]
   },
-  "notes": "The player's own layout: the d-pad or left stick moves (Z, X, ' and /), A is Return, B Space, X Ctrl, Y Shift, Start P. The right stick moves the mouse, RT and LT are its left and right buttons, clicking the right stick is the middle button.",
+  "notes": "The player's own layout: the d-pad or left stick moves (Z, X, ' and /), A is Return, B Space, X Ctrl, Y Shift, Start P. The right stick moves the mouse, RT and LT are its left and right buttons, clicking the right stick is the middle button. You fly a pterodactyl through 14 scrolling levels, dropping stones on bees and dragonflies and solving puzzles to reach each level's exit (MobyGames).",
   "sources": [
     {
       "what": "Player's layout, made in Archimedes' Box",
@@ -124,6 +124,10 @@
     {
       "what": "The Archimedes Archive's disc images (arcarc.nl): checksums worked out from the files themselves",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "MobyGames: 2067BC",
+      "url": "https://www.mobygames.com/game/213084/2067bc/"
     }
   ],
   "status": "tested",
@@ -142,5 +146,8 @@
     }
   },
   "category": "game",
-  "works": "plays"
+  "works": "plays",
+  "genre": [
+    "arcade-adventure"
+  ]
 }
