@@ -72,7 +72,7 @@
       }
     ]
   },
-  "notes": "A side-view puzzle game by Felix Andrew, published by Alien Images. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A side-view puzzle game by Felix Andrew, published by Alien Images. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): a click starts the game in the East Wing and clicking moves the character from room to room.",
   "sources": [
     {
       "what": "Player report: point and click",
@@ -91,7 +91,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "xref": {
     "mame": [
       "aliped",
@@ -104,7 +104,7 @@
     }
   },
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]
