@@ -95,7 +95,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Keys from the demo's own Instructs file. The d-pad moves; on the title screen Start or A starts from the first screen and X from the highest screen reached, Y shows the high scores. F12 loses a life and 0 leaves the game, so neither is on the pad. Tested (December 2026): it starts by itself and reaches its menu.",
+  "notes": "Freeware. A demo. Keys from the demo's own Instructs file. The d-pad moves; on the title screen Start or A starts from the first screen and X from the highest screen reached, Y shows the high scores. F12 loses a life and 0 leaves the game, so neither is on the pad. Tested (December 2026): it starts by itself and reaches its menu. Played (December 2026): 1 starts from the beginning and Z/X walk the miner left and right.",
   "sources": [
     {
       "what": "The game's own Instructs file (inside its archive)",
@@ -110,11 +110,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1997,
   "publisher": "Soft Rock Software",
   "category": "game-demo",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
