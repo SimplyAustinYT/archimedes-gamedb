@@ -101,7 +101,7 @@
       }
     ]
   },
-  "notes": "Steer with the left stick (it springs back like a wheel), accelerate with RT, brake with LT, clutch with A or RB. Gears are on keyboard keys: Up/Down on the d-pad are a guess based on E-Type (same author); if they don't change gear, set the game's gear keys under Buttons: see and change.",
+  "notes": "Steer with the left stick (it springs back like a wheel), accelerate with RT, brake with LT, clutch with A or RB. Gears are on keyboard keys: Up/Down on the d-pad are a guess based on E-Type (same author); if they don't change gear, set the game's gear keys under Buttons: see and change. Tested (December 2026): it starts by itself and first asks you to insert the tracks disc; the tracks are already there, so press A to click OK. It then asks for your name (press Start to keep it) and reaches the main menu.",
   "sources": [
     {
       "what": "Wikipedia: steered with the mouse, the three buttons are clutch, brake and accelerator from left to right; keyboard keys change gear",
@@ -127,5 +127,6 @@
       "title": "Powerband"
     }
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }
