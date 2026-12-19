@@ -79,7 +79,7 @@
       }
     ]
   },
-  "notes": "Freeware. Andrew Jenner's remake of the 1983 PC game. On the Acorn version Escape leaves straight to the desktop without saving the game, so it isn't on the pad; F10 goes back to the title. Controls from the game's !Help and !Help(PC) files. Tested (December 2026): its C program stops with a \"Postmortem\" report; still to be looked at. Tested (December 2026): its C program stops with \"SWI not known\" (a postmortem window): it calls a RISC OS feature 3.11 hasn't got, so it most likely needs a newer RISC OS.",
+  "notes": "Freeware. Andrew Jenner's remake of the 1983 PC game. On the Acorn version Escape leaves straight to the desktop without saving the game, so it isn't on the pad; F10 goes back to the title. Controls from the game's !Help and !Help(PC) files. Tested (December 2026): its C program stops with a \"Postmortem\" report; still to be looked at. Tested (December 2026): its C program stops with \"SWI not known\" (a postmortem window): it calls a RISC OS feature 3.11 hasn't got, so it most likely needs a newer RISC OS. Tested again (December 2026) with Archimedes' Box's OSScrMode module (OS_ScreenMode on RISC OS 3.1): it gets past \"SWI &65 not known\" but shows only a yellow screen, probably as it sets up a 256-colour palette the Archimedes' video chip can't show (a Risc PC can).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Digger (FR) (1998)().zip",
