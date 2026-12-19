@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC or later: its ReadMe says it runs on RISC OS 4 and 5 only (Virtual Acorn, RPCEmu, Raspberry Pi and newer), in an 800x600 mode, with the AMPlayer and RDSP sound modules. The CD image holds the game as a zip file, which has to be unpacked on that machine. Checked (December 2026): the CD image has only that zip on it. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 4.02): its zip installs from the CD, then it stops with \"Not in a procedure\".",
+  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC or later: its ReadMe says it runs on RISC OS 4 and 5 only (Virtual Acorn, RPCEmu, Raspberry Pi and newer), in an 800x600 mode, with the AMPlayer and RDSP sound modules. The CD image holds the game as a zip file, which has to be unpacked on that machine. Checked (December 2026): the CD image has only that zip on it. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 4.02): its CD's zip goes onto the Risc PC's hard disc with the AMPlayer and RDSP modules it brings, and the race plays (instructions screen, then the track in 16 million colours).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Stunt Drivers - 1.03 (2018)(AMCOG).iso.zip",
@@ -41,7 +41,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "year": 2018,
   "publisher": "AMCOG",
   "category": "game",
@@ -51,5 +51,5 @@
   "genre": [
     "racing"
   ],
-  "works": "problems"
+  "works": "plays"
 }
