@@ -42,7 +42,7 @@
       }
     ]
   },
-  "notes": "Freeware. \"Move cursor and press RETURN to place\": the cursor keys move round the grid and Return places. Controls from the program's own key handler and prompts. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. \"Move cursor and press RETURN to place\": the cursor keys move round the grid and Return places. Controls from the program's own key handler and prompts. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the cursor keys move the placing cursor and Return places each ship.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Battleships (FR) (1987)(Michael Spalter).zip",
@@ -52,11 +52,11 @@
       "what": "Battleships (Michael Spalter) BASIC program, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1987,
   "publisher": "Michael Spalter",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "board-game"
   ]
