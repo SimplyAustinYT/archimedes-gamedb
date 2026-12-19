@@ -3,12 +3,28 @@
   "title": "BoxIt",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Pick a line between two dots",
+      "mouse": "Point at it"
+    },
+    {
+      "action": "Draw the line",
+      "mouse": "Select"
+    },
+    {
+      "action": "Start / play again",
+      "key": "Any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +46,20 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): its BASIC program uses \"*CH.\" for ChannelVoice, which RISC OS 3 takes as ChangeDynamicArea (\"Bad parameters\"); with the alias Archimedes' Box now sets up for unpacked games too, it starts and shows its title (\"Press any key to play\").",
+  "notes": "Dots and boxes against the computer (from its BASIC program): move the pointer near a gap between two dots and click Select to draw the line. Tested (December 2026): its BASIC program uses \"*CH.\" for ChannelVoice, which RISC OS 3 takes as ChangeDynamicArea (\"Bad parameters\"); with the alias Archimedes' Box now sets up for unpacked games too, it starts and shows its title (\"Press any key to play\").",
   "sources": [
+    {
+      "what": "The game's BASIC program (PROCUserturn)"
+    },
     {
       "what": "Archimedes Archive game list: BoxIt ()().zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "board-game"
+  ]
 }
