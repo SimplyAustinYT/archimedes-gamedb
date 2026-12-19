@@ -256,7 +256,7 @@
       }
     ]
   },
-  "notes": "Move with the d-pad or left stick (Z, X, P and L); A is Space (fire, in the attribute section). The map, inventory and combat screens use the mouse: the right stick moves the pointer, RT and LT are the buttons. Start pauses (F10). An A3010 joystick also works.",
+  "notes": "Move with the d-pad or left stick (Z, X, P and L); A is Space (fire, in the attribute section). The map, inventory and combat screens use the mouse: the right stick moves the pointer, RT and LT are the buttons. Start pauses (F10). An A3010 joystick also works. Tested (December 2026): on the 2MB A3010 it stops with \"Application needs at least 1408K to start up\", so it runs on the A5000, where it reaches its intro.",
   "sources": [
     {
       "what": "Archimedes instructions card text on disc 0 (The Archimedes Archive)",
@@ -282,5 +282,7 @@
       "title": "Heimdall"
     }
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a5000",
+  "works": "starts"
 }

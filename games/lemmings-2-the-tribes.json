@@ -221,7 +221,7 @@
       }
     ]
   },
-  "notes": "A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it).",
+  "notes": "A mouse game like Lemmings: the left stick moves the pointer, A clicks, B is the right button. Escape restarts the level, so it's left off the controller (use the on-screen keyboard if you want it). Tested (December 2026): on the 2MB A3010 it stops with \"Application needs at least 1427K to start up\", so it runs on the A5000, where it reaches its title menu (Map, Play, Load, Exit, Practice, Save).",
   "sources": [
     {
       "what": "Amiga review (the version the Archimedes one was converted from): mouse controls, Escape restarts the level",
@@ -258,5 +258,7 @@
       "title": "Lemmings 2: The Tribes"
     }
   },
-  "category": "game"
+  "category": "game",
+  "machine": "a5000",
+  "works": "starts"
 }
