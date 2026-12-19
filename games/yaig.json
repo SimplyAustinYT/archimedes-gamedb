@@ -53,7 +53,7 @@
       }
     ]
   },
-  "notes": "Tested: this copy stops with \"File 'System:Modules.Memalloc' not found\"; the copy on PD Games 04 carries the module inside !YAIG and is the one to play. Yet Another Invaders Game; keys from the program's own text: Z and X move, Return shoots, P (or F, Delete, Copy) pauses. Escape leaves the game, so it isn't on a button. Controller: the d-pad or left stick moves, A or RT shoots, X pauses. Tested: it stops with \"File 'System:Modules.Memalloc' not found\": it needs the MemAlloc module in !System, which Archimedes' Box doesn't supply yet.",
+  "notes": "Tested: this copy stops with \"File 'System:Modules.Memalloc' not found\"; the copy on PD Games 04 carries the module inside !YAIG and is the one to play. Yet Another Invaders Game; keys from the program's own text: Z and X move, Return shoots, P (or F, Delete, Copy) pauses. Escape leaves the game, so it isn't on a button. Controller: the d-pad or left stick moves, A or RT shoots, X pauses. Played (December 2026) with the MemAlloc that comes with Archimedes' Box (its \"RMAsize 0\" now shrinks the module area as far as it can instead of stopping with \"Unable to move memory\"): any key starts and Z/X move the ship.",
   "sources": [
     {
       "what": "MAME Archimedes software list (yaig)",
@@ -78,7 +78,7 @@
       "Memalloc"
     ]
   },
-  "works": "problems",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]
