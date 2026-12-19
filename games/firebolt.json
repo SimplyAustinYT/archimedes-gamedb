@@ -65,7 +65,7 @@
       }
     ]
   },
-  "notes": "Freeware. One player's keys: the d-pad or left stick moves (Z, X, ', /), A or RT drops a bomb (Return). The menu uses the cursor keys and Return. Two to four players get their own keys, which can all be redefined in the game. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. One player's keys: the d-pad or left stick moves (Z, X, ', /), A or RT drops a bomb (Return). The menu uses the cursor keys and Return. Two to four players get their own keys, which can all be redefined in the game. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Return on START begins, and Return drops a bomb that blasts the rocks (score 100).",
   "sources": [
     {
       "what": "Firebolt's own program (its default key table and key labels) and !Help file"
@@ -75,11 +75,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1996,
   "publisher": "TAG",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
   ]

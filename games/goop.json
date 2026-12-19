@@ -70,7 +70,7 @@
       }
     ]
   },
-  "notes": "Freeware. Collect all the stars on each level within the time limit. Q and Escape aren't on the pad. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Collect all the stars on each level within the time limit. Q and Escape aren't on the pad. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space starts, X moves right and collects a star (score 25).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Goop (FR) 1.0 (1996)(ARM'd & Dangerous).zip",
@@ -84,11 +84,11 @@
       "what": "Goop 1.01 (ARM'd & Dangerous) !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1996,
   "publisher": "ARM'd & Dangerous",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "maze"
   ]
