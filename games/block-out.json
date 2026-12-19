@@ -71,7 +71,7 @@
       }
     ]
   },
-  "notes": "3D Tetris (German instructions). Escape pauses during a game and quits from the title, so it isn't on the pad. Controls from the game's BlockDoc file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "3D Tetris (German instructions). Escape pauses during a game and quits from the title, so it isn't on the pad. Controls from the game's BlockDoc file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game starts and the cursor keys move the falling block around the pit.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Block Out (1994)(Uffenkamp Computer Systeme).adf",
@@ -85,11 +85,11 @@
       "what": "Block Out BlockDoc (German instructions) on the disc, The Archimedes Archive"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1994,
   "publisher": "Uffenkamp Computer Systeme",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
