@@ -38,7 +38,7 @@
       }
     ]
   },
-  "notes": "Freeware. A text adventure: type commands (the on-screen keyboard, Back, gives letters on the pad) and press Return; A is Return, B deletes. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A text adventure: type commands (the on-screen keyboard, Back, gives letters on the pad) and press Return; A is Return, B deletes. Tested (December 2026), freeware archive copy: it shows its story, then stops with \"Internal error: undefined instruction at &0004A068\" on the first room. Its sprite-drawing code is stored scrambled inside the Wall1 sprite and unscrambles itself with a sector read from the original floppy (ADFS_DiscOp, disc address &C6000), so a copy without that floppy gets garbage code. The floppy dump (No-Intro \"Maddingly Hall\") should have the sector; not yet checked.",
   "sources": [
     {
       "what": "Maddingly's own program (it reads typed commands), Archimedes Archive copy"
