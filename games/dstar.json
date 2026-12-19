@@ -61,7 +61,7 @@
       }
     ]
   },
-  "notes": "Freeware. Puzzle: collect the clear balls with the dark ball, using the dark box as a movable wall. Up is the \" key, which is left off the pad's d-pad. F12 and Q quit, so they aren't on the pad. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Puzzle: collect the clear balls with the dark ball, using the dark box as a movable wall. Up is the \" key, which is left off the pad's d-pad. F12 and Q quit, so they aren't on the pad. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space starts level 1 and / rolls the ball down until it hits something.",
   "sources": [
     {
       "what": "Archimedes Archive game list: DStar (FR) 1.03 ()(Archifishal Software).zip",
@@ -71,10 +71,10 @@
       "what": "DStar 1.03 (Archifishal Software) !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Archifishal Software",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]

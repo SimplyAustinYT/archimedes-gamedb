@@ -9,15 +9,15 @@
   "controls": [
     {
       "action": "Play (title)",
-      "key": "F1"
+      "key": "1"
     },
     {
       "action": "Choose the starting screen (title)",
-      "key": "F2"
+      "key": "2"
     },
     {
       "action": "Sound off / on (title)",
-      "key": "F3"
+      "key": "3"
     },
     {
       "action": "Left / right",
@@ -47,9 +47,9 @@
     "dpup": "'",
     "dpdown": "/",
     "a": "Space",
-    "start": "F1",
-    "x": "F2",
-    "y": "F3"
+    "start": "1",
+    "x": "2",
+    "y": "3"
   },
   "match": {
     "disc_apps": [],
@@ -83,7 +83,7 @@
       }
     ]
   },
-  "notes": "Freeware. Soft Rock Software's Boulder Dash-style game: collect the keys to open the safes. Escape on the title returns to RISC OS, so it isn't on the pad. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Soft Rock Software's Boulder Dash-style game: collect the keys to open the safes. Escape on the title returns to RISC OS, so it isn't on the pad. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the title menu is numbered (1 plays from the start, 2 from a chosen screen, 3 sound, 4 high scores, 0 back to RISC OS), not F1 to F3 as noted before; 1 starts and X and Z walk.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Drop Rock 2 (FR) (1992)(Soft Rock Software)(31).zip",
@@ -98,11 +98,11 @@
       "url": "http://www.softrock.co.uk/"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1992,
   "publisher": "Soft Rock Software",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
