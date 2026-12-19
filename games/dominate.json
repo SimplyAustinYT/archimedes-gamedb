@@ -14,8 +14,12 @@
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "RTFM's Dominate is a joystick interface for the Archimedes and A3000 (it takes Commodore and Atari joysticks); its disc carries the interface's software, not a game.",
   "sources": [
+    {
+      "what": "Centre for Computing History: Dominate (RTFM joystick interface)",
+      "url": "https://www.computinghistory.org.uk/det/19209/Dominate/"
+    },
     {
       "what": "LaunchBox Games Database: Dominate",
       "url": "https://gamesdb.launchbox-app.com/games/details/79793-dominate"
@@ -26,11 +30,14 @@
     }
   ],
   "status": "unverified",
+  "category": "utility",
+  "tags": [
+    "game-tool"
+  ],
   "xref": {
     "launchbox": {
       "id": 79793,
       "title": "Dominate"
     }
-  },
-  "category": "game"
+  }
 }
