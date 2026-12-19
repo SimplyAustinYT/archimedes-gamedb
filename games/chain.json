@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Freeware. Chain Reaction for 2 to 4 players (any can be the computer, set on the player control panel). All control is via the mouse. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Chain Reaction for 2 to 4 players (any can be the computer, set on the player control panel). All control is via the mouse. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Start Game on the panel begins, and a click on a square places red's first piece (the turn passes to green).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Chain (FR) 0.01 ()(Steve Bosman).zip",
@@ -63,10 +63,10 @@
       "what": "Chain (Steve Bosman) !help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Steve Bosman",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "strategy"
   ]
