@@ -43,6 +43,7 @@ def main():
             'r': run_state(g),
             'c': pad_state(g),
             'n': note[:600],
+            'g': ','.join(g.get('genre') or []),
         })
     rows.sort(key=lambda r: r['t'].lower())
     when = datetime.datetime.now(datetime.timezone.utc).strftime('%d %B %Y')
@@ -111,6 +112,7 @@ tr.g{cursor:pointer} tr.n td{background:#f6f6f0;font-size:13px;color:#222}
 <input id="q" type="search" placeholder="Search titles, publishers, years...">
 <select id="fr"><option value="">Any state</option><option value="plays">Plays</option><option value="starts">Starts, not played yet</option><option value="problems">Problems</option><option value="untested">Not tested yet</option></select>
 <select id="fc"><option value="">Any controls</option><option value="confirmed">Controls confirmed</option><option value="worked">Controls worked out</option><option value="unchecked">Controls not checked</option></select>
+<select id="fg"><option value="">Any genre</option><option value="action">Action</option><option value="adventure">Adventure</option><option value="arcade-adventure">Arcade adventure</option><option value="board-game">Board game</option><option value="breakout">Bat and ball</option><option value="beat-em-up">Beat &#39;em up</option><option value="card-game">Card game</option><option value="casino">Casino</option><option value="flight-sim">Flight sim</option><option value="maze">Maze</option><option value="pinball">Pinball</option><option value="platform">Platform</option><option value="puzzle">Puzzle</option><option value="quiz">Quiz</option><option value="racing">Racing</option><option value="rpg">Role-playing</option><option value="shoot-em-up">Shoot &#39;em up</option><option value="simulation">Simulation</option><option value="sports">Sports</option><option value="strategy">Strategy</option><option value="text-adventure">Text adventure</option><option value="word-game">Word game</option></select>
 <select id="fk"><option value="">Games and demos</option><option value="Game">Games</option><option value="Playable demo">Playable demos</option></select>
 </div>
 <table><thead><tr><th data-s="t">Title</th><th data-s="y">Year</th><th data-s="p">Publisher</th><th data-s="r">Runs</th><th data-s="c">Controls</th></tr></thead><tbody id="tb"></tbody></table>
@@ -140,12 +142,12 @@ function panel(el,title,key,list,lead){
 panel(document.getElementById('p-run'),'Does it run?','r',RUN,'plays');
 panel(document.getElementById('p-pad'),'Controller layout','c',PAD,'confirmed');
 document.getElementById('total').textContent=D.length.toLocaleString()+' games and demos';
-const q=document.getElementById('q'),fr=document.getElementById('fr'),fc=document.getElementById('fc'),fk=document.getElementById('fk'),tb=document.getElementById('tb');
+const q=document.getElementById('q'),fr=document.getElementById('fr'),fc=document.getElementById('fc'),fk=document.getElementById('fk'),fg=document.getElementById('fg'),tb=document.getElementById('tb');
 let sk='t',sd=1;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function draw(){
   const t=q.value.trim().toLowerCase();
-  let rows=D.filter(r=>(!fr.value||r.r==fr.value)&&(!fc.value||r.c==fc.value)&&(!fk.value||r.k==fk.value)&&(!t||(r.t+' '+r.p+' '+r.y).toLowerCase().includes(t)));
+  let rows=D.filter(r=>(!fr.value||r.r==fr.value)&&(!fc.value||r.c==fc.value)&&(!fk.value||r.k==fk.value)&&(!fg.value||(','+r.g+',').includes(','+fg.value+','))&&(!t||(r.t+' '+r.p+' '+r.y).toLowerCase().includes(t)));
   rows.sort((a,b)=>(String(a[sk]).localeCompare(String(b[sk]),undefined,{numeric:true}))*sd);
   tb.innerHTML=rows.map((r,i)=>`<tr class="g" data-i="${D.indexOf(r)}"><td>${esc(r.t)}${r.k!='Game'?' <small>(demo)</small>':''}</td><td>${esc(r.y)}</td><td>${esc(r.p)}</td><td><span class="tag ${r.r}">${LR[r.r]}</span></td><td><span class="tag ${r.c}">${LP[r.c]}</span></td></tr>`).join('');
   document.getElementById('shown').textContent=rows.length.toLocaleString()+' shown';
@@ -155,7 +157,7 @@ tb.addEventListener('click',e=>{const tr=e.target.closest('tr.g');if(!tr)return;
   const r=D[tr.dataset.i];tr.insertAdjacentHTML('afterend',`<tr class="n"><td colspan="5">${esc(r.n||'No notes yet.')}</td></tr>`)});
 document.querySelectorAll('th').forEach(th=>th.onclick=()=>{sd=sk==th.dataset.s?-sd:1;sk=th.dataset.s;draw()});
 document.querySelectorAll('.legend a').forEach(a=>a.onclick=()=>{(a.dataset.f=='r'?fr:fc).value=a.dataset.v;draw();tb.closest('.win').scrollIntoView({behavior:'smooth'})});
-[q,fr,fc,fk].forEach(el=>el.addEventListener('input',draw));
+[q,fr,fc,fk,fg].forEach(el=>el.addEventListener('input',draw));
 draw();
 </script>
 </body>
