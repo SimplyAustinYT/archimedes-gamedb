@@ -10,8 +10,12 @@
   <a href="https://github.com/SimplyAustinYT/archimedes-gamedb/releases/latest/download/archimedes-games.json"><b>Download the database</b></a> ·
   <a href="FORMAT.md">File format</a> ·
   <a href="#helping-out">Help out</a> ·
-  <a href="https://github.com/SimplyAustinYT/ArchimedesBox">Archimedes' Box</a>
+  <a href="https://github.com/SimplyAustinYT/ArchimedesBox">Archimedes' Box</a> ·
+  <a href="https://archimedesbox.com/games/"><b>Browse the compatibility list</b></a>
 </p>
+
+<p align="center"><sub>Updated several times a day: every reviewed change becomes a new signed release within minutes,
+and Archimedes' Box picks it up the next time it starts.</sub></p>
 
 ---
 
@@ -24,17 +28,24 @@ It's what [Archimedes' Box](https://github.com/SimplyAustinYT/ArchimedesBox)
 uses for every game, and it's **free for any emulator, front end or website
 to use** (public domain, CC0). It holds no software: only facts about it.
 
+<p align="center">
+  <a href="https://archimedesbox.com/games/"><img src="assets/compatibility-list.png" width="760" alt="The compatibility list on archimedesbox.com: a live feed of the latest changes, how many games play, start or have problems, how many controller layouts are confirmed, and a searchable table of every game"></a><br>
+  <sub>The <a href="https://archimedesbox.com/games/">compatibility list</a> on archimedesbox.com is built from this database every hour.</sub>
+</p>
+
 ## At a glance
 
+<!-- stats -->
 | | |
 |---|---|
-| **Entries** | 3,897: 825 games, 54 playable demos, 72 demos, 237 magazine cover discs, 126 educational titles, 2,392 applications and more |
-| **Known copies** | 6,608 disc images, each with CRC32 and SHA-1 |
-| **Controller layouts** | 3,630 entries |
-| **Game controls checked** | 157 played and tested, 319 from the original manuals, 76 from published sources |
-| **Tested in an emulator** | 165 play well, 291 start and reach their title, 87 have a known problem (and say what) |
-| **Machine needs** | 64 games want the A5000, 5 the 8MB A5000, 31 the A3010's joystick port, 21 a Risc PC |
-| **Updates** | Signed and published automatically with every reviewed change |
+| **Entries** | 3,999: 820 games, 54 playable demos, 72 demos, 321 magazine cover discs, 132 educational titles, 2,393 applications and more |
+| **Known copies** | 6,721 disc images, each with CRC32 and SHA-1 |
+| **Controller layouts** | 3,992 entries |
+| **Game controls checked** | 168 played and tested, 389 from the original manuals, 128 from published sources |
+| **Tested in an emulator** | 193 play well, 332 start and reach their title, 83 have a known problem (and say what), out of 874 games and playable demos |
+| **Machine needs** | 86 games want the A5000, 5 the 8MB A5000, 46 the A3010's joystick port, 42 a Risc PC |
+| **Updates** | Signed and published automatically with every reviewed change; this table updates itself |
+<!-- /stats -->
 
 ## What's in each entry
 

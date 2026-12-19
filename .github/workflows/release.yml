@@ -33,3 +33,13 @@ jobs:
             --title "Database release ${{ github.run_number }}" \
             --notes "Signed database release. Controls settings only, provided as is; use at your own risk." \
             --latest
+      - name: Keep the README's figures up to date
+        run: |
+          python3 tools/readme_stats.py
+          if ! git diff --quiet README.md; then
+            git config user.name "gamedb-bot"
+            git config user.email "gamedb-bot@users.noreply.github.com"
+            git add README.md
+            git commit -m "README: latest figures (database release ${{ github.run_number }})"
+            git push || echo "README update skipped (main moved on); the next release will catch up"
+          fi
