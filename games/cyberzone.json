@@ -29,12 +29,13 @@
           "MAME": "CyberZone (cyberzone)"
         },
         "flags": [
-          "good"
+          "good",
+          "underdump"
         ]
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Tested again (December 2026): it stays on the empty desktop. This copy is only 90K, a fraction of an 800K floppy: the disc's catalogue lists the !CyberZone application, but its files lie past the end of the image, so a complete copy is needed.",
   "sources": [
     {
       "what": "MAME Archimedes software list (cyberzone)",
@@ -62,5 +63,5 @@
   "aliases": [
     "CyberZone"
   ],
-  "works": "starts"
+  "works": "problems"
 }
