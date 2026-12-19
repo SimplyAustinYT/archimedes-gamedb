@@ -61,7 +61,7 @@
       }
     ]
   },
-  "notes": "Two missions: clear all the mines, or walk a safe way from the top left to the bottom right collecting men. Controls from the game's !Help. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Two missions: clear all the mines, or walk a safe way from the top left to the bottom right collecting men. Controls from the game's !Help. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): clicking a square in its window uncovers it (here a mine, showing the board).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -75,9 +75,9 @@
       "what": "Minesweeper (Stefan Bellon, 1994): the game's own !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
