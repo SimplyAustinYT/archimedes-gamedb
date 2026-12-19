@@ -3,12 +3,30 @@
   "title": "Impact",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move the bat",
+      "mouse": "Move left / right"
+    },
+    {
+      "action": "Launch the ball",
+      "mouse": "Any button"
+    },
+    {
+      "action": "Sound on or off (asked at the start)",
+      "key": "Y / N"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Y",
+    "y": "N"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +48,20 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts and asks \"Sound Y/N ?\".",
+  "notes": "Freeware. Controls from its program code: the bat follows the mouse from side to side, and any mouse button launches the ball. Tested (December 2026): it starts and asks \"Sound Y/N ?\".",
   "sources": [
+    {
+      "what": "The game's !RunImage code"
+    },
     {
       "what": "Archimedes Archive game list: Impact (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "breakout"
+  ]
 }

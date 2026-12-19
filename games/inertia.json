@@ -8,10 +8,41 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move",
+      "mouse": "Move the mouse (the further from the middle, the faster)"
+    },
+    {
+      "action": "Stop and re-centre",
+      "mouse": "Select"
+    },
+    {
+      "action": "Open the control panel",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Press a panel button / leave the panel",
+      "mouse": "Select / Adjust"
+    },
+    {
+      "action": "Speaker on or off",
+      "key": "F1"
+    },
+    {
+      "action": "Leave the statistics screen",
+      "key": "Q"
+    }
+  ],
   "machine": "a5000",
   "pad": {
-    "template": "mouse-steering"
+    "template": "mouse-steering",
+    "mouse_stick": "left",
+    "mouse_style": "steer",
+    "a": "Mouse Select",
+    "x": "Mouse Menu",
+    "b": "Mouse Adjust",
+    "y": "F1"
   },
   "match": {
     "disc_apps": [],
@@ -32,8 +63,11 @@
       }
     ]
   },
-  "notes": "Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Controls from its BASIC program. Flown or driven with the mouse: the left stick steers and springs back to the middle. Runs on the faster A5000 for a smoother picture. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "The game's BASIC program (PROCcontrol, PROCmousecontrol, PROCactivate)"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -43,7 +77,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "requires": {
     "riscos": "2+"
   },
