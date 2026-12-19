@@ -3,19 +3,38 @@
   "title": "Xmas Tanx",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start",
+      "key": "Space"
+    },
+    {
+      "action": "Aim",
+      "key": "Left / Right / Up / Down"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Change weapon",
+      "mouse": "any button"
+    }
+  ],
   "pad": {
     "mode": "keys",
+    "mouse_stick": "none",
     "dpleft": "Left",
     "dpright": "Right",
     "dpup": "Up",
     "dpdown": "Down",
     "a": "Space",
-    "mouse_stick": "right",
-    "righttrigger": "Mouse Select"
+    "righttrigger": "Space",
+    "start": "Space",
+    "x": "Mouse Select"
   },
   "match": {
     "disc_apps": [
@@ -37,17 +56,20 @@
       }
     ]
   },
-  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen. Player 1 uses the arrow keys (d-pad) and Space (A); the mouse is on the right stick with RT clicking. Controls from the game's own instructions.",
+  "notes": "Freeware. The d-pad aims (the cursor keys), A, RT or Start fires and starts (Space), X changes weapon (a mouse button). Tested (December 2026): it starts by itself and reaches its title or game screen. Player 1 uses the arrow keys (d-pad) and Space (A); the mouse is on the right stick with RT clicking. Controls from the game's own instructions.",
   "sources": [
+    {
+      "what": "Xmas Tanx's own title text ('Press space to start, use the arrows to aim and space to fire. Click a mouse button to change weapons')"
+    },
     {
       "what": "Archimedes Archive game list: XmasTanx (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "from-reference",
   "category": "game",
   "works": "starts",
   "genre": [
-    "action"
+    "strategy"
   ]
 }

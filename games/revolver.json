@@ -3,12 +3,41 @@
   "title": "Revolver",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Spin the maze anticlockwise",
+      "mouse": "Select"
+    },
+    {
+      "action": "Spin the maze clockwise",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Show the map",
+      "mouse": "Adjust"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Type a level password, then Return",
+      "key": "A-Z / Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "a": "Mouse Select",
+    "b": "Mouse Menu",
+    "x": "Mouse Adjust",
+    "lefttrigger": "Mouse Select",
+    "righttrigger": "Mouse Menu",
+    "start": "P"
   },
   "match": {
     "disc_apps": [],
@@ -61,8 +90,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Played with the mouse buttons: A (or LT) spins the maze anticlockwise (Select), B (or RT) clockwise (the middle button), X shows the map (Adjust), Start pauses (P). Menus are clicked with the pointer (left stick). Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Revolver's own instruction pages (in its program)"
+    },
     {
       "what": "MAME Archimedes software list (revolver)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
@@ -76,7 +108,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "revolver"

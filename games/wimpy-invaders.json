@@ -6,9 +6,42 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S / Q"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Start",
+      "key": "any key"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "righttrigger": "Return",
+    "start": "P",
+    "x": "S",
+    "y": "Q"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +63,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. The d-pad or left stick moves left and right (Z, X), A or RT fires (Return), Start pauses (P), X and Y turn the sound on and off (S, Q). Any key starts. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Wimpy Invaders' own instructions text (in its program)"
+    },
     {
       "what": "Archimedes Archive game list: Wimpy Invaders (FR) (1988)(GEM Electronics).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1988,
   "publisher": "GEM Electronics",
   "category": "game",
