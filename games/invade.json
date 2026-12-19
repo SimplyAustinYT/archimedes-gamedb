@@ -6,9 +6,26 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Start a game",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,18 +47,18 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Dream Invaders, a Space Invaders game by The Dream Squad with a scrolling message under it. Tested: Space starts, Z and X move the base, Return fires. Controller: the d-pad moves, A fires, Start begins. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invade (FR) (1991)(The Dream Squad).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "year": 1991,
   "publisher": "The Dream Squad",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]
