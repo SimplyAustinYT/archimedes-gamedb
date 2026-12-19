@@ -55,7 +55,7 @@
       }
     ]
   },
-  "notes": "Freeware. An Asteroids game, keyboard or mouse controlled. Extra life every 5,000 points. Controls from the game's !Help. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. An Asteroids game, keyboard or mouse controlled. Extra life every 5,000 points. Controls from the game's !Help. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space starts the game and the keys move the player.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Rocks (FR) ()(Mike Williams).zip",
@@ -65,10 +65,10 @@
       "what": "Rocks (Mike Williams): the game's own !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Mike Williams",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]

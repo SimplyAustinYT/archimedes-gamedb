@@ -68,7 +68,7 @@
       }
     ]
   },
-  "notes": "Freeware. Build a road from the bottom-left start to the finish with falling road pieces. Escape isn't on the pad. Controls from the game's instructions. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Build a road from the bottom-left start to the finish with falling road pieces. Escape isn't on the pad. Controls from the game's instructions. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space starts the game and the keys move the player.",
   "sources": [
     {
       "what": "Archimedes Archive game list: RoadHog (FR) (1992)(Michael Cook).zip",
@@ -78,11 +78,11 @@
       "what": "Roadhog (Michael Cook, 1992): the game's instructions file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1992,
   "publisher": "Michael Cook",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
