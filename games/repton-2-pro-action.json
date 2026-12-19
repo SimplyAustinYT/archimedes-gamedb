@@ -28,7 +28,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts with a note that it is set up for the Acorn AKF60 monitor and can change that; OK carries on.",
+  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts with a note that it is set up for the Acorn AKF60 monitor and can change that; OK carries on. Tested (December 2026): the archive's first program is !ChangeMon, a monitor-setting tool, so the game's own !NewRep2 is started instead; it stops with \"File 'LoadModeFile' not found\" (LoadModeFile came with RISC OS 3.5), so this ProAction re-release needs a Risc PC.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Repton 2 (1997) (ProAction-RCI).zip",
@@ -42,9 +42,15 @@
     "Repton 2"
   ],
   "category": "game",
-  "works": "starts",
+  "works": "problems",
   "genre": [
     "maze",
     "puzzle"
-  ]
+  ],
+  "boot": {
+    "run": "!NewRep2"
+  },
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
