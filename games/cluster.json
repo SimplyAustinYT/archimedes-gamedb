@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "Freeware. A desktop territory game against the computer. Use the mouse to indicate your move. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A desktop territory game against the computer. Use the mouse to indicate your move. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): a click on the board makes a move and the computer answers.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Cluster (FR) 2.00 (1993)(Mike Williams & D Salt).zip",
@@ -53,11 +53,11 @@
       "what": "Cluster 2.00 (Mike Williams & D Salt) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1993,
   "publisher": "Mike Williams & D Salt",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "strategy"
   ]
