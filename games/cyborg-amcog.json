@@ -43,6 +43,10 @@
     {
       "what": "The Archimedes Archive: Cyborg - 2.20 (2017)(AMCOG).iso.zip",
       "url": "https://arcarc.nl/games.html"
+    },
+    {
+      "what": "Riscository: Cyborg v2.20, an arcade action game by AMCOG Games",
+      "url": "https://www.riscository.com/2017/cyborg-implants-v2-20/"
     }
   ],
   "status": "unverified",
@@ -50,5 +54,8 @@
   "requires": {
     "cpu": "risc-pc"
   },
-  "works": "problems"
+  "works": "problems",
+  "genre": [
+    "action"
+  ]
 }

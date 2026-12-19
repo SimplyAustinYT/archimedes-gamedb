@@ -89,6 +89,10 @@
     {
       "what": "ROOL forum: !Munchy, a clone of a classic maze game (author's posts: arrow keys, F12)",
       "url": "https://riscosopen.org:8443/forum/forums/1/topics/16142"
+    },
+    {
+      "what": "RISC OS Open forum: \"!Munchy A clone of a classic maze game\"",
+      "url": "https://riscosopen.org:8443/forum/forums/1/topics/16142"
     }
   ],
   "status": "from-reference",
@@ -115,5 +119,8 @@
       "Toolbox.DCS_Quit",
       "Audio.MP3.AMPlayer"
     ]
-  }
+  },
+  "genre": [
+    "maze"
+  ]
 }
