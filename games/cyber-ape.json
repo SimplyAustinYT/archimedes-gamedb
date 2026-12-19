@@ -8,16 +8,12 @@
   },
   "controls": [
     {
-      "action": "Leave the high scores",
-      "key": "Space"
+      "action": "Left / right",
+      "key": "Z / X"
     },
     {
-      "action": "Menu: play / options / password",
+      "action": "Play / options / password (menu)",
       "key": "1 / 2 / 3"
-    },
-    {
-      "action": "Menu item 4 quits the game",
-      "key": "4"
     }
   ],
   "pad": {
@@ -27,7 +23,9 @@
     "b": "3",
     "start": "1",
     "a": "Return",
-    "leftshoulder": "Space"
+    "leftshoulder": "Space",
+    "dpleft": "Z",
+    "dpright": "X"
   },
   "match": {
     "disc_apps": [],
@@ -70,7 +68,7 @@
       }
     ]
   },
-  "notes": "Tested: its JFD start-up file works (Space leaves the high-score table, then a menu: 1 Play game, 2 Set options, 3 Enter password, 4 Quit game, which isn't on a button). The game's own keys are set under 2 Set options and still need checking. Controller: Start or X picks 1 (play), Y options, B password, LB is Space. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't. Tested again: the menu, high scores and credits cycle; press Space on the high scores first, then 1 (Start) plays.",
+  "notes": "Tested: its JFD start-up file works (Space leaves the high-score table, then a menu: 1 Play game, 2 Set options, 3 Enter password, 4 Quit game, which isn't on a button). Tested in play: Z and X walk left and right. 2 Set options only switches parallax and copper bars, not keys. In play it also reads ', /, Return, Space, P, M, Q and F1 to F4, whose jobs aren't confirmed yet. Controller: the d-pad walks (Z/X), Start or X picks 1 (play), Y options, B password, A is Return, LB is Space. Its JFD start-up file (the boot script inside the JFD) is used: tested, it starts the game where the plain disc boot didn't. Tested again: the menu, high scores and credits cycle; press Space on the high scores first, then 1 (Start) plays.",
   "sources": [
     {
       "what": "No-Intro / TOSEC Archimedes disc lists: Cyber Ape",
