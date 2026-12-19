@@ -70,7 +70,7 @@
       }
     ]
   },
-  "notes": "Freeware. Player 1: the d-pad or left stick moves (Q up, A down, Z left, X right), A or RT fires (Tab). Up to four players share the keyboard: player 2 uses O, K, N, M and P, player 3 Home, Copy and the Down and Right cursor keys with Insert, player 4 the keypad. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Player 1: the d-pad or left stick moves (Q up, A down, Z left, X right), A or RT fires (Tab). Up to four players share the keyboard: player 2 uses O, K, N, M and P, player 3 Home, Copy and the Down and Right cursor keys with Insert, player 4 the keypad. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): it goes into the maze after Space and Return, and X and Z turn and move the hero.",
   "sources": [
     {
       "what": "Gauntlet's own program (the key table in its source), Archimedes Archive copy"
@@ -80,9 +80,9 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "maze",
     "shoot-em-up"

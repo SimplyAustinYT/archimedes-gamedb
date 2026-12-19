@@ -84,7 +84,7 @@
       }
     ]
   },
-  "notes": "Freeware. Soft Rock Software's arcade puzzle. X on the title returns to RISC OS (in play it moves right). Q quits the game, so it isn't on the pad. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Soft Rock Software's arcade puzzle. X on the title returns to RISC OS (in play it moves right). Q quits the game, so it isn't on the pad. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Space twice starts level 1 and / moves Floopy down.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Floopy (FR) (1993)(Soft Rock Software)(31).zip",
@@ -99,14 +99,14 @@
       "url": "http://www.softrock.co.uk/"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1993,
   "publisher": "Soft Rock Software",
   "requires": {
     "riscos": "3"
   },
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
