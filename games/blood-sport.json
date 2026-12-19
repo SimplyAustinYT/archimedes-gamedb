@@ -6,9 +6,53 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Player 1: left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Player 1: fire (moves are fire plus a direction)",
+      "key": "Return"
+    },
+    {
+      "action": "Player 2: up / down",
+      "key": "Keypad - / Keypad +"
+    },
+    {
+      "action": "Player 2: left / right",
+      "key": "Keypad 1 / Keypad 2"
+    },
+    {
+      "action": "Player 2: fire",
+      "key": "Keypad Enter"
+    },
+    {
+      "action": "Title menu: keys screen (Define Keys)",
+      "key": "K"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Menu screens: music / sound on or off",
+      "key": "M / S"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "'",
+    "dpdown": "/",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Return",
+    "start": "Return",
+    "y": "P"
   },
   "match": {
     "disc_apps": [
@@ -30,8 +74,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested again (December 2026): it now starts on the 2MB A3010 too.",
+  "notes": "Keys from its own Current Key Settings screen (K on the title menu, then D, Define Keys): player 1 ' / Z X and Return, player 2 the keypad's - + 1 2 and Enter; they can be redefined there. The fighting moves are fire with a direction (jump, punches, kicks, sweep, throw, defence and specials). P pauses; F5 with F8 quits, so it isn't on a button. Controller: the d-pad moves, A (and Start) is fire, Y pauses; the second controller plays player 2 on the keypad keys. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested again (December 2026): it now starts on the 2MB A3010 too.",
   "sources": [
+    {
+      "what": "The game's own Current Key Settings screen"
+    },
     {
       "what": "LaunchBox Games Database: Blood Sport",
       "url": "https://gamesdb.launchbox-app.com/games/details/79756-blood-sport"
@@ -45,7 +92,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 79756,
@@ -58,5 +105,12 @@
   "works": "starts",
   "genre": [
     "beat-em-up"
-  ]
+  ],
+  "pad2": {
+    "dpup": "Keypad -",
+    "dpdown": "Keypad +",
+    "dpleft": "Keypad 1",
+    "dpright": "Keypad 2",
+    "a": "Keypad Enter"
+  }
 }
