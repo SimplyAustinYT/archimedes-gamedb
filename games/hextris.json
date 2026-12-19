@@ -38,11 +38,16 @@
   ],
   "pad": {
     "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "x": "Mouse Menu",
     "dpleft": "Z",
     "dpright": "X",
     "dpup": "'",
     "dpdown": "/",
-    "a": "Space",
+    "rightshoulder": "Space",
     "start": "P",
     "y": "H"
   },
@@ -66,7 +71,7 @@
       }
     ]
   },
-  "notes": "Freeware. Hexagonal Tetris in a desktop window, with keyboard or mouse control (Options > Control). These are the default keys; they can be changed in Options > Control > Keys. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Hexagonal Tetris in a desktop window, with keyboard or mouse control (Options > Control). These are the default keys; they can be changed in Options > Control > Keys. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): it starts with mouse control (Options > Control picks the keys instead): a click in the window starts the game and the falling piece follows the pointer. On the pad the left stick moves the pointer, A, B and X are Select, Adjust and Menu, and the d-pad and RB are the keys for keyboard control.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Hextris (FR) 0.20 (1992)(Mads Meisner-Jensen).zip",
@@ -76,11 +81,11 @@
       "what": "Hextris 0.20 (Mads Meisner-Jensen) !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1992,
   "publisher": "Mads Meisner-Jensen",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
