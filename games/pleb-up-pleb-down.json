@@ -57,7 +57,7 @@
       }
     ]
   },
-  "notes": "Freeware. A word game played by typing: type letters (the on-screen keyboard, Back, gives them on the pad), Return enters the word, the d-pad moves along it and B deletes. Any key or button starts a game. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A word game played by typing: type letters (the on-screen keyboard, Back, gives them on the pad), Return enters the word, the d-pad moves along it and B deletes. Any key or button starts a game. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): any key starts and the cursor keys move the trampoline left and right, bouncing the plebs to safety.",
   "sources": [
     {
       "what": "Pleb Up Pleb Down's own program (its word-entry key handling), Archimedes Archive copy"
@@ -67,10 +67,10 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "publisher": "GEM Electronics",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "word-game"
   ]
