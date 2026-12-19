@@ -48,7 +48,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from its !Run file, which sets the joystick to the keys ' / Z X and Return (the Joystick module's own key table gives the order up, down, left, right, fire). Expects a joystick. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Keys from its !Run file, which sets the joystick to the keys ' / Z X and Return (the Joystick module's own key table gives the order up, down, left, right, fire). Expects a joystick. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game starts and the keys move the player's ship.",
   "sources": [
     {
       "what": "The game's !Run file and Joystick module key table"
@@ -58,9 +58,9 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]

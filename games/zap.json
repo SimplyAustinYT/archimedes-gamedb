@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys can't be redefined, but an RTFM joystick interface works. Escape is on no button. Controls from the game's own !Help. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Keys can't be redefined, but an RTFM joystick interface works. Escape is on no button. Controls from the game's own !Help. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game starts and the keys move the player's ship.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Zap! (FR) ()(Jonathon Whelan).zip",
@@ -69,10 +69,10 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Jonathon Whelan",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]

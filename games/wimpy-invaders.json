@@ -63,7 +63,7 @@
       }
     ]
   },
-  "notes": "Freeware. The d-pad or left stick moves left and right (Z, X), A or RT fires (Return), Start pauses (P), X and Y turn the sound on and off (S, Q). Any key starts. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. The d-pad or left stick moves left and right (Z, X), A or RT fires (Return), Start pauses (P), X and Y turn the sound on and off (S, Q). Any key starts. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game starts and the keys move the player's ship.",
   "sources": [
     {
       "what": "Wimpy Invaders' own instructions text (in its program)"
@@ -73,11 +73,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1988,
   "publisher": "GEM Electronics",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]
