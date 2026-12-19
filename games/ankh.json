@@ -268,7 +268,7 @@
       }
     ]
   },
-  "notes": "A point-and-click adventure (from its help file): F1-F4 set how fast the conversations go. F12 quits straight away, so it isn't on a button. Controller: the left stick moves the pointer, A is Select, B is Adjust. Tested: it asks for far more memory than the Archimedes machines here have (even the 8MB A5000), so it needs a Risc PC, which this emulator doesn't cover yet.",
+  "notes": "A point-and-click adventure (from its help file): F1-F4 set how fast the conversations go. F12 quits straight away, so it isn't on a button. Controller: the left stick moves the pointer, A is Select, B is Adjust. Tested: it asks for far more memory than the Archimedes machines here have (even the 8MB A5000), so it needs a Risc PC, which this emulator doesn't cover yet. On RISC OS Select 4.39 it stops at the start-up banner: its !Run's FontLibrary command doesn't return there (without that line it starts and stops with \"font not found\"), so Archimedes' Box keeps it on RISC OS 4.02 or earlier.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -294,7 +294,8 @@
   "status": "from-manual",
   "requires": {
     "riscos": "3+",
-    "cpu": "risc-pc"
+    "cpu": "risc-pc",
+    "riscos_max": "4.02"
   },
   "xref": {
     "launchbox": {

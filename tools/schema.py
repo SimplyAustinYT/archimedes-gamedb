@@ -119,7 +119,7 @@ def entry_problems(entry, filename=None):
     if not isinstance(req, dict) or set(req) - {"riscos", "ram_kb", "cpu", "drives", "write_protected", "protection", "screen_mode", "monitor", "hard_disc", "needs_game", "system_modules", "resources", "programs", "riscos_max"}:
         p.append("requires has an unknown field")
     elif (req.get("riscos", "2") not in {"2", "2+", "3", "3+", "3.1+"} or req.get("cpu", "risc-pc") not in {"risc-pc", "strongarm"}
-          or req.get("riscos_max", "3.50") not in {"3.50", "3.60", "3.70", "3.71", "4.02"}
+          or req.get("riscos_max", "3.50") not in {"3.50", "3.60", "3.70", "3.71", "4.02", "4.39", "6.16"}
           or req.get("drives", 2) not in (1, 2) or req.get("write_protected", True) is not True or req.get("protection", "manual") not in {"manual", "code-wheel", "colour-codes"}):
         p.append("requires has a value that isn't allowed")
     sm = req.get("system_modules", []) if isinstance(req, dict) else []
