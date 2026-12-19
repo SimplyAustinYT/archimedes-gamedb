@@ -54,7 +54,7 @@
       }
     ]
   },
-  "notes": "Freeware. Needs the MemAlloc module on the disc. Two-player number-collecting game: player 1 moves only left/right and player 2 only up/down, picking the highest numbers. Escape is on no button. Controls from the game's own help. Tested (December 2026): it stops with \"File 'System:modules.MEMALLOC' not found\", so it needs MemAlloc in the RISC OS !System.",
+  "notes": "Freeware. Needs the MemAlloc module on the disc. Two-player number-collecting game: player 1 moves only left/right and player 2 only up/down, picking the highest numbers. Escape is on no button. Controls from the game's own help. Tested (December 2026): it stops with \"File 'System:modules.MEMALLOC' not found\", so it needs MemAlloc in the RISC OS !System. Tested again (December 2026) with the MemAlloc module that comes with Archimedes' Box (written for it, from the commands' documented behaviour): it starts and reaches its title menu.",
   "sources": [
     {
       "what": "Archimedes Archive game list: WhichWay (FR) ()(R R Chasmer)(Requires Memalloc).zip",
@@ -73,5 +73,5 @@
       "MemAlloc"
     ]
   },
-  "works": "problems"
+  "works": "starts"
 }

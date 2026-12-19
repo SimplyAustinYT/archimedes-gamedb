@@ -57,7 +57,7 @@
       }
     ]
   },
-  "notes": "Freeware. Needs the MemAlloc module on the disc. Mike Williams' breakout game (needs MemAlloc). Controls from the game's own Help program. Tested (December 2026): it stops with \"File 'System:modules.MemAlloc' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0).",
+  "notes": "Freeware. Needs the MemAlloc module on the disc. Mike Williams' breakout game (needs MemAlloc). Controls from the game's own Help program. Tested (December 2026): it stops with \"File 'System:modules.MemAlloc' not found\", so it needs the RISC OS System resources (!System with the newer modules). Tested again (December 2026) with the MemAlloc module that comes with Archimedes' Box (written for it, from the commands' documented behaviour): it starts on the 4MB A5000 and reaches its Start / Normal / Password / Quit menu. On the 2MB machine it stops with \"No room for module\" after making its 256K sprite area, so it is set to the A5000.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Brix2 (FR) ()(Mike Williams)(Requires MemAlloc).zip",
@@ -75,8 +75,9 @@
       "MemAlloc"
     ]
   },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "breakout"
-  ]
+  ],
+  "machine": "a5000"
 }

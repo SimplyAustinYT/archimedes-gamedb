@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Tested: this copy stops with \"File 'System:Modules.MemAlloc' not found\"; put the MemAlloc module in user/hostfs/!System/Modules (PD Games 04 has a copy inside !ArcRoids). Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet. Tested: it stops with \"File 'System:Modules.MemAlloc' not found\"; put the MemAlloc module in user/hostfs/!System/Modules (see USING, When a game asks for a module).",
+  "notes": "Tested: this copy stops with \"File 'System:Modules.MemAlloc' not found\"; put the MemAlloc module in user/hostfs/!System/Modules (PD Games 04 has a copy inside !ArcRoids). Baseline layout from the kind of game (a mouse-driven board, card or puzzle game): the left stick moves the pointer, A or RT is Select, B or LT is Adjust, X or RB is Menu, Y presses Select and Adjust together. The d-pad is the cursor keys, LB is Return and Start is Space. Not checked yet. Tested: it stops with \"File 'System:Modules.MemAlloc' not found\"; put the MemAlloc module in user/hostfs/!System/Modules (see USING, When a game asks for a module). Tested again (December 2026) with the MemAlloc module that comes with Archimedes' Box (written for it, from the commands' documented behaviour): it starts and reaches its title and high-score screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list (genre)",
@@ -71,7 +71,7 @@
       "MemAlloc"
     ]
   },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "breakout"
   ]

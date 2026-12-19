@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "A golf putting simulation (based on a Scientific American article): everything is done by clicking Select on the on-screen menus (Putt ball, Speed -/+, Aim <<</>>>), and courses can be edited. Controls from the game's instructions (!GolfInst Text). Tested (December 2026): it stops with \"File 'System:modules.MemAlloc' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0).",
+  "notes": "A golf putting simulation (based on a Scientific American article): everything is done by clicking Select on the on-screen menus (Putt ball, Speed -/+, Aim <<</>>>), and courses can be edited. Controls from the game's instructions (!GolfInst Text). Tested (December 2026): it stops with \"File 'System:modules.MemAlloc' not found\", so it needs the RISC OS System resources (!System with the newer modules). Tested again (December 2026) with the MemAlloc module that comes with Archimedes' Box (written for it, from the commands' documented behaviour): MemAlloc loads and the screen memory is set, then it stops with \"Internal error: abort on data transfer\" in the desktop (it is compiled with ABC, and the newer ABCLib module from RISC OS Open's System resources may not suit it).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
