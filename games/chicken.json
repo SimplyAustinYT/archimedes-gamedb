@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"Internal error: abort on data transfer at &0381AA10\". Looked into (December 2026): it now starts the way the Filer would and loads, then stops with \"Internal error: abort on data transfer\" inside RISC OS 3.11 just after loading its music. Its music player hands RISC OS the address &1400000, which is only memory on RISC OS 3.5 and later, so it most likely needs a Risc PC; the same happens on the A5000.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"Internal error: abort on data transfer at &0381AA10\". Looked into (December 2026): it now starts the way the Filer would and loads, then stops with \"Internal error: abort on data transfer\" inside RISC OS 3.11 just after loading its music. Its music player hands RISC OS the address &1400000, which is only memory on RISC OS 3.5 and later, so it most likely needs a Risc PC; the same happens on the A5000. On the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 3.50 and 4.02) it stops with \"Application may have gone wrong\", which Describe shows as \"Internal error: abort on data transfer\" inside the ROM, as Bounder (by the same author, with the same AW-WimpLib module) does.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Chicken (FR) 1.01 (1995)(Andrew Wood).zip",
