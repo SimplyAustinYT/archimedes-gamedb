@@ -6,9 +6,49 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Smart bomb (one per level) / start",
+      "key": "Space"
+    },
+    {
+      "action": "Pick a weapon",
+      "key": "F1 - F4"
+    },
+    {
+      "action": "Pause / continue",
+      "key": "F9 / F10"
+    },
+    {
+      "action": "Change the direction keys / enter a passcode",
+      "key": "K / P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "Space",
+    "start": "Space",
+    "leftshoulder": "F9",
+    "rightshoulder": "F10",
+    "x": "F1",
+    "y": "F4"
   },
   "match": {
     "disc_apps": [],
@@ -28,17 +68,23 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 816K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Keys from its own Key Configuration screen (press K on the title) and its scrolling instructions. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 816K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "The game's Key Configuration screen and title-screen instructions"
+    },
     {
       "what": "Archimedes Archive game list: Hedz (FR) (1995)(Bananas Productions).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1995,
   "publisher": "Bananas Productions",
   "category": "game",
   "machine": "a5000",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "shoot-em-up"
+  ]
 }
