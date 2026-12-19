@@ -293,7 +293,8 @@
   ],
   "status": "from-manual",
   "requires": {
-    "riscos": "3+"
+    "riscos": "3+",
+    "cpu": "risc-pc"
   },
   "xref": {
     "launchbox": {
