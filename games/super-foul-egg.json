@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "Freeware. Puyo-style egg game for one or two players (or computer). Each player's keys (or joystick J0/J1) are shown and changed on the menu screen. Ctrl+Escape (quit) is on no button. Controls from the game's own !Help. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Puyo-style egg game for one or two players (or computer). Each player's keys (or joystick J0/J1) are shown and changed on the menu screen. Ctrl+Escape (quit) is on no button. Controls from the game's own !Help. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026) with the pad: the pointer onto Play! and A starts a game against the computer; X moves the falling pair right and ' rotates it. The game is one folder down in its archive (SuperFoulEgg.!SuperFE), a folder name longer than ten letters, which Archimedes' Box didn't look in before December 2026.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Super Foul Egg (FR) (1996) (Visions of the ImpossibleI).zip",
@@ -56,11 +56,11 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1996,
   "publisher": "Visions of the Impossible",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
