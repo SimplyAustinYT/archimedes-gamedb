@@ -4,11 +4,20 @@
   "year": 1989,
   "publisher": "Minerva Software",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play: click the buttons and pieces in its window",
+      "mouse": "Select"
+    },
+    {
+      "action": "Game menu",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -33,8 +42,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": it works together with Banker by the same author. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": Minerva's Banker (also on this list) must be running first. Tested (December 2026): it stops with \"This program requires the Banker application for financial transfers\" unless Minerva's Banker is on the same hard disc: it starts it itself through <Banker$Dir>. With requires.programs Archimedes' Box puts it beside the game from your library, and its fruit machine window opens, with Banker on the icon bar.",
+  "notes": "A desktop fruit machine worked with the mouse: the left stick moves the pointer, A clicks, X opens the menu. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": it works together with Banker by the same author. Tested (December 2026): it says \"This program requires the Banker application for financial transfers\": Minerva's Banker (also on this list) must be running first. Tested (December 2026): it stops with \"This program requires the Banker application for financial transfers\" unless Minerva's Banker is on the same hard disc: it starts it itself through <Banker$Dir>. With requires.programs Archimedes' Box puts it beside the game from your library, and its fruit machine window opens, with Banker on the icon bar.",
   "sources": [
+    {
+      "what": "The game's own program (Wimp icon and pointer code), Archimedes Archive copy"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -44,7 +56,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "starts",
   "requires": {

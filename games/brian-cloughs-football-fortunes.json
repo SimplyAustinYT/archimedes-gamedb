@@ -5,12 +5,34 @@
   "publisher": "CDS",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose a menu option",
+      "key": "0-9"
+    },
+    {
+      "action": "Answer yes or no",
+      "key": "Y / N"
+    },
+    {
+      "action": "Carry on",
+      "key": "Space"
+    },
+    {
+      "action": "Confirm",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Space",
+    "b": "Return",
+    "x": "Y",
+    "y": "N",
     "start": "Return"
   },
   "match": {
@@ -32,8 +54,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Played from the keyboard: number keys pick menu options (the on-screen keyboard, Back, has them), Y and N answer questions, Space carries on, Return confirms. On the pad A is Space, B Return, X Y and Y N. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Brian Clough's Football Fortunes' own program (its key handling), Archimedes Archive copy"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -43,7 +68,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "launchbox": {
       "id": 79764,

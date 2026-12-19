@@ -3,12 +3,28 @@
   "title": "HighLow (desktop betting game)",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Guess higher",
+      "key": "H"
+    },
+    {
+      "action": "Guess lower",
+      "key": "L"
+    },
+    {
+      "action": "Click Higher or Lower in its window",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "x": "H",
+    "y": "L",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +46,17 @@
       }
     ]
   },
-  "notes": "The Archimedes Archive describes it as a desktop betting card game; its author isn't listed. Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A desktop card game: guess whether the next card is higher (H, or its Higher button) or lower (L, or Lower). The left stick moves the pointer and A clicks; X is H and Y is L. The Archimedes Archive describes it as a desktop betting card game; its author isn't listed. Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "High/Low's own program (its key and button handling), Archimedes Archive copy"
+    },
     {
       "what": "Archimedes Archive game list: HighLow (FR) ()().zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "aliases": [
     "HighLow"
   ],

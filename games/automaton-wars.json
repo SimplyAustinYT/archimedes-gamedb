@@ -2,13 +2,22 @@
   "id": "automaton-wars",
   "title": "Automaton Wars",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Place a piece on a square",
+      "mouse": "Select"
+    },
+    {
+      "action": "Game menu (players, start, save)",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +39,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A desktop game for up to four players (each can be the computer): click a square to add a piece; a square that reaches its critical mass explodes onto its neighbours. The left stick moves the pointer, A clicks, X opens the menu. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Automaton Wars' own program (its built-in rules text and Wimp code), Archimedes Archive copy"
+    },
     {
       "what": "Archimedes Archive game list: Automaton Wars (FR) (1989)(Peter Hartley).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1989,
   "publisher": "Peter Hartley",
   "category": "game",

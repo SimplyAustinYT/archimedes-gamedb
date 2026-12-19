@@ -6,9 +6,46 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Drop a bomb",
+      "key": "Return"
+    },
+    {
+      "action": "Menu: move",
+      "key": "Up / Down"
+    },
+    {
+      "action": "Menu: choose",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +65,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. One player's keys: the d-pad or left stick moves (Z, X, ', /), A or RT drops a bomb (Return). The menu uses the cursor keys and Return. Two to four players get their own keys, which can all be redefined in the game. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Firebolt's own program (its default key table and key labels) and !Help file"
+    },
     {
       "what": "Archimedes Archive game list: Firebolt (FR) 1.01 (1996)(TAG).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1996,
   "publisher": "TAG",
   "category": "game",

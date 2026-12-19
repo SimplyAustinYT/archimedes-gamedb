@@ -5,13 +5,25 @@
   "publisher": "Richard Burnell",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drop a counter into column 1-7",
+      "key": "1-7"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "1",
+    "x": "2",
+    "y": "3",
+    "a": "4",
+    "b": "5",
+    "lefttrigger": "6",
+    "righttrigger": "7"
   },
   "match": {
     "disc_apps": [],
@@ -31,8 +43,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Played from the keyboard: press 1 to 7 to drop a counter into that column. On the pad: d-pad left is 1, X 2, Y 3, A 4, B 5, LT 6 and RT 7 (the on-screen keyboard, Back, has them too). Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Connect 4's own program (it reads the keys 1-7), Archimedes Archive copy"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -42,7 +57,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "starts"
 }

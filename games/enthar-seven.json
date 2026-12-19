@@ -6,9 +6,22 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command, then enter it",
+      "key": "Return"
+    },
+    {
+      "action": "Start from the title",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Return",
+    "b": "Backspace",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -34,8 +47,11 @@
       }
     ]
   },
-  "notes": "A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. Tested (December 2026): it starts by itself and reaches its title or game screen. Uses the standard layout until its own keys are checked.",
+  "notes": "A text adventure: type commands (the on-screen keyboard, Back, gives letters on the pad) and press Return; A is Return, B deletes, Start is Space. A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Enthar Seven's own program (its title and command input), Archimedes Archive copy"
+    },
     {
       "what": "MAME Archimedes software list (enthar7)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
@@ -49,7 +65,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "enthar7"

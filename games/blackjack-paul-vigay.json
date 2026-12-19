@@ -4,11 +4,20 @@
   "year": 1991,
   "publisher": "Paul Vigay",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Bet, twist, stick and insure: click the buttons in its window",
+      "mouse": "Select"
+    },
+    {
+      "action": "Program menu",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -44,8 +53,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested again (December 2026) (with RISC OS Open's !System in the Archimedes folder): it now starts and deals; its window asks for your bet.",
+  "notes": "A desktop blackjack worked with the mouse: the left stick moves the pointer, A clicks, X opens the menu. Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules) in the Archimedes folder. Tested again (December 2026) (with RISC OS Open's !System in the Archimedes folder): it now starts and deals; its window asks for your bet.",
   "sources": [
+    {
+      "what": "Blackjack's own !Help file (Archimedes Archive copy)"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -59,7 +71,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "requires": {
     "system_modules": [

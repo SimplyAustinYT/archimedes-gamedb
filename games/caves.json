@@ -6,7 +6,32 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up / jump",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Fire / jump",
+      "key": "Return"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
   "pad": {
     "mode": "keys",
     "dpleft": "Z",
@@ -36,8 +61,11 @@
       }
     ]
   },
-  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad or left stick moves (Z, X, ' up or jump, / down), A fires or jumps (Return), Y pauses (P). The help writes the up key as \", the key beside ; on an Archimedes. Controls from the game's own !Help.",
+  "notes": "Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad or left stick moves (Z, X, ' up or jump, / down), A fires or jumps (Return), Y pauses (P). The help writes the up key as \", the key beside ; on an Archimedes. Controls from the game's own !Help.",
   "sources": [
+    {
+      "what": "Caves' own !Help file"
+    },
     {
       "what": "Archimedes Archive game list: Caves (FR) (1999)(Matthew Wilson).zip",
       "url": "https://arcarc.nl/games.html"

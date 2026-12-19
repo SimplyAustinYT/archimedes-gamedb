@@ -3,12 +3,32 @@
   "title": "Askekva Alyedin",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command, then enter it",
+      "key": "Return"
+    },
+    {
+      "action": "Back to the desktop from the full-screen mode",
+      "key": "Escape"
+    },
+    {
+      "action": "Save or load a position, spool the text",
+      "mouse": "Menu on its window"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "a": "Return",
+    "b": "Backspace",
+    "x": "Mouse Menu",
+    "righttrigger": "Mouse Select",
+    "rightshoulder": "Mouse Menu"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +50,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A text adventure: type commands (the on-screen keyboard, Back, gives letters on the pad) and press Return; A is Return, B deletes. Its window menu saves and loads positions. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Ashekva Alyedin's own !Help file (Archimedes Archive copy)"
+    },
     {
       "what": "Archimedes Archive game list: Ashekva Alyedin (FR) 1.00 (1994)(AMF the Doomwatcher).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1994,
   "publisher": "AMF the Doomwatcher",
   "aliases": [

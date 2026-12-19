@@ -6,9 +6,59 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": ";"
+    },
+    {
+      "action": "Down",
+      "key": "."
+    },
+    {
+      "action": "Fire",
+      "key": "'"
+    },
+    {
+      "action": "Special / swap",
+      "key": "Space"
+    },
+    {
+      "action": "Menus: move",
+      "key": "Up / Down"
+    },
+    {
+      "action": "Menus: choose",
+      "key": "Return"
+    },
+    {
+      "action": "Player 2: left / right / up / down",
+      "key": "1 / 2 / 6 / 3"
+    },
+    {
+      "action": "Player 2: fire / special",
+      "key": "= / -"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": ";",
+    "dpdown": ".",
+    "a": "'",
+    "righttrigger": "'",
+    "b": "Space",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -32,14 +82,17 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 1464K to start up\". Tested (December 2026): it starts and reaches its intro story on the A5000.",
+  "notes": "Freeware. Player 1: the d-pad or left stick moves (Z, X, : up, . down), A or RT fires ('), B is the special / swap (Space), Start picks in the menus (Return; the menus also use the cursor keys). Player 2 uses 1, 2, 6, 3, + (fire) and - (special). Escape quits the game, so it is left off the pad. Any key or fire skips the intro. A demo. Needs the 4MB A5000: on 2MB it stops with \"Application needs at least 1464K to start up\". Tested (December 2026): it starts and reaches its intro story on the A5000.",
   "sources": [
+    {
+      "what": "The Chaos Engine demo's own !Help file"
+    },
     {
       "what": "Archimedes Archive game list: Chaos Engine, The - Demo (FR) ()(RCI).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "publisher": "RCI",
   "category": "game-demo",
   "machine": "a5000",

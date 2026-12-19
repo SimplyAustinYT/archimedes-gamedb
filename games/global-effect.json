@@ -4,11 +4,24 @@
   "year": 1995,
   "publisher": "Gamesware",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose, place and build",
+      "mouse": "Select"
+    },
+    {
+      "action": "Program menu (Save, Setup, Options, Quit)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Second button",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -32,8 +45,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A desktop strategy game worked with the mouse: the left stick moves the pointer, A clicks, X opens the menu. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Global Effect's own Messages file (its menus), Archimedes Archive copy"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -43,7 +59,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "requires": {
     "riscos": "2+",
     "protection": "manual"
