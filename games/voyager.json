@@ -61,7 +61,7 @@
       }
     ]
   },
-  "notes": "Freeware. Tested (December 2026): it stops with \"Unknown OS_ReadSysInfo call\" (a call added in RISC OS 3.5), so it needs a Risc PC. The left stick moves the mouse, which steers the probe; A and B (Select and Adjust, or the d-pad's Z and X) turn the whole of space anticlockwise and clockwise; X toggles fast and slow (Space). Controls from the game's own instructions.",
+  "notes": "Freeware. Tested (December 2026): it stops with \"Unknown OS_ReadSysInfo call\" (a call added in RISC OS 3.5), so it needs a Risc PC. The left stick moves the mouse, which steers the probe; A and B (Select and Adjust, or the d-pad's Z and X) turn the whole of space anticlockwise and clockwise; X toggles fast and slow (Space). Controls from the game's own instructions. Tested (December 2026) with \"Try anyway\": it stops with \"Unknown OS_ReadSysInfo call\", a call newer than RISC OS 3.11.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Voyager (FR) ()(R A Swetman).zip",

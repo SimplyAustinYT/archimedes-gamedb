@@ -126,7 +126,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
+  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet. Tested (December 2026) with \"Try anyway\": even on the 8MB A5000 it stops with \"Application needs at least 4000K to start up\".",
   "sources": [
     {
       "what": "LaunchBox Games Database: Destiny",
