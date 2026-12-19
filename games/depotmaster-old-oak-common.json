@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "A depot management simulation (Ashley Greenup and Ewen Pring): run Old Oak Common for a 1980s weekday by typing locomotive numbers and location codes, so it needs a keyboard. Return moves time on five minutes. It needs the WindOpen module and the !GraphTask application, which aren't included: without them it stops with \"File 'System:Modules.WindOpen' not found\" (tested December 2026). Caps Lock must be on. Tested (December 2026): Archimedes' Box asks for the MindOpen module from !System (the RISC OS system resources), which this test machine didn't have, so it wasn't checked further.",
+  "notes": "A depot management simulation (Ashley Greenup and Ewen Pring): run Old Oak Common for a 1980s weekday by typing locomotive numbers and location codes, so it needs a keyboard. Return moves time on five minutes. It needs the WindOpen module and the !GraphTask application, which aren't included: without them it stops with \"File 'System:Modules.WindOpen' not found\" (tested December 2026). Caps Lock must be on. Tested (December 2026): Archimedes' Box asks for the MindOpen module from !System (the RISC OS system resources), which this test machine didn't have, so it wasn't checked further. Its !Run opens the program in a desktop graphics window through WindOpen, a module of the time; Archimedes' Box starts the program itself (!Run2) full screen instead, as it ran on the BBC Micro, so WindOpen isn't needed. Tested (December 2026): it starts and reaches its first screen after a key.",
   "sources": [
     {
       "what": "The game's own help page (help.htm, inside its archive)",
@@ -64,13 +64,11 @@
   ],
   "status": "from-manual",
   "category": "game",
-  "requires": {
-    "system_modules": [
-      "WindOpen"
-    ]
-  },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "simulation"
-  ]
+  ],
+  "boot": {
+    "run": "!oldoak.!Run2"
+  }
 }

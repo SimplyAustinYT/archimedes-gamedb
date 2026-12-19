@@ -46,7 +46,7 @@
       }
     ]
   },
-  "notes": "A rail traffic control simulation of Paddington on a 1980s Saturday: press Space, then type the codes of the route to set. Caps Lock must be on. Needs WindOpen and GraphTask. Controls from the game's help (help.htm, written from the printed manual). Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A rail traffic control simulation of Paddington on a 1980s Saturday: press Space, then type the codes of the route to set. Caps Lock must be on. Needs WindOpen and GraphTask. Controls from the game's help (help.htm, written from the printed manual). Tested (December 2026): it starts by itself and reaches its title or game screen. Its !Run opens the program in a desktop graphics window through WindOpen, a module of the time; Archimedes' Box starts the program itself (!Run2) full screen instead, as it ran on the BBC Micro, so WindOpen isn't needed. Tested (December 2026): it starts and reaches its first screen after a key.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -63,12 +63,10 @@
   "status": "from-manual",
   "category": "game",
   "works": "starts",
-  "requires": {
-    "system_modules": [
-      "WindOpen"
-    ]
-  },
   "genre": [
     "simulation"
-  ]
+  ],
+  "boot": {
+    "run": "!Paddington.!Run2"
+  }
 }

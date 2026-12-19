@@ -46,7 +46,7 @@
       }
     ]
   },
-  "notes": "A rail traffic control simulation of Penzance: press Space, enter the locomotive or HST number, then the two-letter code of where it should go. Needs WindOpen and GraphTask. Controls from the game's help file. Tested (December 2026): it stops with \"File 'System:modules.WindOpen' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0).",
+  "notes": "A rail traffic control simulation of Penzance: press Space, enter the locomotive or HST number, then the two-letter code of where it should go. Needs WindOpen and GraphTask. Controls from the game's help file.0). Its !Run opens the program in a desktop graphics window through WindOpen, a module of the time; Archimedes' Box starts the program itself (!Run2) full screen instead, as it ran on the BBC Micro, so WindOpen isn't needed. Tested (December 2026): it starts and reaches its first screen after a key.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -62,13 +62,11 @@
   ],
   "status": "from-manual",
   "category": "game",
-  "requires": {
-    "system_modules": [
-      "WindOpen"
-    ]
-  },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "simulation"
-  ]
+  ],
+  "boot": {
+    "run": "!penzance.!Run2"
+  }
 }

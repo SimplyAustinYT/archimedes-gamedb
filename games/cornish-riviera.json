@@ -57,7 +57,7 @@
       }
     ]
   },
-  "notes": "A train-driving simulation (Dee-Kay Systems, 1984): drive the Cornish Riviera from Paddington to Exeter. Keys from the game's help page. The d-pad's up and down raise and lower the power, right and left put the brakes on and off; A cancels the AWS warning, X holds and Y resumes. It needs the WindOpen module and the !GraphTask application, which aren't included: without them it stops with \"File 'System:Modules.WindOpen' not found\" (tested December 2026). Caps Lock must be on. Tested (December 2026): Archimedes' Box asks for the MindOpen module from !System (the RISC OS system resources), which this test machine didn't have, so it wasn't checked further.",
+  "notes": "A train-driving simulation (Dee-Kay Systems, 1984): drive the Cornish Riviera from Paddington to Exeter. Keys from the game's help page. The d-pad's up and down raise and lower the power, right and left put the brakes on and off; A cancels the AWS warning, X holds and Y resumes. It needs the WindOpen module and the !GraphTask application, which aren't included: without them it stops with \"File 'System:Modules.WindOpen' not found\" (tested December 2026). Caps Lock must be on. Tested (December 2026): Archimedes' Box asks for the MindOpen module from !System (the RISC OS system resources), which this test machine didn't have, so it wasn't checked further. Its !Run opens the program in a desktop graphics window through WindOpen, a module of the time; Archimedes' Box starts the program itself (!Run2) full screen instead, as it ran on the BBC Micro, so WindOpen isn't needed. Tested (December 2026): it starts and reaches its first screen after a key.",
   "sources": [
     {
       "what": "The game's own help page (help.htm, inside its archive)",
@@ -74,13 +74,11 @@
   ],
   "status": "from-manual",
   "category": "game",
-  "requires": {
-    "system_modules": [
-      "WindOpen"
-    ]
-  },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "simulation"
-  ]
+  ],
+  "boot": {
+    "run": "!riviera.!Run2"
+  }
 }

@@ -56,7 +56,7 @@
       }
     ]
   },
-  "notes": "Train-driving simulation (Class 50, Paddington to Oxford). Pad: d-pad up/down power, right/left brakes, A cancels the AWS, X holds and Y resumes. Controls from the game's own help page. Tested (December 2026): it prints \"STILL LOADING - LEAVE TAPE RUNNING\", then stops with \"Handle is either illegal or has been closed\".",
+  "notes": "Train-driving simulation (Class 50, Paddington to Oxford). Pad: d-pad up/down power, right/left brakes, A cancels the AWS, X holds and Y resumes. Controls from the game's own help page. Tested (December 2026): it prints \"STILL LOADING - LEAVE TAPE RUNNING\", then stops with \"Handle is either illegal or has been closed\". Its !Run opens the program in a desktop graphics window through WindOpen, a module of the time; Archimedes' Box starts the program itself (!Run2) full screen instead, as it ran on the BBC Micro, so WindOpen isn't needed. Tested (December 2026): it starts and reaches its first screen after a key.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -73,13 +73,11 @@
   ],
   "status": "from-manual",
   "category": "game",
-  "works": "problems",
-  "requires": {
-    "system_modules": [
-      "WindOpen"
-    ]
-  },
+  "works": "starts",
   "genre": [
     "simulation"
-  ]
+  ],
+  "boot": {
+    "run": "!ThamesLocl.!Run2"
+  }
 }
