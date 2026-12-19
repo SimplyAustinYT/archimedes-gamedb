@@ -3,12 +3,27 @@
   "title": "DotGame",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play a move",
+      "mouse": "Select"
+    },
+    {
+      "action": "Hint",
+      "key": "H"
+    },
+    {
+      "action": "Leave the game",
+      "key": "Q"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Return",
+    "x": "H"
   },
   "match": {
     "disc_apps": [],
@@ -28,15 +43,21 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. An Othello game played with the mouse: the left stick moves the pointer and A plays; X asks for a hint (H). Q leaves, so it is left off the pad. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "DotGame's own program (its mouse and key handling) and the Archimedes Archive's description"
+    },
     {
       "what": "Archimedes Archive game list: DotGame (FR) ()(David Spence).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "David Spence",
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "board-game"
+  ]
 }

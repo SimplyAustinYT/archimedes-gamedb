@@ -6,9 +6,17 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command, then enter it",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Return",
+    "b": "Backspace"
   },
   "match": {
     "disc_apps": [],
@@ -91,8 +99,11 @@
       }
     ]
   },
-  "notes": "Tested: this copy stops at an empty desktop, so how it starts still needs checking. A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. MAME notes: Requires a second floppy drive and RiscOS 2.xx",
+  "notes": "Three text adventures (Fish!, Corruption, The Guild of Thieves): type commands (the on-screen keyboard, Back, gives letters on the pad) and press Return; A is Return, B deletes. Tested: this copy stops at an empty desktop, so how it starts still needs checking. A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. MAME notes: Requires a second floppy drive and RiscOS 2.xx",
   "sources": [
+    {
+      "what": "The Magnetic Scrolls games' own command input (as for Fish!, Corruption and The Guild of Thieves)"
+    },
     {
       "what": "MAME Archimedes software list (magscrolls)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
@@ -102,7 +113,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "magscrolls"

@@ -2,13 +2,27 @@
   "id": "global-effect-demo",
   "title": "Global Effect Demo",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose, place and build",
+      "mouse": "Select"
+    },
+    {
+      "action": "Program menu",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Second button",
+      "mouse": "Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -30,14 +44,17 @@
       }
     ]
   },
-  "notes": "Freeware. A demo. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts with a mouse-driven menu of three icons. Its ReadMe says the sound starts switched off: turn it on from the GLOBAL icon bar icon's options.",
+  "notes": "Freeware. A desktop strategy game worked with the mouse, like the full Global Effect: the left stick moves the pointer, A clicks, X opens the menu. A demo. Tested (December 2026): it starts with a mouse-driven menu of three icons. Its ReadMe says the sound starts switched off: turn it on from the GLOBAL icon bar icon's options.",
   "sources": [
+    {
+      "what": "Global Effect's own Messages file (its menus)"
+    },
     {
       "what": "Archimedes Archive game list: Global Effect Demo 1.00 (1995)(Eclipse).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1995,
   "publisher": "Eclipse",
   "category": "game-demo",
