@@ -9,7 +9,19 @@
   "controls": [
     {
       "action": "Start, pause or continue",
-      "mouse": "Click the pause icon"
+      "mouse": "Click the pause icon beside the window"
+    },
+    {
+      "action": "Move left / right",
+      "key": "Cursor left / right"
+    },
+    {
+      "action": "Rotate the colours",
+      "key": "Cursor up / down"
+    },
+    {
+      "action": "Drop",
+      "key": "Space"
     },
     {
       "action": "Enter a high-score name",
@@ -17,7 +29,15 @@
     }
   ],
   "pad": {
-    "template": "point-and-click"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "b": "Mouse Select",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -50,7 +70,7 @@
       }
     ]
   },
-  "notes": "Freeware. Colour Tetris in a desktop window: move three falling blocks left or right, rotate or drop them (the help doesn't name the keys). Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Colour Tetris in a desktop window: move three falling blocks left or right, rotate or drop them. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Keys found by playing it (December 2026), as the help doesn't name them: the cursor keys move left and right, up and down rotate the colours, and Space drops the column. On the pad the left stick moves the pointer and B clicks (for the pause icon), the d-pad is the cursor keys and A is Space.",
   "sources": [
     {
       "what": "Archimedes Archive game list: CTetris 0.11 (1992)(Petrov Softwarex).zip",
@@ -64,11 +84,11 @@
       "what": "Colour Tetris 0.11 (Petrov Software) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "year": 1992,
   "publisher": "Petrov Software",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
