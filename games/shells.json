@@ -2,13 +2,30 @@
   "id": "shells",
   "title": "Shells",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Aim the shell",
+      "mouse": "Move the mouse"
+    },
+    {
+      "action": "Fire",
+      "mouse": "Adjust (right button)"
+    },
+    {
+      "action": "Pick options and Play game",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "a": "Mouse Select",
+    "b": "Mouse Adjust",
+    "righttrigger": "Mouse Adjust"
   },
   "match": {
     "disc_apps": [
@@ -30,15 +47,21 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Controls from its own title screen: move the mouse to aim the red line and press the right mouse button to fire. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "The game's title screen"
+    },
     {
       "what": "Archimedes Archive game list: Shells (FR) ()(Robery Templeman).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "Robery Templeman",
   "category": "game",
-  "works": "starts"
+  "works": "starts",
+  "genre": [
+    "strategy"
+  ]
 }
