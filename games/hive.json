@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "Freeware. An unfinished Space Invaders variant (Popcorn library demo). Controls from the game's !Help file. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory to load group\". Tested (December 2026): on the A5000 it starts and shows its title (\"Press space to play\"). Its zip names one folder as both \"alphabet\" and \"alphAbet\"; Archimedes' Box now unpacks them into one folder on Linux too (Windows always did).",
+  "notes": "Freeware. An unfinished Space Invaders variant (Popcorn library demo). Controls from the game's !Help file. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory to load group\". Tested (December 2026): on the A5000 it starts and shows its title (\"Press space to play\"). Its zip names one folder as both \"alphabet\" and \"alphAbet\"; Archimedes' Box now unpacks them into one folder on Linux too (Windows always did). Played (December 2026): Space starts and Z moves the ship left.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Hive (FR) 0.01 ()(Matthew Bloch).zip",
@@ -57,10 +57,10 @@
       "what": "Hive 0.01 (Matthew Bloch) !Help file"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Matthew Bloch",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "machine": "a5000",
   "genre": [
     "shoot-em-up"

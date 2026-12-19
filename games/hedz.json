@@ -68,7 +68,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from its own Key Configuration screen (press K on the title) and its scrolling instructions. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 816K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Keys from its own Key Configuration screen (press K on the title) and its scrolling instructions. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 816K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game starts after Space and Return, and the keys move the player's hand along the bottom of the screen.",
   "sources": [
     {
       "what": "The game's Key Configuration screen and title-screen instructions"
@@ -78,12 +78,12 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1995,
   "publisher": "Bananas Productions",
   "category": "game",
   "machine": "a5000",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]
