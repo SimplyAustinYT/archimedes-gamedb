@@ -6,9 +6,23 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "start": "Space",
+    "a": "Return",
+    "b": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +44,14 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1104K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Tested in play: Z and X move the ship left and right, Space starts. It also reads Return, Q, P and S, whose jobs aren't confirmed yet (A is Return on the pad). Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1104K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invaders (FR) (1992)(Tim Peugniez).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "year": 1992,
   "publisher": "Tim Peugniez",
   "category": "game",
