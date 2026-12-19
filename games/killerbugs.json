@@ -6,9 +6,26 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Fire",
+      "key": "Right Shift"
+    },
+    {
+      "action": "Start a game (title screen)",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Right Shift",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +46,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
+  "notes": "Tested: it runs on the Archimedes (it doesn't need a Risc PC). Space on the title or high-score screen starts a game; Z and X move the ship, Right Shift fires. Controller: the d-pad moves, A fires, Start begins.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Killerbugs",
@@ -44,7 +61,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80035,
@@ -53,9 +70,9 @@
   },
   "publisher": "CIS",
   "year": 1993,
-  "requires": {
-    "cpu": "risc-pc"
-  },
   "category": "game",
-  "works": "problems"
+  "works": "plays",
+  "genre": [
+    "shoot-em-up"
+  ]
 }
