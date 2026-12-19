@@ -28,7 +28,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it says \"Sorry, you need to supply the Labyrinth file. Please refer to the documentation\": the game data isn't in this archive. Tested (December 2026): it says \"Sorry, you need to supply the Labyrinth file. Please refer to the documentation.\" (a data file the archive copy hasn't got).",
+  "notes": "Freeware. John Kortink's RISC OS player for Acornsoft's 1984 BBC Micro game Labyrinth (by Michael Mathison): a 6502 emulator around the original game code, which isn't included for copyright reasons. The Extract programs in !Labyrinth.Extract get it from a copy of the BBC game. Tested (December 2026): without it, it says \"Sorry, you need to supply the Labyrinth file. Please refer to the documentation\". The game keys are shown on its opening screen; F12 leaves to the desktop and Print Scrn saves the game (from its Docs.Guide).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Labyrinth (FR) 1.20 (2007)(John Kortink).zip",
@@ -39,5 +39,8 @@
   "year": 2007,
   "publisher": "John Kortink",
   "category": "game",
-  "works": "problems"
+  "works": "problems",
+  "genre": [
+    "maze"
+  ]
 }
