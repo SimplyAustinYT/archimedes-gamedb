@@ -6,9 +6,32 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Number of human players, computer skill (1 Average, 2 Good, 3 Perfect)",
+      "key": "1 / 2 / 3"
+    },
+    {
+      "action": "Type player names and the timer, then confirm",
+      "key": "Keyboard / Return"
+    },
+    {
+      "action": "All correct?",
+      "key": "Y / N"
+    },
+    {
+      "action": "Throw the die, continue",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "a": "Space",
+    "start": "Space",
+    "x": "1",
+    "y": "2",
+    "b": "3",
+    "rightshoulder": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -29,7 +52,7 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A sports quiz for up to three players. Tested setup: Space leaves the title, then 1 to 3 picks the human players, each types a name and presses Return, computer players get a skill (1 Average, 2 Good, 3 Perfect), the timer is typed (0 is off) with Return, and Y confirms. Space throws the die and continues. The keys for answering questions aren't confirmed yet (in play it keeps reading 1, 2 and 3). Controller: A and Start are Space, X/Y/B are 1/2/3, RB is Return; Back opens the on-screen keyboard for names. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
     {
       "what": "LaunchBox Games Database: Sporting Triangles",
@@ -44,7 +67,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 422845,
