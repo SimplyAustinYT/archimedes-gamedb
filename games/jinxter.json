@@ -40,7 +40,7 @@
       }
     ]
   },
-  "notes": "Magnetic Scrolls' text adventure: you type command sentences (Wikipedia, which lists the Archimedes version). On a controller, Back (Select) opens the on-screen keyboard. Tested (December 2026): starts (title screen).",
+  "notes": "Magnetic Scrolls' text adventure: you type command sentences (Wikipedia, which lists the Archimedes version). On a controller, Back (Select) opens the on-screen keyboard. Tested (December 2026): it shows its title picture, then stops with \"Illegal voice index\" (a postmortem in its function zap_voices) before the adventure starts.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Jinxter.zip",
@@ -56,7 +56,7 @@
     "riscos": "3+"
   },
   "category": "game",
-  "works": "starts",
+  "works": "problems",
   "genre": [
     "text-adventure"
   ]
