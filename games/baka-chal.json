@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "A desktop board game: click Select on the icon-bar icon to open the board, then Select on a point to place or move a goat; Menu offers New Game. Controls from the game's Messages (help) file. Tested (December 2026): it stops with \"Bad parameter passed to Wimp in R0 in \\\"SpinLib\\\"\", so it probably needs a later RISC OS than 3.1.",
+  "notes": "A desktop board game: click Select on the icon-bar icon to open the board, then Select on a point to place or move a goat; Menu offers New Game. Controls from the game's Messages (help) file. Tested (December 2026): it stops with \"Bad parameter passed to Wimp in R0 in \\\"SpinLib\\\"\", so it probably needs a later RISC OS than 3.1. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 4.02): it starts on the icon bar.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -62,5 +62,8 @@
   "works": "problems",
   "genre": [
     "board-game"
-  ]
+  ],
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

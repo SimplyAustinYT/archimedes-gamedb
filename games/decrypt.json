@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "A desktop code-breaking game. Controls from the game's !Help file and window buttons. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: it is a Toolbox program (Toolbox_Initialise), so it needs the Toolbox modules from the RISC OS System resources. Tested again (December 2026) with RISC OS Open's Toolbox modules in place and 640K of module area: still \"Not enough memory in module area\", on the 4MB and the 8MB A5000. Checked again (December 2026) with the System resources that come with Archimedes' Box: it stops with \"Not enough memory in module area\" on the 2MB, 4MB and 8MB machines alike, as it loads its own modules (RDSP, TimerMod), so more memory doesn't help; it was probably made for a Risc PC.",
+  "notes": "A desktop code-breaking game. Controls from the game's !Help file and window buttons. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: it is a Toolbox program (Toolbox_Initialise), so it needs the Toolbox modules from the RISC OS System resources. Tested again (December 2026) with RISC OS Open's Toolbox modules in place and 640K of module area: still \"Not enough memory in module area\", on the 4MB and the 8MB A5000. Checked again (December 2026) with the System resources that come with Archimedes' Box: it stops with \"Not enough memory in module area\" on the 2MB, 4MB and 8MB machines alike, as it loads its own modules (RDSP, TimerMod), so more memory doesn't help; it was probably made for a Risc PC. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 4.02): with the BASIC module from !System loaded first (its \"Sorry, the version of BASIC on this machine is too old. Please update to at least version 1.48\" without it), it starts on the icon bar.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -64,5 +64,16 @@
   "works": "problems",
   "genre": [
     "puzzle"
-  ]
+  ],
+  "boot": {
+    "load_modules": [
+      "BASIC"
+    ]
+  },
+  "requires": {
+    "system_modules": [
+      "BASIC"
+    ],
+    "cpu": "risc-pc"
+  }
 }

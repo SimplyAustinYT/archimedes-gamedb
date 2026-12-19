@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "The RISC OS port of Descent II: keyboard, mouse or joystick, all set in the Controls menu and stored in the pilot file. Controls from the manual on the disc (Docs.Manual). Tested (December 2026): it says \"Application needs at least 16384K to start up\": 16MB, more than any Archimedes (a Risc PC game).",
+  "notes": "The RISC OS port of Descent II: keyboard, mouse or joystick, all set in the Controls menu and stored in the pilot file. Controls from the manual on the disc (Docs.Manual). Tested (December 2026): it says \"Application needs at least 16384K to start up\": 16MB, more than any Archimedes (a Risc PC game). Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS 4.02): it reaches its Interplay title, its Select Pilot screen and \"Enter your pilot name\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Descent 2 (1998) (RCI).zip",
@@ -64,5 +64,8 @@
   "works": "problems",
   "genre": [
     "shoot-em-up"
-  ]
+  ],
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
