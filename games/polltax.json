@@ -6,9 +6,38 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Start (title screen)",
+      "key": "Space"
+    },
+    {
+      "action": "Choose the level: dial its phone number, (i) for the first level, then GO",
+      "mouse": "Select on the phone buttons"
+    },
+    {
+      "action": "Left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Up / down",
+      "key": "' / /"
+    },
+    {
+      "action": "High scores / redefine keys / music on or off (title screen)",
+      "key": "H / R / M"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "left",
+    "mouse_style": "pointer",
+    "a": "Mouse Select",
+    "start": "Space",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/"
   },
   "match": {
     "disc_apps": [
@@ -30,17 +59,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Public domain (Gilbert the Hamster Software). Push blocks and collect the money to open the trapdoor on each of sixty levels. The title screen lists H, R, M and Space; the level is chosen on a telephone keypad with the mouse ((i) for the first level, then GO). The playing keys aren't written anywhere in the game, so they were found by playing it (December 2026): Z, X, ' and / move. On the pad the d-pad moves, the left stick and A work the telephone, and Start is Space.",
   "sources": [
     {
       "what": "Archimedes Archive game list: PollTax (FR) ()(Quintin Parker).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "tested",
   "publisher": "Quintin Parker",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
