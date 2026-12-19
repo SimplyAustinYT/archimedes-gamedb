@@ -48,7 +48,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it stops with \"File 'IfThere' not found\": it needs the IfThere command from the RISC OS System resources (or RISC OS 3.5 and later).",
+  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it stops with \"File 'IfThere' not found\": it needs the IfThere command from the RISC OS System resources (or RISC OS 3.5 and later). Tested again (December 2026): with IfThere available it gets further and stops with \"This application requires at least version 1.07 of the SharedUnixLibrary module\", which isn't bundled.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",

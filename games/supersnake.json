@@ -42,7 +42,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0). Tested again (December 2026) with the bundled RISC OS System resources: ABCLib loads, then it stops with \"SWI &65 not known\", a call RISC OS 3.1 doesn't have, so it looks like it needs RISC OS 3.5 or later (a Risc PC). With the OSScrMode module that comes with Archimedes' Box (December 2026), RISC OS 3.1 answers SWI &65 (OS_ScreenMode); not yet re-tested, as the archive wasn't to hand.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"File 'System:modules.ABCLib' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0). Tested again (December 2026) with the bundled RISC OS System resources: ABCLib loads, then it stops with \"SWI &65 not known\", a call RISC OS 3.1 doesn't have, so it looks like it needs RISC OS 3.5 or later (a Risc PC). With the OSScrMode module that comes with Archimedes' Box (December 2026), RISC OS 3.1 answers SWI &65 (OS_ScreenMode); not yet re-tested, as the archive wasn't to hand. Tested again (December 2026) with RO31Compat (which answers OS_ScreenMode on RISC OS 3.1): it gets past \"SWI &65 not known\", but the screen fills with garbled yellow text, so it still doesn't play.",
   "sources": [
     {
       "what": "Archimedes Archive game list: SuperSnake (FR) 1.22 (1995)(Paul Vigay)(Unregistered Version).zip",
