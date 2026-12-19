@@ -5,13 +5,26 @@
   "publisher": "Richard Forster",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Change the colour of a piece (by its position)",
+      "key": "1 2 3 4 6 7 8 9"
+    }
+  ],
   "pad": {
-    "template": "point-and-click",
-    "start": "Return"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpup": "8",
+    "dpdown": "2",
+    "dpleft": "4",
+    "dpright": "6",
+    "y": "7",
+    "x": "9",
+    "a": "3",
+    "b": "1"
   },
   "match": {
     "disc_apps": [],
@@ -31,8 +44,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. On a standard machine it stops with \"No memory in system sprite area\", so it reserves a 32K sprite area. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Each piece of the puzzle has a number key laid out like the number pad: 8 top, 2 bottom, 4 left, 6 right, 7, 9, 1 and 3 the corners. On the pad the d-pad gives 8, 2, 4 and 6, and Y, X, B and A give 7, 9, 1 and 3. On a standard machine it stops with \"No memory in system sprite area\", so it reserves a 32K sprite area. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Puzzle's own instructions screen (its K-E-Y-S diagram)"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -42,7 +58,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "sprite_kb": 32,
   "works": "starts"

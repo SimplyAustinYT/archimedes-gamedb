@@ -6,9 +6,32 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left",
+      "key": "Z"
+    },
+    {
+      "action": "Turn right",
+      "key": "X"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    },
+    {
+      "action": "High scores (on the title)",
+      "key": "H"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "Space",
+    "start": "Space",
+    "y": "H"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +53,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. The d-pad or left stick turns the ladybird left and right (Z, X; the cursor keys work too), A or Start starts (any key does), Y shows the high scores (H, on the title). Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Lady-Bird's own program (its title text 'Move using arrow or Z X' and key handling), Archimedes Archive copy"
+    },
     {
       "what": "Archimedes Archive game list: Lady-Bird (FR) ()(SPEMSoft).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "SPEMSoft",
   "category": "game",
   "works": "starts"

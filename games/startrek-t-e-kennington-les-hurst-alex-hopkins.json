@@ -6,9 +6,19 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type numbers and Y / N answers, then enter them",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Return",
+    "b": "Delete",
+    "x": "Y",
+    "y": "N"
   },
   "match": {
     "disc_apps": [
@@ -44,8 +54,11 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Played by typing: commands, numbers and Y/N answers are typed (the on-screen keyboard, Back, has them) and Return enters them; A is Return, B deletes, X and Y type Y and N. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Star Trek's own program (its input prompts), Archimedes Archive copy"
+    },
     {
       "what": "Archimedes Archive game list: Startrek (FR) (1989)(T E Kennington, Les Hurst & Alex Hopkins).zip",
       "url": "https://arcarc.nl/games.html"
@@ -55,7 +68,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1989,
   "publisher": "T E Kennington, Les Hurst & Alex Hopkins",
   "category": "game",

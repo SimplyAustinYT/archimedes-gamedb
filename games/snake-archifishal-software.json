@@ -6,13 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
   "pad": {
     "mode": "keys",
     "dpleft": "Z",
     "dpright": "X",
     "dpup": "'",
-    "dpdown": "/"
+    "dpdown": "/",
+    "start": "Space",
+    "a": "Space"
   },
   "match": {
     "disc_apps": [],
@@ -32,14 +55,17 @@
       }
     ]
   },
-  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad or left stick steers the snake (Z, X, ' and /). Controls from the game's own program (its key checks).",
+  "notes": "Freeware. Start or A starts (Space). Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad or left stick steers the snake (Z, X, ' and /). Controls from the game's own program (its key checks).",
   "sources": [
+    {
+      "what": "Snake's own program (its key checks)"
+    },
     {
       "what": "Archimedes Archive game list: Snake (FR) (1993)(Archifishal Software).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "from-reference",
   "year": 1993,
   "publisher": "Archifishal Software",
   "category": "game",

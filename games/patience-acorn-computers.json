@@ -4,11 +4,20 @@
   "year": 1991,
   "publisher": "Acorn Computers",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drag and turn over cards",
+      "mouse": "Select"
+    },
+    {
+      "action": "Program menu",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -57,8 +66,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A desktop card game worked with the mouse: the left stick moves the pointer, hold A to drag cards, X opens the menu. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Acorn's Patience program (its Wimp drag and pointer code)"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -76,7 +88,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "starts"
 }

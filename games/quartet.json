@@ -8,10 +8,24 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose and place pieces",
+      "mouse": "Select"
+    },
+    {
+      "action": "Drop the piece",
+      "key": "Space"
+    },
+    {
+      "action": "Program menu",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
-    "start": "Return"
+    "start": "Return",
+    "b": "Space"
   },
   "match": {
     "disc_apps": [
@@ -33,8 +47,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A desktop game worked with the mouse: the left stick moves the pointer, A clicks, B drops the piece (Space), X opens the menu. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Quartet's own program (its Wimp and key handling)"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -44,7 +61,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "starts"
 }

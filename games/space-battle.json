@@ -6,9 +6,44 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Turn left / thrust / turn right",
+      "key": "A / S / D"
+    },
+    {
+      "action": "Cloak / fire",
+      "key": "Q / W"
+    },
+    {
+      "action": "Lower / hyperspace / raise",
+      "key": "Z / X / C"
+    },
+    {
+      "action": "Right player: turn / thrust / turn",
+      "key": "4 / 5 / 6"
+    },
+    {
+      "action": "Right player: cloak / fire",
+      "key": "7 / 8"
+    },
+    {
+      "action": "Right player: lower / hyperspace / raise",
+      "key": "1 / 2 / 3"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "A",
+    "dpright": "D",
+    "dpup": "S",
+    "a": "W",
+    "righttrigger": "W",
+    "b": "X",
+    "x": "Q",
+    "leftshoulder": "Z",
+    "rightshoulder": "C"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +63,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A two-player game at either end of the keyboard. Left player on the pad: d-pad left and right turn (A, D), up thrusts (S), A or RT fires (W), X cloaks (Q), B is hyperspace (X), LB lowers and RB raises (Z, C). The right player uses the number keys 1-8 in the same pattern. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Space Battle's own !Help file and its key screen"
+    },
     {
       "what": "Archimedes Archive game list: Space Battle (FR) (1990)(Mike Williams).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1990,
   "publisher": "Mike Williams",
   "category": "game",

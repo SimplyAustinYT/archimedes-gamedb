@@ -2,13 +2,23 @@
   "id": "quizmaster",
   "title": "Quizmaster",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose and click",
+      "mouse": "Select"
+    },
+    {
+      "action": "Program menu",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -29,8 +39,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A desktop quiz worked with the mouse: the left stick moves the pointer, A clicks, X opens the menu. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Quizmaster's own program (Wimp icon handling) and Credits file (\"Press a mouse button\"), Archimedes Archive copy"
+    },
     {
       "what": "Archimedes Archive game list: Quizmaster (1994)(GamesWare)(Aries Collection Version).adf",
       "url": "https://arcarc.nl/games.html"
@@ -40,7 +53,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1994,
   "publisher": "GamesWare",
   "category": "game",

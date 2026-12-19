@@ -6,9 +6,36 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a word",
+      "key": "A-Z"
+    },
+    {
+      "action": "Enter the word",
+      "key": "Return"
+    },
+    {
+      "action": "Move along the word",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Delete a letter",
+      "key": "Delete"
+    },
+    {
+      "action": "Start (from the title)",
+      "key": "Space"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Return",
+    "b": "Delete",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +57,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A word game played by typing: type letters (the on-screen keyboard, Back, gives them on the pad), Return enters the word, the d-pad moves along it and B deletes. Any key or button starts a game. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Pleb Up Pleb Down's own program (its word-entry key handling), Archimedes Archive copy"
+    },
     {
       "what": "Archimedes Archive game list: Pleb Up Pleb Down (FR) ()(GEM Electronics).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "GEM Electronics",
   "category": "game",
   "works": "starts"

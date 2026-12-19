@@ -6,7 +6,24 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move left",
+      "key": "Z"
+    },
+    {
+      "action": "Move right",
+      "key": "X"
+    },
+    {
+      "action": "Drop faster",
+      "key": "/"
+    },
+    {
+      "action": "Turn the colours round",
+      "key": "Space"
+    }
+  ],
   "pad": {
     "mode": "keys",
     "dpleft": "Z",
@@ -34,14 +51,17 @@
       }
     ]
   },
-  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad moves the falling marbles left and right (Z, X) and down (/), A turns their colours round (Space). Controls from the game's own program (its key checks).",
+  "notes": "Freeware.  Tested (December 2026): it starts by itself and reaches its title or game screen. The d-pad moves the falling marbles left and right (Z, X) and down (/), A turns their colours round (Space). Controls from the game's own program (its key checks).",
   "sources": [
+    {
+      "what": "MarBlocks' own program (its key checks)"
+    },
     {
       "what": "Archimedes Archive game list: MarBlocks (FR) ()(A Wood).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "from-reference",
   "publisher": "A Wood",
   "category": "game",
   "works": "starts"

@@ -6,9 +6,17 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command, then enter it",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "a": "Return",
+    "b": "Backspace"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +38,17 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A text adventure: type commands (the on-screen keyboard, Back, gives letters on the pad) and press Return; A is Return, B deletes. Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Maddingly's own program (it reads typed commands), Archimedes Archive copy"
+    },
     {
       "what": "Archimedes Archive game list: Maddingly (FR) (1988)(Chris Cullen).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1988,
   "publisher": "Chris Cullen",
   "category": "game",

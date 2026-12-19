@@ -6,9 +6,43 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "I"
+    },
+    {
+      "action": "Right",
+      "key": "O"
+    },
+    {
+      "action": "Up",
+      "key": "Q"
+    },
+    {
+      "action": "Down",
+      "key": "A"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Redefine the keys (at the start)",
+      "key": "Y / N"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "I",
+    "dpright": "O",
+    "dpup": "Q",
+    "dpdown": "A",
+    "a": "Space",
+    "righttrigger": "Space",
+    "x": "Y",
+    "b": "N"
   },
   "match": {
     "disc_apps": [],
@@ -47,8 +81,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. Tested (December 2026): it starts and asks \"Do you want to redefine the keys Y/N?\".",
+  "notes": "The d-pad or left stick moves (I, O, Q, A as set in its key file), A or RT fires (Space). It first asks whether to redefine the keys: B answers N, X answers Y. Tested (December 2026): it starts and asks \"Do you want to redefine the keys Y/N?\".",
   "sources": [
+    {
+      "what": "Quazer's own key file (QuazKDef) and key definer program"
+    },
     {
       "what": "MAME Archimedes software list (quazer)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
@@ -62,7 +99,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "quazer"
