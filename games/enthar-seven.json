@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "A text adventure: type commands (the on-screen keyboard, Back, gives letters on the pad) and press Return; A is Return, B deletes, Start is Space. A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A text adventure: type commands (the on-screen keyboard, Back, gives letters on the pad) and press Return; A is Return, B deletes, Start is Space. A typed text adventure: press Back for the on-screen keyboard to type commands. The standard layout covers Return and the rest. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested again (December 2026): without system sprite area its start-up stopped with \"No memory in system sprite area at line 60\", so the database now reserves 96K. It then shows its title; Space gives a message to press Ctrl-Break and then Shift-Break to run the adventure, and leaves you at the BASIC prompt, so that reset sequence still needs trying.",
   "sources": [
     {
       "what": "Enthar Seven's own program (its title and command input), Archimedes Archive copy"
@@ -81,5 +81,6 @@
   "works": "starts",
   "genre": [
     "text-adventure"
-  ]
+  ],
+  "sprite_kb": 96
 }
