@@ -54,7 +54,7 @@
       }
     ]
   },
-  "notes": "A typed text adventure (Topologika): type commands and press Return; SAVE and RESTORE keep your position; a Shift key clears the title screens. On a controller, Back (Select) opens the on-screen keyboard. From Topologika's note for its Archimedes adventures. The compilation disc's menu picks a game with its key. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "A typed text adventure (Topologika): type commands and press Return; SAVE and RESTORE keep your position; a Shift key clears the title screens. On a controller, Back (Select) opens the on-screen keyboard. From Topologika's note for its Archimedes adventures. The compilation disc's menu picks a game with its key. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): Shift past the title, A, B or C picks the game, then hold Shift at \"Insert database disc\" (it's the same disc); Countdown to Doom starts in the Control room and answers typed commands.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Countdown to Doom + Return to Doom + Philosopher's Quest (1991)(Topologika).adf",
@@ -65,11 +65,11 @@
       "url": "https://www.mocagh.org/acornsoft/topologika-note.pdf"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 1991,
   "publisher": "Topologika",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "text-adventure"
   ]
