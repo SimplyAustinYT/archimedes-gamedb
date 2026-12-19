@@ -113,7 +113,7 @@
       }
     ]
   },
-  "notes": "Plays exactly like Lemmings: the left stick moves the pointer, A clicks. Pause and nuke are the icons at the bottom of the screen.",
+  "notes": "Plays exactly like Lemmings: the left stick moves the pointer, A clicks. Pause and nuke are the icons at the bottom of the screen. The disc's own !Boot is a low-memory cold start that resets the machine, so it starts from !OhNoLemms instead. Tested (December 2026): it starts, then asks for the original Lemmings disc (it is an add-on that checks you own Lemmings). Archimedes' Box can't put another game's disc in yet, so it stops there.",
   "sources": [
     {
       "what": "Acorn Computing review of the Archimedes version",
@@ -144,5 +144,9 @@
       "title": "Oh No! More Lemmings"
     }
   },
-  "category": "game"
+  "category": "game",
+  "boot": {
+    "run": "!OhNoLemms"
+  },
+  "works": "problems"
 }

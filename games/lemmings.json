@@ -155,7 +155,7 @@
       }
     ]
   },
-  "notes": "Played entirely with the mouse: the left stick moves the pointer, A clicks. The Archimedes version has no keyboard shortcuts, so pause and nuke are the icons at the bottom of the screen. Tested (December 2026): the \"RPC Version\" copy stops at an empty desktop on the Archimedes machines: it is the Risc PC version, so use one of the other copies.",
+  "notes": "Played entirely with the mouse: the left stick moves the pointer, A clicks. The Archimedes version has no keyboard shortcuts, so pause and nuke are the icons at the bottom of the screen. Tested (December 2026): the \"RPC Version\" copy stops at an empty desktop on the Archimedes machines: it is the Risc PC version, so use one of the other copies. The disc's own !Boot is a low-memory cold start that resets the machine and ends at the * prompt, so the game starts from !Lemmings instead, as its notes say. Tested (December 2026): the Archimedes copy starts by itself and reaches the title menu (Start, Return to desktop, New level, FX, Fun).",
   "sources": [
     {
       "what": "The Cutting Room Floor: the Archimedes version is a mostly faithful conversion of the Amiga game",
@@ -190,5 +190,9 @@
       "title": "Lemmings"
     }
   },
-  "category": "game"
+  "category": "game",
+  "boot": {
+    "run": "!Lemmings"
+  },
+  "works": "starts"
 }
