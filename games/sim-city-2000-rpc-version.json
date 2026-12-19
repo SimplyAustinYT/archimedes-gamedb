@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "Needs a Risc PC. Played with the mouse in single-tasking windows, like other versions of SimCity 2000. Controls from the game's !Help.",
+  "notes": "Needs a Risc PC. Played with the mouse in single-tasking windows, like other versions of SimCity 2000. Controls from the game's !Help. Tested (December 2026) on the Risc PC Archimedes Box is trying out (RPCEmu): on RISC OS 3.50 and 3.71 it reaches a new city; on RISC OS 4.02 starting a new city stops with \"Internal error: abort on data transfer\".",
   "sources": [
     {
       "what": "Archimedes Archive game list: Sim City 2000 (1993) (Krisalis) (RPC Version).zip",
@@ -57,7 +57,8 @@
   "year": 1993,
   "publisher": "Krisalis",
   "requires": {
-    "cpu": "risc-pc"
+    "cpu": "risc-pc",
+    "riscos_max": "3.71"
   },
   "category": "game",
   "works": "problems",
