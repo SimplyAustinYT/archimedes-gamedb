@@ -43,7 +43,7 @@
       }
     ]
   },
-  "notes": "Freeware. A 3D minesweeper. Its help says flags are set and cleared with a mouse button too (it names Select again). Escape exits at any time. Controls from the game's !Help file and screens. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A 3D minesweeper. Its help says flags are set and cleared with a mouse button too (it names Select again). Escape exits at any time. Controls from the game's !Help file and screens. Tested (December 2026): it starts by itself and reaches its title or game screen. Checked (December 2026): it asks whether to calculate a new grid (Y takes minutes on an ARM2 machine of the time), then the number of mines and whether the corners are safe, and draws the crazy-paving grid; answering N to the new grid and clicking a cell stopped with \"Subscript out of range at 3540\" in this early version (0.01), so it isn't counted as playable yet.",
   "sources": [
     {
       "what": "Archimedes Archive game list: CrazyMine (FR) 0.01 (1994)().zip",
