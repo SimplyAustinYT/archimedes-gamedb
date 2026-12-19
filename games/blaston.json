@@ -78,7 +78,7 @@
       }
     ]
   },
-  "notes": "Played with the keys: the d-pad or left stick moves, A or RT fires, B selects a bonus, Start begins a game. Shoot a bonus only once; its colour matters. Each level has three minutes. The game also reads the RTFM joystick directly (the bonus is still chosen with Space). Tested (December 2026): this copy (a .jfd) doesn't start. Its start-up program backs up the machine's settings to one sector of the disc and reads it back, but the disc image doesn't contain that sector, so RISC OS 2 stops with \"Disc error 10\" and RISC OS 3.11 with \"Bad parameters\".",
+  "notes": "Played with the keys: the d-pad or left stick moves, A or RT fires, B selects a bonus, Start begins a game. Shoot a bonus only once; its colour matters. Each level has three minutes. The game also reads the RTFM joystick directly (the bonus is still chosen with Space). Tested (December 2026): it starts by itself on RISC OS 3.11 and reaches its high-score table. Its start-up program keeps the machine's settings in a sector of the disc's free space, which the .jfd image leaves out; Archimedes' Box now treats that space as the blank, formatted disc it was.",
   "sources": [
     {
       "what": "Blaston manual, from JASPP's full archive of the game (Material folder)",
@@ -108,5 +108,5 @@
     }
   },
   "category": "game",
-  "works": "problems"
+  "works": "starts"
 }
