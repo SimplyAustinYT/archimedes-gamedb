@@ -150,7 +150,7 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A raises land and clicks icons, B lowers land (and gives the second choice on the zoom and Game Balance icons). X is Return, to confirm messages and type the world name. Pause and the divine powers are icons on the panel. There's no Escape button on purpose.",
+  "notes": "Played with the mouse: the left stick moves the pointer, A raises land and clicks icons, B lowers land (and gives the second choice on the zoom and Game Balance icons). X is Return, to confirm messages and type the world name. Pause and the divine powers are icons on the panel. There's no Escape button on purpose. Tested (December 2026): the Archimedes copy (not the Risc PC version) starts by itself and runs its intro over the landscape.",
   "sources": [
     {
       "what": "Acorn Computing review of the Archimedes version: move by clicking the map or the control panel arrows",
@@ -189,5 +189,6 @@
       "title": "Populous"
     }
   },
-  "category": "game"
+  "category": "game",
+  "works": "starts"
 }
