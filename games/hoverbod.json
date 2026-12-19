@@ -72,7 +72,7 @@
       }
     ]
   },
-  "notes": "The d-pad or left stick rolls Hoverbod left and right; up or A hovers (watch the hover meter at the top left). B or RT fires, but only while the gun icon is lit. Green blastable blocks can only be blown up from the side the icons show. Tested (December 2026): its Minerva Software Config Utility reconfigures the machine first (*Configure Drive 0, FontSize 0, SpriteSize 0, SystemSize 0, RMASize 4, ScreenSize 20, RAMFSSize 0, Boot), saves the old settings to the disc as !OldRAM and resets; then the game reaches its title (\"Press Space to start, or P to enter password\").",
+  "notes": "The d-pad or left stick rolls Hoverbod left and right; up or A hovers (watch the hover meter at the top left). B or RT fires, but only while the gun icon is lit. Green blastable blocks can only be blown up from the side the icons show. Tested (December 2026): its Minerva Software Config Utility reconfigures the machine first (*Configure Drive 0, FontSize 0, SpriteSize 0, SystemSize 0, RMASize 4, ScreenSize 20, RAMFSSize 0, Boot), saves the old settings to the disc as !OldRAM and resets; then the game reaches its title (\"Press Space to start, or P to enter password\"). Played (December 2026): Space starts and Z moves Hoverbod left.",
   "sources": [
     {
       "what": "Hoverbod manual, from JASPP's full archive of the game (Material folder)",
@@ -95,7 +95,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "xref": {
     "launchbox": {
       "id": 80021,
@@ -107,7 +107,7 @@
     "riscos": "2"
   },
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "action"
   ]
