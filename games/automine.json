@@ -49,7 +49,7 @@
       }
     ]
   },
-  "notes": "Freeware. A desktop minesweeper with an automatic player. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A desktop minesweeper with an automatic player. Controls from the game's !Help file. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026) with the pad: Select on its icon-bar icon opens the window, Select on the mine starts a new game, and Select on a square clears it (it opened a large empty area).",
   "sources": [
     {
       "what": "Archimedes Archive game list: Automine (FR) 1.61 ()(Musus Umbra).zip",
@@ -59,10 +59,10 @@
       "what": "Automine 1.61 (Musus Umbra) !Help file, Archimedes Archive copy of the game (its own files)"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "Musus Umbra",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "puzzle"
   ]
