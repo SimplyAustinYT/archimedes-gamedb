@@ -42,7 +42,7 @@
       }
     ]
   },
-  "notes": "Freeware. A small machine-code Space Invaders. Controls from its BASIC source, which defines the keys as \"Z X RETURN\" for left, right and fire. Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. A small machine-code Space Invaders. Controls from its BASIC source, which defines the keys as \"Z X RETURN\" for left, right and fire. Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game starts and Z/X move the player.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invaders (FR) ()(R R Chasmer).zip",
@@ -52,10 +52,10 @@
       "what": "Invaders (R R Chasmer): its source program"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "publisher": "R R Chasmer",
   "category": "game",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]

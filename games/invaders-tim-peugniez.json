@@ -44,7 +44,7 @@
       }
     ]
   },
-  "notes": "Freeware. Tested in play: Z and X move the ship left and right, Space starts. It also reads Return, Q, P and S, whose jobs aren't confirmed yet (A is Return on the pad). Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1104K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "Freeware. Tested in play: Z and X move the ship left and right, Space starts. It also reads Return, Q, P and S, whose jobs aren't confirmed yet (A is Return on the pad). Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1104K to start up\". Tested (December 2026): it starts by itself and reaches its title or game screen. Played (December 2026): the game starts and Z/X move the player.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invaders (FR) (1992)(Tim Peugniez).zip",
@@ -56,7 +56,7 @@
   "publisher": "Tim Peugniez",
   "category": "game",
   "machine": "a5000",
-  "works": "starts",
+  "works": "plays",
   "genre": [
     "shoot-em-up"
   ]
