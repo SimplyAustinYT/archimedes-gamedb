@@ -174,6 +174,9 @@ def entry_problems(entry, filename=None):
                 p.append("boot.commands too long")
     if entry.get("category", "game") not in CATEGORIES:
         p.append("category must be one of " + ", ".join(sorted(CATEGORIES)))
+    GENRES = {"action","adventure","text-adventure","arcade-adventure","platform","shoot-em-up","beat-em-up","racing","sports","flight-sim","simulation","strategy","rpg","puzzle","maze","breakout","pinball","board-game","card-game","casino","quiz","word-game"}
+    if "genre" in entry and (not isinstance(entry["genre"], list) or not entry["genre"] or not all(g in GENRES for g in entry["genre"])):
+        p.append("genre must be a list of known genres (see FORMAT.md)")
     tags = entry.get("tags", [])
     if not isinstance(tags, list) or not all(isinstance(t, str) and TAG_RE.fullmatch(t) for t in tags):
         p.append("tags must be a list of lower-case words joined by hyphens")
