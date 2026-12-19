@@ -109,7 +109,7 @@ tr.g{cursor:pointer} tr.n td{background:#f6f6f0;font-size:13px;color:#222}
 <div class="win"><div class="bar"><span>Every game</span><span id="shown"></span></div><div class="body">
 <div class="tools">
 <input id="q" type="search" placeholder="Search titles, publishers, years...">
-<select id="fr"><option value="">Any state</option><option value="plays">Plays</option><option value="starts">Starts</option><option value="problems">Problems</option><option value="untested">Not tested yet</option></select>
+<select id="fr"><option value="">Any state</option><option value="plays">Plays</option><option value="starts">Starts, not played yet</option><option value="problems">Problems</option><option value="untested">Not tested yet</option></select>
 <select id="fc"><option value="">Any controls</option><option value="confirmed">Controls confirmed</option><option value="worked">Controls worked out</option><option value="unchecked">Controls not checked</option></select>
 <select id="fk"><option value="">Games and demos</option><option value="Game">Games</option><option value="Playable demo">Playable demos</option></select>
 </div>
@@ -118,14 +118,14 @@ tr.g{cursor:pointer} tr.n td{background:#f6f6f0;font-size:13px;color:#222}
 </div></div>
 
 <div class="win"><div class="bar"><span>What the states mean</span><span></span></div><div class="body foot">
-<p><b>Plays</b>: played in Archimedes' Box with its controller layout. <b>Starts</b>: it starts by itself and reaches its title or game screen, but hasn't been played through yet. <b>Problems</b>: it stops, or needs something it can't have here (the notes say what). <b>Not tested yet</b>: in the database, not booted yet.</p>
+<p><b>Plays</b>: played in Archimedes' Box with its controller layout. <b>Starts</b>: it starts by itself and reaches its title or game screen, but hasn't been played yet, so it may well play fine. <b>Problems</b>: it stops, or needs something it can't have here (the notes say what). <b>Not tested yet</b>: in the database, not booted yet.</p>
 <p><b>Controls confirmed</b>: the layout was tried in the game. <b>Worked out</b>: taken from the game's manual, its help file or its own code, not tried yet. <b>Not checked</b>: the standard layout is used until someone checks.</p>
 <p>Something wrong, or a game you've tested? <a href="https://github.com/SimplyAustinYT/archimedes-gamedb#helping-out">Help out</a>. Archimedes' Box is made by Simply Austin: <a href="https://www.youtube.com/@SimplyAustins?sub_confirmation=1">YouTube</a>.</p>
 </div></div>
 
 <script>
 const D=@DATA@;
-const RUN=[['plays','Plays'],['starts','Starts'],['problems','Problems'],['untested','Not tested yet']];
+const RUN=[['plays','Plays'],['starts','Starts, not played yet'],['problems','Problems'],['untested','Not tested yet']];
 const PAD=[['confirmed','Confirmed'],['worked','Worked out'],['unchecked','Not checked']];
 const LR=Object.fromEntries(RUN),LP=Object.fromEntries(PAD);
 function panel(el,title,key,list,lead){

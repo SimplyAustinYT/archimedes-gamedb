@@ -65,7 +65,7 @@ to use** (public domain, CC0). It holds no software: only facts about it.
 - **What it needs from RISC OS:** modules it loads from the System
   resources (`!System`) that RISC OS 3.11's ROM hasn't got, so a front end
   can ask for them only when a game needs them.
-- **How it ran:** `plays`, `starts` or `problems`, and the notes say why.
+- **How it ran:** `plays` (played here), `starts` (reaches its title by itself, not played yet) or `problems`, and the notes say why.
 - **Disc sets and add-ons:** which disc of a set each copy is, so a missing
   disc can be spotted, and add-on discs linked to the game they add to.
 - **CD-ROMs:** Redump's checksums for `.cue`/`.bin` dumps.

@@ -42,7 +42,7 @@ def main():
         ('Controller layouts', f"{n(pads)} entries"),
         ('Game controls checked', f"{n(status['tested'])} played and tested, {n(status['from-manual'])} from the "
                                   f"original manuals, {n(status['from-reference'])} from published sources"),
-        ('Tested in an emulator', f"{n(works['plays'])} play well, {n(works['starts'])} start and reach their title, "
+        ('Tested in an emulator', f"{n(works['plays'])} play well, {n(works['starts'])} start and reach their title (not played yet), "
                                   f"{n(works['problems'])} have a known problem (and say what), out of "
                                   f"{n(playable)} games and playable demos"),
         ('Machine needs', f"{n(machine['a5000'])} games want the A5000, {n(machine['a5000-8mb'])} the 8MB A5000, "
