@@ -6,9 +6,41 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z"
+    },
+    {
+      "action": "Right",
+      "key": "X"
+    },
+    {
+      "action": "Up",
+      "key": "'"
+    },
+    {
+      "action": "Down",
+      "key": "/"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Mouse control (if chosen): buttons move and fire",
+      "mouse": "Select / Menu / Adjust"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "righttrigger": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -34,8 +66,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked: d-pad ' / Z X, A Space, B Return, X Ctrl, Y Shift, LB P, RB M. MAME notes: Requires RiscOS 2.01 or above Needs the 4MB A5000: on the 2MB machine it stops with \"File 'Cache' not found\" (the *Cache command only exists on ARM3 machines such as the A5000). Tested (December 2026): it starts by itself and reaches its title or game screen.",
+  "notes": "On the keyboard the d-pad or left stick moves (Z, X, ', /) and A or RT fires (Return). It can also be played with the mouse instead. MAME notes: Requires RiscOS 2.01 or above Needs the 4MB A5000: on the 2MB machine it stops with \"File 'Cache' not found\" (the *Cache command only exists on ARM3 machines such as the A5000). Tested (December 2026): it starts by itself and reaches its title or game screen.",
   "sources": [
+    {
+      "what": "Hostages' own program (its key and mouse checks)"
+    },
     {
       "what": "MAME Archimedes software list (hostages)",
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
@@ -45,7 +80,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "xref": {
     "mame": [
       "hostages"
