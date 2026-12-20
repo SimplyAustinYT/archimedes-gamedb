@@ -60,7 +60,7 @@
       }
     ]
   },
-  "notes": "Freeware. Up to four players on one keyboard; keys from RISC World (volume 5, issue 6). The pad plays Dott (A, W, D). The keys match the game's README and source (A/W/D, the cursor keys, J/I/L, keypad 4/8/6). Keys 1-4 hand a player to the computer and back; F12 quits, so it isn't on the pad. Tested (December 2026): it stops with \"File 'System:modules.DRenderer' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0).",
+  "notes": "Freeware. Up to four players on one keyboard; keys from RISC World (volume 5, issue 6). The pad plays Dott (A, W, D). The keys match the game's README and source (A/W/D, the cursor keys, J/I/L, keypad 4/8/6). Keys 1-4 hand a player to the computer and back; F12 quits, so it isn't on the pad. Tested (December 2026): it stops with \"File 'System:modules.DRenderer' not found\", so it needs the RISC OS System resources (!System with the newer modules), which come with Archimedes' Box from December 2026 (RISC OS Open's, Apache 2.0). Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS Select 4.39) with SharedUnixLibrary 1.02 and DigitalRenderer 0.51 in !System (both on the RISC OS Unix ports CD, support/system.zip): it reaches its title screen with the rabbits in the forest.",
   "sources": [
     {
       "what": "The game's own source (sdl/c/interrpt and h/globals, inside its archive)",
@@ -81,10 +81,12 @@
   "category": "game",
   "requires": {
     "system_modules": [
-      "DRenderer"
-    ]
+      "DRenderer",
+      "SharedULib"
+    ],
+    "cpu": "risc-pc"
   },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "platform"
   ]

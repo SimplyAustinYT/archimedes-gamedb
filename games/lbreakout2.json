@@ -63,7 +63,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from the LBreakout2 manual (Keys section); H or F1 shows the in-game help with the paddle controls. RISC World (volume 6, issue 1) says almost everything is controlled with the mouse. Its !Run loads the DigitalRenderer and SharedUnixLibrary modules from !System and asks for 2048K, and it hides the program's own messages (it sends them to null:). Tested (December 2026): on RISC OS 3.11, on the A3010 and the A5000, nothing appears, so it probably needs a newer RISC OS.",
+  "notes": "Freeware. Keys from the LBreakout2 manual (Keys section); H or F1 shows the in-game help with the paddle controls. RISC World (volume 6, issue 1) says almost everything is controlled with the mouse. Its !Run loads the DigitalRenderer and SharedUnixLibrary modules from !System and asks for 2048K, and it hides the program's own messages (it sends them to null:). Tested (December 2026): on RISC OS 3.11, on the A3010 and the A5000, nothing appears, so it probably needs a newer RISC OS. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS Select 4.39) with SharedUnixLibrary 1.02 and DigitalRenderer 0.51 in !System (both on the RISC OS Unix ports CD, support/system.zip): it reaches its menu (Local Game, Controls, Editor) and high-score table.",
   "sources": [
     {
       "what": "Archimedes Archive game list: LBreakout2 (FR) 2.5.1 (2005)(The Really Small Software Company et al).zip",
@@ -86,9 +86,10 @@
     "system_modules": [
       "DRenderer",
       "SharedULib"
-    ]
+    ],
+    "cpu": "risc-pc"
   },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "breakout"
   ]
