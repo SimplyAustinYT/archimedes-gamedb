@@ -76,7 +76,7 @@
       }
     ]
   },
-  "notes": "Freeware (2021-2022). Keys from the game's own code: Z/X/'// or the cursor keys move. It runs from the icon bar: click the icon for the high-score window. Start or A begins a new game; X and Y switch the sound effects and the music. Escape ends the game, so it isn't on the pad. Uses the AMPlayer module for its music. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory in module area\". Tested (December 2026): it stops with \"Not enough memory in module area\", on the 4MB and the 8MB A5000. Its !Run loads the Toolbox modules and AMPlayer 1.39 from !System (\"Munchy Requires AMplayer 1.39 Please install Audio Modules\") and asks for a 4024K WimpSlot.",
+  "notes": "Freeware (2021-2022). Keys from the game's own code: Z/X/'// or the cursor keys move. It runs from the icon bar: click the icon for the high-score window. Start or A begins a new game; X and Y switch the sound effects and the music. Escape ends the game, so it isn't on the pad. Uses the AMPlayer module for its music. Needs the 4MB A5000: on the 2MB machine it stops with \"Not enough memory in module area\". Tested (December 2026): it stops with \"Not enough memory in module area\", on the 4MB and the 8MB A5000. Its !Run loads the Toolbox modules and AMPlayer 1.39 from !System (\"Munchy Requires AMplayer 1.39 Please install Audio Modules\") and asks for a 4024K WimpSlot. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS Select 4.39), with AMPlayer in its !System (AMCOG's CDs bring it): it loads onto the icon bar, clicking it shows its high score table, and Space starts the maze; Z, X, ' and / move.",
   "sources": [
     {
       "what": "The game's BASIC program (!Runimage), read with a detokeniser: its INKEY key checks",
@@ -95,12 +95,12 @@
       "url": "https://riscosopen.org:8443/forum/forums/1/topics/16142"
     }
   ],
-  "status": "from-reference",
+  "status": "tested",
   "year": 2022,
   "publisher": "T Swanborough",
   "category": "game",
   "machine": "a5000",
-  "works": "problems",
+  "works": "plays",
   "requires": {
     "system_modules": [
       "Toolbox.Toolbox",
@@ -118,7 +118,8 @@
       "Toolbox.PrintDbox",
       "Toolbox.DCS_Quit",
       "Audio.MP3.AMPlayer"
-    ]
+    ],
+    "cpu": "risc-pc"
   },
   "genre": [
     "maze"
