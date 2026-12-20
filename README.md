@@ -39,10 +39,10 @@ to use** (public domain, CC0). It holds no software: only facts about it.
 | | |
 |---|---|
 | **Entries** | 4,028: 841 games, 53 playable demos, 73 demos, 321 magazine cover discs, 133 educational titles, 2,395 applications and more |
-| **Known copies** | 6,750 disc images, each with CRC32 and SHA-1 |
+| **Known copies** | 6,751 disc images, each with CRC32 and SHA-1 |
 | **Controller layouts** | 4,021 entries |
 | **Game controls checked** | 321 played and tested, 304 from the original manuals, 142 from published sources |
-| **Tested in an emulator** | 355 play well, 367 start and reach their title (not played yet), 94 have a known problem (and say what), out of 894 games and playable demos |
+| **Tested in an emulator** | 355 play well, 368 start and reach their title (not played yet), 94 have a known problem (and say what), out of 894 games and playable demos |
 | **Machine needs** | 88 games want the A5000, 6 the 8MB A5000, 46 the A3010's joystick port, 87 a Risc PC |
 | **Updates** | Signed and published automatically with every reviewed change; this table updates itself |
 <!-- /stats -->
