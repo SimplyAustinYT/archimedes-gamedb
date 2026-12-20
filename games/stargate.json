@@ -120,7 +120,10 @@
       "Toolbox.DCS_Quit",
       "Audio.MP3.AMPlayer"
     ],
-    "cpu": "risc-pc"
+    "cpu": "risc-pc",
+    "fonts": [
+      "Sassoon.Primary"
+    ]
   },
   "genre": [
     "shoot-em-up"

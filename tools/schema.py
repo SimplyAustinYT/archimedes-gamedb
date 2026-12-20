@@ -116,7 +116,7 @@ def entry_problems(entry, filename=None):
     if "fast_load" in entry and entry["fast_load"] not in FAST_LOAD:
         p.append("fast_load must be always, startup or off")
     req = entry.get("requires", {})
-    if not isinstance(req, dict) or set(req) - {"riscos", "ram_kb", "cpu", "drives", "write_protected", "protection", "screen_mode", "monitor", "hard_disc", "needs_game", "system_modules", "resources", "programs", "riscos_max"}:
+    if not isinstance(req, dict) or set(req) - {"riscos", "ram_kb", "cpu", "drives", "write_protected", "protection", "screen_mode", "monitor", "hard_disc", "needs_game", "system_modules", "resources", "programs", "riscos_max", "fonts"}:
         p.append("requires has an unknown field")
     elif (req.get("riscos", "2") not in {"2", "2+", "3", "3+", "3.1+"} or req.get("cpu", "risc-pc") not in {"risc-pc", "strongarm"}
           or req.get("riscos_max", "3.50") not in {"3.50", "3.60", "3.70", "3.71", "4.02", "4.39", "6.16"}
@@ -128,6 +128,9 @@ def entry_problems(entry, filename=None):
     rs = req.get("resources", []) if isinstance(req, dict) else []
     if not isinstance(rs, list) or not set(rs) <= {"!PlayIt", "!65Host"}:
         p.append("requires.resources may only list \"!PlayIt\" or \"!65Host\"")
+    ft = req.get("fonts", []) if isinstance(req, dict) else []
+    if not isinstance(ft, list) or not all(isinstance(f, str) and f and len(f) < 40 and all(c.isalnum() or c == "." for c in f) for f in ft):
+        p.append("requires.fonts must be a list of RISC OS font names such as \"Sassoon.Primary\"")
     pg = req.get("programs", []) if isinstance(req, dict) else []
     if not isinstance(pg, list) or not all(isinstance(g, str) and ID_RE.fullmatch(g) for g in pg) or entry.get("id") in pg:
         p.append("requires.programs must be a list of other entries' ids")
