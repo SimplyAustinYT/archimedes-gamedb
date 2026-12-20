@@ -102,12 +102,13 @@
       }
     ]
   },
-  "notes": "A magazine cover disc. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
+  "notes": "A magazine cover disc. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust. Tested (December 2026): it boots and opens its disc's window, after an error box (\"File '<Obey$Dir>.!Sprites' not found\"): the disc's !PCJoy has a !Boot that loads icons it doesn't have, as it would on a real machine. Cancel it and the rest of the disc is there.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "works": "starts"
 }

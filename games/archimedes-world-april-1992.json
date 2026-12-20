@@ -48,7 +48,7 @@
       }
     ]
   },
-  "notes": "A magazine cover disc. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
+  "notes": "A magazine cover disc. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust. Tested (December 2026): it boots and opens its disc's window on the desktop, with its programs and folders, ready to choose from.",
   "sources": [
     {
       "what": "MAME's Archimedes software list: disc image checksums",
@@ -60,5 +60,6 @@
     "mame": [
       "aw_apr92"
     ]
-  }
+  },
+  "works": "starts"
 }

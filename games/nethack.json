@@ -238,7 +238,7 @@
       }
     ]
   },
-  "notes": "Freeware. Keys from NetHack's own quick-reference help file (hh): vi-keys move, letters are commands. Typed play: the on-screen keyboard (Back) gives the rest. Source: NetHack 'hh' help file. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1200K to start up\". Tested (December 2026): it stops with \"Unknown terminal type: acorn12\".",
+  "notes": "Freeware. Keys from NetHack's own quick-reference help file (hh): vi-keys move, letters are commands. Typed play: the on-screen keyboard (Back) gives the rest. Source: NetHack 'hh' help file. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1200K to start up\". Tested (December 2026): it stops with \"Unknown terminal type: acorn12\". Looked into again (December 2026): Archimedes' Box now points UnixLib's /etc at the termcap folder that comes with it (UnixFS$/etc), so it gets past \"Unknown terminal type\", shows its title and asks \"Shall I pick a character for you?\"; the first key then stops it with \"SIGSYS - System call error (bad SWI)\" in UnixLib's __ttyiraw, a SWI RISC OS 3.11 doesn't know.",
   "sources": [
     {
       "what": "Archimedes Archive game list: NetHack (FR) (1992)().zip",
