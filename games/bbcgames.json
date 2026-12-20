@@ -6,7 +6,12 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Duck: left / right / down",
+      "key": "Z / X / /"
+    }
+  ],
   "pad": {
     "mode": "keys"
   },
@@ -28,7 +33,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"!65host cannot be found\": these are BBC Micro games that need Acorn's 6502 emulator (!65Host) alongside them.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. Tested (December 2026): it stops with \"!65host cannot be found\": these are BBC Micro games that need Acorn's 6502 emulator (!65Host) alongside them. Tested (December 2026) with !65Host from RISC OS 3.10's Applications Disc 2 seen by the desktop: Duck shows its instructions (Z, X, : and / move; : is the BBC Micro's key, not checked here) and plays after a key press.",
   "sources": [
     {
       "what": "Archimedes Archive game list: BBCGames (FR) (1995)(R R Chasmer et al).zip",
@@ -39,5 +44,10 @@
   "year": 1995,
   "publisher": "R R Chasmer et al",
   "category": "game",
-  "works": "problems"
+  "works": "plays",
+  "requires": {
+    "resources": [
+      "!65Host"
+    ]
+  }
 }

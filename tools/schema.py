@@ -126,8 +126,8 @@ def entry_problems(entry, filename=None):
     if not isinstance(sm, list) or not all(isinstance(m, str) and m and len(m) < 40 and all(c.isalnum() or c in "._" for c in m) for m in sm):
         p.append("requires.system_modules must be a list of module names such as \"ABCLib\" or \"Toolbox.Toolbox\"")
     rs = req.get("resources", []) if isinstance(req, dict) else []
-    if not isinstance(rs, list) or not set(rs) <= {"!PlayIt"}:
-        p.append("requires.resources may only list \"!PlayIt\"")
+    if not isinstance(rs, list) or not set(rs) <= {"!PlayIt", "!65Host"}:
+        p.append("requires.resources may only list \"!PlayIt\" or \"!65Host\"")
     pg = req.get("programs", []) if isinstance(req, dict) else []
     if not isinstance(pg, list) or not all(isinstance(g, str) and ID_RE.fullmatch(g) for g in pg) or entry.get("id") in pg:
         p.append("requires.programs must be a list of other entries' ids")
