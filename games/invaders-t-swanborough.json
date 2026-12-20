@@ -6,13 +6,45 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Left",
+      "key": "Z or Left"
+    },
+    {
+      "action": "Right",
+      "key": "X or Right"
+    },
+    {
+      "action": "Fire",
+      "key": "Return"
+    },
+    {
+      "action": "Frame counter on / off",
+      "key": "F"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S"
+    },
+    {
+      "action": "New game (from the score screen)",
+      "key": "Space"
+    },
+    {
+      "action": "Back to the score screen",
+      "key": "Escape"
+    }
+  ],
   "pad": {
     "mode": "keys",
-    "dpleft": "Left",
-    "dpright": "Right",
+    "mouse_stick": "none",
+    "dpleft": "Z",
+    "dpright": "X",
     "a": "Return",
-    "start": "Space"
+    "righttrigger": "Return",
+    "start": "Space",
+    "x": "S"
   },
   "match": {
     "disc_apps": [],
@@ -32,7 +64,7 @@
       }
     ]
   },
-  "notes": "Freeware. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: its !Run needs AMPlayer 1.39 (MP3 playback) and the Toolbox modules (Toolbox 1.23, Window, Menu, Iconbar, ProgInfo) from the RISC OS System resources, and MP3 playback really wants a Risc PC. The d-pad or left stick moves (Left/Right, or Z and X), A fires (Return), Start leaves the score screen (Space). Escape (back to the score screen) is on no button. Controls from the game's own program (its key checks). Checked again (December 2026) with the System resources that come with Archimedes' Box: it stops with \"Not enough memory in module area\" on the 2MB, 4MB and 8MB machines alike, as it loads its own modules (RDSP, TimerMod), so more memory doesn't help; it was probably made for a Risc PC. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS Select 4.39): it loads onto the icon bar, and clicking its icon opens its Invaders window with the score table and controls.",
+  "notes": "Freeware. Tested (December 2026): it stops with \"Not enough memory in module area\" even on the A5000 with extra module area: its !Run needs AMPlayer 1.39 (MP3 playback) and the Toolbox modules (Toolbox 1.23, Window, Menu, Iconbar, ProgInfo) from the RISC OS System resources, and MP3 playback really wants a Risc PC. The d-pad or left stick moves (Left/Right, or Z and X), A fires (Return), Start leaves the score screen (Space). Escape (back to the score screen) is on no button. Controls from the game's own program (its key checks). Checked again (December 2026) with the System resources that come with Archimedes' Box: it stops with \"Not enough memory in module area\" on the 2MB, 4MB and 8MB machines alike, as it loads its own modules (RDSP, TimerMod), so more memory doesn't help; it was probably made for a Risc PC. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS Select 4.39): it loads onto the icon bar, and clicking its icon opens its Invaders window with the score table and controls. Controls checked against the game's program (December 2026): Z or Left and X or Right move, Return fires, F shows the frame rate, S switches the sound, Space starts from the score screen and Escape goes back to it.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Invaders (FR) 1.00 (2022)(T Swanborough).zip",

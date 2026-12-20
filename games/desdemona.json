@@ -41,7 +41,7 @@
       }
     ]
   },
-  "notes": "A desktop Othello-style game played with the mouse (RISC World volume 3, issue 6). Needs !PlayIt, the free sound player (riscos.info), added next to !System: drop it on Archimedes' Box's System resources box. The keys match the game's own !Help file. Tested (December 2026): Archimedes' Box asks for !PlayIt, which plays its sounds and which this test machine didn't have, so it wasn't checked further.",
+  "notes": "A desktop Othello-style game played with the mouse (RISC World volume 3, issue 6). Needs !PlayIt, the free sound player (riscos.info), added next to !System: drop it on Archimedes' Box's System resources box. The keys match the game's own !Help file. Tested (December 2026): Archimedes' Box asks for !PlayIt, which plays its sounds and which this test machine didn't have, so it wasn't checked further. Tested again (December 2026) with !PlayIt added: it now gets past PlayIt:Ensure (which Archimedes' Box's !PlayIt now has) and RISC OS 3.5's Wimp_ReadSysInfo 8 (which Archimedes' Box's RO31Compat now answers), and opens its board window (Start new game, Player One, Player Two).",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -71,7 +71,7 @@
       "!PlayIt"
     ]
   },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "board-game"
   ]

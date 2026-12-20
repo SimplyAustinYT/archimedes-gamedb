@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "MAME notes: Requires RiscOS 2.xx 3D word-building board game played with the mouse; Escape opens the options menu. Controls from the game's own on-screen help. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): after its title it stops with \"An error has occurred. Make sure your external podules are unplugged using *UNPLUG (PoduleName) and try again.\"",
+  "notes": "MAME notes: Requires RiscOS 2.xx 3D word-building board game played with the mouse; Escape opens the options menu. Controls from the game's own on-screen help. Tested (December 2026): it starts by itself and reaches its title or game screen. Tested (December 2026): after its title it stops with \"An error has occurred. Make sure your external podules are unplugged using *UNPLUG (PoduleName) and try again.\" Looked into (December 2026): its error handler hides the real error; with that handler showing it, the game stops with \"Internal error: abort on data transfer at &0005DF30\" just after it loads its speech voices (Sounds.Speech*) and plays a click, on RISC OS 2 and RISC OS 3.11 alike. Its title program leaves an interrupt routine running high in memory while the game below it fills a 163K dictionary area, which may be what breaks; still to be looked at.",
   "sources": [
     {
       "what": "MAME Archimedes software list (wordupdn)",

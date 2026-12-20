@@ -59,7 +59,7 @@
       }
     ]
   },
-  "notes": "Freeware desktop game of conquest in the style of Risk (Little Yellow Moon). Click the toolbar buttons and then the regions; end your turn from the map's menu (X on the pad). The left stick moves the pointer and A is Select. Its archive name says it needs PlayIt for sound. Tested (December 2026): Archimedes' Box asks for !PlayIt, which plays its sounds and which this test machine didn't have, so it wasn't checked further.",
+  "notes": "Freeware desktop game of conquest in the style of Risk (Little Yellow Moon). Click the toolbar buttons and then the regions; end your turn from the map's menu (X on the pad). The left stick moves the pointer and A is Select. Its archive name says it needs PlayIt for sound. Tested (December 2026): Archimedes' Box asks for !PlayIt, which plays its sounds and which this test machine didn't have, so it wasn't checked further. Tested again (December 2026) with !PlayIt added: it now gets past PlayIt:Ensure and opens its Choices window (players, armies at start, cards, sound effects, map size, Start).",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -93,7 +93,7 @@
       "!PlayIt"
     ]
   },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "strategy"
   ]
