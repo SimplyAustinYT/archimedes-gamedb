@@ -119,8 +119,10 @@
           "MAME": "Nevryon (cracked) (nevryonc)"
         },
         "flags": [
-          "good"
-        ]
+          "cracked",
+          "bad"
+        ],
+        "note": "Disc 1 has the Taxan795 file saved over the game code the game loads from the disc at &7C00, so the game stops as soon as it starts."
       },
       {
         "name": "Nevryon (cracked): Nevryon_Disc_2.adf",
@@ -143,7 +145,7 @@
       }
     ]
   },
-  "notes": "Move with the d-pad or left stick (Z, X, ' and /). A or RT fires, B fires the secondary weapon and X picks which one, Y fires or recalls the shields, RB recalls the gun droids, Start pauses. The title options use the mouse: right stick and LT. When it asks whether to redefine the keys, answer No. Tested (December 2026): starts by itself and reaches its title.",
+  "notes": "Move with the d-pad or left stick (Z, X, ' and /). A or RT fires, B fires the secondary weapon and X picks which one, Y fires or recalls the shields, RB recalls the gun droids, Start pauses. The title options use the mouse: right stick and LT. When it asks whether to redefine the keys, answer No. Tested (December 2026): the cracked disc 1 (Nevryon_Disc_1.adf) reaches its title, but the game and its demo stop at once with \"Abort on data transfer at &00066740\" on every machine and RISC OS. The game reads its main code straight from the disc's sectors at &7C00 (not from a file), and on this image the Taxan795 monitor module was saved over the start of it. The original disc images (.apd) don't have that file.",
   "sources": [
     {
       "what": "The game's default key file (!Nevryon.PermKey) and key program (NevKey) on disc 1 (The Archimedes Archive)",
@@ -167,7 +169,7 @@
     }
   },
   "category": "game",
-  "works": "starts",
+  "works": "problems",
   "genre": [
     "shoot-em-up"
   ]
