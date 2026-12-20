@@ -137,7 +137,6 @@
   "works": "plays",
   "requires": {
     "system_modules": [
-      "TimPlayer",
       "Audio.Trackers.TimPlayer"
     ]
   },
