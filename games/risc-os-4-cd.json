@@ -1,0 +1,49 @@
+{
+  "id": "risc-os-4-cd",
+  "title": "RISC OS 4 CD (revision 3)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "RISCOS4CDREV3.iso",
+        "format": "iso",
+        "size": 313982976,
+        "crc32": "ddf5171b",
+        "sha1": "30895b83d0352114a1a433b304b9567e39c33ccf",
+        "source": "Archimedes Box tester's own copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "RISCOS Ltd's RISC OS 4 CD-ROM (volume RISCOS4CDREV3, dated March 2004), with the RISC OS 4 installer, bundled and free software. It's for a Risc PC or A7000 upgrading to RISC OS 4, so it doesn't run on the Archimedes here. Its PlayIt archive (PLYIT154) can be dropped on the library to add !PlayIt.",
+  "sources": [
+    {
+      "what": "The disc itself: its volume name, date and top-level folders, read from RISCOS4CDREV3.iso",
+      "url": "https://github.com/SimplyAustinYT/archimedes-gamedb"
+    }
+  ],
+  "status": "unverified",
+  "year": 2004,
+  "category": "operating-system",
+  "tags": [
+    "cd-rom"
+  ],
+  "requires": {
+    "cpu": "risc-pc"
+  }
+}

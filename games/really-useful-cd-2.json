@@ -1,0 +1,46 @@
+{
+  "id": "really-useful-cd-2",
+  "title": "Really Useful CD-ROM 2",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "ReallyUsefulCD2.iso",
+        "format": "iso",
+        "size": 137633725,
+        "crc32": "9514a244",
+        "sha1": "d9a85ddb6c517dd8a597aebdc81e5e34689e1c12",
+        "source": "Archimedes Box tester's own copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "The second Really Useful CD-ROM (volume APA_RUCD2, dated August 1993). Archimedes' Box opens it on the desktop: choose what to run from its windows. It needs a CD-ROM card, so it plays on the A5000.",
+  "sources": [
+    {
+      "what": "The disc itself: its volume name, date and top-level folders, read from ReallyUsefulCD2.iso",
+      "url": "https://github.com/SimplyAustinYT/archimedes-gamedb"
+    }
+  ],
+  "status": "unverified",
+  "year": 1993,
+  "category": "collection",
+  "tags": [
+    "cd-rom"
+  ]
+}

@@ -27,10 +27,24 @@
           "unlisted"
         ],
         "cdrom": true
+      },
+      {
+        "name": "THE_TEKKIE_DISC.iso",
+        "format": "iso",
+        "size": 27658240,
+        "crc32": "6270b8d9",
+        "sha1": "7831ae1f8f9ec121b42674d4353b4f4bbc628517",
+        "source": "Archimedes Box tester's own copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
       }
     ]
   },
-  "notes": "Not a game: it starts on the desktop like any program.",
+  "notes": "Not a game: it starts on the desktop like any program. Another copy (27,658,240 bytes, 14K shorter than the Archimedes Archive's) is listed too: it's the same disc (volume SYZYGY, October 1993), imaged without the last few sectors.",
   "sources": [
     {
       "what": "Archimedes Archive list: Tekkie Disc, The (1993)(Emerald Publishing)(Requires Librarian).iso.zip",

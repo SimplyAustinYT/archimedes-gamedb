@@ -1,0 +1,46 @@
+{
+  "id": "acorn-risc-pd-cd-1",
+  "title": "Acorn RISC PD-CD 1",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "template": "point-and-click",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [],
+    "dumps": [
+      {
+        "name": "Acorn RISC PD-CD 1.iso",
+        "format": "iso",
+        "size": 278110208,
+        "crc32": "b273bf9c",
+        "sha1": "ca43ce4772f28486c440654cde6742d54065e154",
+        "source": "Archimedes Box tester's own copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ],
+        "cdrom": true
+      }
+    ]
+  },
+  "notes": "DataFile's public domain CD-ROM (volume DATAFILE001, dated June 1994): games, game demos, demos, music, utilities, clip art and more in folders. Archimedes' Box opens it on the desktop. Its games are also listed on their own where the database knows them (the DataFile entries). It needs a CD-ROM card, so it plays on the A5000.",
+  "sources": [
+    {
+      "what": "The disc itself: its volume name, date and top-level folders, read from Acorn RISC PD-CD 1.iso",
+      "url": "https://github.com/SimplyAustinYT/archimedes-gamedb"
+    }
+  ],
+  "status": "unverified",
+  "year": 1994,
+  "category": "collection",
+  "tags": [
+    "cd-rom"
+  ]
+}
