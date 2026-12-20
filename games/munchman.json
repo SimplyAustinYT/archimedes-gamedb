@@ -1,0 +1,73 @@
+{
+  "id": "munchman",
+  "title": "MunchMan",
+  "year": 2003,
+  "publisher": "Justin Kapustin; Unix Porting Project (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Start",
+      "key": "Return"
+    },
+    {
+      "action": "Move",
+      "key": "Left / Right / Up / Down"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "start": "Return"
+  },
+  "match": {
+    "disc_apps": [
+      "!Munchman"
+    ],
+    "dumps": [
+      {
+        "name": "munchman.zip",
+        "format": "zip",
+        "size": 173705,
+        "crc32": "372def50",
+        "sha1": "da41f145e28a0335d194327e4f2fe402cd7b7c91",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Keys from its README. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed play.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "plays",
+  "genre": [
+    "maze"
+  ]
+}

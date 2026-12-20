@@ -1,0 +1,77 @@
+{
+  "id": "sdlroids",
+  "title": "SDLRoids",
+  "year": 2003,
+  "publisher": "David Hedbor; Peter Naulls (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Turn",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Thrust",
+      "key": "Up / Down"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Space"
+  },
+  "match": {
+    "disc_apps": [
+      "!SDLRoids"
+    ],
+    "dumps": [
+      {
+        "name": "sdlroids.zip",
+        "format": "zip",
+        "size": 225455,
+        "crc32": "0fe88a5c",
+        "sha1": "41ee23bd58dcdc72f42c37f7be219bd6498fb8ee",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "An Asteroids game. Ported to RISC OS by Peter Naulls; keys from its !Help. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed play.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "plays",
+  "genre": [
+    "shoot-em-up"
+  ]
+}

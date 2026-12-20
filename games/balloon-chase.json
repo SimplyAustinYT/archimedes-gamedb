@@ -1,0 +1,55 @@
+{
+  "id": "balloon-chase",
+  "title": "Balloon Chase",
+  "year": 2003,
+  "publisher": "Neil White, Peter Naulls (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!BalloonC"
+    ],
+    "dumps": [
+      {
+        "name": "balloonc.zip",
+        "format": "zip",
+        "size": 734618,
+        "crc32": "532fa5e1",
+        "sha1": "3b01c69f7a4fc579688edcc79b50dd531ea6f0df",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Ported to RISC OS by Neil White and Peter Naulls. Its !Help says it is very slow and takes a long time to start. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its title menu.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "action"
+  ]
+}

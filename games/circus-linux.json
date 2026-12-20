@@ -1,0 +1,55 @@
+{
+  "id": "circus-linux",
+  "title": "Circus Linux!",
+  "year": 2001,
+  "publisher": "New Breed Software (Bill Kendrick); Alan Buckley (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!CircusLnx"
+    ],
+    "dumps": [
+      {
+        "name": "circuslinux.zip",
+        "format": "zip",
+        "size": 1601104,
+        "crc32": "718419fe",
+        "sha1": "a69a1ee5cc6add08b0b0c39641ce59d8ba40c94d",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Based on Atari's Circus Atari. Ported to RISC OS by Alan Buckley (December 2001); its README says it needs about 7.5MB of memory. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its title menu.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "breakout"
+  ]
+}

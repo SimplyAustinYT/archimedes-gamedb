@@ -1,0 +1,55 @@
+{
+  "id": "aleph-one",
+  "title": "Aleph One",
+  "year": 2004,
+  "publisher": "Aleph One team; Unix Porting Project (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!AlephOne"
+    ],
+    "dumps": [
+      {
+        "name": "alephone.zip",
+        "format": "zip",
+        "size": 1017439,
+        "crc32": "2d788ea2",
+        "sha1": "98c4121fd157870c97931d9413c7e35570d28f1f",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "The Marathon engine. It needs the Marathon game files, which aren't in the archive. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed nothing (an empty desktop).",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "problems",
+  "genre": [
+    "shoot-em-up"
+  ]
+}

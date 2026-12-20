@@ -1,0 +1,64 @@
+{
+  "id": "naster",
+  "title": "Naster",
+  "year": 2003,
+  "publisher": "Neil White, Peter Naulls (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Pick a colour",
+      "key": "A / S / D / F / Z / X / C / V"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Naster"
+    ],
+    "dumps": [
+      {
+        "name": "naster.zip",
+        "format": "zip",
+        "size": 310259,
+        "crc32": "46c07074",
+        "sha1": "eee3500d49459fc00f92f75216470224ffbc5ad4",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Ported to RISC OS by Neil White and Peter Naulls. Guess the secret code (a Mastermind game). Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its board.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "puzzle"
+  ]
+}

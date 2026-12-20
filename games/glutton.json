@@ -1,0 +1,74 @@
+{
+  "id": "glutton",
+  "title": "Glutton",
+  "year": 2000,
+  "publisher": "Phoenix Kokido",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "key": "Left / Right / Up / Down"
+    },
+    {
+      "action": "Start / continue",
+      "key": "Space"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Space",
+    "start": "Space"
+  },
+  "match": {
+    "disc_apps": [
+      "!Glutton"
+    ],
+    "dumps": [
+      {
+        "name": "glutton.zip",
+        "format": "zip",
+        "size": 793047,
+        "crc32": "d17d7eb8",
+        "sha1": "2e73a2855602703de0e015af28123f266038a914",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "GPL. A Pac-Man clone; keys from its !Help. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed play.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "plays",
+  "genre": [
+    "maze"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "xrick",
+  "title": "xrick",
+  "year": 2004,
+  "publisher": "BigOrno; Unix Porting Project (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!xrick"
+    ],
+    "dumps": [
+      {
+        "name": "xrick.zip",
+        "format": "zip",
+        "size": 1938438,
+        "crc32": "b402f946",
+        "sha1": "12a293685dbf1fab0b9c4ce86da10d6e6c76f2ff",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A remake of Rick Dangerous. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its story screen.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "platform"
+  ]
+}

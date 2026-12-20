@@ -1,0 +1,64 @@
+{
+  "id": "atakks",
+  "title": "Atakks",
+  "year": 2003,
+  "publisher": "Neil White, Peter Naulls (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Computer plays blue",
+      "key": "I"
+    },
+    {
+      "action": "Quit",
+      "key": "Q / Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Atakks"
+    ],
+    "dumps": [
+      {
+        "name": "atakks.zip",
+        "format": "zip",
+        "size": 182631,
+        "crc32": "9e8b5302",
+        "sha1": "c6ad2da08d8cac06b11977abf5ec1d7969007a82",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Ported to RISC OS by Neil White and Peter Naulls. An Othello-like game for one or two players; it starts in two-player mode. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed the board.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "board-game"
+  ]
+}

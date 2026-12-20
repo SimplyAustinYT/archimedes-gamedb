@@ -1,0 +1,55 @@
+{
+  "id": "blackbox",
+  "title": "Blackbox",
+  "year": 2003,
+  "publisher": "Neil White, Peter Naulls (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Blackbox"
+    ],
+    "dumps": [
+      {
+        "name": "blackbox.zip",
+        "format": "zip",
+        "size": 609507,
+        "crc32": "30ac5a19",
+        "sha1": "cdd5eab1477b2f26d332ba34c37ccf00a4db4be4",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Ported to RISC OS by Neil White and Peter Naulls; the game has its own help. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its board.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "puzzle"
+  ]
+}

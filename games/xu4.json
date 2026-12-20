@@ -1,0 +1,55 @@
+{
+  "id": "xu4",
+  "title": "xu4 (Ultima IV)",
+  "year": 2003,
+  "publisher": "xu4 team; Unix Porting Project (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!xu4"
+    ],
+    "dumps": [
+      {
+        "name": "xu4-09.zip",
+        "format": "zip",
+        "size": 2387910,
+        "crc32": "4b11ebe8",
+        "sha1": "cbfb5351a26e858d2503008ba17c0e80e9e09cba",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Version 0.9 of the Ultima IV: Quest of the Avatar engine. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its title and menu.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "rpg"
+  ]
+}

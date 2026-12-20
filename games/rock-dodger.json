@@ -1,0 +1,79 @@
+{
+  "id": "rock-dodger",
+  "title": "Rock Dodger",
+  "year": 2003,
+  "publisher": "Paul Holt; Neil White, Peter Naulls (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "key": "Left / Right / Up / Down"
+    },
+    {
+      "action": "Shield",
+      "key": "S"
+    },
+    {
+      "action": "Laser",
+      "key": "D"
+    },
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "D",
+    "b": "S",
+    "start": "Space"
+  },
+  "match": {
+    "disc_apps": [
+      "!RockDodger"
+    ],
+    "dumps": [
+      {
+        "name": "rockdodger.zip",
+        "format": "zip",
+        "size": 765258,
+        "crc32": "01f14538",
+        "sha1": "fae0d2bae592a6c0cf9cc752cbde6c7245453339",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Ported to RISC OS by Neil White and Peter Naulls. Keys from its !Help. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed play.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "plays",
+  "genre": [
+    "shoot-em-up"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "gamma-patrol",
+  "title": "Gamma Patrol (preview)",
+  "year": 2003,
+  "publisher": "Unix Porting Project",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!GammaPatrol"
+    ],
+    "dumps": [
+      {
+        "name": "gammapatrol.zip",
+        "format": "zip",
+        "size": 3847276,
+        "crc32": "76854609",
+        "sha1": "f22567b6cecd8ecfa3c74f1a97702d3213005f4a",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "A preview release; it opens with a window about the preview. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its preview window.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "shoot-em-up"
+  ]
+}

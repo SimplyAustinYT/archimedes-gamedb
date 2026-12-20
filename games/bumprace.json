@@ -1,0 +1,77 @@
+{
+  "id": "bumprace",
+  "title": "BumpRace",
+  "year": 2003,
+  "publisher": "Karl Bartel; Alan Buckley (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Player 1: move",
+      "key": "Left / Right / Up / Down"
+    },
+    {
+      "action": "Player 1: special ability",
+      "key": "Right Ctrl"
+    },
+    {
+      "action": "Player 2: left / right / thrust",
+      "key": "A / D / W"
+    },
+    {
+      "action": "Player 2: special ability",
+      "key": "Ctrl"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Right Ctrl"
+  },
+  "match": {
+    "disc_apps": [
+      "!BumpRace"
+    ],
+    "dumps": [
+      {
+        "name": "bumprace.zip",
+        "format": "zip",
+        "size": 1205534,
+        "crc32": "7a55a259",
+        "sha1": "33d632315a1cf44265175cadc2accd9038b2709a",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "GPL. Ported to RISC OS by Alan Buckley (August 2003). Keys from its README. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its racer choice.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "racing"
+  ]
+}

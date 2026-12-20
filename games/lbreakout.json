@@ -1,0 +1,55 @@
+{
+  "id": "lbreakout",
+  "title": "LBreakout",
+  "year": 2003,
+  "publisher": "Michael Speck; Unix Porting Project (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!LBreakout"
+    ],
+    "dumps": [
+      {
+        "name": "lbreakout.zip",
+        "format": "zip",
+        "size": 863585,
+        "crc32": "0d0b0b6d",
+        "sha1": "32c84f6bb9ef101e3e0db1408d82ca7e1cda8f97",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "The first LBreakout (not LBreakout2). Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its menu.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "breakout"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "tutris",
+  "title": "Tutris",
+  "year": 2003,
+  "publisher": "Neil White, Peter Naulls (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move",
+      "key": "Left / Right"
+    },
+    {
+      "action": "Down",
+      "key": "Down"
+    },
+    {
+      "action": "Rotate",
+      "key": "Up"
+    },
+    {
+      "action": "Drop",
+      "key": "Space"
+    },
+    {
+      "action": "New game",
+      "key": "F1"
+    },
+    {
+      "action": "Pause",
+      "key": "F2"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Up",
+    "b": "Space",
+    "start": "F2"
+  },
+  "match": {
+    "disc_apps": [
+      "!Tutris"
+    ],
+    "dumps": [
+      {
+        "name": "tutris.zip",
+        "format": "zip",
+        "size": 861796,
+        "crc32": "ac648d9f",
+        "sha1": "722c9f3ef57cac44eca063d7ee49ebc53496f149",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Ported to RISC OS by Neil White and Peter Naulls. A Tetris game; keys from its README and its own screen. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed play.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "plays",
+  "genre": [
+    "puzzle"
+  ]
+}

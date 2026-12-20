@@ -1,0 +1,55 @@
+{
+  "id": "defendguin",
+  "title": "Defendguin",
+  "year": 2003,
+  "publisher": "New Breed Software (Bill Kendrick); Alan Buckley (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Defenguin"
+    ],
+    "dumps": [
+      {
+        "name": "defenguin.zip",
+        "format": "zip",
+        "size": 2532887,
+        "crc32": "80c045e0",
+        "sha1": "36f0e6924e3daab426d23ab40ba8e9dabe2aeab0",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Loosely based on Defender. Ported to RISC OS by Alan Buckley (July 2003); its README asks for RISC OS 3.6 or later, 8.5MB and a 640x480 32 thousand colour mode. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed play.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "plays",
+  "genre": [
+    "shoot-em-up"
+  ]
+}

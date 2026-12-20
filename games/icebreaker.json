@@ -1,0 +1,64 @@
+{
+  "id": "icebreaker",
+  "title": "IceBreaker",
+  "year": 2003,
+  "publisher": "Matthew Miller; Neil White, Peter Naulls (RISC OS port)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Draw a line",
+      "mouse": "Select"
+    },
+    {
+      "action": "Change the line's direction",
+      "mouse": "Adjust"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!IceBreaker"
+    ],
+    "dumps": [
+      {
+        "name": "icebreaker.zip",
+        "format": "zip",
+        "size": 287128,
+        "crc32": "50f01fa8",
+        "sha1": "c62436c4a4939ac56acec1748bd16c5f4dec7106",
+        "source": "Unix Porting Project CD (2004)",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "unlisted"
+        ]
+      }
+    ]
+  },
+  "notes": "Ported to RISC OS by Neil White and Peter Naulls. Trap the penguins by melting lines in the ice; drawn with the mouse. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its playfield.",
+  "sources": [
+    {
+      "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
+      "url": "http://www.chocky.org/unix/"
+    },
+    {
+      "what": "The game's own !Help or README, inside its archive",
+      "url": "http://www.chocky.org/unix/"
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "requires": {
+    "cpu": "risc-pc"
+  },
+  "works": "starts",
+  "genre": [
+    "puzzle"
+  ]
+}
