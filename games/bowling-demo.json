@@ -60,7 +60,7 @@
       }
     ]
   },
-  "notes": "Freeware. A demo (stops after nine racks or four strikes). It runs in a desktop window: click the icon bar icon, enter the players and click OK. Click the ball, then move the mouse towards the pins: speed and angle decide the roll. Adjust takes the ball back before it crosses the blue line. The left stick moves the pointer, A is Select and B is Adjust. Written on a StrongARM Risc PC; the author suggests turning the 3D pin window off on slower machines. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1350K to start up\". Tested (December 2026): it reaches an empty desktop. One file in this archive (Sprites) is packed with a method the unpacker doesn't know, so the copy looks damaged.",
+  "notes": "Freeware. A demo (stops after nine racks or four strikes). It runs in a desktop window: click the icon bar icon, enter the players and click OK. Click the ball, then move the mouse towards the pins: speed and angle decide the roll. Adjust takes the ball back before it crosses the blue line. The left stick moves the pointer, A is Select and B is Adjust. Written on a StrongARM Risc PC; the author suggests turning the 3D pin window off on slower machines. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1350K to start up\". Tested (December 2026): it reaches an empty desktop. One file in this archive (Sprites) is packed with a method the unpacker doesn't know, so the copy looks damaged. Tested (December 2026) with the 1.05 archive: it unpacks whole and opens its Start window (player names, number of players, OK) on the A5000. The 1.03 archive's Sprites file fails its own checksum (its sprites break off at the 36th of 51), so that copy is damaged: use 1.05.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -80,7 +80,7 @@
   "publisher": "Uwe Kiwitt-Frischenbruder",
   "category": "game-demo",
   "machine": "a5000",
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "sports"
   ]
