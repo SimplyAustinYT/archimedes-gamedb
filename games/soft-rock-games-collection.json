@@ -128,7 +128,7 @@
       }
     ]
   },
-  "notes": "Soft Rock Software's CD-ROM: Brix, Drop Rock 2, Escape from Exeria 2, Floopy, Guardians of the Labyrinth, Switch and the Trellis adventure writer. It opens on the desktop with the CD's window: start a game there (left stick moves the pointer, RT clicks). One layout covers the games, from their instructions on the CD: the d-pad is Z, X, ' and / (Vince Hudd's games), the right stick is Brix's Z, X, F and C, X is Brix's take/drop (G), Y is Guardians' map (M), Start plays Drop Rock 2, Exeria 2 and Guardians (1), A plays Floopy (Space), LB is Drop Rock 2's play from a chosen screen (2), RB quits a game to its title (Q). Switch is played with the mouse (RT and LT). On Floopy's title screen X returns to RISC OS, so pushing right there leaves the game; once playing it's right. Escape (back to RISC OS from the titles) stays on the keyboard. The Drop Rock 2 on this CD starts with 1 (its menu says so); the F1 in its document is the original Drop Rock's.",
+  "notes": "Soft Rock Software's CD-ROM: Brix, Drop Rock 2, Escape from Exeria 2, Floopy, Guardians of the Labyrinth, Switch and the Trellis adventure writer. It opens on the desktop with the CD's window: start a game there (left stick moves the pointer, RT clicks). One layout covers the games, from their instructions on the CD: the d-pad is Z, X, ' and / (Vince Hudd's games), the right stick is Brix's Z, X, F and C, X is Brix's take/drop (G), Y is Guardians' map (M), Start plays Drop Rock 2, Exeria 2 and Guardians (1), A plays Floopy (Space), LB is Drop Rock 2's play from a chosen screen (2), RB quits a game to its title (Q). Switch is played with the mouse (RT and LT). On Floopy's title screen X returns to RISC OS, so pushing right there leaves the game; once playing it's right. Escape (back to RISC OS from the titles) stays on the keyboard. The Drop Rock 2 on this CD starts with 1 (its menu says so); the F1 in its document is the original Drop Rock's. Tested (December 2026), from its .cue: it boots on the A5000 with the CD-ROM card and opens the CD's window (!Brix, !DropRock2, !Exeria2, !Floopy, !Guardians, !Switch...).",
   "sources": [
     {
       "what": "The games' own instructions on the CD (DOCS: Brix, Drop Rock, Exeria, Floopy, Guardians, Switch)"
@@ -145,5 +145,6 @@
   "category": "collection",
   "tags": [
     "compilation"
-  ]
+  ],
+  "works": "starts"
 }

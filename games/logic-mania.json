@@ -113,7 +113,7 @@
       }
     ]
   },
-  "notes": "The CD-ROM holding Atomix, Gloop, Tilt, Blindfold, Hostages and MasterBreak: it opens on the desktop with the CD's window; start a game from there (left stick and RT move the pointer and click). One layout covers the three puzzle games, from their own help on the CD: the d-pad is Z, X, ' and / (move), A is Space, B is Return, X and Y are Tilt's turn keys Q and A, LB is Gloop's speed-up (S) and Start pauses (P). Their joystick support needs the A3010's joystick port (or an RTFM interface for Atomix), and a CD plays on an A5000, so the keys are used. Escape (back to the title or the desktop) stays on the keyboard.",
+  "notes": "The CD-ROM holding Atomix, Gloop, Tilt, Blindfold, Hostages and MasterBreak: it opens on the desktop with the CD's window; start a game from there (left stick and RT move the pointer and click). One layout covers the three puzzle games, from their own help on the CD: the d-pad is Z, X, ' and / (move), A is Space, B is Return, X and Y are Tilt's turn keys Q and A, LB is Gloop's speed-up (S) and Start pauses (P). Their joystick support needs the A3010's joystick port (or an RTFM interface for Atomix), and a CD plays on an A5000, so the keys are used. Escape (back to the title or the desktop) stays on the keyboard. Tested (December 2026), from its .cue: it boots on the A5000 with the CD-ROM card and opens the CD's window (!Blindfold, !Gloop, !Hostages, !Tilt, Atomix, Mastbreak...).",
   "sources": [
     {
       "what": "The games' own help on the CD: Atomix's !Help, Tilt's !Help, and Gloop's program (its keys: Z/K, X/L, ' or Q, / or A, Space/Return, S, P)"
@@ -130,5 +130,6 @@
   "category": "collection",
   "tags": [
     "compilation"
-  ]
+  ],
+  "works": "starts"
 }
