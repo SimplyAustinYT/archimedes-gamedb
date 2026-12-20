@@ -1,0 +1,46 @@
+{
+  "id": "tangle",
+  "title": "Tangle",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!TANGLE"
+    ],
+    "dumps": [
+      {
+        "name": "TANGLE (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 82383,
+        "crc32": "a82ba936",
+        "sha1": "36e1d862d059937f66372e5dcdf9035b6d9d5380",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "A desktop puzzle. Tested (December 2026) on the A3010: it showed its board.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "works": "starts",
+  "genre": [
+    "puzzle"
+  ]
+}

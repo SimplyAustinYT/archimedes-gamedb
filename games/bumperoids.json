@@ -1,0 +1,48 @@
+{
+  "id": "bumperoids",
+  "title": "Bumperoids",
+  "year": 1991,
+  "publisher": "Mike Williams",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!BUMPERS"
+    ],
+    "dumps": [
+      {
+        "name": "BUMPERS (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 115794,
+        "crc32": "1b6fb695",
+        "sha1": "41e00cb60c72473e7da170841a726c400cd1810d",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "Asteroids that bounce; keyboard or mouse controlled, from its !Help. Tested (December 2026) on the A3010: it showed play.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "works": "plays",
+  "genre": [
+    "shoot-em-up"
+  ]
+}

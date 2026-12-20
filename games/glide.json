@@ -1,0 +1,48 @@
+{
+  "id": "glide",
+  "title": "Glide",
+  "year": 1994,
+  "publisher": "Andrew Ayre",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Glide"
+    ],
+    "dumps": [
+      {
+        "name": "GLIDE (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 78684,
+        "crc32": "8825d1aa",
+        "sha1": "9b04c3f0ff4bb0b0e453a1f6ee0ca5934b55745e",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "Comes with !GlidePrep for making the puzzles. Tested (December 2026) on the A3010: it showed only \"No puzzle files found\".",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "works": "problems",
+  "genre": [
+    "puzzle"
+  ]
+}

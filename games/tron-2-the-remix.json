@@ -1,0 +1,47 @@
+{
+  "id": "tron-2-the-remix",
+  "title": "Tron 2 - The Remix",
+  "publisher": "The Raj",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!TRONREMIX"
+    ],
+    "dumps": [
+      {
+        "name": "TRONREMIX (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 100222,
+        "crc32": "46e2aef4",
+        "sha1": "35abc1fb93659c44f8b07e296d5e2b7b2a5d7529",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "A light-cycle game for two or three players (version 0.7). Tested (December 2026) on the A3010: it showed its players question.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "works": "starts",
+  "genre": [
+    "action"
+  ]
+}

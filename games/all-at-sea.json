@@ -1,0 +1,47 @@
+{
+  "id": "all-at-sea",
+  "title": "All At Sea",
+  "publisher": "Neural Network Design",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!AllAtSea"
+    ],
+    "dumps": [
+      {
+        "name": "ALLATSEA (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 359644,
+        "crc32": "027ea10b",
+        "sha1": "dac902c6e19aaacb7a293e3c6e255cbb59829e5c",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "Fly a biplane over remote islands and stop the enemy's supplies, from its !Help. Tested (December 2026) on the A3010: it showed the cockpit in flight.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "works": "plays",
+  "genre": [
+    "flight-sim"
+  ]
+}

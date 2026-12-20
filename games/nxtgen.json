@@ -1,0 +1,52 @@
+{
+  "id": "nxtgen",
+  "title": "NxtGen",
+  "publisher": "Neural Network Design",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Move the craft",
+      "mouse": "Mouse"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!NxtGen"
+    ],
+    "dumps": [
+      {
+        "name": "NXTGEN (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 360183,
+        "crc32": "10bf3ea7",
+        "sha1": "06db2751689729ea21bd5be9cbf6ff785ffdca91",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "Moving the mouse moves the craft, from its !Help. Tested (December 2026) on the A3010: it showed play.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "works": "plays",
+  "genre": [
+    "shoot-em-up"
+  ]
+}

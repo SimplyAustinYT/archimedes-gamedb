@@ -1,0 +1,56 @@
+{
+  "id": "arkanoid-ii-demo",
+  "title": "Arkanoid II: Revenge of Doh (demo)",
+  "publisher": "ACE",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "One / two players",
+      "key": "F1 / F2"
+    },
+    {
+      "action": "Quit",
+      "key": "Escape"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!ARKAII"
+    ],
+    "dumps": [
+      {
+        "name": "ARKAII (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 112659,
+        "crc32": "d6d80b91",
+        "sha1": "0335dee6d696b30b68413c542fb2580f99f78239",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "A demo of ACE's Archimedes conversion of Arkanoid II; its first screen lists the keys (F3 infinite lives, F5/F6 fewer or more lives, F7/F8 previous or next level). Tested (December 2026) on the A3010: it showed its options screen and the first level.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "works": "plays",
+  "genre": [
+    "breakout"
+  ]
+}

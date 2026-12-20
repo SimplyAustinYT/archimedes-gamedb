@@ -1,0 +1,68 @@
+{
+  "id": "rad-racer",
+  "title": "Rad Racer",
+  "publisher": "Jimbo of Computer World",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Player 1: left / right",
+      "key": "Z / X"
+    },
+    {
+      "action": "Player 1: accelerate / brake",
+      "key": "F / C"
+    },
+    {
+      "action": "Player 2: left / right",
+      "key": "Keypad 1 / Keypad 2"
+    },
+    {
+      "action": "Player 2: accelerate / brake",
+      "key": "Keypad 6 / Keypad -"
+    }
+  ],
+  "pad": {
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "a": "F",
+    "b": "C"
+  },
+  "match": {
+    "disc_apps": [
+      "!RADRACER"
+    ],
+    "dumps": [
+      {
+        "name": "RADRACER (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 14168,
+        "crc32": "fddbcb06",
+        "sha1": "6d10f5291c37f402f880a171ecfcb80a368bc389",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "Keys from its own start screen, which asks for a track number (1-6). Tested (December 2026) on the A3010: it showed its track question.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "works": "starts",
+  "genre": [
+    "racing"
+  ]
+}

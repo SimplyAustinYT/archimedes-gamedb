@@ -1,0 +1,52 @@
+{
+  "id": "crag",
+  "title": "Crag",
+  "year": 1994,
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Throw the dice",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Crag"
+    ],
+    "dumps": [
+      {
+        "name": "CRAG (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 18323,
+        "crc32": "39a231e2",
+        "sha1": "76a3e9f767a9a562b0f0e636d19bd173da690bf4",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "A desktop dice game for one to four players, like Yahtzee with three dice and two throws (from its !Help). Tested (December 2026) on the A3010: it showed its New Game window.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "works": "starts",
+  "genre": [
+    "board-game"
+  ]
+}

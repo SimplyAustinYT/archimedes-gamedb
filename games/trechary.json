@@ -1,0 +1,52 @@
+{
+  "id": "trechary",
+  "title": "Trechary",
+  "publisher": "Neural Network Design (O'Brien)",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Gun",
+      "mouse": "Adjust"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Trech"
+    ],
+    "dumps": [
+      {
+        "name": "TRECH (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 187033,
+        "crc32": "75c327d5",
+        "sha1": "88d5e69d7fd97e16f7cac9e586a37636ab3d9609",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "Fly a biplane and destroy the Trechary; rockets are fired from the menu (from its !Help). Tested (December 2026) on the A3010: it showed the cockpit in flight.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "works": "plays",
+  "genre": [
+    "flight-sim"
+  ]
+}

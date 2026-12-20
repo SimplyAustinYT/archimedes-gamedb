@@ -1,0 +1,46 @@
+{
+  "id": "yatzy",
+  "title": "Yatzy",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!YATZY"
+    ],
+    "dumps": [
+      {
+        "name": "YATZY (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 16462,
+        "crc32": "419e6c66",
+        "sha1": "3358d1f18ee57fa6c7758b641acc09dbb12b7889",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "A desktop Yahtzee game. Tested (December 2026) on the A3010: it showed its icon on the icon bar.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "works": "starts",
+  "genre": [
+    "board-game"
+  ]
+}

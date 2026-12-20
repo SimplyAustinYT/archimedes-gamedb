@@ -1,0 +1,48 @@
+{
+  "id": "skimbard",
+  "title": "The Gloome of Skimbard",
+  "year": 1991,
+  "publisher": "R. Barker",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!SKIMBARD"
+    ],
+    "dumps": [
+      {
+        "name": "SKIMBARD (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 44050,
+        "crc32": "e089ebe8",
+        "sha1": "6b166a0643366267202840a16b7d26e3959242c6",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "An early adventure game, driver and creator, from its !Help (April 1991). Tested (December 2026) on the A3010: it showed its first location.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "works": "starts",
+  "genre": [
+    "text-adventure"
+  ]
+}

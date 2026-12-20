@@ -1,0 +1,47 @@
+{
+  "id": "pipe-mania-demo",
+  "title": "Pipe Mania (demo)",
+  "publisher": "Empire",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!PipeDemo"
+    ],
+    "dumps": [
+      {
+        "name": "PIPEDEMO (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 312497,
+        "crc32": "7022cbd2",
+        "sha1": "68f5f0f14cd80db289c58fe24d96439ecd0c4cd5",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "A playable demo of Pipe Mania. Tested (December 2026) on the A3010: it showed its high scores and the first level.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "works": "plays",
+  "genre": [
+    "puzzle"
+  ]
+}

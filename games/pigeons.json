@@ -1,0 +1,51 @@
+{
+  "id": "pigeons",
+  "title": "Pigeons",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Player 1: left / right",
+      "key": "Z / X"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!Pigeons"
+    ],
+    "dumps": [
+      {
+        "name": "PIGEONS (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 202979,
+        "crc32": "997b9577",
+        "sha1": "a0829461712a86563005dc90e391d644b5347f9a",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "Version 1.02; two players. Tested (December 2026) on the A3010: it showed its play screen.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "works": "starts",
+  "genre": [
+    "action"
+  ]
+}

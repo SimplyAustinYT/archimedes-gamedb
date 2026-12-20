@@ -1,0 +1,46 @@
+{
+  "id": "3d-barrage",
+  "title": "3D Barrage",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!3DBAR"
+    ],
+    "dumps": [
+      {
+        "name": "3DBAR (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 178063,
+        "crc32": "6ca69eab",
+        "sha1": "d0c1148dd49bb8d85ac7bd255683773f341ac514",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "Each player has bases that fire at the other players' bases; its ReadMe says it needs 2MB and a multiscan monitor. Tested (December 2026) on the A3010: it showed its question \"2 or 3 player game?\".",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "unverified",
+  "category": "game",
+  "works": "starts",
+  "genre": [
+    "strategy"
+  ]
+}

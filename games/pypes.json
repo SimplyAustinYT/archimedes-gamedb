@@ -1,0 +1,52 @@
+{
+  "id": "pypes",
+  "title": "Pypes",
+  "publisher": "Andrew J. Cawte",
+  "input": {
+    "keyboard": true,
+    "mouse": true,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Start",
+      "mouse": "Select"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!PYPES"
+    ],
+    "dumps": [
+      {
+        "name": "PYPES (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 41702,
+        "crc32": "cae258af",
+        "sha1": "7a5b299c14837930860f16dda1da68808b130751",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "A pipe-laying game; instructions in the ReadMe inside !Pypes. Tested (December 2026) on the A3010: it showed play, then its game over screen.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "works": "plays",
+  "genre": [
+    "puzzle"
+  ]
+}

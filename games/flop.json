@@ -1,0 +1,53 @@
+{
+  "id": "flop",
+  "title": "Flop",
+  "year": 1992,
+  "publisher": "The Raj",
+  "input": {
+    "keyboard": true,
+    "mouse": false,
+    "joystick": []
+  },
+  "controls": [
+    {
+      "action": "Start",
+      "key": "Space"
+    }
+  ],
+  "pad": {
+    "mode": "keys"
+  },
+  "match": {
+    "disc_apps": [
+      "!FLOP"
+    ],
+    "dumps": [
+      {
+        "name": "FLOP (DataFile PD CD 1B)",
+        "format": "arcfs",
+        "size": 215361,
+        "crc32": "8baa641e",
+        "sha1": "c558c0016a83fd1e269a9797ccbfaefec1e53722",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
+  },
+  "notes": "Version 0.6, from its !Help: press Select or Space at the title screen. Tested (December 2026) on the A3010: it showed its board.",
+  "sources": [
+    {
+      "what": "DataFile PD CD 1B (the maintainer's copy): the game's archive in its _GAMES or _GAMEDEMOS folder, and the game's own !Help or ReadMe",
+      "url": ""
+    }
+  ],
+  "status": "from-manual",
+  "category": "game",
+  "works": "plays",
+  "genre": [
+    "puzzle"
+  ]
+}
