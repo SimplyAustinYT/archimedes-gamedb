@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "A collection of several games on one CD-ROM: Archimedes' Box opens it on the desktop, and you choose a game from its window. Its games are also listed on their own where the database knows them.",
+  "notes": "A collection of several games on one CD-ROM: Archimedes' Box opens it on the desktop, and you choose a game from its window. Its games are also listed on their own where the database knows them. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS Select 4.39): the CD's window opens with !ArcFS, !EasiRead, !Readme and a folder per game. Gods, SWIV, Speedball 2, Terramex, Nebulus, Pac-Mania, James Pond, Boxing Manager, Cannon Fodder, Mad Professor Mariarti and Revelation are on it whole (in ArcFS archives); for the others (Lemmings, Populous, SimCity, SimCity 2000, Alone in the Dark, Chuck Rock and more) it has Krisalis' patches and manuals for the floppy versions, with Risc PC and StrongARM patches.",
   "sources": [
     {
       "what": "Archimedes Archive list: Krisalis Games CD, The ()(2001).iso.zip",
@@ -47,5 +47,6 @@
   "tags": [
     "compilation",
     "cd-rom"
-  ]
+  ],
+  "works": "starts"
 }
