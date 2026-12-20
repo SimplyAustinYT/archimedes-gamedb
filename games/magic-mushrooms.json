@@ -61,7 +61,7 @@
       }
     ]
   },
-  "notes": "Freeware. Needs the TimPlayer module. Martin Bazley's platform game (needs TimPlayer for music). Escape quits, so it isn't on the pad. The level designer uses the mouse. Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'IfThere' not found\": it needs the IfThere command from the RISC OS System resources (or RISC OS 3.5 and later). Looked into (December 2026): Archimedes' Box now supplies the IfThere command, so its !Run gets past that; its program then asks RISC OS for a dynamic area (OS_DynamicArea) before it opens any window, which only RISC OS 3.5 and later have, so it needs a Risc PC (it shows no error box: the program prints the error and quits).",
+  "notes": "Freeware. Needs the TimPlayer module. Martin Bazley's platform game (needs TimPlayer for music). Escape quits, so it isn't on the pad. The level designer uses the mouse. Controls from the game's !Help file. Tested (December 2026): it stops with \"File 'IfThere' not found\": it needs the IfThere command from the RISC OS System resources (or RISC OS 3.5 and later). Looked into (December 2026): Archimedes' Box now supplies the IfThere command, so its !Run gets past that; its program then asks RISC OS for a dynamic area (OS_DynamicArea) before it opens any window, which only RISC OS 3.5 and later have, so it needs a Risc PC (it shows no error box: the program prints the error and quits). Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS Select 4.39): it loads onto the icon bar, and clicking its icon opens its title picture.",
   "sources": [
     {
       "what": "Archimedes Archive game list: Magic Mushrooms (FR) ()(Martin Bazley)(Requires TimPlayer).zip",
@@ -74,7 +74,7 @@
   "status": "from-manual",
   "publisher": "Martin Bazley",
   "category": "game",
-  "works": "problems",
+  "works": "starts",
   "requires": {
     "cpu": "risc-pc"
   },

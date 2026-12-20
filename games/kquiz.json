@@ -45,7 +45,7 @@
       }
     ]
   },
-  "notes": "A desktop quiz (multiple choice and true/false, by category and difficulty), ten questions a game. Controls from the game's help page. Tested (December 2026): it stops with \"Bad version number passed to Wimp_Initialise\", so it needs a Risc PC. Checked again (December 2026) with RO31Compat: past the window manager check, it says itself \"You need RISC OS 3.6 or better to run this application\", so it does need a Risc PC.",
+  "notes": "A desktop quiz (multiple choice and true/false, by category and difficulty), ten questions a game. Controls from the game's help page. Tested (December 2026): it stops with \"Bad version number passed to Wimp_Initialise\", so it needs a Risc PC. Checked again (December 2026) with RO31Compat: past the window manager check, it says itself \"You need RISC OS 3.6 or better to run this application\", so it does need a Risc PC. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS Select 4.39): it loads onto the icon bar, and clicking its icon opens its Options window (categories, difficulty, question type).",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -64,7 +64,7 @@
   "requires": {
     "cpu": "risc-pc"
   },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "quiz"
   ]

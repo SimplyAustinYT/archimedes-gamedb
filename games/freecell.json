@@ -39,7 +39,7 @@
       }
     ]
   },
-  "notes": "Freeware desktop FreeCell (Paul Irwin, 1996): drag cards to move them, double-click to put one in a free cell. Its !Help says it needs a Risc PC (it was developed from the author's Patience). The left stick moves the pointer and A is Select. Tested (December 2026): it stops with \"Freecell requires RISC OS 3.50 or later\", so it needs a Risc PC.",
+  "notes": "Freeware desktop FreeCell (Paul Irwin, 1996): drag cards to move them, double-click to put one in a free cell. Its !Help says it needs a Risc PC (it was developed from the author's Patience). The left stick moves the pointer and A is Select. Tested (December 2026): it stops with \"Freecell requires RISC OS 3.50 or later\", so it needs a Risc PC. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS Select 4.39): it loads onto the icon bar, and clicking its icon opens its card table with the cards dealt.",
   "sources": [
     {
       "what": "The game's own !Help file (inside its archive)",
@@ -63,7 +63,7 @@
   "requires": {
     "cpu": "risc-pc"
   },
-  "works": "problems",
+  "works": "starts",
   "genre": [
     "card-game"
   ]
