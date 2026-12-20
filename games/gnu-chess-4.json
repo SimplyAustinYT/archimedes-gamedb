@@ -41,7 +41,7 @@
       }
     ]
   },
-  "notes": "Freeware. GNU Chess 4 with a plain text interface: moves and commands are typed, so it needs a keyboard. Its !Info file warns that pressing Escape twice ends the program. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1080K to start up\". Tested: it opens its task window but never prints anything, and typed moves get no reply.",
+  "notes": "Freeware. GNU Chess 4 with a plain text interface: moves and commands are typed, so it needs a keyboard. Its !Info file warns that pressing Escape twice ends the program. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1080K to start up\". Tested: it opens its task window but never prints anything, and typed moves get no reply. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS Select 4.39): its task window prints the board, \"Book used 17253 of 20000 entries\" and \"Your move is?\", where on the Archimedes it printed nothing.",
   "sources": [
     {
       "what": "The game's own !Info and Manual file (inside its archive)",
@@ -60,11 +60,14 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "from-manual",
+  "status": "tested",
   "category": "game",
   "machine": "a5000",
   "genre": [
     "board-game"
   ],
-  "works": "problems"
+  "works": "plays",
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }

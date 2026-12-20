@@ -51,7 +51,7 @@
       }
     ]
   },
-  "notes": "Ian Macfarlane's desktop pontoon game, played entirely with the mouse (from RISC World's games pages). Quit from the icon-bar menu. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2000K to start up\". Tested (December 2026): it starts by itself and reaches its welcome screen (Adjust for instructions, Select to play). Tested (December 2026): clicking Select to play stops it with \"Invalid sprite mode at line 9310\" (error 1080).",
+  "notes": "Ian Macfarlane's desktop pontoon game, played entirely with the mouse (from RISC World's games pages). Quit from the icon-bar menu. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 2000K to start up\". Tested (December 2026): it starts by itself and reaches its welcome screen (Adjust for instructions, Select to play). Tested (December 2026): clicking Select to play stops it with \"Invalid sprite mode at line 9310\" (error 1080). Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RPCEmu, RISC OS Select 4.39): it loads onto the icon bar, and clicking Select on its welcome screen deals the cards and shows the chips to bet with, past the \"Invalid sprite mode\" stop on the Archimedes.",
   "sources": [
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
@@ -69,8 +69,11 @@
   "status": "tested",
   "category": "game",
   "machine": "a5000",
-  "works": "problems",
+  "works": "plays",
   "genre": [
     "card-game"
-  ]
+  ],
+  "requires": {
+    "cpu": "risc-pc"
+  }
 }
