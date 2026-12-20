@@ -161,7 +161,7 @@
       }
     ]
   },
-  "notes": "Hover racing with the keys: the d-pad or left stick turns, RT or A accelerates, LB and RB thrust sideways, B (or X) fires a missile. LT or Y glances behind; the right stick turns and zooms the camera. Start pauses. The craft views (F5/F6) and camera modes (F7/F8) are on the on-screen keyboard; Q quits the race. The game can also be played with the mouse or the A3010's joystick (fire accelerates), chosen in its Options. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1280K to start up\". Tested (December 2026): it reaches an empty desktop. The disc (a .jfd) has no RISC OS file system on it, so there's nothing for RISC OS to start.",
+  "notes": "Hover racing with the keys: the d-pad or left stick turns, RT or A accelerates, LB and RB thrust sideways, B (or X) fires a missile. LT or Y glances behind; the right stick turns and zooms the camera. Start pauses. The craft views (F5/F6) and camera modes (F7/F8) are on the on-screen keyboard; Q quits the race. The game can also be played with the mouse or the A3010's joystick (fire accelerates), chosen in its Options. Needs the 4MB A5000: on the 2MB machine it stops with \"Application needs at least 1280K to start up\". Tested (December 2026): it reaches an empty desktop. The disc (a .jfd) has no RISC OS file system on it, so there's nothing for RISC OS to start. The library also has its StrongARM (\"SA Version\") disc, as a .jfd with a protected (not plain ADFS) layout: the Risc PC Archimedes' Box is trying out reads only .adf floppy images, so it can't be tried there yet.",
   "sources": [
     {
       "what": "Drifter manual, from JASPP's full archive of the game (Material folder)",
