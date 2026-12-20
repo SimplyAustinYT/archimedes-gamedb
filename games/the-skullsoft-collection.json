@@ -12,9 +12,23 @@
   },
   "match": {
     "disc_apps": [],
-    "dumps": []
+    "dumps": [
+      {
+        "name": "The_Skullsoft_Collection.iso",
+        "format": "iso",
+        "size": 10799104,
+        "crc32": "1cbc3a43",
+        "sha1": "a74711ff7635ef51e9588d8e847ab1fd24c5ebfb",
+        "source": "Maintainer's checked copy",
+        "lists": [],
+        "listed_as": {},
+        "flags": [
+          "maintainer-copy"
+        ]
+      }
+    ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs. Sold on CD-ROM: fit the Ultimate CD-ROM card (Card setting), which reads a real CD drive on the PC.",
+  "notes": "Uses the standard layout until its own keys are checked. It is a compilation of several games on one set of discs. Sold on CD-ROM: fit the Ultimate CD-ROM card (Card setting), which reads a real CD drive on the PC. The CD holds Arya: The Dragon's Quest, Xenocide and Plig, and !SkullData, which its READ_ME asks you to copy to a writable disc and open first (it sets where Arya and Xenocide save). Tested (December 2026) on the Risc PC Archimedes' Box is trying out, run from the CD: Xenocide reaches its menu and plays its demo, Plig reaches its menu; Arya stops with \"Application may have gone wrong\" on RISC OS 4.02 and Select 4.39 and shows nothing on 3.71.",
   "sources": [
     {
       "what": "LaunchBox Games Database: The Skullsoft Collection",
@@ -34,5 +48,6 @@
   "category": "game",
   "tags": [
     "compilation"
-  ]
+  ],
+  "works": "starts"
 }
