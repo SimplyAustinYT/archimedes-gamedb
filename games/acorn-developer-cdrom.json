@@ -44,7 +44,7 @@
       }
     ]
   },
-  "notes": "Not a game: it starts on the desktop like any program.",
+  "notes": "Not a game: it starts on the desktop like any program. Tested (December 2026): it boots and opens its disc's window on the desktop, with its programs and folders, ready to choose from.",
   "sources": [
     {
       "what": "Archimedes Archive list: Acorn Developer CDROM 1 (1997)(Acorn Computers).iso.zip",
@@ -61,5 +61,6 @@
   "publisher": "Acorn Computers",
   "tags": [
     "cd-rom"
-  ]
+  ],
+  "works": "starts"
 }

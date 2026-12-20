@@ -55,12 +55,13 @@
       }
     ]
   },
-  "notes": "Educational software. Uses the standard layout until its own controls are checked. Tested: the folder has only the .cue file, not the .bin it points to, so the CD drive comes up empty.",
+  "notes": "Educational software. Uses the standard layout until its own controls are checked. Tested: the folder has only the .cue file, not the .bin it points to, so the CD drive comes up empty. Tested (December 2026): this copy is only the .cue file; the .bin it points to isn't beside it, so RISC OS finds the CD-ROM drive empty. The .bin is needed too.",
   "sources": [
     {
       "what": "Redump's Acorn Archimedes CD list (2023-02-17): disc image checksums",
       "url": "http://redump.org/discs/system/arch/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "works": "problems"
 }

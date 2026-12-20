@@ -44,7 +44,7 @@
       }
     ]
   },
-  "notes": "Not a game: it starts on the desktop like any program. Another copy (27,658,240 bytes, 14K shorter than the Archimedes Archive's) is listed too: it's the same disc (volume SYZYGY, October 1993), imaged without the last few sectors.",
+  "notes": "Not a game: it starts on the desktop like any program. Another copy (27,658,240 bytes, 14K shorter than the Archimedes Archive's) is listed too: it's the same disc (volume SYZYGY, October 1993), imaged without the last few sectors. Tested (December 2026): it boots and opens its disc's window on the desktop, with its programs and folders, ready to choose from.",
   "sources": [
     {
       "what": "Archimedes Archive list: Tekkie Disc, The (1993)(Emerald Publishing)(Requires Librarian).iso.zip",
@@ -61,5 +61,6 @@
   "publisher": "Emerald Publishing",
   "tags": [
     "cd-rom"
-  ]
+  ],
+  "works": "starts"
 }

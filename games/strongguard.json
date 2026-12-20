@@ -78,7 +78,7 @@
       }
     ]
   },
-  "notes": "A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program. Tested: it stops with \"File 'System:Modules.Toolbox.Toolbox' not found\": it needs Acorn's Toolbox modules. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
+  "notes": "A tool for games (cheats, a no-disc patch or a virus guard), not a game: it starts on the desktop like any program. Tested: it stops with \"File 'System:Modules.Toolbox.Toolbox' not found\": it needs Acorn's Toolbox modules. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust. Tested (December 2026): it starts by itself and opens its window (StrongGuard's Game On! database).",
   "sources": [
     {
       "what": "Archimedes Archive list: StrongGuard 3.00 (1996)(ARM Club).zip",
@@ -100,5 +100,6 @@
     "system_modules": [
       "Toolbox.Toolbox"
     ]
-  }
+  },
+  "works": "starts"
 }

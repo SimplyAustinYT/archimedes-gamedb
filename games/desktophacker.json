@@ -74,7 +74,7 @@
       }
     ]
   },
-  "notes": "A utility program, not a game. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
+  "notes": "A utility program, not a game. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust. Tested (December 2026): it starts by itself; it first warns that the desktop's fonts aren't anti-aliased, then runs.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
@@ -98,5 +98,6 @@
     "mame": [
       "deskhack"
     ]
-  }
+  },
+  "works": "starts"
 }

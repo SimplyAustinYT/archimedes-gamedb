@@ -80,12 +80,13 @@
       }
     ]
   },
-  "notes": "A magazine cover disc. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust.",
+  "notes": "A magazine cover disc. A disc of several programs or a tool: it opens on the desktop or in its own menu, and programs are picked with the mouse; each program has its own keys. On the pad the left stick moves the pointer, A is Select and B Adjust. Tested (December 2026): it stops with \"Disc not understood - has it been formatted?\" when it reads ADFS::0, so this image isn't one RISC OS can read as it is.",
   "sources": [
     {
       "what": "TOSEC Acorn Archimedes lists (2017-2025): disc image checksums",
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified"
+  "status": "unverified",
+  "works": "problems"
 }

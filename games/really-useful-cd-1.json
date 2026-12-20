@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "A CD-ROM collection (volume RUCD1, dated June 1992) with APADATA, EXTRAS and SHOPWINDOW folders. Archimedes' Box opens it on the desktop: choose what to run from its windows. It needs a CD-ROM card, so it plays on the A5000.",
+  "notes": "A CD-ROM collection (volume RUCD1, dated June 1992) with APADATA, EXTRAS and SHOPWINDOW folders. Archimedes' Box opens it on the desktop: choose what to run from its windows. It needs a CD-ROM card, so it plays on the A5000. Tested (December 2026): it boots and opens its disc's window on the desktop, with its programs and folders, ready to choose from.",
   "sources": [
     {
       "what": "The disc itself: its volume name, date and top-level folders, read from ReallyUsefulCD1.iso",
@@ -42,5 +42,6 @@
   "category": "collection",
   "tags": [
     "cd-rom"
-  ]
+  ],
+  "works": "starts"
 }

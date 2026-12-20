@@ -90,7 +90,7 @@
       }
     ]
   },
-  "notes": "Freeware. Uses the standard layout until its own keys are checked. This set has only DIY Doom's front end, its source code and two WAD tools: the DIY Doom program itself and the Doom data files (WADs) aren't in it.",
+  "notes": "Freeware. Uses the standard layout until its own keys are checked. This set has only DIY Doom's front end, its source code and two WAD tools: the DIY Doom program itself and the Doom data files (WADs) aren't in it. Tested (December 2026): it stops with \"File 'Doom:ColourCard.Modes' not found\" as it starts.",
   "sources": [
     {
       "what": "Archimedes Archive list: DIYDoom (FR) - Frontend 1.15 (2003)(Andreas Dehmel).zip",
@@ -108,5 +108,6 @@
   "tags": [
     "freeware",
     "game-tool"
-  ]
+  ],
+  "works": "problems"
 }

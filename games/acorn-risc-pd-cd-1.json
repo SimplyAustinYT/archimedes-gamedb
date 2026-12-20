@@ -30,7 +30,7 @@
       }
     ]
   },
-  "notes": "DataFile's public domain CD-ROM (volume DATAFILE001, dated June 1994): games, game demos, demos, music, utilities, clip art and more in folders. Archimedes' Box opens it on the desktop. Its games are also listed on their own where the database knows them (the DataFile entries). It needs a CD-ROM card, so it plays on the A5000.",
+  "notes": "DataFile's public domain CD-ROM (volume DATAFILE001, dated June 1994): games, game demos, demos, music, utilities, clip art and more in folders. Archimedes' Box opens it on the desktop. Its games are also listed on their own where the database knows them (the DataFile entries). It needs a CD-ROM card, so it plays on the A5000. Tested (December 2026): it boots and opens its disc's window on the desktop, with its programs and folders, ready to choose from.",
   "sources": [
     {
       "what": "The disc itself: its volume name, date and top-level folders, read from Acorn RISC PD-CD 1.iso",
@@ -42,5 +42,6 @@
   "category": "collection",
   "tags": [
     "cd-rom"
-  ]
+  ],
+  "works": "starts"
 }
