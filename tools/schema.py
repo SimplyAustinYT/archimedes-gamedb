@@ -152,8 +152,12 @@ def entry_problems(entry, filename=None):
                 if k in ("mode", "mouse_stick", "mouse_style", "mouse_speed", "template") or not isinstance(v, str) or v not in KEYS:
                     p.append("pad2 only gives keyboard keys for buttons ('%s')" % k)
     boot = entry.get("boot", {})
-    if not isinstance(boot, dict) or set(boot) - {"run", "commands", "click_icon", "jfd_startup", "keys", "load_modules"}:
-        p.append("boot may only have run, commands, click_icon, jfd_startup, keys and load_modules")
+    if not isinstance(boot, dict) or set(boot) - {"run", "commands", "click_icon", "jfd_startup", "keys", "load_modules", "dumps"}:
+        p.append("boot may only have run, commands, click_icon, jfd_startup, keys, load_modules and dumps")
+    elif "dumps" in boot and not (isinstance(boot["dumps"], list) and boot["dumps"]
+                                  and all(isinstance(h, str) and re.fullmatch(r"[0-9a-f]{40}", h) for h in boot["dumps"])
+                                  and set(boot["dumps"]) <= {d.get("sha1") for d in entry.get("match", {}).get("dumps", [])}):
+        p.append("boot.dumps must list sha1s of this entry's own dumps")
     elif "load_modules" in boot and not (isinstance(boot["load_modules"], list) and boot["load_modules"]
                                          and all(isinstance(m, str) and re.fullmatch(r"[A-Za-z0-9_]+(\.[A-Za-z0-9_]+)*", m)
                                                  for m in boot["load_modules"])):

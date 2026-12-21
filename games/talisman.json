@@ -108,7 +108,7 @@
       }
     ]
   },
-  "notes": "Z and X walk and ' jumps (checked by running the game). Logging the keys the game reads while playing shows only Z, X, ' and Space (plus Escape, 1, 2 and 3), so Space is its fourth key, for Enter or Down; / and Return, which were guessed before, aren't read at all. The title screen's 1 lets you set all five keys yourself (Up or Jump, Down, Left, Right, Enter). On the pad: d-pad moves (down is Space), A jumps, B is Space, Start starts a game (2), X is the tutorial (3), Y defines keys (1). The alternate copy ([a]) has a !Boot that names a file missing from its disc, so Archimedes' Box starts the game program itself with the memory its !Run asks for (384K, a 96K sprite area and a 320K screen). Tested: the alternate copy reaches the title and 2 starts play at The Main Gate.",
+  "notes": "Z and X walk and ' jumps (checked by running the game). Logging the keys the game reads while playing shows only Z, X, ' and Space (plus Escape, 1, 2 and 3), so Space is its fourth key, for Enter or Down; / and Return, which were guessed before, aren't read at all. The title screen's 1 lets you set all five keys yourself (Up or Jump, Down, Left, Right, Enter). On the pad: d-pad moves (down is Space), A jumps, B is Space, Start starts a game (2), X is the tutorial (3), Y defines keys (1). The alternate copy ([a]) has a !Boot that names a file missing from its disc, so for that copy only Archimedes' Box starts the game program itself with the memory its !Run asks for (384K, a 96K sprite area and a 320K screen). Tested: the alternate copy reaches the title and 2 starts play at The Main Gate. The other copy starts from its own !Boot (checked: reaches the title).",
   "sources": [
     {
       "what": "Talisman (Minerva 1989) run in Archimedes' Box: title menu, define-keys screen, Z/X/' tried in game, and the keys the game reads logged (OS_Byte 129) on the title and in play (December 2026)",
@@ -147,6 +147,9 @@
       "WimpSlot -min 384K -max 384K",
       "Dir adfs::0.$.!Talisman",
       "Run adfs::0.$.!Talisman.Talisman"
+    ],
+    "dumps": [
+      "d6fc041f97f15bbe4b266de595b7bb0204b87ee6"
     ]
   },
   "sprite_kb": 96,
