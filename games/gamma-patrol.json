@@ -8,9 +8,64 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move ship",
+      "key": "Up"
+    },
+    {
+      "action": "Move ship",
+      "key": "Down"
+    },
+    {
+      "action": "Move ship",
+      "key": "Left"
+    },
+    {
+      "action": "Move ship",
+      "key": "Right"
+    },
+    {
+      "action": "Fire",
+      "key": "Space"
+    },
+    {
+      "action": "Next weapon",
+      "key": "PageUp"
+    },
+    {
+      "action": "Previous weapon",
+      "key": "PageDown"
+    },
+    {
+      "action": "Weapon 1",
+      "key": "Keypad 1"
+    },
+    {
+      "action": "Weapon 2",
+      "key": "Keypad 2"
+    },
+    {
+      "action": "Weapon 3",
+      "key": "Keypad 3"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Space",
+    "b": "Space",
+    "rightshoulder": "PageUp",
+    "leftshoulder": "PageDown",
+    "start": "Space",
+    "y": "P"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +87,11 @@
       }
     ]
   },
-  "notes": "A preview release; it opens with a window about the preview. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its preview window.",
+  "notes": "The d-pad flies, A (Space) fires and picks menu items; RB and LB (Page Up and Page Down) change weapon and Y (P) pauses. Escape opens the options window and Shift-Q ends the game, so neither is on the pad.",
   "sources": [
+    {
+      "what": "Gamma Patrol's own help pages (help/game.hlp and help/main.hlp) on the RISC OS port's disc (Benjamin Niemann)"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +101,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"

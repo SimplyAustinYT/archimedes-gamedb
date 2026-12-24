@@ -3,12 +3,107 @@
   "title": "Heretic",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Forward",
+      "key": "Up"
+    },
+    {
+      "action": "Backward",
+      "key": "Down"
+    },
+    {
+      "action": "Turn left",
+      "key": "Left"
+    },
+    {
+      "action": "Turn right",
+      "key": "Right"
+    },
+    {
+      "action": "Step left",
+      "key": ","
+    },
+    {
+      "action": "Step right",
+      "key": "."
+    },
+    {
+      "action": "Fire",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Open, use",
+      "key": "Space"
+    },
+    {
+      "action": "Sidestep (held)",
+      "key": "Alt"
+    },
+    {
+      "action": "Run (held)",
+      "key": "Shift"
+    },
+    {
+      "action": "Inventory left",
+      "key": "["
+    },
+    {
+      "action": "Inventory right",
+      "key": "]"
+    },
+    {
+      "action": "Use artifact",
+      "key": "Return"
+    },
+    {
+      "action": "Fly up",
+      "key": "PageUp"
+    },
+    {
+      "action": "Fly down",
+      "key": "Insert"
+    },
+    {
+      "action": "Fly level",
+      "key": "Home"
+    },
+    {
+      "action": "Look up",
+      "key": "PageDown"
+    },
+    {
+      "action": "Look down",
+      "key": "Delete"
+    },
+    {
+      "action": "Look ahead",
+      "key": "Copy"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "righttrigger": "Ctrl",
+    "a": "Space",
+    "b": "Return",
+    "x": "Shift",
+    "lefttrigger": "Alt",
+    "leftshoulder": "[",
+    "rightshoulder": "]",
+    "y": "PageUp",
+    "rightstickup": "PageDown",
+    "rightstickdown": "Delete",
+    "rightstickleft": ",",
+    "rightstickright": ".",
+    "rightstick": "Copy",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -64,8 +159,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
+  "notes": "The d-pad walks and turns, the right stick looks up and down (click it to look ahead, Copy, the End key on a PC keyboard) and sidesteps; RT (Ctrl) fires, A (Space) opens doors, B (Return) uses the artifact picked with LB and RB ([ and ]), X runs and LT (Alt) sidesteps with the d-pad. Y (Page Up) flies up with the Wings. Escape brings up the game's menu, where it's quit.",
   "sources": [
+    {
+      "what": "The keys in the RISC OS port's Options.Config (key_* settings), with Heretic's DOS key codes"
+    },
     {
       "what": "Archimedes Archive game list: Heretic 1.3 (1999)(R-Comp Interactive).zip",
       "url": "https://arcarc.nl/games.html"
@@ -75,7 +173,7 @@
       "url": "https://www.tosecdev.org/"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1999,
   "publisher": "R-Comp Interactive",
   "requires": {

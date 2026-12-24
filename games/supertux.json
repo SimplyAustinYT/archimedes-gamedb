@@ -8,9 +8,47 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Walk",
+      "key": "Left"
+    },
+    {
+      "action": "Walk",
+      "key": "Right"
+    },
+    {
+      "action": "Jump",
+      "key": "Space"
+    },
+    {
+      "action": "Duck",
+      "key": "Down"
+    },
+    {
+      "action": "Run, use power (fire flower)",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "World map: enter level",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Space",
+    "b": "Ctrl",
+    "x": "Ctrl",
+    "start": "Return",
+    "leftshoulder": "P"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +70,11 @@
       }
     ]
   },
-  "notes": "Version 0.1.2. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its story screen.",
+  "notes": "The d-pad walks and ducks, A (Space) jumps and B (Ctrl) runs and throws fireballs with the fire flower. Start (Return) enters a level from the world map and LB (P) pauses. Escape brings up the menu. The keys can be changed in Options.",
   "sources": [
+    {
+      "what": "SuperTux's !Help on the RISC OS port's disc (jump, duck, left, right, power and P to pause), with SuperTux 0.1's default keys"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +84,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"

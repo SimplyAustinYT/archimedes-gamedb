@@ -6,9 +6,108 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Forward",
+      "key": "Up"
+    },
+    {
+      "action": "Backward",
+      "key": "Down"
+    },
+    {
+      "action": "Turn left",
+      "key": "Left"
+    },
+    {
+      "action": "Turn right",
+      "key": "Right"
+    },
+    {
+      "action": "Step left",
+      "key": ","
+    },
+    {
+      "action": "Step right",
+      "key": "."
+    },
+    {
+      "action": "Fire",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Open, use",
+      "key": "Space"
+    },
+    {
+      "action": "Sidestep (held)",
+      "key": "Alt"
+    },
+    {
+      "action": "Run (held)",
+      "key": "Shift"
+    },
+    {
+      "action": "Jump",
+      "key": "/"
+    },
+    {
+      "action": "Inventory left",
+      "key": "["
+    },
+    {
+      "action": "Inventory right",
+      "key": "]"
+    },
+    {
+      "action": "Use artifact",
+      "key": "Return"
+    },
+    {
+      "action": "Fly up",
+      "key": "PageUp"
+    },
+    {
+      "action": "Fly down",
+      "key": "Insert"
+    },
+    {
+      "action": "Fly level",
+      "key": "Home"
+    },
+    {
+      "action": "Look up",
+      "key": "PageDown"
+    },
+    {
+      "action": "Look down",
+      "key": "Delete"
+    },
+    {
+      "action": "Look ahead",
+      "key": "Copy"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "righttrigger": "Ctrl",
+    "a": "Space",
+    "b": "Return",
+    "x": "Shift",
+    "lefttrigger": "Alt",
+    "leftshoulder": "[",
+    "rightshoulder": "]",
+    "y": "/",
+    "rightstickup": "PageDown",
+    "rightstickdown": "Delete",
+    "rightstickleft": ",",
+    "rightstickright": ".",
+    "rightstick": "Copy",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
@@ -109,8 +208,11 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Needs a Risc PC (StrongARM), which this emulator does not cover yet.",
+  "notes": "As Heretic: the d-pad walks and turns, the right stick looks and sidesteps; RT (Ctrl) fires, A (Space) opens and uses, B (Return) uses the artifact picked with LB and RB, X runs, LT (Alt) sidesteps and Y (/) jumps. Fly up with Page Up, from the keyboard. Escape brings up the menu, where it's quit.",
   "sources": [
+    {
+      "what": "The keys in the RISC OS port's Options.Config (key_* settings), with Hexen's DOS key codes"
+    },
     {
       "what": "Archimedes Archive game list: Hexen (1999) (RCI).zip",
       "url": "https://arcarc.nl/games.html"
@@ -124,7 +226,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1999,
   "publisher": "RCI",
   "requires": {
