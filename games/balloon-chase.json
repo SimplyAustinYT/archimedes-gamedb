@@ -5,12 +5,59 @@
   "publisher": "Neil White, Peter Naulls (RISC OS port)",
   "input": {
     "keyboard": true,
-    "mouse": true,
+    "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Player 1: steer",
+      "key": "Up"
+    },
+    {
+      "action": "Player 1: steer",
+      "key": "Down"
+    },
+    {
+      "action": "Player 1: steer",
+      "key": "Left"
+    },
+    {
+      "action": "Player 1: steer",
+      "key": "Right"
+    },
+    {
+      "action": "Player 1: fire",
+      "key": "Shift"
+    },
+    {
+      "action": "Player 2: steer",
+      "key": "W"
+    },
+    {
+      "action": "Player 2: steer",
+      "key": "S"
+    },
+    {
+      "action": "Player 2: steer",
+      "key": "A"
+    },
+    {
+      "action": "Player 2: steer",
+      "key": "D"
+    },
+    {
+      "action": "Player 2: fire",
+      "key": "Tab"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Shift",
+    "b": "Shift"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +79,11 @@
       }
     ]
   },
-  "notes": "Ported to RISC OS by Neil White and Peter Naulls. Its !Help says it is very slow and takes a long time to start. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its title menu.",
+  "notes": "Two players. The first pad steers with the d-pad and fires with A (Shift); the second pad uses W, A, S and D and fires with Tab. Escape quits, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "Balloon Chase's readme on the RISC OS port's disc (Markus Kettunen)"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +93,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"
@@ -51,5 +101,13 @@
   "works": "starts",
   "genre": [
     "action"
-  ]
+  ],
+  "pad2": {
+    "dpup": "W",
+    "dpdown": "S",
+    "dpleft": "A",
+    "dpright": "D",
+    "a": "Tab",
+    "b": "Tab"
+  }
 }

@@ -8,9 +8,97 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move",
+      "key": "Up"
+    },
+    {
+      "action": "Move",
+      "key": "Down"
+    },
+    {
+      "action": "Move",
+      "key": "Left"
+    },
+    {
+      "action": "Move",
+      "key": "Right"
+    },
+    {
+      "action": "Talk",
+      "key": "T"
+    },
+    {
+      "action": "Attack",
+      "key": "A"
+    },
+    {
+      "action": "Get chest",
+      "key": "G"
+    },
+    {
+      "action": "Enter town or dungeon",
+      "key": "E"
+    },
+    {
+      "action": "Klimb",
+      "key": "K"
+    },
+    {
+      "action": "Descend",
+      "key": "D"
+    },
+    {
+      "action": "Pass a turn",
+      "key": "Space"
+    },
+    {
+      "action": "Ztats (party)",
+      "key": "Z"
+    },
+    {
+      "action": "Cast",
+      "key": "C"
+    },
+    {
+      "action": "Use",
+      "key": "U"
+    },
+    {
+      "action": "Fire ship's cannon",
+      "key": "F"
+    },
+    {
+      "action": "Board",
+      "key": "B"
+    },
+    {
+      "action": "Exit (horse, ship)",
+      "key": "X"
+    },
+    {
+      "action": "Confirm",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "T",
+    "b": "A",
+    "x": "G",
+    "y": "E",
+    "leftshoulder": "K",
+    "rightshoulder": "D",
+    "lefttrigger": "Space",
+    "righttrigger": "Return",
+    "start": "Z",
+    "leftstick": "B",
+    "rightstick": "X"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +120,11 @@
       }
     ]
   },
-  "notes": "Version 0.9 of the Ultima IV: Quest of the Avatar engine. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its title and menu.",
+  "notes": "The d-pad walks; A talks, B attacks, X gets a chest, Y enters a town or dungeon; LB klimbs and RB descends a ladder; LT passes a turn and RT is Return for answers. Start shows the party's Ztats; the stick clicks board (B) and leave (X) a horse or ship. Other commands are on the keyboard. Q saves the game, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "xu4, the Ultima IV engine on the RISC OS port's disc, which keeps Ultima IV's one-letter commands (as its manual lists them)"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +134,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"

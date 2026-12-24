@@ -8,10 +8,40 @@
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Choose, build, open a vehicle",
+      "mouse": "Select"
+    },
+    {
+      "action": "Scroll the map (drag)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "Close the top window",
+      "key": "Delete"
+    },
+    {
+      "action": "Centre the main view",
+      "key": "C"
+    },
+    {
+      "action": "Zoom in",
+      "key": "Z"
+    },
+    {
+      "action": "Zoom out",
+      "key": "X"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
-    "start": "Return"
+    "start": "Return",
+    "y": "P"
   },
   "match": {
     "disc_apps": [
@@ -48,8 +78,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): it stops with \"File 'IfThere' not found\": it needs the IfThere command from the RISC OS System resources (or RISC OS 3.5 and later). Tested again (December 2026): with IfThere available it gets further and stops with \"This application requires at least version 1.07 of the SharedUnixLibrary module\", which isn't bundled. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4), with SharedUnixLibrary 1.16 and ARMEABISupport from the GCCSDK packages: it gets past the library check and opens its installation window, asking for the original Transport Tycoon Deluxe data files (trg1.grf and the others, and sample.cat) to be dragged in.",
+  "notes": "Played with the pointer: the left stick moves it, A selects and builds and RB (Menu, the right button on a PC mouse) scrolls the map while held. Y (P) pauses. Zoom is Z and X on the keyboard.",
   "sources": [
+    {
+      "what": "OpenTTD's default hotkeys (its keyboard help), on the RISC OS port"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -63,7 +96,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "category": "game",
   "works": "problems",
   "genre": [
