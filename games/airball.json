@@ -75,7 +75,7 @@
       }
     ]
   },
-  "notes": "The ball rolls along the room's diagonals with the keypad's 7, 9, 1 and 3; on the pad up is north-east (Keypad 9), left north-west (7), down south-west (1) and right south-east (3). A (Shift) bounces, B (Space) picks up or drops and LB (P) pauses. Escape leaves the game, so it isn't on the pad.",
+  "notes": "The ball rolls along the room's diagonals with the keypad's 7, 9, 1 and 3; on the pad up is north-east (Keypad 9), left north-west (7), down south-west (1) and right south-east (3). A (Shift) bounces, B (Space) picks up or drops and LB (P) pauses. Escape leaves the game, so it isn't on the pad. Tested: Press any key leaves the welcome box and the standard layout moves the ball. Tested (December 2026): with the pad alone it starts and reaches play.",
   "sources": [
     {
       "what": "Keys Airball reads while it plays (Archimedes' Box key log), with the Dragon original's controls (StrategyWiki: Airball)",

@@ -58,7 +58,7 @@
       }
     ]
   },
-  "notes": "Left and Right slide the teeter-totter; A (Return) or B (Shift) launches a clown and flips the teeter-totter. The mouse works too. Escape leaves the game, so it isn't on the pad.",
+  "notes": "Left and Right slide the teeter-totter; A (Return) or B (Shift) launches a clown and flips the teeter-totter. The mouse works too. Escape leaves the game, so it isn't on the pad. Based on Atari's Circus Atari. Ported to RISC OS by Alan Buckley (December 2001); its README says it needs about 7.5MB of memory. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its title menu.",
   "sources": [
     {
       "what": "Circus Linux!'s !Help on the RISC OS port's disc (Bill Kendrick, New Breed Software)"

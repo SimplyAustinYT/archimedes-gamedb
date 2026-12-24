@@ -6,9 +6,67 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Play the game (title)",
+      "key": "Space"
+    },
+    {
+      "action": "Load a saved game (title)",
+      "key": "Home"
+    },
+    {
+      "action": "Move left",
+      "key": "Z"
+    },
+    {
+      "action": "Move right",
+      "key": "X"
+    },
+    {
+      "action": "Move up",
+      "key": "'"
+    },
+    {
+      "action": "Move down",
+      "key": "/"
+    },
+    {
+      "action": "Status screen",
+      "key": "Return"
+    },
+    {
+      "action": "Status screen: save position",
+      "key": "Tab"
+    },
+    {
+      "action": "Status screen: recall position",
+      "key": "Print"
+    },
+    {
+      "action": "Sound on / off",
+      "key": "S"
+    },
+    {
+      "action": "Sound off",
+      "key": "Q"
+    },
+    {
+      "action": "Kill yourself",
+      "key": "Escape"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Z",
+    "dpright": "X",
+    "dpup": "'",
+    "dpdown": "/",
+    "a": "Return",
+    "b": "Space",
+    "start": "Space",
+    "leftshoulder": "Tab",
+    "rightshoulder": "Print"
   },
   "match": {
     "disc_apps": [],
@@ -28,14 +86,17 @@
       }
     ]
   },
-  "notes": "Uses the standard layout until its own keys are checked. Tested (December 2026): it starts with a note that it is set up for the Acorn AKF60 monitor and can change that; OK carries on. Tested (December 2026): the archive's first program is !ChangeMon, a monitor-setting tool, so the game's own !NewRep2 is started instead; it stops with \"File 'LoadModeFile' not found\" (LoadModeFile came with RISC OS 3.5), so this ProAction re-release needs a Risc PC.",
+  "notes": "The d-pad moves Repton (Z, X, ' and /). Start (Space) plays from the title; A (Return) opens the status screen, where LB (Tab) saves your position and RB (Print) recalls it, and B (Space) continues. Escape (kill yourself) isn't on the pad. Tested (December 2026): it starts with a note that it is set up for the Acorn AKF60 monitor and can change that; OK carries on. Tested (December 2026): the archive's first program is !ChangeMon, a monitor-setting tool, so the game's own !NewRep2 is started instead; it stops with \"File 'LoadModeFile' not found\" (LoadModeFile came with RISC OS 3.5), so this ProAction re-release needs a Risc PC.",
   "sources": [
+    {
+      "what": "Repton 2 ProAction's own screens (title and status text in its program), with Repton 1 ProAction's instructions for the movement keys (same author, John Wallace)"
+    },
     {
       "what": "Archimedes Archive game list: Repton 2 (1997) (ProAction-RCI).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1997,
   "publisher": "ProAction-RCI",
   "aliases": [

@@ -68,7 +68,7 @@
       }
     ]
   },
-  "notes": "The d-pad moves; hold A (left Shift) with a direction to snap, digging or picking up beside you without moving, and B (right Shift) places a bomb in the levels that have them. Start (Return) picks menu items. Escape leaves a level, so it isn't on the pad. The keys can be changed in the game's Setup, Input screen.",
+  "notes": "The d-pad moves; hold A (left Shift) with a direction to snap, digging or picking up beside you without moving, and B (right Shift) places a bomb in the levels that have them. Start (Return) picks menu items. Escape leaves a level, so it isn't on the pad. The keys can be changed in the game's Setup, Input screen. Boulder Dash, Emerald Mine and Sokoban style levels. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its main menu.",
   "sources": [
     {
       "what": "Rocks'n'Diamonds' setup screen on the RISC OS port (Move, Snap Field and Place Bomb keys), with the game's default keys (Artsoft Entertainment)"

@@ -79,7 +79,7 @@
       }
     ]
   },
-  "notes": "Two players. The first pad steers with the d-pad and fires with A (Shift); the second pad uses W, A, S and D and fires with Tab. Escape quits, so it isn't on the pad.",
+  "notes": "Two players. The first pad steers with the d-pad and fires with A (Shift); the second pad uses W, A, S and D and fires with Tab. Escape quits, so it isn't on the pad. Ported to RISC OS by Neil White and Peter Naulls. Its !Help says it is very slow and takes a long time to start. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its title menu.",
   "sources": [
     {
       "what": "Balloon Chase's readme on the RISC OS port's disc (Markus Kettunen)"

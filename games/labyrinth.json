@@ -60,7 +60,7 @@
       }
     ]
   },
-  "notes": "The d-pad moves (Z, X, ' and /) and A (Return) fires. Print Screen saves the game in the main game.",
+  "notes": "The d-pad moves (Z, X, ' and /) and A (Return) fires. Print Screen saves the game in the main game. Freeware. John Kortink's RISC OS player for Acornsoft's 1984 BBC Micro game Labyrinth (by Michael Mathison): a 6502 emulator around the original game code, which isn't included for copyright reasons. The Extract programs in !Labyrinth.Extract get it from a copy of the BBC game. Tested (December 2026): without it, it says \"Sorry, you need to supply the Labyrinth file. Please refer to the documentation\". The game keys are shown on its opening screen; F12 leaves to the desktop and Print Scrn saves the game (from its Docs.Guide).",
   "sources": [
     {
       "what": "John Kortink's Labyrinth emulator and its set-up program on the disc (up key ', fire key Return), with Acornsoft Labyrinth's Z, X and / keys"

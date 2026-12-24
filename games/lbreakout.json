@@ -69,7 +69,7 @@
       }
     ]
   },
-  "notes": "Left and Right move the paddle and A (Space) fires or lets the balls go; the menus use the d-pad and Start (Return). LB (P) pauses. The mouse moves the paddle too. Escape ends the game, so it isn't on the pad.",
+  "notes": "Left and Right move the paddle and A (Space) fires or lets the balls go; the menus use the d-pad and Start (Return). LB (P) pauses. The mouse moves the paddle too. Escape ends the game, so it isn't on the pad. The first LBreakout (not LBreakout2). Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its menu.",
   "sources": [
     {
       "what": "LBreakout's manual (manual.html) and its default keys (k_left, k_right, k_fire in its config code) on the RISC OS port's disc (Michael Speck)"
