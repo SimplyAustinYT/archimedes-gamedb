@@ -4,11 +4,24 @@
   "year": 1990,
   "publisher": "Michael Ellis",
   "input": {
-    "keyboard": true,
+    "keyboard": false,
     "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Place, move or remove a piece",
+      "mouse": "Select"
+    },
+    {
+      "action": "New game (when someone has won)",
+      "mouse": "Menu"
+    },
+    {
+      "action": "New game at any time: icon bar menu",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
     "template": "point-and-click",
     "start": "Return"
@@ -31,8 +44,11 @@
       }
     ]
   },
-  "notes": "Played with the mouse: the left stick moves the pointer, A and B are the left and right buttons. The layout is guessed from the kind of game. Not checked yet. Tested (December 2026): the archive is damaged, so Archimedes' Box can't open it.",
+  "notes": "Nine Men's Morris, played with the mouse: the left stick moves the pointer and A (Select) places, moves and removes pieces. X or RB (Menu) in the board window starts a new game once someone has won. Tested (December 2026): the archive is damaged, so Archimedes' Box can't open it.",
   "sources": [
+    {
+      "what": "Merrills' !Help on its disc (Michael Ellis, 1990)"
+    },
     {
       "what": "The Archimedes Archive (title, year, publisher, kind of game)",
       "url": "https://arcarc.nl/games.html"
@@ -42,7 +58,7 @@
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "works": "problems",
   "genre": [

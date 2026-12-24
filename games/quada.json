@@ -2,13 +2,23 @@
   "id": "quada",
   "title": "QuAda",
   "input": {
-    "keyboard": true,
-    "mouse": false,
+    "keyboard": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Drop a counter in a column",
+      "mouse": "Select"
+    },
+    {
+      "action": "Game menu",
+      "mouse": "Menu"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "template": "point-and-click",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -30,14 +40,17 @@
       }
     ]
   },
-  "notes": "Freeware. Tested (December 2026): it starts by itself and reaches its window (its file name has an accented letter, which Archimedes' Box now handles). A desktop Connect 4 (from its !Help): its Choices window sets each player to Human or Computer and the computer's level.",
+  "notes": "Connect 4 in a desktop window, played with the mouse: the left stick moves the pointer, A (Select) drops a counter and X or RB opens the menu. Freeware. Tested (December 2026): it starts by itself and reaches its window (its file name has an accented letter, which Archimedes' Box now handles). A desktop Connect 4 (from its !Help): its Choices window sets each player to Human or Computer and the computer's level.",
   "sources": [
+    {
+      "what": "QuAda's !Help on its disc (Stefan Bellon, 1999)"
+    },
     {
       "what": "Archimedes Archive game list: QuAda (FR) 1.00ß (1999)(Stefan Bellon).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "year": 1999,
   "publisher": "Stefan Bellon",
   "category": "game",
