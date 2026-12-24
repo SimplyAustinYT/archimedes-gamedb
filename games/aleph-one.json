@@ -5,12 +5,107 @@
   "publisher": "Aleph One team; Unix Porting Project (RISC OS port)",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Walk forward",
+      "key": "Keypad 8"
+    },
+    {
+      "action": "Walk backward",
+      "key": "Keypad 5"
+    },
+    {
+      "action": "Turn left",
+      "key": "Keypad 4"
+    },
+    {
+      "action": "Turn right",
+      "key": "Keypad 6"
+    },
+    {
+      "action": "Sidestep left",
+      "key": "Z"
+    },
+    {
+      "action": "Sidestep right",
+      "key": "X"
+    },
+    {
+      "action": "Look up",
+      "key": "D"
+    },
+    {
+      "action": "Look down",
+      "key": "C"
+    },
+    {
+      "action": "Look ahead",
+      "key": "V"
+    },
+    {
+      "action": "Glance left",
+      "key": "A"
+    },
+    {
+      "action": "Glance right",
+      "key": "S"
+    },
+    {
+      "action": "Fire, primary trigger",
+      "key": "Space"
+    },
+    {
+      "action": "Fire, secondary trigger",
+      "key": "Alt"
+    },
+    {
+      "action": "Previous weapon",
+      "key": "Keypad 7"
+    },
+    {
+      "action": "Next weapon",
+      "key": "Keypad 9"
+    },
+    {
+      "action": "Action (doors, switches, terminals)",
+      "key": "Tab"
+    },
+    {
+      "action": "Walk slowly, swim",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Overhead map",
+      "key": "M"
+    },
+    {
+      "action": "Menu: new game",
+      "key": "N"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Keypad 8",
+    "dpdown": "Keypad 5",
+    "dpleft": "Keypad 4",
+    "dpright": "Keypad 6",
+    "righttrigger": "Space",
+    "lefttrigger": "Alt",
+    "a": "Tab",
+    "b": "Space",
+    "x": "Ctrl",
+    "y": "M",
+    "leftshoulder": "Keypad 7",
+    "rightshoulder": "Keypad 9",
+    "rightstickup": "D",
+    "rightstickdown": "C",
+    "rightstickleft": "Z",
+    "rightstickright": "X",
+    "rightstick": "V",
+    "start": "N"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +127,11 @@
       }
     ]
   },
-  "notes": "The Marathon engine. It needs the Marathon game files, which aren't in the archive. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed nothing (an empty desktop).",
+  "notes": "The d-pad walks and turns, the right stick looks up and down (click: look ahead) and sidesteps. RT fires the primary trigger and LT the secondary; A (Tab) opens doors, flips switches and uses terminals; LB and RB change weapon; X walks slowly or swims and Y shows the map. Start (N) begins a new game from the menu. Escape and Alt-Q quit, so neither is on the pad. The Marathon engine. It needs the Marathon game files, which aren't in the archive. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed nothing (an empty desktop).",
   "sources": [
+    {
+      "what": "Aleph One's !Help on the RISC OS port's disc (its default keys)"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +141,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"
