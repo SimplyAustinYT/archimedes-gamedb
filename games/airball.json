@@ -8,12 +8,52 @@
   },
   "controls": [
     {
-      "action": "Start",
-      "key": "Any key"
+      "action": "Roll north-west",
+      "key": "Keypad 7"
+    },
+    {
+      "action": "Roll north-east",
+      "key": "Keypad 9"
+    },
+    {
+      "action": "Roll south-west",
+      "key": "Keypad 1"
+    },
+    {
+      "action": "Roll south-east",
+      "key": "Keypad 3"
+    },
+    {
+      "action": "Bounce",
+      "key": "Shift"
+    },
+    {
+      "action": "Pick up or drop",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Sound off",
+      "key": "Q"
+    },
+    {
+      "action": "Sound on",
+      "key": "S"
     }
   ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Keypad 9",
+    "dpleft": "Keypad 7",
+    "dpdown": "Keypad 1",
+    "dpright": "Keypad 3",
+    "a": "Shift",
+    "b": "Space",
+    "leftshoulder": "P",
+    "start": "Space"
   },
   "match": {
     "disc_apps": [
@@ -35,14 +75,18 @@
       }
     ]
   },
-  "notes": "Tested: Press any key leaves the welcome box and the standard layout moves the ball. Its own keys still need writing down. Tested (December 2026): with the pad alone it starts and reaches play.",
+  "notes": "The ball rolls along the room's diagonals with the keypad's 7, 9, 1 and 3; on the pad up is north-east (Keypad 9), left north-west (7), down south-west (1) and right south-east (3). A (Shift) bounces, B (Space) picks up or drops and LB (P) pauses. Escape leaves the game, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "Keys Airball reads while it plays (Archimedes' Box key log), with the Dragon original's controls (StrategyWiki: Airball)",
+      "url": "https://strategywiki.org/wiki/Airball/Walkthrough_Dragon_32"
+    },
     {
       "what": "Archimedes Archive game list: Airball (FR) 1.0 ()(Ed Scio & Mike Edwards).zip",
       "url": "https://arcarc.nl/games.html"
     }
   ],
-  "status": "unverified",
+  "status": "from-reference",
   "publisher": "Ed Scio & Mike Edwards",
   "category": "game",
   "works": "plays",

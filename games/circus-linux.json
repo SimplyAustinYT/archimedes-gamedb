@@ -5,12 +5,38 @@
   "publisher": "New Breed Software (Bill Kendrick); Alan Buckley (RISC OS port)",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move teeter-totter",
+      "mouse": "Move"
+    },
+    {
+      "action": "Move left",
+      "key": "Left"
+    },
+    {
+      "action": "Move right",
+      "key": "Right"
+    },
+    {
+      "action": "Launch clown, flip teeter-totter",
+      "key": "Return"
+    },
+    {
+      "action": "Launch clown, flip teeter-totter",
+      "mouse": "Select"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Return",
+    "b": "Shift",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +58,11 @@
       }
     ]
   },
-  "notes": "Based on Atari's Circus Atari. Ported to RISC OS by Alan Buckley (December 2001); its README says it needs about 7.5MB of memory. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its title menu.",
+  "notes": "Left and Right slide the teeter-totter; A (Return) or B (Shift) launches a clown and flips the teeter-totter. The mouse works too. Escape leaves the game, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "Circus Linux!'s !Help on the RISC OS port's disc (Bill Kendrick, New Breed Software)"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +72,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"

@@ -8,9 +8,47 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move",
+      "key": "Left"
+    },
+    {
+      "action": "Move",
+      "key": "Right"
+    },
+    {
+      "action": "Jump",
+      "key": "Up"
+    },
+    {
+      "action": "Crawl",
+      "key": "Down"
+    },
+    {
+      "action": "Fire, poke or lay dynamite (with a direction)",
+      "key": "Space"
+    },
+    {
+      "action": "End game",
+      "key": "E"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Up",
+    "b": "Space",
+    "x": "Space",
+    "start": "Space",
+    "leftshoulder": "P"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +70,11 @@
       }
     ]
   },
-  "notes": "A remake of Rick Dangerous. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its story screen.",
+  "notes": "Arrows move, Up jumps (also on A) and Down crawls; B (Space) fires, pokes with the stick or lays dynamite with a direction held. LB (P) pauses. Escape leaves xrick, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "xrick's !Help on the RISC OS port's disc (BigOrno, ported for RISC OS)"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +84,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"

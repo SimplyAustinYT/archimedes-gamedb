@@ -8,9 +8,50 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Face and thrust left",
+      "key": "Left"
+    },
+    {
+      "action": "Face and thrust right",
+      "key": "Right"
+    },
+    {
+      "action": "Move up",
+      "key": "Up"
+    },
+    {
+      "action": "Move down",
+      "key": "Down"
+    },
+    {
+      "action": "Fire lasers",
+      "key": "Space"
+    },
+    {
+      "action": "Smart bomb",
+      "key": "Ctrl"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Select option",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Space",
+    "b": "Ctrl",
+    "start": "Return",
+    "leftshoulder": "P"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +73,11 @@
       }
     ]
   },
-  "notes": "Loosely based on Defender. Ported to RISC OS by Alan Buckley (July 2003); its README asks for RISC OS 3.6 or later, 8.5MB and a 640x480 32 thousand colour mode. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed play.",
+  "notes": "Left and Right face and thrust, Up and Down climb and dive; A (Space) fires the lasers and B (Ctrl) sets off a smart bomb. Start picks a menu option and LB (P) pauses. Escape quits to the title, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "Defendguin's !Help on the RISC OS port's disc (Bill Kendrick, New Breed Software)"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +87,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"

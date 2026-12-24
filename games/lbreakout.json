@@ -5,12 +5,49 @@
   "publisher": "Michael Speck; Unix Porting Project (RISC OS port)",
   "input": {
     "keyboard": true,
-    "mouse": false,
+    "mouse": true,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Paddle",
+      "mouse": "Move"
+    },
+    {
+      "action": "Paddle left",
+      "key": "Left"
+    },
+    {
+      "action": "Paddle right",
+      "key": "Right"
+    },
+    {
+      "action": "Fire or release balls",
+      "key": "Space"
+    },
+    {
+      "action": "Pause",
+      "key": "P"
+    },
+    {
+      "action": "Restart level (bricks stay gone)",
+      "key": "R"
+    },
+    {
+      "action": "Menu: choose",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Space",
+    "b": "Space",
+    "start": "Return",
+    "leftshoulder": "P"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +69,11 @@
       }
     ]
   },
-  "notes": "The first LBreakout (not LBreakout2). Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed its menu.",
+  "notes": "Left and Right move the paddle and A (Space) fires or lets the balls go; the menus use the d-pad and Start (Return). LB (P) pauses. The mouse moves the paddle too. Escape ends the game, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "LBreakout's manual (manual.html) and its default keys (k_left, k_right, k_fire in its config code) on the RISC OS port's disc (Michael Speck)"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +83,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"

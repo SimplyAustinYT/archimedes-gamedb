@@ -8,9 +8,41 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Move cursor",
+      "key": "Up"
+    },
+    {
+      "action": "Move cursor",
+      "key": "Down"
+    },
+    {
+      "action": "Move cursor",
+      "key": "Left"
+    },
+    {
+      "action": "Move cursor",
+      "key": "Right"
+    },
+    {
+      "action": "Next pipe section",
+      "key": "Space"
+    },
+    {
+      "action": "Start, or speed up the flow",
+      "key": "Return"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "a": "Space",
+    "b": "Return",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [
@@ -32,8 +64,11 @@
       }
     ]
   },
-  "notes": "Birthday Edition. Tested (December 2026) on the Risc PC Archimedes' Box is trying out (RISC OS 4): it showed play.",
+  "notes": "The d-pad moves the cursor and A (Space) changes the pipe section; Start or B (Return) starts a level and speeds the liquid once the pipes are down. Escape exits, so it isn't on the pad.",
   "sources": [
+    {
+      "what": "PipeNightDreams' !Help on the RISC OS port's disc (Waldemar A. Baraldi, ported by Alan Buckley)"
+    },
     {
       "what": "The Unix Porting Project (RISC OS ports of Unix and Linux games), on its 2004 CD",
       "url": "http://www.chocky.org/unix/"
@@ -43,7 +78,7 @@
       "url": "http://www.chocky.org/unix/"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "category": "game",
   "requires": {
     "cpu": "risc-pc"
