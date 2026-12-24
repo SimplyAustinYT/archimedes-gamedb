@@ -6,16 +6,54 @@
     "mouse": false,
     "joystick": []
   },
-  "controls": [],
+  "controls": [
+    {
+      "action": "Type a command",
+      "key": "letters (Back on the pad: on-screen keyboard)"
+    },
+    {
+      "action": "Enter the command",
+      "key": "Return"
+    },
+    {
+      "action": "Move along the line (Ctrl: a word, Shift: to the end)",
+      "key": "Left"
+    },
+    {
+      "action": "Move along the line",
+      "key": "Right"
+    },
+    {
+      "action": "Copy a letter from the last command",
+      "key": "Copy"
+    },
+    {
+      "action": "Rub out a letter",
+      "key": "Backspace"
+    }
+  ],
   "pad": {
-    "mode": "keys"
+    "mode": "keys",
+    "dpleft": "Left",
+    "dpright": "Right",
+    "dpup": "Up",
+    "dpdown": "Down",
+    "a": "Return",
+    "b": "Backspace",
+    "x": "Space",
+    "y": "Copy",
+    "start": "Return"
   },
   "match": {
     "disc_apps": [],
     "dumps": []
   },
-  "notes": "Uses the standard layout until its own keys are checked.",
+  "notes": "A Robico text adventure, played by typing commands (SAVE and RESTORE keep your position; LONG and SHORT change the descriptions). Back on the pad opens the on-screen keyboard; A or Start is Return, B rubs out a letter and X is Space. The d-pad moves along the line and Y (Copy) copies from the last command.",
   "sources": [
+    {
+      "what": "Stranded!'s manual (Robico, 1989; the Archimedes version's line editor)",
+      "url": "https://mocagh.org/miscgame/stranded-alt3-manual.pdf"
+    },
     {
       "what": "LaunchBox Games Database: Stranded!",
       "url": "https://gamesdb.launchbox-app.com/games/details/80431-stranded"
@@ -25,7 +63,7 @@
       "url": "https://github.com/mamedev/mame/blob/master/hash/archimedes.xml"
     }
   ],
-  "status": "unverified",
+  "status": "from-manual",
   "xref": {
     "launchbox": {
       "id": 80431,
